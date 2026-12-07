@@ -20733,6 +20733,856 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "prince2f-011",
+      "domain": "Principles",
+      "question": "Which PRINCE2 principle encourages teams to use lessons from previous projects and record new learning?",
+      "options": [
+        "Learn from experience",
+        "Manage by exception",
+        "Focus on products"
+      ],
+      "answer": "Learn from experience",
+      "explanation": "Learning should inform initiation and continue throughout delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-012",
+      "domain": "Principles",
+      "question": "Which principle explicitly requires defining the authority and relationships among those involved in the project?",
+      "options": [
+        "Define roles, responsibilities and relationships",
+        "Manage by stages",
+        "Ensure continued business justification"
+      ],
+      "answer": "Define roles, responsibilities and relationships",
+      "explanation": "Clear roles and relationships support accountable decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-013",
+      "domain": "Principles",
+      "question": "A project is authorized in successive management stages, with a review before each new stage. Which principle is being applied?",
+      "options": [
+        "Manage by stages",
+        "Focus on products",
+        "Learn from experience"
+      ],
+      "answer": "Manage by stages",
+      "explanation": "Stages provide controlled decision points.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-014",
+      "domain": "Principles",
+      "question": "What does tailoring to suit the project require?",
+      "options": [
+        "Adapt the method to project context while retaining the principles",
+        "Omit every practice that takes time",
+        "Use an identical approach for all projects"
+      ],
+      "answer": "Adapt the method to project context while retaining the principles",
+      "explanation": "Tailoring makes the method proportionate without abandoning its foundations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-015",
+      "domain": "Principles",
+      "question": "A project team defines outputs and their quality expectations before planning work. Which principle is most directly applied?",
+      "options": [
+        "Focus on products",
+        "Manage by exception",
+        "Learn from experience"
+      ],
+      "answer": "Focus on products",
+      "explanation": "Product focus clarifies what must be delivered.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-016",
+      "domain": "People",
+      "question": "Why is organizational change management relevant to a PRINCE2 project?",
+      "options": [
+        "Project outcomes may depend on people adopting new ways of working",
+        "It replaces technical delivery",
+        "It is relevant only to the project board"
+      ],
+      "answer": "Project outcomes may depend on people adopting new ways of working",
+      "explanation": "Change management helps translate products into outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-017",
+      "domain": "People",
+      "question": "What is a key purpose of understanding stakeholders' relationships and interests?",
+      "options": [
+        "Support engagement, collaboration and decisions throughout delivery",
+        "Eliminate disagreements automatically",
+        "Assign everyone to the project board"
+      ],
+      "answer": "Support engagement, collaboration and decisions throughout delivery",
+      "explanation": "Stakeholder understanding informs effective engagement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-018",
+      "domain": "People",
+      "question": "What should guide communication approaches in a project?",
+      "options": [
+        "Stakeholder needs, context and information requirements",
+        "A uniform report for every recipient regardless of need",
+        "The project manager's preferred format alone"
+      ],
+      "answer": "Stakeholder needs, context and information requirements",
+      "explanation": "Communication should be suited to the people and decisions involved.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-019",
+      "domain": "People",
+      "question": "A team needs to learn how a new process will affect existing responsibilities. Which activity is appropriate?",
+      "options": [
+        "Engage affected people and assess the transition and support needed",
+        "Delay all engagement until closure",
+        "Assume training attendance proves adoption"
+      ],
+      "answer": "Engage affected people and assess the transition and support needed",
+      "explanation": "People-related changes need involvement and preparation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-020",
+      "domain": "Business case",
+      "question": "What is an output in the context of a project's business justification?",
+      "options": [
+        "A specialist product or deliverable produced by the project",
+        "A measurable improvement resulting from use of the product",
+        "The probability of a future threat"
+      ],
+      "answer": "A specialist product or deliverable produced by the project",
+      "explanation": "Outputs are delivered products; outcomes and benefits arise from their use.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-021",
+      "domain": "Business case",
+      "question": "What is a benefit?",
+      "options": [
+        "A measurable improvement resulting from an outcome that is perceived as an advantage",
+        "Any document produced by the project",
+        "A negative risk event"
+      ],
+      "answer": "A measurable improvement resulting from an outcome that is perceived as an advantage",
+      "explanation": "Benefits represent desirable measurable improvements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-022",
+      "domain": "Business case",
+      "question": "What is a dis-benefit?",
+      "options": [
+        "A measurable deterioration perceived as a negative consequence of an outcome",
+        "An uncertain threat that has not occurred",
+        "An unapproved project issue by definition"
+      ],
+      "answer": "A measurable deterioration perceived as a negative consequence of an outcome",
+      "explanation": "Dis-benefits are expected negative consequences rather than uncertainty alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-023",
+      "domain": "Business case",
+      "question": "Who should confirm that the project remains desirable, viable and achievable?",
+      "options": [
+        "The project board, with appropriate business case information",
+        "The team manager acting alone",
+        "Project support without delegated authority"
+      ],
+      "answer": "The project board, with appropriate business case information",
+      "explanation": "The board directs the project using business justification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-024",
+      "domain": "Business case",
+      "question": "What is the purpose of a benefits management approach?",
+      "options": [
+        "Define how and when benefits will be measured and who will be responsible",
+        "Specify every technical configuration setting",
+        "Replace the project plan"
+      ],
+      "answer": "Define how and when benefits will be measured and who will be responsible",
+      "explanation": "Benefit measurement and responsibility may continue after closure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-025",
+      "domain": "Organization",
+      "question": "Which project board role represents the interests of those providing specialist resources and expertise?",
+      "options": [
+        "Senior supplier",
+        "Senior user",
+        "Project manager"
+      ],
+      "answer": "Senior supplier",
+      "explanation": "Senior supplier represents supply interests.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-026",
+      "domain": "Organization",
+      "question": "Which project role manages day-to-day project delivery within board constraints?",
+      "options": [
+        "Project manager",
+        "Executive",
+        "Project assurance"
+      ],
+      "answer": "Project manager",
+      "explanation": "The project manager controls delivery within delegated tolerances.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-027",
+      "domain": "Organization",
+      "question": "What is the team manager responsible for?",
+      "options": [
+        "Delivering assigned work packages according to agreed requirements",
+        "Authorizing the whole project independently",
+        "Owning every enterprise benefit"
+      ],
+      "answer": "Delivering assigned work packages according to agreed requirements",
+      "explanation": "The team manager is accountable for delegated product delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-028",
+      "domain": "Organization",
+      "question": "What is the purpose of project assurance?",
+      "options": [
+        "Provide confidence to the board that the project is being conducted appropriately",
+        "Replace the project manager's daily control",
+        "Perform every specialist task"
+      ],
+      "answer": "Provide confidence to the board that the project is being conducted appropriately",
+      "explanation": "Assurance supports independent oversight of the project.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-029",
+      "domain": "Organization",
+      "question": "Which role may provide administrative support such as maintaining records and tools?",
+      "options": [
+        "Project support",
+        "Senior user exclusively",
+        "Corporate regulator"
+      ],
+      "answer": "Project support",
+      "explanation": "Project support provides administrative and specialist support as appropriate.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-030",
+      "domain": "Plans",
+      "question": "What is the purpose of a project plan?",
+      "options": [
+        "Provide an overall view of delivery, resources, time and controls across the project",
+        "Define only the next daily task",
+        "Replace the business case"
+      ],
+      "answer": "Provide an overall view of delivery, resources, time and controls across the project",
+      "explanation": "The project plan provides the overall planning baseline.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-031",
+      "domain": "Plans",
+      "question": "What does a stage plan provide?",
+      "options": [
+        "A more detailed plan for the work of a management stage",
+        "A complete enterprise strategy",
+        "A record only of completed incidents"
+      ],
+      "answer": "A more detailed plan for the work of a management stage",
+      "explanation": "Stage plans support management control at stage level.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-032",
+      "domain": "Plans",
+      "question": "What is an exception plan intended to do?",
+      "options": [
+        "Replace an affected plan after an authorized exception decision",
+        "Document routine work-package progress",
+        "Automatically approve scope changes"
+      ],
+      "answer": "Replace an affected plan after an authorized exception decision",
+      "explanation": "Exception plans respond to forecast breaches when requested and authorized.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-033",
+      "domain": "Plans",
+      "question": "Why identify product dependencies when planning?",
+      "options": [
+        "Establish sequencing and relationships needed for delivery",
+        "Determine each employee's salary",
+        "Eliminate every uncertainty"
+      ],
+      "answer": "Establish sequencing and relationships needed for delivery",
+      "explanation": "Dependencies inform realistic delivery plans.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-034",
+      "domain": "Quality",
+      "question": "What is quality planning intended to establish?",
+      "options": [
+        "Relevant quality requirements, criteria, methods and responsibilities",
+        "Only the final delivery date",
+        "A guarantee that no defect will occur"
+      ],
+      "answer": "Relevant quality requirements, criteria, methods and responsibilities",
+      "explanation": "Quality planning defines how fitness for purpose will be established.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-035",
+      "domain": "Quality",
+      "question": "What is a quality register used to record?",
+      "options": [
+        "Planned and completed quality activities and relevant results",
+        "Every commercial invoice",
+        "All project stakeholders' private communications"
+      ],
+      "answer": "Planned and completed quality activities and relevant results",
+      "explanation": "The register supports tracking of quality activities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-036",
+      "domain": "Quality",
+      "question": "What is acceptance of a project product based on?",
+      "options": [
+        "Agreed acceptance criteria and authorization by the appropriate parties",
+        "Only completion of development",
+        "Only the supplier's delivery notification"
+      ],
+      "answer": "Agreed acceptance criteria and authorization by the appropriate parties",
+      "explanation": "Acceptance must reflect agreed requirements and decision authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-037",
+      "domain": "Quality",
+      "question": "What is the purpose of quality control?",
+      "options": [
+        "Verify products meet defined quality requirements through appropriate activities",
+        "Replace the business case",
+        "Assign all responsibility to the customer"
+      ],
+      "answer": "Verify products meet defined quality requirements through appropriate activities",
+      "explanation": "Quality control checks products against requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-038",
+      "domain": "Risk",
+      "question": "What is a risk owner accountable for?",
+      "options": [
+        "Managing and monitoring the assigned risk",
+        "Performing every response action personally in all cases",
+        "Approving all project tolerances"
+      ],
+      "answer": "Managing and monitoring the assigned risk",
+      "explanation": "Risk owners are accountable for the risk; response actions may have separate owners.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-039",
+      "domain": "Risk",
+      "question": "What is a risk action owner responsible for?",
+      "options": [
+        "Carrying out an assigned risk response action",
+        "Authorizing the whole project",
+        "Owning every unrelated risk"
+      ],
+      "answer": "Carrying out an assigned risk response action",
+      "explanation": "Action owners implement specific responses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-040",
+      "domain": "Risk",
+      "question": "Which response eliminates an identified threat by changing the plan?",
+      "options": [
+        "Avoid",
+        "Accept",
+        "Transfer"
+      ],
+      "answer": "Avoid",
+      "explanation": "Avoidance removes the threat exposure through a change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-041",
+      "domain": "Risk",
+      "question": "Which response seeks to increase the probability or impact of an opportunity?",
+      "options": [
+        "Enhance",
+        "Reduce",
+        "Avoid"
+      ],
+      "answer": "Enhance",
+      "explanation": "Enhancement increases the potential positive effect.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-042",
+      "domain": "Risk",
+      "question": "What is the purpose of a risk register?",
+      "options": [
+        "Capture identified risks and relevant assessment, ownership and response information",
+        "Replace every project plan",
+        "Record only risks already closed"
+      ],
+      "answer": "Capture identified risks and relevant assessment, ownership and response information",
+      "explanation": "A register supports ongoing risk management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-043",
+      "domain": "Issues",
+      "question": "A baselined product does not meet its agreed specification. Which issue category is most relevant?",
+      "options": [
+        "Off-specification",
+        "A future opportunity",
+        "A planned risk response"
+      ],
+      "answer": "Off-specification",
+      "explanation": "An off-specification concerns failure to meet a defined requirement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-044",
+      "domain": "Issues",
+      "question": "What is a request for change?",
+      "options": [
+        "A proposal to modify an approved baseline",
+        "Any completed quality test",
+        "A risk that necessarily has no impact"
+      ],
+      "answer": "A proposal to modify an approved baseline",
+      "explanation": "Requests for change seek an alteration to a baseline.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-045",
+      "domain": "Issues",
+      "question": "What should be assessed before approving a material change?",
+      "options": [
+        "Impact on objectives, business case, risks and delegated authority",
+        "Only technical effort",
+        "Only who requested it"
+      ],
+      "answer": "Impact on objectives, business case, risks and delegated authority",
+      "explanation": "Integrated assessment supports informed change decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-046",
+      "domain": "Issues",
+      "question": "What is an issue register used to record?",
+      "options": [
+        "Relevant formal issues and their assessment, decisions and status",
+        "Only approved project products",
+        "All future benefits automatically"
+      ],
+      "answer": "Relevant formal issues and their assessment, decisions and status",
+      "explanation": "Formal issues require tracking and controlled resolution.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-047",
+      "domain": "Progress",
+      "question": "What are tolerances used for?",
+      "options": [
+        "Define permitted deviation before escalation to a higher management level",
+        "Guarantee every forecast will be met",
+        "Allow any change without authorization"
+      ],
+      "answer": "Define permitted deviation before escalation to a higher management level",
+      "explanation": "Tolerances establish management-by-exception boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-048",
+      "domain": "Progress",
+      "question": "What is a highlight report primarily used for?",
+      "options": [
+        "Provide regular project manager status information to the project board",
+        "Authorize every supplier invoice",
+        "Replace a team's work package"
+      ],
+      "answer": "Provide regular project manager status information to the project board",
+      "explanation": "Highlight reports support periodic board oversight.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-049",
+      "domain": "Progress",
+      "question": "What is a checkpoint report primarily used for?",
+      "options": [
+        "Provide team-level progress information to the project manager",
+        "Authorize the next management stage",
+        "Replace the project business case"
+      ],
+      "answer": "Provide team-level progress information to the project manager",
+      "explanation": "Checkpoint reports support monitoring of work-package delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-050",
+      "domain": "Progress",
+      "question": "What is the purpose of an end-stage report?",
+      "options": [
+        "Summarize stage performance and inform the next-stage or exception decision",
+        "Provide hourly developer task updates",
+        "Authorize initial project preparation"
+      ],
+      "answer": "Summarize stage performance and inform the next-stage or exception decision",
+      "explanation": "End-stage reports support board decisions at boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-051",
+      "domain": "Progress",
+      "question": "When should an exception be escalated?",
+      "options": [
+        "When a breach of delegated tolerance is forecast or identified",
+        "Only after project closure",
+        "For every minor variation regardless of tolerance"
+      ],
+      "answer": "When a breach of delegated tolerance is forecast or identified",
+      "explanation": "Management by exception uses forecast breaches to trigger escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-052",
+      "domain": "Processes",
+      "question": "What is the purpose of starting up a project?",
+      "options": [
+        "Establish whether a project is sufficiently worthwhile and viable to justify initiation",
+        "Complete all specialist product delivery",
+        "Authorize every subsequent stage"
+      ],
+      "answer": "Establish whether a project is sufficiently worthwhile and viable to justify initiation",
+      "explanation": "Starting up provides the basis for deciding whether to initiate.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-053",
+      "domain": "Processes",
+      "question": "What is the purpose of initiating a project?",
+      "options": [
+        "Establish firm foundations and the information needed to direct and manage it",
+        "Skip all project planning",
+        "Transfer every decision to the supplier"
+      ],
+      "answer": "Establish firm foundations and the information needed to direct and manage it",
+      "explanation": "Initiation establishes the project management basis.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-054",
+      "domain": "Processes",
+      "question": "What is the purpose of controlling a stage?",
+      "options": [
+        "Assign work, monitor progress, manage issues and take corrective action within authority",
+        "Approve the whole project as the board",
+        "Replace product delivery with assurance"
+      ],
+      "answer": "Assign work, monitor progress, manage issues and take corrective action within authority",
+      "explanation": "Controlling a stage provides day-to-day management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-055",
+      "domain": "Processes",
+      "question": "What is the purpose of managing product delivery?",
+      "options": [
+        "Control the relationship between project manager and team manager for agreed work packages",
+        "Set enterprise strategy",
+        "Authorize project initiation"
+      ],
+      "answer": "Control the relationship between project manager and team manager for agreed work packages",
+      "explanation": "Product delivery manages accepted work, execution and handover.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-056",
+      "domain": "Processes",
+      "question": "What is the purpose of managing a stage boundary?",
+      "options": [
+        "Provide the board with information to evaluate the current stage and decide on subsequent work",
+        "Automatically authorize every future stage",
+        "Assign all individual daily tasks"
+      ],
+      "answer": "Provide the board with information to evaluate the current stage and decide on subsequent work",
+      "explanation": "Stage-boundary management supports informed continuation decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-057",
+      "domain": "Processes",
+      "question": "What is the purpose of closing a project?",
+      "options": [
+        "Confirm acceptance where applicable and arrange orderly closure and follow-on responsibilities",
+        "Declare all future benefits realized",
+        "Keep project governance active indefinitely"
+      ],
+      "answer": "Confirm acceptance where applicable and arrange orderly closure and follow-on responsibilities",
+      "explanation": "Closure provides controlled acceptance, handover and lessons.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-058",
+      "domain": "Processes",
+      "question": "Which process continues across the project to enable board-level decisions and direction?",
+      "options": [
+        "Directing a project",
+        "Starting up a project only",
+        "Managing product delivery only"
+      ],
+      "answer": "Directing a project",
+      "explanation": "Directing a project supports board authority throughout delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-059",
+      "domain": "Sustainability",
+      "question": "Which PRINCE2 7 performance target explicitly addresses environmental and social considerations as applicable?",
+      "options": [
+        "Sustainability",
+        "Quality only",
+        "Time only"
+      ],
+      "answer": "Sustainability",
+      "explanation": "Sustainability is an explicit project performance target in PRINCE2 7.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "prince2f-060",
+      "domain": "Tailoring",
+      "question": "A project uses agile delivery for specialist work. What is the appropriate relationship with PRINCE2?",
+      "options": [
+        "Tailor governance and management arrangements to integrate the delivery approach",
+        "Remove the need for business justification",
+        "Require all specialist work to follow a predictive sequence"
+      ],
+      "answer": "Tailor governance and management arrangements to integrate the delivery approach",
+      "explanation": "PRINCE2 can govern different delivery approaches when appropriately tailored.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/"
+      ],
+      "examVersion": "7"
     }
   ],
   "itilproduct": [
