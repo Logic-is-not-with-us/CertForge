@@ -17761,6 +17761,70 @@ window.BANKS = {
       "answer": "Parameterized queries with appropriate input handling",
       "explanation": "Parameterized queries separate SQL instructions from data.",
       "origin": "original draft"
+    },
+    {
+      "id": "cissp-009",
+      "domain": "Security architecture",
+      "question": "What is a reference monitor expected to provide?",
+      "options": [
+        "Complete mediation, tamper resistance and verifiability",
+        "Unrestricted access to trusted applications",
+        "A backup for every file"
+      ],
+      "answer": "Complete mediation, tamper resistance and verifiability",
+      "explanation": "Reference monitor properties underpin trustworthy access enforcement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/CISSP"
+      ]
+    },
+    {
+      "id": "cissp-010",
+      "domain": "Asset security",
+      "question": "Who typically establishes information classification according to enterprise policy?",
+      "options": [
+        "The designated information owner",
+        "Any system user",
+        "The external network provider"
+      ],
+      "answer": "The designated information owner",
+      "explanation": "Owners are accountable for classification and handling requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/CISSP"
+      ]
+    },
+    {
+      "id": "cissp-011",
+      "domain": "Communications",
+      "question": "What does perfect forward secrecy aim to protect?",
+      "options": [
+        "Past session keys from compromise of long-term keys",
+        "All future sessions despite compromised endpoints",
+        "Every stored password"
+      ],
+      "answer": "Past session keys from compromise of long-term keys",
+      "explanation": "Ephemeral key exchange can protect past sessions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/CISSP"
+      ]
+    },
+    {
+      "id": "cissp-012",
+      "domain": "Assessment",
+      "question": "What distinguishes a vulnerability assessment from penetration testing?",
+      "options": [
+        "Assessment identifies weaknesses; penetration testing may validate exploitability within authorized scope",
+        "Both always require exploiting production systems",
+        "Neither produces evidence"
+      ],
+      "answer": "Assessment identifies weaknesses; penetration testing may validate exploitability within authorized scope",
+      "explanation": "The approaches differ in depth and validation methods.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/CISSP"
+      ]
     }
   ],
   "ccsp": [
@@ -17875,6 +17939,70 @@ window.BANKS = {
       "answer": "Enforce document authorization and prevent unauthorized disclosure through retrieval",
       "explanation": "Identity-aware retrieval and controls reduce information disclosure.",
       "origin": "original draft"
+    },
+    {
+      "id": "ccsp-009",
+      "domain": "Cloud architecture",
+      "question": "Which model provides customer control over deployed applications while the provider manages the runtime platform?",
+      "options": [
+        "PaaS",
+        "SaaS in every case",
+        "Traditional on-premises hosting"
+      ],
+      "answer": "PaaS",
+      "explanation": "PaaS shifts runtime and infrastructure management to the provider.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline"
+      ]
+    },
+    {
+      "id": "ccsp-010",
+      "domain": "Cloud data",
+      "question": "What is a key limitation of customer-managed encryption keys in SaaS?",
+      "options": [
+        "Their protection depends on the service's actual key integration and access paths",
+        "They guarantee the provider can never process data",
+        "They replace tenant access control"
+      ],
+      "answer": "Their protection depends on the service's actual key integration and access paths",
+      "explanation": "Key management does not automatically eliminate provider processing or authorization risks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline"
+      ]
+    },
+    {
+      "id": "ccsp-011",
+      "domain": "Cloud operations",
+      "question": "Why validate tenant isolation in a multi-tenant service?",
+      "options": [
+        "Prevent unauthorized cross-tenant resource access",
+        "Guarantee identical service performance",
+        "Remove the need for identity management"
+      ],
+      "answer": "Prevent unauthorized cross-tenant resource access",
+      "explanation": "Isolation protects tenant boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline"
+      ]
+    },
+    {
+      "id": "ccsp-012",
+      "domain": "Legal",
+      "question": "What should a cloud exit plan include?",
+      "options": [
+        "Data return, deletion assurance, transition and relevant retained obligations",
+        "Only subscription cancellation",
+        "An assumption that all backups disappear instantly"
+      ],
+      "answer": "Data return, deletion assurance, transition and relevant retained obligations",
+      "explanation": "Exit requires managed information and service transition.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline"
+      ]
     }
   ],
   "iso27001": [
@@ -17989,6 +18117,70 @@ window.BANKS = {
       "answer": "Evaluate the change and manage resulting information security risks",
       "explanation": "Operational changes and outsourced processes need risk-based control.",
       "origin": "original draft"
+    },
+    {
+      "id": "iso27001-009",
+      "domain": "ISMS scope",
+      "question": "A company outsources its hosting. Should related information security obligations disappear from the ISMS?",
+      "options": [
+        "No; assess dependencies and applicable controls within the defined scope",
+        "Yes, all outsourced activities are exempt",
+        "Only if the provider has no certification"
+      ],
+      "answer": "No; assess dependencies and applicable controls within the defined scope",
+      "explanation": "Outsourcing changes delivery, not accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer"
+      ]
+    },
+    {
+      "id": "iso27001-010",
+      "domain": "Statement of applicability",
+      "question": "What is a purpose of the Statement of Applicability?",
+      "options": [
+        "Document necessary controls, implementation status and justified exclusions of Annex A controls",
+        "List every employee password",
+        "Replace the risk treatment plan"
+      ],
+      "answer": "Document necessary controls, implementation status and justified exclusions of Annex A controls",
+      "explanation": "The SoA records control applicability and justification.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer"
+      ]
+    },
+    {
+      "id": "iso27001-011",
+      "domain": "Leadership",
+      "question": "What should top management ensure for ISMS objectives?",
+      "options": [
+        "Alignment with organizational direction and appropriate resources",
+        "Delegation of all accountability to the auditor",
+        "Maximum number of controls regardless of risk"
+      ],
+      "answer": "Alignment with organizational direction and appropriate resources",
+      "explanation": "Leadership is accountable for effective management system direction.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer"
+      ]
+    },
+    {
+      "id": "iso27001-012",
+      "domain": "Corrective action",
+      "question": "What distinguishes correction from corrective action?",
+      "options": [
+        "Correction fixes a detected issue; corrective action addresses its cause",
+        "Both always mean purchasing software",
+        "Corrective action occurs only before an issue"
+      ],
+      "answer": "Correction fixes a detected issue; corrective action addresses its cause",
+      "explanation": "Corrective action seeks to prevent recurrence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer"
+      ]
     }
   ],
   "az104": [
@@ -18939,6 +19131,86 @@ window.BANKS = {
       "references": [
         "https://www.iso.org/standard/75106.html"
       ]
+    },
+    {
+      "id": "iso22301-006",
+      "domain": "Planning",
+      "question": "What should business continuity objectives be aligned with?",
+      "options": [
+        "Business needs, continuity requirements and policy",
+        "Only technology purchase cost",
+        "The number of recovery sites"
+      ],
+      "answer": "Business needs, continuity requirements and policy",
+      "explanation": "Objectives should support organizational continuity.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso22301-007",
+      "domain": "BIA",
+      "question": "What should a BIA identify beyond financial loss?",
+      "options": [
+        "Time-dependent impacts, dependencies and prioritized activities",
+        "Only server brands",
+        "Only employee training scores"
+      ],
+      "answer": "Time-dependent impacts, dependencies and prioritized activities",
+      "explanation": "BIA considers relevant impacts and dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso22301-008",
+      "domain": "Strategy",
+      "question": "What should determine continuity solution selection?",
+      "options": [
+        "Recovery requirements, feasibility, resources and risk",
+        "The cheapest site regardless of capability",
+        "Identical arrangements for every process"
+      ],
+      "answer": "Recovery requirements, feasibility, resources and risk",
+      "explanation": "Continuity solutions must meet business needs.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso22301-009",
+      "domain": "Exercises",
+      "question": "What should be included in an exercise programme?",
+      "options": [
+        "Objectives, scenarios, evaluation and corrective follow-up",
+        "Only attendance tracking",
+        "Only one untested plan"
+      ],
+      "answer": "Objectives, scenarios, evaluation and corrective follow-up",
+      "explanation": "Exercises establish and improve capability.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso22301-010",
+      "domain": "Evaluation",
+      "question": "A recovery test meets the RTO but exceeds the RPO. What conclusion is appropriate?",
+      "options": [
+        "Restoration time meets target, but data loss tolerance was not met",
+        "All recovery objectives were achieved",
+        "RPO is irrelevant after restoration"
+      ],
+      "answer": "Restoration time meets target, but data loss tolerance was not met",
+      "explanation": "Recovery objectives measure different aspects of capability.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
     }
   ],
   "scrum": [
@@ -19026,6 +19298,86 @@ window.BANKS = {
       "references": [
         "https://scrumguides.org/scrum-guide.html"
       ]
+    },
+    {
+      "id": "scrum-006",
+      "domain": "Events",
+      "question": "What is the Sprint Review intended to inspect?",
+      "options": [
+        "The outcome of the Sprint and progress toward the Product Goal with stakeholders",
+        "Individual developer performance only",
+        "Whether the Scrum Master approved every task"
+      ],
+      "answer": "The outcome of the Sprint and progress toward the Product Goal with stakeholders",
+      "explanation": "Review supports product adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+      ]
+    },
+    {
+      "id": "scrum-007",
+      "domain": "Commitments",
+      "question": "What is the commitment associated with the Product Backlog?",
+      "options": [
+        "Product Goal",
+        "Sprint Goal",
+        "Definition of Done"
+      ],
+      "answer": "Product Goal",
+      "explanation": "The Product Goal provides the long-term target for the Product Backlog.",
+      "origin": "original draft",
+      "references": [
+        "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+      ]
+    },
+    {
+      "id": "scrum-008",
+      "domain": "Accountabilities",
+      "question": "Who creates the Sprint Backlog plan?",
+      "options": [
+        "Developers",
+        "The Scrum Master alone",
+        "External stakeholders"
+      ],
+      "answer": "Developers",
+      "explanation": "Developers create and adapt their plan.",
+      "origin": "original draft",
+      "references": [
+        "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+      ]
+    },
+    {
+      "id": "scrum-009",
+      "domain": "Empiricism",
+      "question": "What are the three pillars of Scrum empiricism?",
+      "options": [
+        "Transparency, inspection and adaptation",
+        "Planning, budgeting and procurement",
+        "Scope, cost and schedule"
+      ],
+      "answer": "Transparency, inspection and adaptation",
+      "explanation": "Empiricism relies on transparent evidence and adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+      ]
+    },
+    {
+      "id": "scrum-010",
+      "domain": "Events",
+      "question": "What is the maximum length of a Sprint under the Scrum Guide?",
+      "options": [
+        "One month",
+        "Three months",
+        "One year"
+      ],
+      "answer": "One month",
+      "explanation": "A Sprint is a fixed-length event of one month or less.",
+      "origin": "original draft",
+      "references": [
+        "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+      ]
     }
   ],
   "capm": [
@@ -19109,6 +19461,86 @@ window.BANKS = {
       ],
       "answer": "An issue has occurred; a risk is an uncertain future event or condition",
       "explanation": "Issues require management of current conditions; risks concern uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-006",
+      "domain": "Predictive",
+      "question": "What is a critical path?",
+      "options": [
+        "The longest-duration path through the schedule network determining earliest completion",
+        "The path with the most expensive resource",
+        "Every activity assigned to the sponsor"
+      ],
+      "answer": "The longest-duration path through the schedule network determining earliest completion",
+      "explanation": "The critical path determines the earliest finish under current assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-007",
+      "domain": "Agile",
+      "question": "What does a retrospective help a team do?",
+      "options": [
+        "Inspect its way of working and plan improvements",
+        "Approve every future project budget",
+        "Replace all customer feedback"
+      ],
+      "answer": "Inspect its way of working and plan improvements",
+      "explanation": "Retrospectives support learning and improvement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-008",
+      "domain": "Business analysis",
+      "question": "What is a useful purpose of acceptance criteria?",
+      "options": [
+        "Define conditions that must be met for a requirement or deliverable to be accepted",
+        "Replace all requirements",
+        "Guarantee stakeholder satisfaction without validation"
+      ],
+      "answer": "Define conditions that must be met for a requirement or deliverable to be accepted",
+      "explanation": "Criteria make acceptance testable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-009",
+      "domain": "Fundamentals",
+      "question": "What is a stakeholder register used for?",
+      "options": [
+        "Identify stakeholders and relevant engagement information",
+        "Record every source-code change",
+        "Calculate earned value"
+      ],
+      "answer": "Identify stakeholders and relevant engagement information",
+      "explanation": "Stakeholder information supports engagement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-010",
+      "domain": "Predictive",
+      "question": "What does a cost baseline represent?",
+      "options": [
+        "Approved time-phased budget excluding management reserve",
+        "Total budget including all management reserve",
+        "Only actual expenditure"
+      ],
+      "answer": "Approved time-phased budget excluding management reserve",
+      "explanation": "The cost baseline supports cost performance measurement.",
       "origin": "original draft",
       "references": [
         "https://www.pmi.org/certifications/certified-associate-capm"
@@ -19385,6 +19817,70 @@ window.BANKS = {
       "references": [
         "https://www.opengroup.org/certifications/togaf"
       ]
+    },
+    {
+      "id": "togaf-007",
+      "domain": "ADM",
+      "question": "A team needs to identify work packages and possible transition architectures. Which phase is most relevant?",
+      "options": [
+        "Phase E: Opportunities and Solutions",
+        "Phase C: Information Systems Architectures",
+        "Phase H: Architecture Change Management"
+      ],
+      "answer": "Phase E: Opportunities and Solutions",
+      "explanation": "Phase E identifies delivery options and work packages.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-008",
+      "domain": "ADM",
+      "question": "Which phase addresses detailed migration planning and prioritization?",
+      "options": [
+        "Phase F",
+        "Phase B",
+        "Phase D"
+      ],
+      "answer": "Phase F",
+      "explanation": "Phase F develops the implementation and migration plan.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-009",
+      "domain": "Governance",
+      "question": "What is the function of an architecture contract?",
+      "options": [
+        "Establish agreed architecture commitments and governance arrangements",
+        "Replace the project business case",
+        "Define network routing behavior"
+      ],
+      "answer": "Establish agreed architecture commitments and governance arrangements",
+      "explanation": "Architecture contracts communicate agreed architecture implementation obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-010",
+      "domain": "Architecture",
+      "question": "Which artifact best describes the difference between baseline and target capabilities?",
+      "options": [
+        "Gap analysis",
+        "An operational incident record",
+        "A software invoice"
+      ],
+      "answer": "Gap analysis",
+      "explanation": "Gap analysis identifies differences and informs transition planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
     }
   ],
   "prince2": [
@@ -19479,6 +19975,70 @@ window.BANKS = {
       ],
       "answer": "Assess impact and refer it to the authorized decision maker",
       "explanation": "Change control protects agreed baselines and authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-007",
+      "domain": "Risk",
+      "question": "A supplier delay is uncertain and may exceed stage tolerance. What should the project manager do initially?",
+      "options": [
+        "Assess and plan a response, escalating if a tolerance breach is forecast",
+        "Issue an exception report for every uncertain event",
+        "Change project tolerances personally"
+      ],
+      "answer": "Assess and plan a response, escalating if a tolerance breach is forecast",
+      "explanation": "Risk assessment and management by exception work together.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-008",
+      "domain": "Progress",
+      "question": "What distinguishes an end-stage report from a checkpoint report?",
+      "options": [
+        "It informs the board's review of stage performance and next-stage decisions",
+        "It is the team manager's routine work-package progress report",
+        "It authorizes a supplier payment automatically"
+      ],
+      "answer": "It informs the board's review of stage performance and next-stage decisions",
+      "explanation": "End-stage reporting supports governance at stage boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-009",
+      "domain": "Change",
+      "question": "A customer requests an enhancement after a work package is authorized. What should the manager evaluate?",
+      "options": [
+        "Impact on baselines, business justification and delegated authority",
+        "Only technical feasibility",
+        "Only the original delivery deadline"
+      ],
+      "answer": "Impact on baselines, business justification and delegated authority",
+      "explanation": "Issues and changes require integrated impact assessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-010",
+      "domain": "Closure",
+      "question": "A product is accepted but benefits will arise later. What should closure ensure?",
+      "options": [
+        "Ownership and arrangements for post-project benefits reviews",
+        "All benefits must be declared realized",
+        "The project remains open indefinitely"
+      ],
+      "answer": "Ownership and arrangements for post-project benefits reviews",
+      "explanation": "Benefits may be measured after closure by accountable business owners.",
       "origin": "original draft",
       "references": [
         "https://www.peoplecert.org/"
@@ -19581,6 +20141,70 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "prince2f-007",
+      "domain": "Business case",
+      "question": "What is the primary purpose of the business case practice?",
+      "options": [
+        "Establish and maintain justification for the project",
+        "Assign every team task",
+        "Define detailed technical test scripts"
+      ],
+      "answer": "Establish and maintain justification for the project",
+      "explanation": "The business case supports continued justification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-008",
+      "domain": "Risk",
+      "question": "What distinguishes a risk from an issue?",
+      "options": [
+        "A risk is uncertain; an issue is a relevant event or situation that has arisen",
+        "A risk always has negative consequences",
+        "An issue cannot affect objectives"
+      ],
+      "answer": "A risk is uncertain; an issue is a relevant event or situation that has arisen",
+      "explanation": "Risk concerns uncertainty; issues are actual matters requiring management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-009",
+      "domain": "Progress",
+      "question": "Who usually authorizes the next management stage?",
+      "options": [
+        "Project board",
+        "Team manager",
+        "Project support"
+      ],
+      "answer": "Project board",
+      "explanation": "The project board directs the project and authorizes stages.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-010",
+      "domain": "Quality",
+      "question": "Which artifact specifies a product's purpose and quality expectations?",
+      "options": [
+        "Product description",
+        "Daily log",
+        "Benefits management approach"
+      ],
+      "answer": "Product description",
+      "explanation": "Product descriptions support product-focused planning and acceptance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
     }
   ],
   "itilproduct": [
@@ -19675,6 +20299,70 @@ window.BANKS = {
       ],
       "answer": "Shared outcome ownership and coordinated readiness criteria",
       "explanation": "Product and service capabilities jointly enable reliable value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-007",
+      "domain": "Product lifecycle",
+      "question": "A product's usage rises but margin declines due to support effort. What should the team measure?",
+      "options": [
+        "Net lifecycle value and cost-to-serve",
+        "Active users alone",
+        "Release frequency alone"
+      ],
+      "answer": "Net lifecycle value and cost-to-serve",
+      "explanation": "Product performance includes costs and realized outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-008",
+      "domain": "Product design",
+      "question": "What is a useful output of a customer discovery interview?",
+      "options": [
+        "Evidence about needs and hypotheses to validate",
+        "A guaranteed delivery commitment",
+        "A fully approved technical design"
+      ],
+      "answer": "Evidence about needs and hypotheses to validate",
+      "explanation": "Discovery informs hypotheses, not automatic delivery promises.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-009",
+      "domain": "Product delivery",
+      "question": "A feature is technically ready but creates an operational support dependency. What should happen?",
+      "options": [
+        "Coordinate release readiness with affected service teams",
+        "Release immediately without consultation",
+        "Remove all monitoring requirements"
+      ],
+      "answer": "Coordinate release readiness with affected service teams",
+      "explanation": "Product delivery must account for service readiness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-010",
+      "domain": "Product measurement",
+      "question": "What is a useful guardrail for a growth experiment?",
+      "options": [
+        "A threshold for unacceptable deterioration in another important outcome",
+        "A guarantee every experiment succeeds",
+        "A requirement to use one fixed design"
+      ],
+      "answer": "A threshold for unacceptable deterioration in another important outcome",
+      "explanation": "Guardrails protect against unintended adverse outcomes.",
       "origin": "original draft",
       "references": [
         "https://www.peoplecert.org/"
@@ -19777,6 +20465,70 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "itilservice-007",
+      "domain": "Service design",
+      "question": "What should be established before committing to a new service level?",
+      "options": [
+        "Customer requirements and feasible delivery capability",
+        "A target chosen solely from industry averages",
+        "The highest possible availability regardless of cost"
+      ],
+      "answer": "Customer requirements and feasible delivery capability",
+      "explanation": "Service commitments should be achievable and relevant.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-008",
+      "domain": "Service delivery",
+      "question": "A service request is fulfilled but the user cannot use the resulting access. What should be reviewed?",
+      "options": [
+        "Fulfillment quality and actual customer outcome",
+        "Only request closure time",
+        "Only the request category"
+      ],
+      "answer": "Fulfillment quality and actual customer outcome",
+      "explanation": "Fulfillment must enable the intended result.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-009",
+      "domain": "Relationships",
+      "question": "A service consumer's requirements change substantially. What should the provider do?",
+      "options": [
+        "Review service arrangements and expectations collaboratively",
+        "Keep every commitment unchanged indefinitely",
+        "Replace the customer's objectives with provider metrics"
+      ],
+      "answer": "Review service arrangements and expectations collaboratively",
+      "explanation": "Service relationships adapt as needs change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-010",
+      "domain": "Improvement",
+      "question": "How should a proposed improvement be prioritized?",
+      "options": [
+        "Expected value, risk, effort and relevant dependencies",
+        "Number of people who proposed it",
+        "Technical novelty alone"
+      ],
+      "answer": "Expected value, risk, effort and relevant dependencies",
+      "explanation": "Improvement prioritization balances outcomes and resources.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
     }
   ],
   "itilexperience": [
@@ -19871,6 +20623,70 @@ window.BANKS = {
       ],
       "answer": "Across the complete journey",
       "explanation": "Local improvements may shift friction downstream.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-007",
+      "domain": "Experience measurement",
+      "question": "What is the limitation of using average satisfaction alone?",
+      "options": [
+        "It may conceal poor experience for particular groups or journeys",
+        "It is always invalid",
+        "It measures every technical fault directly"
+      ],
+      "answer": "It may conceal poor experience for particular groups or journeys",
+      "explanation": "Segmentation and contextual data reveal hidden variation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-008",
+      "domain": "Journey",
+      "question": "A user repeatedly transfers between support teams to resolve one request. What should be examined?",
+      "options": [
+        "Handoffs, ownership and friction across the journey",
+        "Only each team's individual response SLA",
+        "Only the user's device type"
+      ],
+      "answer": "Handoffs, ownership and friction across the journey",
+      "explanation": "End-to-end experience includes cross-team transitions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-009",
+      "domain": "Feedback",
+      "question": "A user reports a severe problem but aggregate survey scores remain high. What should happen?",
+      "options": [
+        "Investigate the specific experience and assess materiality",
+        "Ignore it because the average is high",
+        "Classify all users as dissatisfied"
+      ],
+      "answer": "Investigate the specific experience and assess materiality",
+      "explanation": "Aggregate satisfaction does not invalidate individual evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-010",
+      "domain": "Improvement",
+      "question": "What helps verify an experience improvement?",
+      "options": [
+        "Compare relevant journey outcomes before and after under comparable conditions",
+        "Only announce the redesign",
+        "Count new screen elements"
+      ],
+      "answer": "Compare relevant journey outcomes before and after under comparable conditions",
+      "explanation": "Evidence of changed outcomes supports improvement.",
       "origin": "original draft",
       "references": [
         "https://www.peoplecert.org/"
@@ -19973,6 +20789,70 @@ window.BANKS = {
       "references": [
         "https://www.pmi.org/certifications/agile-acp"
       ]
+    },
+    {
+      "id": "acp-007",
+      "domain": "Delivery",
+      "question": "A Kanban team has long queues before testing. Which action fits flow improvement?",
+      "options": [
+        "Investigate the bottleneck and adjust WIP and capacity",
+        "Start more development items",
+        "Measure individual utilization only"
+      ],
+      "answer": "Investigate the bottleneck and adjust WIP and capacity",
+      "explanation": "Flow depends on the constraint and queues.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-008",
+      "domain": "Planning",
+      "question": "What does a time-boxed spike primarily support?",
+      "options": [
+        "Learning about uncertain work or feasibility",
+        "Guaranteeing delivery of the complete feature",
+        "Removing every risk automatically"
+      ],
+      "answer": "Learning about uncertain work or feasibility",
+      "explanation": "Spikes limit investment in investigation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-009",
+      "domain": "Collaboration",
+      "question": "A customer requests a change during an iteration. What should guide response?",
+      "options": [
+        "Value, team capacity and the iteration goal",
+        "Automatically accept all work",
+        "Freeze every requirement for the project"
+      ],
+      "answer": "Value, team capacity and the iteration goal",
+      "explanation": "Adaptive delivery balances change with focus.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-010",
+      "domain": "Measurement",
+      "question": "Why avoid using story points to compare unrelated teams?",
+      "options": [
+        "Estimation scales and contexts differ",
+        "Story points measure financial return exactly",
+        "All teams must estimate in hours"
+      ],
+      "answer": "Estimation scales and contexts differ",
+      "explanation": "Relative estimates are local planning aids.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
     }
   ],
   "pgmp": [
@@ -20067,6 +20947,70 @@ window.BANKS = {
       ],
       "answer": "Correlated dependency and aggregate exposure",
       "explanation": "Shared dependencies can create programme-level risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-007",
+      "domain": "Governance",
+      "question": "A programme's component proposes a change that reduces its cost but weakens another project's benefits. What should happen?",
+      "options": [
+        "Assess programme-level trade-offs and authorize at the appropriate level",
+        "Approve based on component savings alone",
+        "Prohibit every component change"
+      ],
+      "answer": "Assess programme-level trade-offs and authorize at the appropriate level",
+      "explanation": "Programme governance considers dependencies and aggregate benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-008",
+      "domain": "Benefits",
+      "question": "What is a benefits register intended to document?",
+      "options": [
+        "Expected benefits, measures, owners and realization arrangements",
+        "Only project task assignments",
+        "Only invoices"
+      ],
+      "answer": "Expected benefits, measures, owners and realization arrangements",
+      "explanation": "Benefits need explicit accountability and measurement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-009",
+      "domain": "Lifecycle",
+      "question": "A transition to operations is planned for several component outputs. What should be coordinated?",
+      "options": [
+        "Operational readiness, acceptance, dependencies and benefit ownership",
+        "Only the final project completion date",
+        "Only vendor payment dates"
+      ],
+      "answer": "Operational readiness, acceptance, dependencies and benefit ownership",
+      "explanation": "Transition integrates outputs into sustainable operation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-010",
+      "domain": "Stakeholders",
+      "question": "A new regulation affects programme outcomes. What should be reviewed?",
+      "options": [
+        "Strategic alignment, benefits, component impacts and governance decisions",
+        "Only one project schedule",
+        "The original charter without considering impact"
+      ],
+      "answer": "Strategic alignment, benefits, component impacts and governance decisions",
+      "explanation": "Material context changes require integrated programme reassessment.",
       "origin": "original draft",
       "references": [
         "https://www.pmi.org/certifications/program-management-pgmp"
@@ -20169,6 +21113,70 @@ window.BANKS = {
       "references": [
         "https://www.pmi.org/certifications/portfolio-management-pfmp"
       ]
+    },
+    {
+      "id": "pfmp-007",
+      "domain": "Selection",
+      "question": "Two proposals offer comparable value but one relies on a scarce resource. What should selection consider?",
+      "options": [
+        "Capacity constraints, dependencies and opportunity cost",
+        "Expected return alone",
+        "The larger sponsor's budget"
+      ],
+      "answer": "Capacity constraints, dependencies and opportunity cost",
+      "explanation": "Feasible portfolio selection includes constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-008",
+      "domain": "Balancing",
+      "question": "A portfolio contains many high-risk initiatives and few stable value sources. What should governance evaluate?",
+      "options": [
+        "Risk-return mix and alignment with enterprise appetite",
+        "Whether each initiative has a different name",
+        "Only the total number of projects"
+      ],
+      "answer": "Risk-return mix and alignment with enterprise appetite",
+      "explanation": "Portfolio balance considers aggregate exposure and value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-009",
+      "domain": "Performance",
+      "question": "A portfolio measure counts approved investments but not realized value. What is missing?",
+      "options": [
+        "Outcome and benefit performance against strategic objectives",
+        "More approval volume",
+        "A separate invoice numbering format"
+      ],
+      "answer": "Outcome and benefit performance against strategic objectives",
+      "explanation": "Approval activity is not evidence of value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-010",
+      "domain": "Governance",
+      "question": "What should trigger portfolio rebalancing?",
+      "options": [
+        "Material changes in strategy, resources, value or exposure",
+        "Only the annual reporting date",
+        "Every minor task change"
+      ],
+      "answer": "Material changes in strategy, resources, value or exposure",
+      "explanation": "Portfolio decisions should respond to significant changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
     }
   ],
   "aaia": [
@@ -20263,6 +21271,70 @@ window.BANKS = {
       ],
       "answer": "Drift detection, thresholds and corrective actions",
       "explanation": "Ongoing assurance addresses changed conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-007",
+      "domain": "Audit planning",
+      "question": "What should determine the scope of an AI audit?",
+      "options": [
+        "Intended use, material risks, data flows and relevant controls",
+        "Model parameter count alone",
+        "The vendor's certification count"
+      ],
+      "answer": "Intended use, material risks, data flows and relevant controls",
+      "explanation": "Scope reflects risk and assurance objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-008",
+      "domain": "Model validation",
+      "question": "A benchmark excludes real-world failure conditions. What should audit challenge?",
+      "options": [
+        "Representativeness of validation and coverage of material failure modes",
+        "Only the benchmark's title",
+        "Whether the benchmark is publicly popular"
+      ],
+      "answer": "Representativeness of validation and coverage of material failure modes",
+      "explanation": "Testing needs relevant conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-009",
+      "domain": "Access",
+      "question": "A model training service uses records beyond an agreed purpose. What should audit evaluate?",
+      "options": [
+        "Authorization, contractual obligations and evidence of data use",
+        "Only processing speed",
+        "Only output fluency"
+      ],
+      "answer": "Authorization, contractual obligations and evidence of data use",
+      "explanation": "AI data governance includes purpose and authorized use.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-010",
+      "domain": "Change",
+      "question": "Why record model versions and deployment changes?",
+      "options": [
+        "Trace performance and controls to the model actually in use",
+        "Guarantee the model never changes",
+        "Replace monitoring after deployment"
+      ],
+      "answer": "Trace performance and controls to the model actually in use",
+      "explanation": "Version traceability supports assurance and accountability.",
       "origin": "original draft",
       "references": [
         "https://www.isaca.org/credentialing/aaia"
@@ -20365,6 +21437,70 @@ window.BANKS = {
       "references": [
         "https://www.isc2.org/certifications/cgrc"
       ]
+    },
+    {
+      "id": "cgrc-007",
+      "domain": "Preparation",
+      "question": "What is the purpose of defining a system authorization boundary?",
+      "options": [
+        "Identify components and dependencies within the scope of assessment and authorization",
+        "Exclude every external dependency from risk assessment",
+        "Determine the organization's entire financial budget"
+      ],
+      "answer": "Identify components and dependencies within the scope of assessment and authorization",
+      "explanation": "A boundary establishes the scope while dependencies still matter.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-008",
+      "domain": "Controls",
+      "question": "What is a common control in a risk management framework?",
+      "options": [
+        "A control inherited by multiple systems from a shared provider",
+        "A control that every user can bypass",
+        "A control with no owner"
+      ],
+      "answer": "A control inherited by multiple systems from a shared provider",
+      "explanation": "Common controls support shared implementation and inheritance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-009",
+      "domain": "Assessment",
+      "question": "What should a plan of action and milestones address?",
+      "options": [
+        "Identified weaknesses, remediation actions and schedules",
+        "Only successful test results",
+        "Only the list of system users"
+      ],
+      "answer": "Identified weaknesses, remediation actions and schedules",
+      "explanation": "POA&M tracks remediation of deficiencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-010",
+      "domain": "Monitoring",
+      "question": "What should a continuous monitoring strategy define?",
+      "options": [
+        "Assessment frequency, metrics, responsibilities and reporting",
+        "A single annual penetration test for every control",
+        "A requirement to avoid all system changes"
+      ],
+      "answer": "Assessment frequency, metrics, responsibilities and reporting",
+      "explanation": "Monitoring maintains awareness of control and risk status.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
     }
   ],
   "sscp": [
@@ -20459,6 +21595,70 @@ window.BANKS = {
       ],
       "answer": "Disable unnecessary services and verify dependencies",
       "explanation": "Reducing unnecessary services limits attack surface.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-007",
+      "domain": "Access",
+      "question": "What should happen to access when an employee moves to a new role?",
+      "options": [
+        "Review and remove entitlements no longer justified",
+        "Keep all prior access permanently",
+        "Grant both roles unrestricted privileges"
+      ],
+      "answer": "Review and remove entitlements no longer justified",
+      "explanation": "Lifecycle reviews preserve least privilege.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-008",
+      "domain": "Risk",
+      "question": "What distinguishes a vulnerability from a threat?",
+      "options": [
+        "A vulnerability is a weakness; a threat can exploit or affect it",
+        "Both always mean a confirmed incident",
+        "A threat is always a software bug"
+      ],
+      "answer": "A vulnerability is a weakness; a threat can exploit or affect it",
+      "explanation": "Threats and weaknesses contribute to risk scenarios.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-009",
+      "domain": "Crypto",
+      "question": "What does a certificate trust chain help establish?",
+      "options": [
+        "Trust in a public key through validated issuing authorities",
+        "Confidentiality of every local file",
+        "Physical identity of every network user"
+      ],
+      "answer": "Trust in a public key through validated issuing authorities",
+      "explanation": "Certificate validation establishes a trusted key binding.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-010",
+      "domain": "Network",
+      "question": "What is the role of an IDS compared with a typical IPS?",
+      "options": [
+        "An IDS detects and alerts; an IPS can actively block according to policy",
+        "Both always block every detected event",
+        "An IDS assigns IP addresses"
+      ],
+      "answer": "An IDS detects and alerts; an IPS can actively block according to policy",
+      "explanation": "Detection and prevention capabilities differ.",
       "origin": "original draft",
       "references": [
         "https://www.isc2.org/certifications/sscp"
@@ -20561,6 +21761,70 @@ window.BANKS = {
       "references": [
         "https://www.isc2.org/certifications/csslp"
       ]
+    },
+    {
+      "id": "csslp-007",
+      "domain": "Architecture",
+      "question": "What should a security design review evaluate?",
+      "options": [
+        "Trust boundaries, abuse cases and protection requirements",
+        "Only code indentation",
+        "Only build duration"
+      ],
+      "answer": "Trust boundaries, abuse cases and protection requirements",
+      "explanation": "Design review addresses security properties before implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-008",
+      "domain": "Implementation",
+      "question": "Why should server-side authorization be enforced independently of the UI?",
+      "options": [
+        "Clients can bypass presentation-layer restrictions",
+        "UI hiding establishes complete access control",
+        "Server-side checks prevent all availability problems"
+      ],
+      "answer": "Clients can bypass presentation-layer restrictions",
+      "explanation": "Authorization must protect resource access at trusted boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-009",
+      "domain": "Supply chain",
+      "question": "What is an SBOM intended to document?",
+      "options": [
+        "Software components and dependency information",
+        "All employee credentials",
+        "Every production transaction"
+      ],
+      "answer": "Software components and dependency information",
+      "explanation": "An SBOM improves software component visibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-010",
+      "domain": "Testing",
+      "question": "What does dynamic application security testing examine?",
+      "options": [
+        "Behavior of a running application under test",
+        "Only source code syntax",
+        "Only signed supplier invoices"
+      ],
+      "answer": "Behavior of a running application under test",
+      "explanation": "DAST observes runtime behavior.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
     }
   ],
   "cc": [
@@ -20659,6 +21923,70 @@ window.BANKS = {
       "references": [
         "https://www.isc2.org/certifications/cc"
       ]
+    },
+    {
+      "id": "cc-007",
+      "domain": "Risk",
+      "question": "What is a preventive control intended to do?",
+      "options": [
+        "Reduce the chance of an unwanted event",
+        "Only record events after they occur",
+        "Only restore data afterward"
+      ],
+      "answer": "Reduce the chance of an unwanted event",
+      "explanation": "Preventive controls act before undesired outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-008",
+      "domain": "Continuity",
+      "question": "What does RTO specify?",
+      "options": [
+        "Target time to restore a service after disruption",
+        "Time between password changes",
+        "Maximum acceptable data loss in minutes"
+      ],
+      "answer": "Target time to restore a service after disruption",
+      "explanation": "RTO relates to restoration time.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-009",
+      "domain": "Authentication",
+      "question": "What is an example of two different authentication factors?",
+      "options": [
+        "A password and a hardware security key",
+        "Two passwords",
+        "A password and a PIN"
+      ],
+      "answer": "A password and a hardware security key",
+      "explanation": "Distinct factors combine knowledge and possession.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-010",
+      "domain": "Networks",
+      "question": "What does encryption in transit protect primarily?",
+      "options": [
+        "Confidentiality of data traveling between endpoints",
+        "Availability of every network service",
+        "Accuracy of all application data"
+      ],
+      "answer": "Confidentiality of data traveling between endpoints",
+      "explanation": "Encryption protects transmitted content; authenticated protocols can also support integrity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
     }
   ],
   "issmp": [
@@ -20753,6 +22081,70 @@ window.BANKS = {
       ],
       "answer": "Follow authorized reporting and escalation obligations",
       "explanation": "Professional integrity requires accurate reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-007",
+      "domain": "Strategy",
+      "question": "An executive proposes measuring security by number of alerts. What should be added?",
+      "options": [
+        "Risk and business outcome measures",
+        "A target to maximize alerts",
+        "Only tool license costs"
+      ],
+      "answer": "Risk and business outcome measures",
+      "explanation": "Executive metrics should support decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-008",
+      "domain": "Risk",
+      "question": "A supplier's risk acceptance exceeds the enterprise's delegated limits. Who must decide?",
+      "options": [
+        "The authorized enterprise decision maker",
+        "The supplier automatically",
+        "The external assessor"
+      ],
+      "answer": "The authorized enterprise decision maker",
+      "explanation": "Third parties cannot bypass enterprise authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-009",
+      "domain": "Operations",
+      "question": "A control is installed but not staffed for response. What is the key issue?",
+      "options": [
+        "The capability may not operate effectively",
+        "Installation proves effectiveness",
+        "The control must be excluded from governance"
+      ],
+      "answer": "The capability may not operate effectively",
+      "explanation": "Operational capacity is needed for effective controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-010",
+      "domain": "Compliance",
+      "question": "An audit finds a material issue despite management's self-assessment. What should leadership require?",
+      "options": [
+        "Evaluate evidence, assign remediation and maintain independent oversight",
+        "Suppress the audit finding",
+        "Replace assurance with self-certification"
+      ],
+      "answer": "Evaluate evidence, assign remediation and maintain independent oversight",
+      "explanation": "Leadership should support credible assurance and remediation.",
       "origin": "original draft",
       "references": [
         "https://www.isc2.org/certifications/issmp"
