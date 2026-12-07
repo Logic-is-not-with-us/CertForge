@@ -79,5 +79,8 @@
       "duplicates": 0
     }
   ],
-  "activation": "Pending integration and baseline duplicate check"
+  "activation": "Active",
+  "accepted": 1050,
+  "exactDuplicatesAgainstBaseline": 0,
+  "totalBankCount": 3013
 }

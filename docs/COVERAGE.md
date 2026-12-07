@@ -1,6 +1,6 @@
-# CertForge coverage register — V10
+# CertForge coverage register — V11
 
-1963 original draft questions across all 74 certification tracks; minimum bank size 10. 16 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
+3013 practice items (1,963 CertForge drafts and 1,050 MIT-licensed external drafts) across all 74 certification tracks; minimum bank size 10. 16 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
 
 A full-length label reflects published count and, where available, domain quotas. It does not establish calibrated difficulty, authentic exam items, or independently reviewed objective coverage. Practical tasks require a separate authorized environment; they are not hosted or automatically graded. Unknown or adaptive exam lengths are not treated as fixed forms. The five-form target is a minimum volume planning aid, not an exam-readiness guarantee. PMP capacity is capped at one because the case section repeats.
 
@@ -20,25 +20,25 @@ A full-length label reflects published count and, where available, domain quotas
 | ITIL Strategy v5 | 40 | 40 | 1 | 0 | 160 |
 | ITIL Transformation v5 | 40 | 40 | 1 | 0 | 160 |
 | CCSP (August 2026) | 12 | — | — | 0 | — |
-| CISSP | 12 | — | — | 0 | — |
+| CISSP | 112 | — | — | 0 | — |
 | ISO 27001 Lead Implementer | 12 | — | — | 0 | — |
 | AAIA | 10 | 90 | 0 | 0 | 440 |
 | AWS DevOps Engineer Professional | 10 | — | — | 0 | — |
 | AWS Security Specialty (SCS-C03) | 65 | 65 | 1 | 0 | 260 |
-| AWS Solutions Architect Associate (SAA-C03) | 65 | 65 | 1 | 0 | 260 |
+| AWS Solutions Architect Associate (SAA-C03) | 185 | 65 | 1 | 0 | 140 |
 | AWS Solutions Architect Professional (SAP-C03) | 10 | 75 | 0 | 0 | 365 |
-| AZ-104 Azure Administrator | 10 | — | — | 0 | — |
+| AZ-104 Azure Administrator | 140 | — | — | 0 | — |
 | AZ-305 Azure Architect | 10 | — | — | 0 | — |
 | AZ-400 DevOps Engineer | 10 | — | — | 0 | — |
-| AZ-900 Azure Fundamentals | 10 | — | — | 0 | — |
+| AZ-900 Azure Fundamentals | 130 | — | — | 0 | — |
 | CAPM | 10 | — | — | 0 | — |
 | CCIE Enterprise Infrastructure | 10 | — | — | 3 | — |
-| CCNA | 10 | — | — | 0 | — |
+| CCNA | 140 | — | — | 0 | — |
 | CCNP Enterprise | 10 | — | — | 0 | — |
 | CCNP Security | 10 | — | — | 0 | — |
 | CEH | 10 | — | — | 0 | — |
 | Certified in Cybersecurity (CC) | 10 | — | — | 0 | — |
-| Certified Kubernetes Administrator | 10 | — | — | 3 | — |
+| Certified Kubernetes Administrator | 140 | — | — | 3 | — |
 | Certified Kubernetes Application Developer | 10 | — | — | 3 | — |
 | Certified Kubernetes Security Specialist | 10 | — | — | 3 | — |
 | CGRC | 10 | 125 | 0 | 0 | 615 |
@@ -47,7 +47,7 @@ A full-length label reflects published count and, where available, domain quotas
 | GCFA | 10 | — | — | 0 | — |
 | GCIA | 10 | — | — | 0 | — |
 | GCIH | 10 | — | — | 0 | — |
-| Google Associate Cloud Engineer | 10 | — | — | 0 | — |
+| Google Associate Cloud Engineer | 110 | — | — | 0 | — |
 | Google Professional Cloud Architect | 10 | — | — | 0 | — |
 | Google Professional Cloud Developer | 10 | — | — | 0 | — |
 | Google Professional Cloud Network Engineer | 10 | — | — | 0 | — |
@@ -63,7 +63,7 @@ A full-length label reflects published count and, where available, domain quotas
 | Linux+ | 10 | — | — | 0 | — |
 | MD-102 Endpoint Administrator | 10 | — | — | 0 | — |
 | MS-102 Microsoft 365 Administrator | 10 | — | — | 0 | — |
-| Network+ | 10 | — | — | 0 | — |
+| Network+ | 110 | — | — | 0 | — |
 | OSCP / OSCP+ | 10 | — | — | 3 | — |
 | PenTest+ | 10 | — | — | 0 | — |
 | PfMP | 10 | — | — | 0 | — |
@@ -76,7 +76,9 @@ A full-length label reflects published count and, where available, domain quotas
 | SC-100 Cybersecurity Architect | 10 | — | — | 0 | — |
 | SC-200 Security Operations Analyst | 10 | — | — | 0 | — |
 | SC-300 Identity and Access Administrator | 10 | — | — | 0 | — |
-| Security+ | 10 | — | — | 0 | — |
+| Security+ | 130 | — | — | 0 | — |
 | SecurityX | 10 | — | — | 0 | — |
 | SSCP | 10 | — | — | 0 | — |
 | TOGAF Enterprise Architecture | 10 | — | — | 0 | — |
+
+V11 external drafts remain unreviewed for version alignment, difficulty and correctness. AWS domain-mapped additions: 9 secure and 8 resilient; 103 other items remain unmapped. Table form capacity is retained conservatively at V10 levels pending blueprint verification.
