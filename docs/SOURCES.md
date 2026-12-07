@@ -48,8 +48,12 @@ No live exam questions, recalled exam items, leaked archives, paid question bank
 5. Preserve source attribution, license, reference URLs and review status in the normalized records.
 6. Validate the bank, check duplicates, and submit for independent review. Never inflate coverage using generated variants of the same item.
 
-At this checkpoint: 356 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
+At this checkpoint: 472 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
 
 ## V3 blueprint verification
 
 Verified 7 December 2026: [PMP July 2026](https://www.pmi.org/certifications/project-management-pmp/new-exam), [CISM November 2026](https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-updates-cism-exam-content-outline-factoring-in-todays-technologies-security-responsibilities), [CGEIT](https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline), [CISA](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline), [CRISC](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline). New items link to a syllabus or relevant technical reference; these references do not imply that a provider published the item. Content remains draft pending independent review.
+
+## V4 CISM practice expansion
+
+116 independently authored scenarios added against the [November 2026 official outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline). Total CISM bank: 150 items (27 governance, 30 risk, 50 programme, 43 incident). The additional items have topic tags and rationale. The earlier 34 remain original draft items. The domain allocation uses largest-remainder rounding; the published percentages do not prescribe an exact integer allocation. This is one full-length practice form, not a claim of psychometric equivalence, official scaled scoring, or released historical items. ISACA's [free official quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) is linked for external calibration. No provider items were copied; see [ISACA terms](https://www.isaca.org/terms-of-use).
