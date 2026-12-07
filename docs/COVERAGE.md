@@ -90,3 +90,7 @@ V12 added 1,111 accepted items (CI 47854185012 passed; zero exact duplicates). T
 ## V13 acquisition
 
 4,694 staged items from licensed sources, including 2,500 PCSE and 1,250 AZ-104 questions. Final accepted counts are reconciled in CI. The live coverage report remains authoritative; no fixed-length fidelity claims are added.
+
+## V13 recovery checkpoint
+
+The integrated UI release at `d2f53537fd0bc61b8031cae85178db62ba14bc3f` passed structural and browser CI (run 47869232578): 4,693 accepted additions, one exact duplicate, 8,817 active questions. Two recovery batches add 321 normalized candidates, bringing V13 staged volume to 5,015. The final accepted count is determined by the bulk registry reconciliation; use `node tests/coverage-report.cjs` for live per-track counts. Current exam-blueprint alignment and technical accuracy are not independently established.

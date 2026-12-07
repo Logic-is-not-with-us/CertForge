@@ -46,6 +46,6 @@
     "questions-licensed-v13f-1.js",
     "questions-licensed-v13f-2.js"
   ],
-  "activation": "Pending integration",
+  "activation": "Integrated; acceptance reconciled in CI",
   "notes": "Excluded 5 CISSP items explicitly targeting the April 2027 outline."
 }

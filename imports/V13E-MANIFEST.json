@@ -47,6 +47,6 @@
     "questions-licensed-v13e-1.js",
     "questions-licensed-v13e-2.js"
   ],
-  "activation": "Pending integration",
+  "activation": "Integrated; acceptance reconciled in CI",
   "notes": "Source domains explicitly unmapped to avoid implying current official blueprint verification."
 }
