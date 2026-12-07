@@ -100,6 +100,19 @@ const server=http.createServer((req,res)=>{
    await page.locator('#history').click();
    assert(await page.locator('.progressmetrics').isVisible());
    assert(await page.locator('.certanalytics').isVisible());
+   await page.locator('#planCert').selectOption('itil');
+   await page.locator('#planTarget').selectOption('10');
+   await page.locator('#studyPlanForm button[type=submit]').click();
+   assert(await page.locator('#startPlan').isVisible());
+   assert((await page.locator('.planheadline').innerText()).includes('1 / 10'));
+   const target=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.plan')));
+   assert.deepEqual(target,{id:'itil',target:10});
+   await page.locator('#startPlan').click();
+   assert(await page.locator('input[value=due]').isChecked());
+   await page.locator('#back').click();
+   await page.locator('#history').click();
+   assert.equal(await page.locator('#planTarget').inputValue(),'10');
+
    await page.locator('#progressMode').selectOption('exam');
    assert.equal(await page.locator('[data-result]').count(),0);
    await page.locator('#resetAnalytics').click();
@@ -113,6 +126,7 @@ const server=http.createServer((req,res)=>{
    const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#backupLearning').click()]);
    const backup=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
    assert.equal(backup.format,'certforge-learning');
+   assert.deepEqual(backup.data.plan,{id:'itil',target:10});
    assert.equal(backup.data.history.length,1);
    const before=await page.evaluate(()=>localStorage.getItem('certforge.v2.history'));
    const malformed={...backup,data:{...backup.data,history:[{...backup.data.history[0],score:'<img onerror=alert(1)>'}]}};
