@@ -11,7 +11,8 @@ window.CATALOG = [
     "note": "Foundation concepts; original practice",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "strategy",
@@ -25,7 +26,8 @@ window.CATALOG = [
     "note": "Open-book official exam",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "transform",
@@ -39,7 +41,8 @@ window.CATALOG = [
     "note": "Open-book official exam",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "pmp",
@@ -51,14 +54,15 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.pmi.org/certifications/project-management-pmp",
     "note": "Official pass threshold undisclosed; mixed item types not yet simulated",
-    "practice": null,
+    "practice": "https://www.pmi.org/blog/pmp-practice-questions",
     "format": "mixed",
     "versionNote": null,
     "weights": {
       "People": 33,
       "Process": 41,
       "Business environment": 26
-    }
+    },
+    "practiceKind": "Official preparation (free samples and paid mocks)"
   },
   {
     "id": "cobit",
@@ -86,7 +90,8 @@ window.CATALOG = [
     "note": "November 2026 outline; official scaled scoring not reproduced",
     "practice": "https://www.isaca.org/credentialing/cism/cism-practice-quiz",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice"
   },
   {
     "id": "cgeit",
@@ -100,7 +105,8 @@ window.CATALOG = [
     "note": "Official scaled scoring not reproduced",
     "practice": "https://www.isaca.org/credentialing/cgeit/practice-quiz",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice"
   },
   {
     "id": "cisa",
@@ -114,7 +120,8 @@ window.CATALOG = [
     "note": "Official scaled scoring not reproduced",
     "practice": "https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice"
   },
   {
     "id": "crisc",
@@ -128,7 +135,8 @@ window.CATALOG = [
     "note": "Official scaled scoring not reproduced",
     "practice": "https://www.isaca.org/credentialing/crisc/crisc-practice-quiz",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice"
   },
   {
     "id": "cissp",
@@ -140,9 +148,10 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.isc2.org/certifications/CISSP",
     "note": "Adaptive official exam; static practice only",
-    "practice": null,
+    "practice": "https://www.isc2.org/certifications/cissp/cissp-self-study-resources",
     "format": "adaptive",
-    "versionNote": "New outline effective 15 April 2027; current bank is not version-reviewed."
+    "versionNote": "New outline effective 15 April 2027; current bank is not version-reviewed.",
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "ccsp",
@@ -184,7 +193,8 @@ window.CATALOG = [
     "note": "Static practice; labs and scaled scores not simulated",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
     "format": "mixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "az305",
@@ -198,7 +208,8 @@ window.CATALOG = [
     "note": "Static practice",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
     "format": "mixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "sc100",
@@ -212,7 +223,8 @@ window.CATALOG = [
     "note": "Static practice",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
     "format": "mixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "awspro",
@@ -226,7 +238,8 @@ window.CATALOG = [
     "note": "SAP-C03 effective 17 November 2026. Draft bank; not version-reviewed.",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
     "id": "awssec",
@@ -240,7 +253,8 @@ window.CATALOG = [
     "note": "Verify current exam code before studying",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
     "id": "secplus",
@@ -322,9 +336,10 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html",
     "note": "Planned networking track",
-    "practice": null,
+    "practice": "https://u.cisco.com/exams/",
     "format": "fixed",
-    "versionNote": null
+    "versionNote": null,
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "oscp",
@@ -365,7 +380,8 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "itilservice",
@@ -378,7 +394,8 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "itilexperience",
@@ -391,7 +408,8 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official mocks (may require purchase)"
   },
   {
     "id": "capm",
@@ -456,7 +474,8 @@ window.CATALOG = [
     "source": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
     "format": "mixed",
     "practice": "https://www.scrum.org/open-assessments",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice"
   },
   {
     "id": "prince2f",
@@ -663,8 +682,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
     "format": "mixed",
-    "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "practice": "https://learningnetwork.cisco.com/s/article/200-301-ccna-practice",
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice"
   },
   {
     "id": "ccnpsec",
@@ -676,8 +696,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
     "format": "mixed",
-    "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "practice": "https://u.cisco.com/exams/",
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "ccie",
@@ -689,8 +710,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html",
     "format": "lab",
-    "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "practice": "https://learningnetwork.cisco.com/s/exam-topics-and-study-materials",
+    "note": "Practical track; requires a separate lab environment.",
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "rhce",
@@ -768,7 +790,8 @@ window.CATALOG = [
     "source": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
     "format": "mixed",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
     "id": "awsdevops",
@@ -781,7 +804,8 @@ window.CATALOG = [
     "source": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
     "format": "mixed",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
     "id": "gcpca",
@@ -793,8 +817,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://cloud.google.com/learn/certification/cloud-architect",
     "format": "mixed",
-    "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "practice": "https://cloud.google.com/learn/certification/cloud-architect",
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "gcpsec",
@@ -806,8 +831,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://cloud.google.com/learn/certification/cloud-security-engineer",
     "format": "mixed",
-    "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "practice": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Official preparation resources"
   },
   {
     "id": "az900",
@@ -820,7 +846,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "az400",
@@ -833,7 +860,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-400/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "sc200",
@@ -846,7 +874,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-200/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "sc300",
@@ -859,7 +888,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-300/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "md102",
@@ -872,7 +902,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "ms102",
@@ -885,7 +916,8 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/ms-102/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review."
+    "note": "Catalog entry; format and bank require review.",
+    "practiceKind": "Free official practice assessments (where available)"
   },
   {
     "id": "iso27001la",
@@ -938,5 +970,61 @@ window.CATALOG = [
     "format": "fixed",
     "practice": null,
     "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcpeng",
+    "name": "Google Associate Cloud Engineer",
+    "provider": "Google Cloud",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/cloud-engineer",
+    "format": "mixed",
+    "practice": "https://cloud.google.com/learn/certification/cloud-engineer",
+    "practiceKind": "Official sample questions via exam page",
+    "note": "Official sample questions linked; internal bank pending."
+  },
+  {
+    "id": "gcpdev",
+    "name": "Google Professional Cloud Developer",
+    "provider": "Google Cloud",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/cloud-developer",
+    "format": "mixed",
+    "practice": "https://cloud.google.com/learn/certification/cloud-developer",
+    "practiceKind": "Official sample questions via exam page",
+    "note": "Official sample questions linked; internal bank pending."
+  },
+  {
+    "id": "gcpnet",
+    "name": "Google Professional Cloud Network Engineer",
+    "provider": "Google Cloud",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/cloud-network-engineer",
+    "format": "mixed",
+    "practice": "https://cloud.google.com/learn/certification/cloud-network-engineer",
+    "practiceKind": "Official sample questions via exam page",
+    "note": "Official sample questions linked; internal bank pending."
+  },
+  {
+    "id": "gcpops",
+    "name": "Google Professional Security Operations Engineer",
+    "provider": "Google Cloud",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/security-operations-engineer",
+    "format": "mixed",
+    "practice": "https://cloud.google.com/learn/certification/security-operations-engineer",
+    "practiceKind": "Official sample questions via exam page",
+    "note": "Official sample questions linked; internal bank pending."
   }
 ];
