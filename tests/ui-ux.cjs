@@ -3,6 +3,10 @@ const {chromium}=require('playwright'), assert=require('node:assert/strict'), ht
 const root=path.resolve(__dirname,'..'),shots=process.env.CF_SCREENSHOTS;
 if(shots)fs.mkdirSync(shots,{recursive:true});
 async function capture(page,name,viewport){if(shots)await page.screenshot({path:path.join(shots,viewport.width+'-'+name+'.png'),animations:'disabled',fullPage:false})}
+async function openNav(page){if(await page.locator('#jumpNav').isVisible()){if(!await page.locator('.navigator-sheet').count())await page.locator('#jumpNav').click()}else if(await page.locator('#navigator').getAttribute('open')===null)await page.locator('#navigator summary').click()}
+async function closeNav(page){if(await page.locator('.navigator-sheet').count())await page.locator('.sheet-close').click()}
+async function exitSession(page){await page.locator(await page.locator('#quickExit').isVisible()?'#quickExit':'#exit').click()}
+async function submitSession(page){await openNav(page);await page.locator('#end').click()}
 const E=require('../engine.js');
 const order={id:'o',domain:'D',kind:'ordering',options:['A','B','C'],answer:['A','B','C']};
 const match={id:'m',domain:'D',kind:'matching',options:['1','2'],pairs:{A:'1',B:'2',C:'2'}};
@@ -62,17 +66,20 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('[data-answer="0"]').getAttribute('aria-pressed'),'true');
    assert.equal(await page.evaluate(()=>document.activeElement.dataset.answer),'0');
    await page.locator('#flag').click();
-   if(await page.locator('#navigator').getAttribute('open')===null)await page.locator('#navigator summary').click();
+   await openNav(page);
    await page.locator('#navFilter').selectOption('flagged');
    assert.equal(await page.locator('[data-pos]:visible').count(),1);
    await page.locator('.shortcuthelp summary').click();
    await page.locator('#shortcutsEnabled').check();
+   await closeNav(page);
    await page.locator('#pageTitle').focus();
    await page.keyboard.press('f');
    assert.equal(await page.locator('#flag').getAttribute('aria-pressed'),'false');
+   await openNav(page);
    assert.equal(await page.locator('[data-pos]:visible').count(),0);
    assert(await page.locator('#navEmpty').isVisible());
    assert(await page.locator('#navigator').getAttribute('open')!==null);
+   await closeNav(page);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    await page.locator('#bookmarkQuestion').click();
    assert.equal(await page.locator('#bookmarkQuestion').getAttribute('aria-pressed'),'true');
@@ -83,7 +90,7 @@ const server=http.createServer((req,res)=>{
    const recall=await page.evaluate(id=>JSON.parse(localStorage.getItem('certforge.v2.recall'))[id],id);
    assert.equal(recall.confidence,'high');
    assert(recall.due>recall.last);
-   await page.locator('#end').click();
+   await submitSession(page);
    await page.locator('#submit').click();
    assert(await page.locator('.resultmetrics').isVisible());
    assert(await page.locator('.resultinsights').isVisible());
@@ -104,7 +111,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#reviewSearch').clear();
    await page.locator('#back').click();
    await page.evaluate(id=>{const key='certforge.v2.recall',data=JSON.parse(localStorage.getItem(key));data[id].due=Date.now()-1000;localStorage.setItem(key,JSON.stringify(data))},id);
-   await page.locator('#history').click();
+   await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
    assert(await page.locator('.learningqueue').isVisible());
    assert(await page.locator('.trendpanel').isVisible());
    await page.locator('[data-queue="itil"]').click();
@@ -112,9 +119,9 @@ const server=http.createServer((req,res)=>{
    await page.locator('#begin').click();
    const due=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')).items.map(q=>q.id));
    assert.deepEqual(due,[id]);
-   await page.locator('#exit').click();
+   await exitSession(page);
    await page.locator('#discard').click({trial:true});
-   await page.locator('#history').click();
+   await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
    assert(await page.locator('.progressmetrics').isVisible());
    assert(await page.locator('.certanalytics').isVisible());
    await page.locator('#planCert').selectOption('itil');
@@ -128,7 +135,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#startPlan').click();
    assert(await page.locator('input[value=due]').isChecked());
    await page.locator('#back').click();
-   await page.locator('#history').click();
+   await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
    assert.equal(await page.locator('#planTarget').inputValue(),'10');
 
    await page.locator('#progressMode').selectOption('exam');
@@ -168,7 +175,7 @@ const server=http.createServer((req,res)=>{
    assert(Math.abs(timed.deadline-timed.started-1350000)<1000);
    await page.locator('[data-answer="0"]').click();
    await page.locator('#flag').click();
-   await page.locator('#end').click();
+   await submitSession(page);
    await page.locator('#attemptReview summary').click();
    assert.equal(await page.locator('[data-review-pos]').count(),10);
    await page.locator('[data-review-pos="1"]').click();
@@ -176,7 +183,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('.feedback').count(),0);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);
-   await page.locator('#exit').click();
+   await exitSession(page);
    await page.goto('http://127.0.0.1:'+server.address().port+'/#cert/itil');
    await page.locator('#begin').waitFor();
    assert.equal(await page.locator('#pageTitle').innerText(),await page.evaluate(()=>window.CATALOG.find(x=>x.id==='itil').name));
@@ -200,7 +207,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#resume').click();
    assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')).pos),1);
    assert(await page.locator('[data-answer="0"]').isVisible());
-   await page.locator('#exit').click();
+   await exitSession(page);
    await page.context().setOffline(false);
    await page.locator('#offlineRemove').click();
    await page.waitForFunction(()=>document.querySelector('#offlineRemove').hidden);
@@ -235,7 +242,7 @@ const server=http.createServer((req,res)=>{
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     if(i===0)await page.locator('#next').click();
    }
-   await page.locator('#end').click();
+   await submitSession(page);
    await page.locator('#submit').click();
    assert.equal(await page.locator('.score').innerText(),'100%');
    await page.locator('#expandReview').click();

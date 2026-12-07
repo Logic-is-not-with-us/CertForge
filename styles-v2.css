@@ -408,3 +408,24 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .history-title{font-size:17px}
 }
 @media(max-width:360px){.setup-session .mode{gap:6px;padding:8px}.setup-session .mode strong{font-size:13px}.setup-session .mode small{font-size:10px}.navigator-sheet .palette{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+
+/* Visual QA corrections, based on rendered mobile screenshots. */
+@media(max-width:780px){
+ .catalog-title .quietlink{display:none}
+ .catalog-title{margin-bottom:12px}
+ .catalog-listhead button{min-height:42px}
+ .exam-layout>.navpanel{display:none}
+ .questionactions #next.next-secondary{color:var(--accent);border-color:var(--edge);background:var(--panel)}
+ .questionactions #next.next-secondary:disabled{color:var(--muted)}
+ .questionactions #check{min-height:48px}
+ .questionpanel .feedback{scroll-margin:76px 0 130px}
+ .questionpanel .feedback:focus{outline:none}
+ .questionpanel .studytools{margin:0 0 10px}
+ .section-jumps{margin-bottom:12px}
+ .planpanel .plantoday{background:var(--panel);padding:12px;border:1px solid var(--edge);border-radius:8px}
+ .planmetrics span{border:0;background:none;padding:0}
+ .planmetrics{gap:10px;font-size:12px}
+ .progressmetrics>div,.resultmetrics>div{background:transparent;border:0;padding:6px 0}
+ .resultmetrics>div+div{border-left:1px solid var(--edge);padding-left:12px}
+}
