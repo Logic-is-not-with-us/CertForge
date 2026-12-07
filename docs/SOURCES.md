@@ -167,3 +167,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14J current-version practice expansion
 
 150 original CC BY 4.0 English practice candidates from [Pathfinder](https://github.com/legiosai/pathfinder), pinned be653ec83c36ea8bd608eade7bbc7aad9579fc0b. See `imports/V14J-MANIFEST.json`. Source versions: AWS SAA-C03, ISC2 CC September 2026, Security+ SY0-801 and AZ-900 July 2026. Independent technical review pending. Official Microsoft, Cisco and ISC2 profile facts checked 2026-12-07; exact question counts not invented. Published weight ranges/rounded percentages retained separately where runtime mapping is not established.
+
+## V14K OpenBoson Cisco practice
+
+496 original MIT practice draft candidates, source https://github.com/Elshayib/OpenBoson pinned 5f5741fef748ab58c5b570d9d7ec15e75d86bae3. CCNA v1.1 and ENCOR v1.2 only. Excluded unsupported simulations, missing exhibits, known ambiguous stem and repeated option sets. Source mapping, matching and ordering preserved where structurally supported. Independent technical review pending; no official exam or practical fidelity claim. See imports/V14K-MANIFEST.json.
