@@ -1,0 +1,51 @@
+# CertForge question provenance and acquisition register
+
+Last updated: 2026-12-07.
+
+## Source policy
+
+The project distinguishes (1) provider-authored official practice hosted by its owner, (2) released questions explicitly licensed for redistribution, and (3) independently authored practice. "Publicly reachable" does not mean licensed for copying. A third-party repository license does not establish the rights to confidential questions contained in it.
+
+No live exam questions, recalled exam items, leaked archives, paid question bank copies, or unsupported claims that a question appeared in a real examination may be imported. Do not use a question dump even if its uploader claims it is an open source project.
+
+## Verified provider resource directory
+
+| Provider | Resource | Treatment |
+|---|---|---|
+| PeopleCert | https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1 | Link only; official mocks may require purchase |
+| PMI | https://www.pmi.org/blog/pmp-practice-questions | Link to free samples and paid practice |
+| ISACA CISM | https://www.isaca.org/credentialing/cism/cism-practice-quiz | Link only; free official practice |
+| ISACA CGEIT | https://www.isaca.org/credentialing/cgeit/practice-quiz | Link only; free official practice |
+| ISACA CISA | https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz | Link only; free official practice |
+| ISACA CRISC | https://www.isaca.org/credentialing/crisc/crisc-practice-quiz | Link only; free official practice |
+| Microsoft | https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications | Link to free practice assessments |
+| Microsoft | https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience/ | Link to official exam sandbox and interface |
+| AWS | https://aws.amazon.com/certification/certification-prep/ | Link to official question sets |
+| Cisco | https://learningnetwork.cisco.com/s/article/200-301-ccna-practice | Link to official curriculum review questions |
+| Cisco | https://u.cisco.com/exams/ | Link to practice exams |
+| Google Cloud | https://cloud.google.com/learn/certification/cloud-architect | Link to official sample questions from certification page |
+| Google Cloud | https://cloud.google.com/learn/certification/cloud-security-engineer | Link to official sample questions from certification page |
+| ISC2 | https://www.isc2.org/certifications/cissp/cissp-self-study-resources | Link to official study tools |
+| Scrum.org | https://www.scrum.org/open-assessments | Link to free official Open Assessments (lower difficulty than certification) |
+
+## Confidentiality and integrity references
+
+- PMI: https://www.pmi.org/blog/pmp-practice-questions (official questions confidential; unauthorized distribution prohibited).
+- ISC2: https://www.isc2.org/exams/exam-agreement (examination confidentiality).
+- Microsoft: https://learn.microsoft.com/en-us/credentials/support/exam-and-assessment-lab-security-policies (unauthorized question publication and brain dumps prohibited).
+
+## Candidate external datasets
+
+- https://snready.com/open-data — CC BY 4.0, 153 ServiceNow practice items at time of review. Explicitly AI-assisted original questions, not historical certification questions. Not imported: does not satisfy the requested historical-question provenance and requires technical review.
+- https://firsttry.app/data — advertised openly licensed certification metadata; access could not be verified. Not imported.
+
+## Import checklist
+
+1. Identify the exact copyright owner and publisher; distinguish real historical exams from provider-authored sample items.
+2. Record the original URL, date, exact redistribution license, and evidence that the owner authorized that distribution.
+3. Confirm the item does not contain confidential exam material.
+4. Verify exam version and objective mapping, correct answers, rationale, technical accuracy and any third-party rights.
+5. Preserve source attribution, license, reference URLs and review status in the normalized records.
+6. Validate the bank, check duplicates, and submit for independent review. Never inflate coverage using generated variants of the same item.
+
+At this checkpoint: 244 existing CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
