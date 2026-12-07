@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "targetPerBatch": 5000,
+  "baseline": 4124,
+  "batches": [
+    {
+      "id": "V13A",
+      "manifest": "imports/V13A-MANIFEST.json",
+      "staged": 642,
+      "files": [
+        "questions-licensed-v13a-1.js",
+        "questions-licensed-v13a-2.js",
+        "questions-licensed-v13a-3.js",
+        "questions-licensed-v13a-4.js",
+        "questions-licensed-v13a-5.js",
+        "questions-licensed-v13a-6.js"
+      ]
+    },
+    {
+      "id": "V13B",
+      "manifest": "imports/V13B-MANIFEST.json",
+      "staged": 302,
+      "files": [
+        "questions-licensed-v13b-1.js",
+        "questions-licensed-v13b-2.js",
+        "questions-licensed-v13b-3.js"
+      ]
+    }
+  ]
+}

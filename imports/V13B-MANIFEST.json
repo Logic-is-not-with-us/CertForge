@@ -84,5 +84,5 @@
     "questions-licensed-v13b-2.js",
     "questions-licensed-v13b-3.js"
   ],
-  "activation": "Pending integration"
+  "activation": "Integrated; acceptance reconciled in CI"
 }

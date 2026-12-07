@@ -85,4 +85,8 @@ V11 external drafts remain unreviewed for version alignment, difficulty and corr
 
 ## V12 acquisition
 
-V12 adds 1,111 normalized candidates before baseline deduplication. The above table is the previously validated V11 snapshot until V12 CI reconciles the actual counts. Run `node tests/coverage-report.cjs` for a live, exact per-track report. No new fixed-length or adaptive fidelity claim is made.
+V12 added 1,111 accepted items (CI 47854185012 passed; zero exact duplicates). Total: 4,124. The above table is the previously validated V11 snapshot and remains a historical snapshot. Run `node tests/coverage-report.cjs` for a live, exact per-track report. No new fixed-length or adaptive fidelity claim is made.
+
+## V13 acquisition
+
+944 staged items from licensed sources. Final accepted counts are reconciled in CI. The live coverage report remains authoritative; no fixed-length fidelity claims are added.
