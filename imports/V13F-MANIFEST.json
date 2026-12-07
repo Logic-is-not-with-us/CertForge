@@ -1,0 +1,51 @@
+{
+  "version": "13f",
+  "baseline": "119f9a31a3c3d860930e6a4c40b8c616073e2997",
+  "source": "PatrickWiloak/security-zero-to-hero",
+  "revision": "021a0c2bde383e6a3c0c4ea189223d0128657037",
+  "license": "CC-BY-4.0",
+  "staged": 142,
+  "tracks": [
+    {
+      "track": "cc",
+      "path": "resources/practice-questions/isc2-cc.md",
+      "found": 30,
+      "accepted": 30,
+      "excludedFuture": 0
+    },
+    {
+      "track": "sscp",
+      "path": "resources/practice-questions/isc2-sscp.md",
+      "found": 28,
+      "accepted": 28,
+      "excludedFuture": 0
+    },
+    {
+      "track": "ccsp",
+      "path": "resources/practice-questions/isc2-ccsp.md",
+      "found": 30,
+      "accepted": 30,
+      "excludedFuture": 0
+    },
+    {
+      "track": "cks",
+      "path": "resources/practice-questions/kubernetes-cks.md",
+      "found": 30,
+      "accepted": 30,
+      "excludedFuture": 0
+    },
+    {
+      "track": "cissp",
+      "path": "resources/practice-questions/isc2-cissp.md",
+      "found": 30,
+      "accepted": 24,
+      "excludedFuture": 5
+    }
+  ],
+  "files": [
+    "questions-licensed-v13f-1.js",
+    "questions-licensed-v13f-2.js"
+  ],
+  "activation": "Pending integration",
+  "notes": "Excluded 5 CISSP items explicitly targeting the April 2027 outline."
+}
