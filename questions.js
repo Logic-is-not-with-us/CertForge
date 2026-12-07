@@ -2177,6 +2177,1006 @@ window.BANKS = {
       "references": [
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ]
+    },
+    {
+      "id": "pmp-031",
+      "domain": "People",
+      "topic": "Conflict",
+      "approach": "Agile",
+      "question": "Two developers disagree about how to split a story. Both approaches meet acceptance criteria, but the discussion is blocking the team. What should the facilitator do?",
+      "options": [
+        "Help the developers compare trade-offs and agree on a decision within their authority",
+        "Ask the product owner to select the technical implementation",
+        "Escalate the choice to the sponsor",
+        "Split the work between both approaches without evaluation"
+      ],
+      "answer": "Help the developers compare trade-offs and agree on a decision within their authority",
+      "explanation": "Facilitate resolution at the appropriate level; the product owner prioritizes value rather than deciding every technical detail.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-032",
+      "domain": "People",
+      "topic": "Conflict",
+      "approach": "Predictive",
+      "question": "A functional manager refuses to release a specialist whose availability was agreed in the resource plan. What should the project manager do first?",
+      "options": [
+        "Discuss the competing constraints with the manager and seek a workable allocation",
+        "Submit a formal change request before speaking to the manager",
+        "Escalate immediately to the steering committee",
+        "Replace the specialist using the contingency budget"
+      ],
+      "answer": "Discuss the competing constraints with the manager and seek a workable allocation",
+      "explanation": "Direct collaboration may resolve the conflict; escalation follows if delegated authority is insufficient.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-033",
+      "domain": "People",
+      "topic": "Conflict",
+      "approach": "Hybrid",
+      "question": "The operations and development leads disagree on a release because their success metrics differ. What intervention addresses the cause?",
+      "options": [
+        "Facilitate agreement on common release criteria and business outcomes",
+        "Ask the sponsor to select the more senior lead's position",
+        "Separate the teams' release approvals indefinitely",
+        "Increase reporting frequency without revising criteria"
+      ],
+      "answer": "Facilitate agreement on common release criteria and business outcomes",
+      "explanation": "Conflicting incentives need shared outcomes and decision criteria.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-034",
+      "domain": "People",
+      "topic": "Conflict",
+      "approach": "Agile",
+      "question": "A retrospective becomes a discussion of one developer's mistakes. What should the Scrum facilitator do?",
+      "options": [
+        "Redirect the discussion toward process conditions and actionable team improvements",
+        "End the retrospective and report the developer to HR",
+        "Ask the developer to defend every decision",
+        "Replace the retrospective with individual performance reviews"
+      ],
+      "answer": "Redirect the discussion toward process conditions and actionable team improvements",
+      "explanation": "Retrospectives support collective learning and psychologically safe process improvement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-035",
+      "domain": "People",
+      "topic": "Leadership",
+      "approach": "Agile",
+      "question": "A self-managing team asks the project manager to assign individual tasks. The team is new to iterative delivery. What should the manager do?",
+      "options": [
+        "Coach the team in collaborative planning and ownership while offering appropriate support",
+        "Assign all tasks until the project ends",
+        "Ask the sponsor to select a permanent task allocator",
+        "Withdraw all guidance immediately"
+      ],
+      "answer": "Coach the team in collaborative planning and ownership while offering appropriate support",
+      "explanation": "Servant leadership develops capability progressively rather than imposing or abandoning responsibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-036",
+      "domain": "People",
+      "topic": "Leadership",
+      "approach": "Predictive",
+      "question": "A team is experienced but faces a new regulatory requirement outside its expertise. Which leadership approach is best?",
+      "options": [
+        "Provide access to expertise and adapt guidance to the unfamiliar work",
+        "Delegate every regulatory decision without support",
+        "Replace participative leadership with permanent command and control",
+        "Assume previous project experience establishes regulatory competence"
+      ],
+      "answer": "Provide access to expertise and adapt guidance to the unfamiliar work",
+      "explanation": "Leadership style should fit capability, complexity and context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-037",
+      "domain": "People",
+      "topic": "Leadership",
+      "approach": "Hybrid",
+      "question": "A project manager must coordinate a team with no direct reporting authority over most members. What is the best basis for influence?",
+      "options": [
+        "Shared objectives, credible relationships and clear agreements with functional leaders",
+        "Threaten negative individual appraisals",
+        "Require a change to the entire organizational hierarchy",
+        "Rely solely on formal status reports"
+      ],
+      "answer": "Shared objectives, credible relationships and clear agreements with functional leaders",
+      "explanation": "Influence in matrix environments depends on trust and explicit agreements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-038",
+      "domain": "People",
+      "topic": "Leadership",
+      "approach": "Agile",
+      "question": "A senior developer frequently answers for quieter team members during planning. What should the facilitator do?",
+      "options": [
+        "Use structured participation to obtain independent input and reinforce inclusive norms",
+        "Exclude the senior developer from every future meeting",
+        "Accept the senior developer's estimates as representative",
+        "Require quieter members to submit concerns only after planning"
+      ],
+      "answer": "Use structured participation to obtain independent input and reinforce inclusive norms",
+      "explanation": "Inclusive facilitation improves information quality and collective ownership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-039",
+      "domain": "People",
+      "topic": "Performance",
+      "approach": "Predictive",
+      "question": "A team member repeatedly misses agreed deliverables. No prior feedback has been provided. What should the manager do first?",
+      "options": [
+        "Discuss the observed performance privately and identify causes and support needs",
+        "Request immediate removal from the project",
+        "Reduce the scope of every assigned deliverable",
+        "Publish the performance issue in a team-wide report"
+      ],
+      "answer": "Discuss the observed performance privately and identify causes and support needs",
+      "explanation": "Specific feedback and cause assessment should precede corrective or disciplinary escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-040",
+      "domain": "People",
+      "topic": "Performance",
+      "approach": "Agile",
+      "question": "Velocity drops after a new team member joins, while quality remains stable. What is the best response?",
+      "options": [
+        "Discuss capacity and onboarding with the team and adapt forecasts",
+        "Require the team to restore historical velocity immediately",
+        "Use velocity to rank individual developers",
+        "Remove the new member from sprint planning"
+      ],
+      "answer": "Discuss capacity and onboarding with the team and adapt forecasts",
+      "explanation": "Velocity is a team planning signal, not an individual productivity quota.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-041",
+      "domain": "People",
+      "topic": "Performance",
+      "approach": "Hybrid",
+      "question": "A team meets delivery targets but defect rework consumes increasing capacity. What should the project manager encourage?",
+      "options": [
+        "Review quality trends with the team and address systemic causes",
+        "Set a higher delivery target to offset rework",
+        "Measure only completed deliverables",
+        "Move defect tracking outside the project"
+      ],
+      "answer": "Review quality trends with the team and address systemic causes",
+      "explanation": "Sustainable performance considers quality, capacity and flow together.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-042",
+      "domain": "People",
+      "topic": "Performance",
+      "approach": "Agile",
+      "question": "A team achieves its sprint goal despite completing fewer items than forecast. What is the best interpretation?",
+      "options": [
+        "Review value delivered and forecast accuracy rather than treating item count as failure",
+        "Declare the sprint unsuccessful solely due to item count",
+        "Increase estimates for all remaining backlog items",
+        "Change the sprint goal retrospectively"
+      ],
+      "answer": "Review value delivered and forecast accuracy rather than treating item count as failure",
+      "explanation": "Sprint success is not determined only by output volume.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-043",
+      "domain": "People",
+      "topic": "Empowerment",
+      "approach": "Hybrid",
+      "question": "A team is authorized to choose technical designs within a defined budget. A proposed design would exceed that budget. What should the manager do?",
+      "options": [
+        "Support the team in preparing options for the appropriate funding authority",
+        "Allow the team to exceed the limit because it is empowered",
+        "Take over every technical decision permanently",
+        "Require the team to choose the least expensive design without analysis"
+      ],
+      "answer": "Support the team in preparing options for the appropriate funding authority",
+      "explanation": "Empowerment operates within delegated boundaries; material exceptions require authorized decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-044",
+      "domain": "People",
+      "topic": "Empowerment",
+      "approach": "Agile",
+      "question": "A product owner makes all estimates for the developers. What should the facilitator clarify?",
+      "options": [
+        "Developers are responsible for sizing their work while the product owner orders the backlog",
+        "The sponsor must estimate all product work",
+        "The product owner should delegate backlog ordering to finance",
+        "Estimates should be fixed by the original business case"
+      ],
+      "answer": "Developers are responsible for sizing their work while the product owner orders the backlog",
+      "explanation": "Clear accountabilities protect realistic planning and product prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-045",
+      "domain": "People",
+      "topic": "Empowerment",
+      "approach": "Predictive",
+      "question": "A technical lead seeks approval for a decision already within their delegated authority. What should the manager do?",
+      "options": [
+        "Confirm the authority and encourage the lead to decide using agreed criteria",
+        "Approve the decision personally to avoid uncertainty",
+        "Remove the lead's authority due to hesitation",
+        "Escalate the decision to the change board"
+      ],
+      "answer": "Confirm the authority and encourage the lead to decide using agreed criteria",
+      "explanation": "Reinforce delegated decision-making and coach rather than unnecessarily centralizing.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-046",
+      "domain": "People",
+      "topic": "Empowerment",
+      "approach": "Agile",
+      "question": "A team proposes an experiment that is reversible and within its agreed risk limit. What should the manager do?",
+      "options": [
+        "Support the experiment with success criteria and a review of results",
+        "Require a full project change request for every experiment",
+        "Prevent experimentation until the final release",
+        "Allow the experiment without defining what will be learned"
+      ],
+      "answer": "Support the experiment with success criteria and a review of results",
+      "explanation": "Bounded experiments support learning and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-047",
+      "domain": "People",
+      "topic": "Training",
+      "approach": "Predictive",
+      "question": "A new compliance process requires skills the project team has not demonstrated. What should be planned?",
+      "options": [
+        "Role-specific training and evidence of competence before dependent work",
+        "A generic awareness presentation after delivery",
+        "Replacement of all existing team members",
+        "A reduction in acceptance criteria"
+      ],
+      "answer": "Role-specific training and evidence of competence before dependent work",
+      "explanation": "Competency should be validated before critical work depends on it.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-048",
+      "domain": "People",
+      "topic": "Training",
+      "approach": "Agile",
+      "question": "A team lacks testing automation skills and defects are delaying increments. Which action best develops sustainable capability?",
+      "options": [
+        "Pair experienced staff with the team and reserve capacity for applied learning",
+        "Assign every test permanently to an external specialist",
+        "Increase feature commitments to motivate the team",
+        "Remove automated testing from the definition of done"
+      ],
+      "answer": "Pair experienced staff with the team and reserve capacity for applied learning",
+      "explanation": "Applied learning and coaching address the capability gap while preserving quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-049",
+      "domain": "People",
+      "topic": "Training",
+      "approach": "Hybrid",
+      "question": "A training supplier reports high course completion, but users cannot perform new workflows. What should the manager request?",
+      "options": [
+        "Practical competency assessment and targeted remediation",
+        "Additional certificates of attendance",
+        "An increase in the number of course slides",
+        "A reduction in workflow acceptance criteria"
+      ],
+      "answer": "Practical competency assessment and targeted remediation",
+      "explanation": "Training success is demonstrated by usable skills, not participation alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-050",
+      "domain": "People",
+      "topic": "Training",
+      "approach": "Predictive",
+      "question": "A specialist will leave after commissioning and holds undocumented configuration knowledge. Which action is most effective?",
+      "options": [
+        "Plan knowledge transfer, supervised practice and validated handover",
+        "Ask the specialist to remain available informally",
+        "Archive the existing procurement documents only",
+        "Schedule training after the specialist departs"
+      ],
+      "answer": "Plan knowledge transfer, supervised practice and validated handover",
+      "explanation": "Knowledge transfer must occur before the dependency is lost and should be verified.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-051",
+      "domain": "People",
+      "topic": "Team building",
+      "approach": "Agile",
+      "question": "A new cross-functional team has members with conflicting expectations about availability. What should be established early?",
+      "options": [
+        "A shared working agreement covering collaboration and availability",
+        "Individual schedules set solely by the project manager",
+        "A permanent rule that everyone works identical hours",
+        "Separate communication processes for every role"
+      ],
+      "answer": "A shared working agreement covering collaboration and availability",
+      "explanation": "Team working agreements clarify expectations and reduce coordination problems.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-052",
+      "domain": "People",
+      "topic": "Team building",
+      "approach": "Hybrid",
+      "question": "A project requires a specialist for intermittent reviews rather than full-time delivery. What is the best resource arrangement?",
+      "options": [
+        "Agree availability, lead times and review commitments with the functional owner",
+        "Assign the specialist to the project full-time automatically",
+        "Wait until reviews are needed to request help",
+        "Replace the specialist with an inexperienced full-time member"
+      ],
+      "answer": "Agree availability, lead times and review commitments with the functional owner",
+      "explanation": "Resource arrangements should match actual demand and secured availability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-053",
+      "domain": "People",
+      "topic": "Team building",
+      "approach": "Predictive",
+      "question": "A project team has strong technical capability but no member with authority to validate business requirements. What should the manager do?",
+      "options": [
+        "Secure participation of an authorized business representative",
+        "Ask the developers to approve business requirements themselves",
+        "Assign acceptance authority to the procurement officer",
+        "Defer validation until project closure"
+      ],
+      "answer": "Secure participation of an authorized business representative",
+      "explanation": "Business validation requires appropriate expertise and authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-054",
+      "domain": "People",
+      "topic": "Team building",
+      "approach": "Agile",
+      "question": "A team reorganizes every sprint to maximize individual utilization. Coordination and learning are deteriorating. What should be considered?",
+      "options": [
+        "Greater team stability and shared outcome ownership",
+        "More frequent individual reassignments",
+        "Separate performance targets for each specialist",
+        "A requirement that every member be fully utilized"
+      ],
+      "answer": "Greater team stability and shared outcome ownership",
+      "explanation": "Stable cross-functional teams can reduce coordination costs and improve shared learning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-055",
+      "domain": "People",
+      "topic": "Impediments",
+      "approach": "Agile",
+      "question": "A team reports a blocker requiring a decision from another department. It has already tried resolving the issue directly. What should the project manager do?",
+      "options": [
+        "Facilitate timely escalation to the decision authority and track resolution",
+        "Tell the team to continue waiting until the sprint review",
+        "Add the blocked work to the next sprint without escalation",
+        "Make the other department's decision without authority"
+      ],
+      "answer": "Facilitate timely escalation to the decision authority and track resolution",
+      "explanation": "Remove impediments by enabling decisions at the proper level.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-056",
+      "domain": "People",
+      "topic": "Impediments",
+      "approach": "Hybrid",
+      "question": "A security review queue delays several teams and the reviewer has limited capacity. What should the manager do?",
+      "options": [
+        "Collaborate on prioritization, early engagement and feasible capacity improvements",
+        "Ask each team to submit additional duplicate review requests",
+        "Bypass mandatory reviews for delayed teams",
+        "Increase individual development targets"
+      ],
+      "answer": "Collaborate on prioritization, early engagement and feasible capacity improvements",
+      "explanation": "A systemic bottleneck requires coordinated flow and capacity management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-057",
+      "domain": "People",
+      "topic": "Impediments",
+      "approach": "Predictive",
+      "question": "A critical permit approval is delayed by an external authority. The project team cannot directly accelerate it. What is the best response?",
+      "options": [
+        "Evaluate schedule alternatives and escalate the dependency through agreed channels",
+        "Assume the permit will arrive and maintain the forecast unchanged",
+        "Proceed with work requiring the permit",
+        "Transfer responsibility to a junior team member"
+      ],
+      "answer": "Evaluate schedule alternatives and escalate the dependency through agreed channels",
+      "explanation": "External constraints should be managed through authorized escalation and feasible replanning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-058",
+      "domain": "People",
+      "topic": "Impediments",
+      "approach": "Agile",
+      "question": "A team lacks access to a required test dataset because privacy approval is pending. What should the facilitator do?",
+      "options": [
+        "Coordinate approval and explore compliant synthetic data options with the team",
+        "Use the production dataset without authorization",
+        "Remove privacy requirements from the backlog",
+        "Wait without recording the blocker"
+      ],
+      "answer": "Coordinate approval and explore compliant synthetic data options with the team",
+      "explanation": "Address the constraint through compliant alternatives and appropriate decision channels.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-059",
+      "domain": "People",
+      "topic": "Negotiation",
+      "approach": "Predictive",
+      "question": "Two project sponsors need the same specialist at overlapping times. What should the manager prepare before negotiation?",
+      "options": [
+        "Impact analysis, feasible alternatives and shared organizational priorities",
+        "A demand for exclusive allocation based on the original plan",
+        "A revised schedule concealing the conflict",
+        "A request to remove the competing project"
+      ],
+      "answer": "Impact analysis, feasible alternatives and shared organizational priorities",
+      "explanation": "Negotiation should be informed by interests, impacts and alternatives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-060",
+      "domain": "People",
+      "topic": "Negotiation",
+      "approach": "Hybrid",
+      "question": "A supplier proposes a price increase in return for earlier delivery. What should the project manager do?",
+      "options": [
+        "Evaluate the trade-off against project value, contractual terms and authority before negotiating",
+        "Accept the price increase to protect schedule automatically",
+        "Reject any increase without evaluating business impact",
+        "Agree verbally and seek authorization afterward"
+      ],
+      "answer": "Evaluate the trade-off against project value, contractual terms and authority before negotiating",
+      "explanation": "Negotiated changes need informed trade-offs and adherence to contractual authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-061",
+      "domain": "People",
+      "topic": "Negotiation",
+      "approach": "Agile",
+      "question": "A stakeholder wants a new feature before the next release, but another high-value item would be displaced. What should the product team do?",
+      "options": [
+        "Discuss relative value and consequences with the product owner and stakeholder",
+        "Add both items without capacity assessment",
+        "Reject the new feature because the backlog was already ordered",
+        "Ask the project manager to decide without the product owner"
+      ],
+      "answer": "Discuss relative value and consequences with the product owner and stakeholder",
+      "explanation": "Value and capacity trade-offs should be resolved through product prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-062",
+      "domain": "People",
+      "topic": "Negotiation",
+      "approach": "Predictive",
+      "question": "A customer requests additional warranty coverage at final contract negotiation. The project manager has limited signing authority. What is appropriate?",
+      "options": [
+        "Assess implications and involve the authorized contracting representative",
+        "Promise the coverage to preserve the relationship",
+        "Reject every request beyond the initial statement of work",
+        "Ask the delivery team to absorb future warranty obligations"
+      ],
+      "answer": "Assess implications and involve the authorized contracting representative",
+      "explanation": "Negotiations must respect authority and evaluate the consequences of commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-063",
+      "domain": "People",
+      "topic": "Stakeholders",
+      "approach": "Predictive",
+      "question": "A stakeholder has high influence but little current interest in the project. What is a suitable engagement approach?",
+      "options": [
+        "Keep the stakeholder appropriately informed and reassess interest when conditions change",
+        "Require daily detailed status meetings",
+        "Remove the stakeholder from the register",
+        "Send every technical defect report"
+      ],
+      "answer": "Keep the stakeholder appropriately informed and reassess interest when conditions change",
+      "explanation": "Engagement should reflect influence, interest and changing needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-064",
+      "domain": "People",
+      "topic": "Stakeholders",
+      "approach": "Agile",
+      "question": "Users attending sprint reviews do not represent a major customer segment. What should the team do?",
+      "options": [
+        "Expand representative participation or obtain evidence from the missing segment",
+        "Treat present participants as fully representative",
+        "Cancel sprint reviews until every customer attends",
+        "Allow the product owner to assume all missing feedback"
+      ],
+      "answer": "Expand representative participation or obtain evidence from the missing segment",
+      "explanation": "Representative feedback reduces the risk of optimizing for only one group.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-065",
+      "domain": "People",
+      "topic": "Stakeholders",
+      "approach": "Hybrid",
+      "question": "A regulator has become a significant stakeholder after a change in scope. What should the manager update?",
+      "options": [
+        "Stakeholder analysis, engagement strategy and relevant compliance dependencies",
+        "Only the project organization's chart",
+        "The team's velocity target",
+        "The original supplier list"
+      ],
+      "answer": "Stakeholder analysis, engagement strategy and relevant compliance dependencies",
+      "explanation": "Stakeholder identification and engagement are continuous as context changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-066",
+      "domain": "People",
+      "topic": "Stakeholders",
+      "approach": "Predictive",
+      "question": "A stakeholder who supported a project becomes resistant after a reorganization. What should the manager do first?",
+      "options": [
+        "Understand the changed interests and impacts through direct engagement",
+        "Classify the stakeholder permanently as hostile",
+        "Escalate immediately to the sponsor",
+        "Remove the stakeholder from communications"
+      ],
+      "answer": "Understand the changed interests and impacts through direct engagement",
+      "explanation": "Resistance may reflect changed context; assessment precedes response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-067",
+      "domain": "People",
+      "topic": "Communication",
+      "approach": "Hybrid",
+      "question": "An executive receives detailed sprint reports but cannot identify decisions needed. What should the project manager change?",
+      "options": [
+        "Provide decision-focused summaries of outcomes, risks and options",
+        "Send all backlog items in a larger spreadsheet",
+        "Increase the frequency of technical stand-ups",
+        "Remove risks from executive communications"
+      ],
+      "answer": "Provide decision-focused summaries of outcomes, risks and options",
+      "explanation": "Communication should be tailored to the audience and decisions required.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-068",
+      "domain": "People",
+      "topic": "Communication",
+      "approach": "Agile",
+      "question": "An internationally distributed team interprets acceptance criteria inconsistently. What should be improved?",
+      "options": [
+        "Shared examples, clarification sessions and accessible written agreements",
+        "A requirement that all communication be verbal",
+        "Independent interpretations by each location",
+        "A larger number of status dashboards"
+      ],
+      "answer": "Shared examples, clarification sessions and accessible written agreements",
+      "explanation": "Multiple communication modes and explicit examples build shared understanding.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-069",
+      "domain": "People",
+      "topic": "Communication",
+      "approach": "Predictive",
+      "question": "Sensitive project information is requested by a stakeholder not authorized to access it. What should the manager do?",
+      "options": [
+        "Follow information access rules and provide an authorized summary if appropriate",
+        "Share the information because the stakeholder has high influence",
+        "Remove the information from all project records",
+        "Ask the stakeholder to promise confidentiality verbally"
+      ],
+      "answer": "Follow information access rules and provide an authorized summary if appropriate",
+      "explanation": "Stakeholder engagement must respect information governance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-070",
+      "domain": "People",
+      "topic": "Communication",
+      "approach": "Hybrid",
+      "question": "A project sponsor requests more frequent reporting during a period of high uncertainty. What is the best response?",
+      "options": [
+        "Agree a proportionate reporting cadence and decision triggers",
+        "Provide every raw team message to the sponsor",
+        "Maintain the original cadence regardless of changing needs",
+        "Stop existing team communication to focus on executive reports"
+      ],
+      "answer": "Agree a proportionate reporting cadence and decision triggers",
+      "explanation": "Communication plans should adapt to stakeholder needs without unnecessary reporting burden.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-071",
+      "domain": "People",
+      "topic": "Shared understanding",
+      "approach": "Agile",
+      "question": "A story has been estimated but developers and users disagree on what completion means. What should occur before commitment?",
+      "options": [
+        "Clarify acceptance criteria with the relevant stakeholders",
+        "Begin implementation based on the estimate",
+        "Raise the estimate without clarifying the scope",
+        "Assign the disagreement to the release manager after delivery"
+      ],
+      "answer": "Clarify acceptance criteria with the relevant stakeholders",
+      "explanation": "Estimation cannot substitute for shared understanding of required outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-072",
+      "domain": "People",
+      "topic": "Shared understanding",
+      "approach": "Predictive",
+      "question": "A requirements workshop produces conflicting interpretations of a key deliverable. What should the manager do?",
+      "options": [
+        "Facilitate agreement and record the validated requirement and decision",
+        "Choose the interpretation with the lowest estimated cost",
+        "Document all interpretations as approved simultaneously",
+        "Defer the decision until acceptance testing"
+      ],
+      "answer": "Facilitate agreement and record the validated requirement and decision",
+      "explanation": "Ambiguity should be resolved and documented before dependent commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-073",
+      "domain": "People",
+      "topic": "Shared understanding",
+      "approach": "Hybrid",
+      "question": "A project has a fixed delivery deadline but stakeholders disagree on minimum viable scope. What should the manager facilitate?",
+      "options": [
+        "Agreement on essential outcomes, acceptance criteria and trade-offs",
+        "A commitment to deliver every requested feature",
+        "A technical decision by the largest team",
+        "Independent scope definitions for each stakeholder"
+      ],
+      "answer": "Agreement on essential outcomes, acceptance criteria and trade-offs",
+      "explanation": "Shared priorities are needed to make meaningful scope decisions under fixed constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-074",
+      "domain": "People",
+      "topic": "Virtual teams",
+      "approach": "Agile",
+      "question": "A remote team uses many tools and decisions are difficult to locate. What should be agreed?",
+      "options": [
+        "A consistent decision record and communication norms accessible to the team",
+        "A requirement for more simultaneous meetings",
+        "Separate document repositories for every individual",
+        "An assumption that chat history alone is sufficient"
+      ],
+      "answer": "A consistent decision record and communication norms accessible to the team",
+      "explanation": "Accessible shared records preserve coordination and knowledge across distributed teams.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-075",
+      "domain": "People",
+      "topic": "Virtual teams",
+      "approach": "Hybrid",
+      "question": "A distributed project has one location consistently missing informal decisions made at headquarters. What should the manager do?",
+      "options": [
+        "Establish inclusive decision channels and document decisions for all locations",
+        "Require remote staff to travel for every decision",
+        "Keep informal decisions restricted to headquarters",
+        "Ask remote staff to infer decisions from completed work"
+      ],
+      "answer": "Establish inclusive decision channels and document decisions for all locations",
+      "explanation": "Distributed participation requires deliberate information access and inclusive practices.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-076",
+      "domain": "People",
+      "topic": "Mentoring",
+      "approach": "Agile",
+      "question": "A junior team member asks for help leading a stakeholder demonstration. What is the best mentoring response?",
+      "options": [
+        "Provide preparation, practice and feedback while allowing the member to lead",
+        "Lead every demonstration on the member's behalf",
+        "Require independent delivery without preparation",
+        "Assign the member only technical work indefinitely"
+      ],
+      "answer": "Provide preparation, practice and feedback while allowing the member to lead",
+      "explanation": "Mentoring develops competence through supported responsibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-077",
+      "domain": "People",
+      "topic": "Mentoring",
+      "approach": "Predictive",
+      "question": "An experienced engineer is promoted to workstream lead but struggles to delegate. How should the project manager help?",
+      "options": [
+        "Coach the lead on delegation, decision boundaries and feedback",
+        "Remove the lead immediately from the workstream",
+        "Assume technical expertise is sufficient leadership preparation",
+        "Take over all workstream decisions"
+      ],
+      "answer": "Coach the lead on delegation, decision boundaries and feedback",
+      "explanation": "New leadership skills can be developed through coaching and clear expectations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-078",
+      "domain": "People",
+      "topic": "Emotional intelligence",
+      "approach": "Hybrid",
+      "question": "A normally reliable colleague becomes defensive during risk discussions. What should the manager do?",
+      "options": [
+        "Explore concerns privately and respond to observed facts and needs",
+        "Label the colleague as resistant in the risk register",
+        "Avoid discussing the risk to preserve harmony",
+        "Escalate the behavior before gathering context"
+      ],
+      "answer": "Explore concerns privately and respond to observed facts and needs",
+      "explanation": "Emotional intelligence supports constructive engagement without avoiding necessary issues.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-079",
+      "domain": "People",
+      "topic": "Emotional intelligence",
+      "approach": "Agile",
+      "question": "A team is anxious following an unsuccessful release. What is the most useful leadership response?",
+      "options": [
+        "Acknowledge concerns, facilitate learning and agree concrete improvements",
+        "Promise that no future release will fail",
+        "Assign blame publicly to restore confidence",
+        "Increase delivery targets immediately"
+      ],
+      "answer": "Acknowledge concerns, facilitate learning and agree concrete improvements",
+      "explanation": "Acknowledgment and constructive learning support recovery and team effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-080",
+      "domain": "People",
+      "topic": "Knowledge transfer",
+      "approach": "Hybrid",
+      "question": "A critical decision is understood only by a temporary contractor. What should the manager establish?",
+      "options": [
+        "Document rationale and alternatives, transfer knowledge and validate understanding",
+        "Retain only the final decision without rationale",
+        "Ask the contractor to keep private notes",
+        "Wait until project closure to identify knowledge gaps"
+      ],
+      "answer": "Document rationale and alternatives, transfer knowledge and validate understanding",
+      "explanation": "Decision context and validated transfer reduce dependency and support future changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
     }
   ],
   "cobit": [
