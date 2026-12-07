@@ -30,6 +30,7 @@ const validSession=s=>s&&cert(s.id)&&Array.isArray(s.items)&&s.items.length&&Num
 const history=()=>get(H,get(OLD+'.history',[])), mistakes=()=>get(M,{});
 const pending=()=>{const s=get(STORE,null);return validSession(s)?s:null};
 let sessionSaveFailed=false;
+window.addEventListener('beforeunload',e=>{if(state&&!state.done&&sessionSaveFailed){e.preventDefault();e.returnValue=''}});
 const save=()=>{if(!state||state.done)return true;sessionSaveFailed=!put(STORE,state);const warning=$('#sessionStorageWarning');if(warning)warning.hidden=!sessionSaveFailed;return !sessionSaveFailed};
 function leaveSession(){trackVisit();if(!save()){alert('Your latest answers could not be saved. Keep this attempt open, free browser storage, and try again.');startVisit();return}library()}
 const stop=()=>{clearInterval(timer);timer=null};
@@ -37,7 +38,7 @@ let routing=false;
 function updateNav(hash){document.body.dataset.screen=hash==='#practice'?'practice':hash==='#progress'?'progress':hash==='#saved'?'saved':hash.startsWith('#cert/')?'setup':hash.startsWith('#result/')?'result':'library';const home=$('#home'),saved=$('#savedNav'),progress=$('#progressNav');if(!home||!saved||!progress)return;for(const el of [home,saved,progress])el.removeAttribute('aria-current');if(hash==='#saved')saved.setAttribute('aria-current','page');else if(hash==='#progress'||hash.startsWith('#result/'))progress.setAttribute('aria-current','page');else if(!hash||hash.startsWith('#cert/'))home.setAttribute('aria-current','page')}
 function setRoute(hash,replace=false){updateNav(hash);if(routing||location.hash===hash||(!hash&&!location.hash))return;const url=new URL(location.href);url.hash=hash;window.history[replace?'replaceState':'pushState'](null,'',url)}
 function readRoute(){
- if(routing)return;routing=true;trackVisit();save();stop();
+ if(routing)return;if(state&&!state.done&&sessionSaveFailed&&!save()){window.history.replaceState(null,'',location.pathname+location.search+'#practice');return}routing=true;trackVisit();save();stop();
  try{const hash=location.hash;let parts;try{parts=hash.slice(1).split('/').map(decodeURIComponent)}catch{parts=[]}
   if(parts[0]==='cert'&&parts.length===2&&cert(parts[1]))setup(parts[1]);
   else if(hash==='#progress')historyView();

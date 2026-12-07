@@ -275,8 +275,16 @@ const server=http.createServer((req,res)=>{
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     if(i===0)await page.locator('#next').click();
    }
+   await page.evaluate(()=>{const original=Storage.prototype.setItem;window.__cfRestoreStorage=()=>{Storage.prototype.setItem=original};Storage.prototype.setItem=function(k,v){if(k==='certforge.v2.history')throw new DOMException('Quota','QuotaExceededError');return original.call(this,k,v)}});
    await submitSession(page);
    await page.locator('#submit').click();
+   assert(await page.locator('.storage-dialog').isVisible());
+   assert(await page.evaluate(()=>!!localStorage.getItem('certforge.v2')));
+   const [rescue]=await Promise.all([page.waitForEvent('download'),page.locator('#rescueResult').click()]);
+   const result=JSON.parse(fs.readFileSync(await rescue.path(),'utf8'));assert.equal(result.score,100);assert.equal(result.review.length,2);
+   await page.locator('#retryResult').click();assert(await page.locator('.storage-dialog').isVisible());
+   await page.evaluate(()=>window.__cfRestoreStorage());await page.locator('#retryResult').click();
+   assert.equal(await page.locator('.storage-dialog').count(),0);
    assert.equal(await page.locator('.score').innerText(),'100%');
    await page.locator('#expandReview').click();
    assert.equal(await page.locator('#reviews .feedback.correct').count(),2);
