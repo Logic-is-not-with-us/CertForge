@@ -8,3 +8,7 @@ Target: approximately 10,000 accepted distinct practice items per major release,
 4. Record exact staged count and pack paths in a batch manifest. Append the batch to BULK-REGISTRY.json and insert the pack script tags before labs.js. The CI validator automatically reconciles staged/accepted/duplicate counts, checks each license notice exists and verifies runtime activation. No per-batch validator edits are needed.
 5. Run node tests/validate.cjs and node tests/coverage-report.cjs. Browser tests must pass; independent technical review is still needed. Update coverage using accepted, not staged counts.
 6. Do not treat an unverified domain label as an official weighted mapping. Do not convert raw practice accuracy into a proprietary official scaled score.
+
+## Supplemental study tier
+
+Mechanically screened openly licensed material with unresolved version or repetition gaps may be published as explicitly unreviewed supplemental study drafts (`studyOnly:true`). Such items are available in untimed study/review modes only, never in timed practice, full-form counts or blueprint capacity. This is not independent technical approval; the major-release target for accepted mock-exam questions is unchanged. The original quarantine artifact remains unmodified. Source licenses and provenance still apply. Do not publish known wrong or template filler items.

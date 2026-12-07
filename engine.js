@@ -32,7 +32,8 @@ function select(items,n,weights,random=Math.random){if(!Number.isInteger(n)||n<1
  const chosen=[];for(const x of quotas(n,weights))chosen.push(...shuffle(items.filter(q=>q.domain===x.domain),random).slice(0,x.needed));const used=new Set(chosen.map(q=>q.id));chosen.push(...shuffle(items.filter(q=>!used.has(q.id)),random).slice(0,n-chosen.length));return shuffle(chosen,random);
 }
 function blueprint(items,n,weights){if(!weights)return null;const totals={};for(const q of items)totals[q.domain]=(totals[q.domain]||0)+1;return quotas(n,weights).map(({domain,weight,needed})=>({domain,weight,available:totals[domain]||0,needed}))}
-function formCapacity(items,n,weights){if(!Number.isInteger(n)||n<1)return null;if(!weights)return Math.floor(items.length/n);const rows=blueprint(items,n,weights).filter(x=>x.needed>0);return Math.min(Math.floor(items.length/n),...rows.map(x=>Math.floor(x.available/x.needed)))}
+function examPool(items){return items.filter(q=>q.studyOnly!==true)}
+function formCapacity(items,n,weights){items=examPool(items);if(!Number.isInteger(n)||n<1)return null;if(!weights)return Math.floor(items.length/n);const rows=blueprint(items,n,weights).filter(x=>x.needed>0);return Math.min(Math.floor(items.length/n),...rows.map(x=>Math.floor(x.available/x.needed)))}
 function grade(items,answers){const domains={};let totalCorrect=0,totalAnswered=0;for(const q of items){const d=domains[q.domain]??={n:0,k:0};d.n++;const ok=correct(q,answers[q.id]);d.k+=Number(ok);totalCorrect+=Number(ok);totalAnswered+=Number(complete(q,answers[q.id]))}return{correct:totalCorrect,total:items.length,answered:totalAnswered,score:items.length?Math.round(totalCorrect/items.length*1000)/10:0,domains}}
 function caseForm(items,n,weights,random=Math.random){
 const cases=items.filter(q=>q.caseId),ordinary=items.filter(q=>!q.caseId),groups=new Map();for(const q of cases){if(!groups.has(q.caseId))groups.set(q.caseId,[]);groups.get(q.caseId).push(q)}
@@ -44,5 +45,5 @@ const result=first.concat(shuffle(rest,random));return {items:result,boundaries:
 function sectionBounds(state){const bounds=state.boundaries||[state.items.length],index=state.section||0;return {start:index?bounds[index-1]:0,end:bounds[index],index,total:bounds.length}}
 function startBreak(state,now,duration){const section=sectionBounds(state);if(section.index>=section.total-1||state.breakUntil||state.deadline<=now)return false;state.section=section.index+1;state.pos=section.end;state.breakUntil=now+duration;state.deadline+=duration;return true}
 function endBreak(state,now){if(!state.breakUntil)return false;state.deadline-=Math.max(0,state.breakUntil-now);delete state.breakUntil;return true}
-return{shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
+return{examPool,shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
 });
