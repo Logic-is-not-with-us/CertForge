@@ -1,0 +1,36 @@
+name: Bulk source screening
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'imports/BULK-SOURCE-SCREEN.json'
+      - 'scripts/bulk-source-screen.cjs'
+      - '.github/workflows/bulk-source-screen.yml'
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch pinned public source without executing it
+        run: |
+          git init "$RUNNER_TEMP/certops-source"
+          git -C "$RUNNER_TEMP/certops-source" remote add origin https://github.com/mchittineni/certops.git
+          git -C "$RUNNER_TEMP/certops-source" fetch --depth=1 origin 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522
+          git -C "$RUNNER_TEMP/certops-source" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/certops-source" rev-parse HEAD)" = 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522
+      - name: Screen all mapped banks
+        run: node scripts/bulk-source-screen.cjs "$RUNNER_TEMP/certops-source" "$RUNNER_TEMP/bulk-screen-out"
+      - name: Save quarantine and reconciliation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: certforge-bulk-screen-quarantine
+          path: ${{ runner.temp }}/bulk-screen-out/
+          retention-days: 14

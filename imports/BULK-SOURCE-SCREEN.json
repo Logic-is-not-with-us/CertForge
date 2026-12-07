@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "minimumMajorBatch": 5000,
+  "preferredMajorBatch": 10000,
+  "source": {
+    "repo": "mchittineni/certops",
+    "revision": "7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522",
+    "license": "CC-BY-SA-4.0",
+    "licensePath": "LICENSE-CONTENT",
+    "author": "Manideep Chittineni and CertOps contributors"
+  },
+  "tracks": {
+    "aws-dop": "awsdevops",
+    "aws-saa": "awsassoc",
+    "aws-scs": "awssec",
+    "azure-az104": "az104",
+    "azure-az305": "az305",
+    "azure-az400": "az400",
+    "azure-az900": "az900",
+    "gcp-ace": "gcpeng",
+    "gcp-pca": "gcpca",
+    "isc2-ccsp": "ccsp",
+    "k8s-cka": "cka",
+    "k8s-ckad": "ckad",
+    "k8s-cks": "cks"
+  },
+  "reviewNotes": {
+    "isc2-ccsp": "Upstream documents filler and unverified blueprint; version and content review required.",
+    "k8s-cka": "Theory diagnostic only; not a practical exam.",
+    "k8s-ckad": "Theory diagnostic only; not a practical exam.",
+    "k8s-cks": "Theory diagnostic only; not a practical exam.",
+    "azure-az305": "Already imported V14I-A/B; existing IDs/stems must be excluded."
+  },
+  "activation": "Quarantine only: no modifications to runtime banks or catalog. Human technical and current-version review before integration."
+}

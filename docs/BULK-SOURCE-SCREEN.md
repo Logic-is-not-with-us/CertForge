@@ -1,0 +1,9 @@
+# Source-level bulk acquisition screening
+
+The old per-file connector approach consumed too many individual requests. The new read-only GitHub Actions workflow fetches a pinned public source revision once and screens all mapped banks in one job. The first source is CertOps, which reports more than 20,000 authored records but also documents template filler, repeated option sets and version gaps. Only the 13 overlapping CertForge tracks are in scope; the expected raw input is roughly 6,500 records, including AZ-305 items already imported.
+
+Run `node scripts/bulk-source-screen.cjs SOURCE_DIR OUTPUT_DIR` against the exact checkout recorded in `imports/BULK-SOURCE-SCREEN.json`. The workflow tests the parser, verifies the content license, reads literal data without executing upstream code, checks keys and options, screens known filler patterns, filters existing items and repeated option sets, and reconciles every raw record. The resulting artifact contains per-track quarantined candidates, a license notice and `report.json`.
+
+Quarantine is intentionally **not the live library**. Source-side errors, version mismatches, similar questions with different option sets, weak distractors and technical correctness require review. No automatic main-branch mutation, exam readiness claim or question count increase follows from this job. Practical track material is theory-only. Adapted candidate content remains CC BY-SA 4.0; attribution, source revision, license URL and change description travel with each candidate. The rest of the application and unrelated content are not relicensed.
+
+Use the resulting report for acquisition decisions. The 5,000–10,000 target refers to accepted distinct usable questions, not raw records screened or candidates quarantined. Keep acquisition and exam-fidelity reporting separate.
