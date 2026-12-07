@@ -20,5 +20,5 @@
     "questions-licensed-v13c-s4-4.js",
     "questions-licensed-v13c-s4-5.js"
   ],
-  "activation": "Pending integration"
+  "activation": "Integrated; acceptance reconciled in CI"
 }

@@ -25,6 +25,97 @@
         "questions-licensed-v13b-2.js",
         "questions-licensed-v13b-3.js"
       ]
+    },
+    {
+      "id": "V13C-S1",
+      "manifest": "imports/V13C-S1-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v13c-s1-1.js",
+        "questions-licensed-v13c-s1-2.js",
+        "questions-licensed-v13c-s1-3.js",
+        "questions-licensed-v13c-s1-4.js",
+        "questions-licensed-v13c-s1-5.js"
+      ]
+    },
+    {
+      "id": "V13C-S2",
+      "manifest": "imports/V13C-S2-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v13c-s2-1.js",
+        "questions-licensed-v13c-s2-2.js",
+        "questions-licensed-v13c-s2-3.js",
+        "questions-licensed-v13c-s2-4.js",
+        "questions-licensed-v13c-s2-5.js"
+      ]
+    },
+    {
+      "id": "V13C-S3",
+      "manifest": "imports/V13C-S3-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v13c-s3-1.js",
+        "questions-licensed-v13c-s3-2.js",
+        "questions-licensed-v13c-s3-3.js",
+        "questions-licensed-v13c-s3-4.js",
+        "questions-licensed-v13c-s3-5.js"
+      ]
+    },
+    {
+      "id": "V13C-S4",
+      "manifest": "imports/V13C-S4-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v13c-s4-1.js",
+        "questions-licensed-v13c-s4-2.js",
+        "questions-licensed-v13c-s4-3.js",
+        "questions-licensed-v13c-s4-4.js",
+        "questions-licensed-v13c-s4-5.js"
+      ]
+    },
+    {
+      "id": "V13C-S5",
+      "manifest": "imports/V13C-S5-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v13c-s5-1.js",
+        "questions-licensed-v13c-s5-2.js",
+        "questions-licensed-v13c-s5-3.js",
+        "questions-licensed-v13c-s5-4.js",
+        "questions-licensed-v13c-s5-5.js"
+      ]
+    },
+    {
+      "id": "V13D-A",
+      "manifest": "imports/V13D-A-MANIFEST.json",
+      "staged": 650,
+      "files": [
+        "questions-licensed-v13d-a-1.js",
+        "questions-licensed-v13d-a-2.js",
+        "questions-licensed-v13d-a-3.js",
+        "questions-licensed-v13d-a-4.js",
+        "questions-licensed-v13d-a-5.js",
+        "questions-licensed-v13d-a-6.js",
+        "questions-licensed-v13d-a-7.js",
+        "questions-licensed-v13d-a-8.js",
+        "questions-licensed-v13d-a-9.js"
+      ]
+    },
+    {
+      "id": "V13D-B",
+      "manifest": "imports/V13D-B-MANIFEST.json",
+      "staged": 600,
+      "files": [
+        "questions-licensed-v13d-b-1.js",
+        "questions-licensed-v13d-b-2.js",
+        "questions-licensed-v13d-b-3.js",
+        "questions-licensed-v13d-b-4.js",
+        "questions-licensed-v13d-b-5.js",
+        "questions-licensed-v13d-b-6.js",
+        "questions-licensed-v13d-b-7.js",
+        "questions-licensed-v13d-b-8.js"
+      ]
     }
   ]
 }

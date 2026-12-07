@@ -125,5 +125,5 @@
     "questions-licensed-v13d-b-7.js",
     "questions-licensed-v13d-b-8.js"
   ],
-  "activation": "Pending integration"
+  "activation": "Integrated; acceptance reconciled in CI"
 }
