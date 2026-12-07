@@ -2114,6 +2114,69 @@ window.BANKS = {
       "references": [
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ]
+    },
+    {
+      "id": "pmp-028",
+      "domain": "People",
+      "question": "During a hybrid project, two teams depend on each other but use different delivery cadences. Which TWO actions should the project manager take?",
+      "options": [
+        "Agree shared dependency milestones with both teams",
+        "Establish an agreed mechanism to surface and resolve cross-team blockers",
+        "Require both teams to adopt the same estimation scale before any coordination",
+        "Ask each team to report only its own completed tasks",
+        "Transfer every cross-team decision to the sponsor"
+      ],
+      "answer": [
+        "Agree shared dependency milestones with both teams",
+        "Establish an agreed mechanism to surface and resolve cross-team blockers"
+      ],
+      "explanation": "Shared dependency milestones and an escalation mechanism address coordination without unnecessarily standardizing each team's delivery method.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-029",
+      "domain": "Process",
+      "question": "A planned external integration is at risk because the supplier's test environment is unavailable. Which TWO actions are most appropriate?",
+      "options": [
+        "Assess the effect on integration milestones and dependent work",
+        "Work with the supplier and team to identify and evaluate alternatives",
+        "Mark the integration accepted based on unit tests",
+        "Remove the integration requirement without authorization",
+        "Use the schedule contingency without recording the risk"
+      ],
+      "answer": [
+        "Assess the effect on integration milestones and dependent work",
+        "Work with the supplier and team to identify and evaluate alternatives"
+      ],
+      "explanation": "Assess the impact and develop response alternatives before making a governed change or accepting an unvalidated integration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-030",
+      "domain": "Business environment",
+      "question": "A business case assumes a new product will reduce energy consumption. After a pilot, consumption is lower but maintenance costs have increased. Which TWO actions should the project manager take?",
+      "options": [
+        "Validate the net benefit against the original assumptions",
+        "Present the changed business case and decision options to the appropriate governance body",
+        "Report the energy saving as the entire realized benefit",
+        "Cancel the product immediately without evaluating remaining options",
+        "Remove maintenance costs from benefit reporting"
+      ],
+      "answer": [
+        "Validate the net benefit against the original assumptions",
+        "Present the changed business case and decision options to the appropriate governance body"
+      ],
+      "explanation": "The business case must account for both benefits and costs, and material changes require transparent governance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
     }
   ],
   "cobit": [
@@ -4160,6 +4223,48 @@ window.BANKS = {
       "answer": "Filter network traffic using inbound and outbound rules",
       "explanation": "NSGs control network flows at supported scopes.",
       "origin": "original draft"
+    },
+    {
+      "id": "az104-009",
+      "domain": "Identity",
+      "question": "An administrator must grant a VM access to a secret in an RBAC-enabled Azure Key Vault without storing a client secret. Which TWO actions meet the requirement?",
+      "options": [
+        "Enable a managed identity on the virtual machine",
+        "Assign an appropriate Key Vault Secrets User role to that identity at the necessary scope",
+        "Create an unrestricted storage account access key",
+        "Assign the VM identity the Global Administrator role",
+        "Enable anonymous public access to the key vault"
+      ],
+      "answer": [
+        "Enable a managed identity on the virtual machine",
+        "Assign an appropriate Key Vault Secrets User role to that identity at the necessary scope"
+      ],
+      "explanation": "Managed identity supplies credentials without embedded secrets. Key Vault data-plane authorization allows only the necessary secret access.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide"
+      ]
+    },
+    {
+      "id": "az104-010",
+      "domain": "Network",
+      "question": "An Azure VM must access a storage account through its private endpoint using the account's normal hostname. Which TWO configurations should be verified?",
+      "options": [
+        "The private endpoint connection is approved and reachable",
+        "DNS resolution returns the appropriate private endpoint address",
+        "The VM has a public IP address",
+        "The storage account allows anonymous blob access",
+        "The virtual network uses an internet-facing load balancer"
+      ],
+      "answer": [
+        "The private endpoint connection is approved and reachable",
+        "DNS resolution returns the appropriate private endpoint address"
+      ],
+      "explanation": "Private endpoint access depends on network connectivity and correct private DNS resolution, not public exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns"
+      ]
     }
   ],
   "az305": [
@@ -4332,6 +4437,27 @@ window.BANKS = {
       "answer": "Isolated immutable or protected backups with separate access controls",
       "explanation": "Protected recovery assets reduce attacker ability to destroy backups.",
       "origin": "original draft"
+    },
+    {
+      "id": "sc100-007",
+      "domain": "Resilience",
+      "question": "An enterprise needs to preserve recoverability even if production administrator credentials are compromised. Which TWO design controls most directly support this?",
+      "options": [
+        "Separate backup administration from production privileged identities",
+        "Protect recovery points against unauthorized alteration or deletion",
+        "Allow production administrators to delete all backup copies",
+        "Store recovery credentials alongside application configuration files",
+        "Use only synchronous replication without retained recovery points"
+      ],
+      "answer": [
+        "Separate backup administration from production privileged identities",
+        "Protect recovery points against unauthorized alteration or deletion"
+      ],
+      "explanation": "Separate administrative boundaries and protected recovery points help prevent a compromise from destroying both production and backups.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/azure/backup/backup-azure-security-feature"
+      ]
     }
   ],
   "awspro": [
@@ -4418,6 +4544,27 @@ window.BANKS = {
       "answer": "Instance role with narrowly scoped permissions",
       "explanation": "Instance roles provide temporary credentials and support least privilege.",
       "origin": "original draft"
+    },
+    {
+      "id": "awspro-007",
+      "domain": "Resilience",
+      "question": "A stateful web application must tolerate the failure of one Availability Zone. Which TWO architectural changes directly address this objective?",
+      "options": [
+        "Distribute application instances across multiple Availability Zones behind a load balancer",
+        "Configure the data tier with appropriate multi-AZ resilience",
+        "Increase the instance size in the existing Availability Zone",
+        "Add a second application instance in the same Availability Zone",
+        "Move the only data copy to an instance-local disk"
+      ],
+      "answer": [
+        "Distribute application instances across multiple Availability Zones behind a load balancer",
+        "Configure the data tier with appropriate multi-AZ resilience"
+      ],
+      "explanation": "Application and data tiers both need independent fault domains; increasing capacity within one zone does not address zone failure.",
+      "origin": "original draft",
+      "references": [
+        "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html"
+      ]
     }
   ],
   "awssec": [
@@ -4504,6 +4651,48 @@ window.BANKS = {
       "answer": "Contain the credential exposure, investigate use and rotate or revoke as appropriate",
       "explanation": "Incident response should contain compromised access and preserve evidence.",
       "origin": "original draft"
+    },
+    {
+      "id": "awssec-007",
+      "domain": "Identity",
+      "question": "An application on EC2 needs to read objects from a specific S3 bucket encrypted with a customer-managed KMS key. Which TWO controls are necessary for the application's role, assuming resource policies otherwise permit access?",
+      "options": [
+        "Grant s3:GetObject for the required object resources",
+        "Grant kms:Decrypt for the applicable KMS key",
+        "Attach AdministratorAccess to the instance role",
+        "Grant s3:PutBucketPolicy on all buckets",
+        "Create an IAM user with permanent access keys for the application"
+      ],
+      "answer": [
+        "Grant s3:GetObject for the required object resources",
+        "Grant kms:Decrypt for the applicable KMS key"
+      ],
+      "explanation": "Reading SSE-KMS encrypted objects requires the relevant S3 read and KMS decrypt permissions. Scope permissions to the necessary resources and ensure the key policy permits access.",
+      "origin": "original draft",
+      "references": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryption.html"
+      ]
+    },
+    {
+      "id": "awssec-008",
+      "domain": "Logging",
+      "question": "An organization centralizes CloudTrail logs in a dedicated AWS account. Which TWO controls help protect the logs against unauthorized modification?",
+      "options": [
+        "Restrict write and delete access through the log bucket policy",
+        "Enable S3 Object Lock where retention requirements justify it",
+        "Grant workload administrators unrestricted access to the log bucket",
+        "Disable log file integrity validation to improve performance",
+        "Store the only copy of logs on individual EC2 instance disks"
+      ],
+      "answer": [
+        "Restrict write and delete access through the log bucket policy",
+        "Enable S3 Object Lock where retention requirements justify it"
+      ],
+      "explanation": "A restrictive bucket policy limits unauthorized operations; Object Lock can prevent deletion or modification of protected object versions for a configured retention period.",
+      "origin": "original draft",
+      "references": [
+        "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/security-best-practices.html"
+      ]
     }
   ],
   "secplus": [
@@ -4590,6 +4779,27 @@ window.BANKS = {
       "answer": "Risk avoidance",
       "explanation": "Avoidance removes the activity creating the risk.",
       "origin": "original draft"
+    },
+    {
+      "id": "secplus-007",
+      "domain": "Identity",
+      "question": "A company wants to use phishing-resistant multifactor authentication for privileged accounts. Which TWO authenticators are appropriate when correctly configured with verifier binding?",
+      "options": [
+        "FIDO2 security keys",
+        "Smart cards using certificate-based authentication with an appropriate PIN",
+        "SMS one-time passwords",
+        "Email verification codes",
+        "Knowledge-based security questions"
+      ],
+      "answer": [
+        "FIDO2 security keys",
+        "Smart cards using certificate-based authentication with an appropriate PIN"
+      ],
+      "explanation": "Cryptographic authenticators that bind authentication to the legitimate verifier resist common credential phishing techniques. OTP and knowledge-based methods do not provide equivalent protection.",
+      "origin": "original draft",
+      "references": [
+        "https://pages.nist.gov/800-63-4/sp800-63b.html"
+      ]
     }
   ],
   "cysa": [
