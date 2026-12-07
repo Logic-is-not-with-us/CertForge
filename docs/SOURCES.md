@@ -135,3 +135,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14E-B AZ-900 curriculum expansion
 
 300 original MIT assessment candidates from [Jamonygr/az900-azure-fundamentals-labs](https://github.com/Jamonygr/az900-azure-fundamentals-labs), pinned 9ef68a537fe4928dd8583e5c6776ec077763329d. Source IDs, documentation links, difficulty labels, and option rationales retained. Source lab domains align with the [July 20, 2026 AZ-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900). Independent technical and semantic duplicate review pending. See `imports/V14E-B-MANIFEST.json`. Not historical exam items.
+
+## V14F cloud and infrastructure source
+
+415 normalized CC BY 4.0 practice candidates from [PatrickWiloak/cloud-zero-to-hero](https://github.com/PatrickWiloak/cloud-zero-to-hero), pinned 794fd0827ea7d2994515f9e05249e7ec42342377. Attribution, full license, adaptation notices, answer rationales and references retained. Unmapped source objectives, independent version/technical review pending. Practical-track questions are theory diagnostics, not hands-on exams. See `imports/V14F-MANIFEST.json`.

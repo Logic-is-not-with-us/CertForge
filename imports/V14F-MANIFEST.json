@@ -1,0 +1,110 @@
+{
+  "version": "14f",
+  "baseline": "3f17edf24a8c7011cdce7ed0d4c7fffd1138a5cb",
+  "source": "PatrickWiloak/cloud-zero-to-hero",
+  "revision": "794fd0827ea7d2994515f9e05249e7ec42342377",
+  "license": "CC-BY-4.0",
+  "staged": 415,
+  "files": [
+    "questions-licensed-v14f-awsdevops.js",
+    "questions-licensed-v14f-awsassoc.js",
+    "questions-licensed-v14f-awspro.js",
+    "questions-licensed-v14f-az104.js",
+    "questions-licensed-v14f-az400.js",
+    "questions-licensed-v14f-az900.js",
+    "questions-licensed-v14f-az305.js",
+    "questions-licensed-v14f-gcpdev.js",
+    "questions-licensed-v14f-gcpeng.js",
+    "questions-licensed-v14f-gcpnet.js",
+    "questions-licensed-v14f-linuxplus.js",
+    "questions-licensed-v14f-rhcsa.js"
+  ],
+  "tracks": [
+    {
+      "track": "awsdevops",
+      "path": "resources/practice-questions/aws-devops-engineer-professional.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "awsassoc",
+      "path": "resources/practice-questions/aws-solutions-architect-associate.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "awspro",
+      "path": "resources/practice-questions/aws-solutions-architect-professional-sap-c03.md",
+      "found": 20,
+      "accepted": 20,
+      "excluded": 0
+    },
+    {
+      "track": "az104",
+      "path": "resources/practice-questions/azure-administrator-az-104.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "resources/practice-questions/azure-devops-engineer-az-400.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "resources/practice-questions/azure-fundamentals-az-900.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "resources/practice-questions/azure-solutions-architect-az-305.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "gcpdev",
+      "path": "resources/practice-questions/gcp-cloud-developer.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "gcpeng",
+      "path": "resources/practice-questions/gcp-cloud-engineer.md",
+      "found": 40,
+      "accepted": 40,
+      "excluded": 0
+    },
+    {
+      "track": "gcpnet",
+      "path": "resources/practice-questions/gcp-cloud-network-engineer.md",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "linuxplus",
+      "path": "resources/practice-questions/comptia-linux-plus-xk0-006.md",
+      "found": 20,
+      "accepted": 20,
+      "excluded": 0
+    },
+    {
+      "track": "rhcsa",
+      "path": "resources/practice-questions/redhat-rhcsa.md",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Textual questions only; source version and official domain mapping independently unverified; no official exam items claimed."
+}

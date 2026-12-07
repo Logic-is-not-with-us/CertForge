@@ -256,6 +256,25 @@
         "questions-licensed-v14e-b-19.js",
         "questions-licensed-v14e-b-20.js"
       ]
+    },
+    {
+      "id": "V14F",
+      "manifest": "imports/V14F-MANIFEST.json",
+      "staged": 415,
+      "files": [
+        "questions-licensed-v14f-awsdevops.js",
+        "questions-licensed-v14f-awsassoc.js",
+        "questions-licensed-v14f-awspro.js",
+        "questions-licensed-v14f-az104.js",
+        "questions-licensed-v14f-az400.js",
+        "questions-licensed-v14f-az900.js",
+        "questions-licensed-v14f-az305.js",
+        "questions-licensed-v14f-gcpdev.js",
+        "questions-licensed-v14f-gcpeng.js",
+        "questions-licensed-v14f-gcpnet.js",
+        "questions-licensed-v14f-linuxplus.js",
+        "questions-licensed-v14f-rhcsa.js"
+      ]
     }
   ]
 }
