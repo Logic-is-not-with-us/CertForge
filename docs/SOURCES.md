@@ -48,7 +48,7 @@ No live exam questions, recalled exam items, leaked archives, paid question bank
 5. Preserve source attribution, license, reference URLs and review status in the normalized records.
 6. Validate the bank, check duplicates, and submit for independent review. Never inflate coverage using generated variants of the same item.
 
-At this checkpoint: 760 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
+At this checkpoint: 1,093 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
 
 ## V3 blueprint verification
 
@@ -65,3 +65,7 @@ Verified 7 December 2026: [PMP July 2026](https://www.pmi.org/certifications/pro
 ## V6 PMP practice expansion
 
 162 original draft items added against the [July 2026 PMP outline](https://www.pmi.org/certifications/project-management-pmp/new-exam). 192 available items; each 180-question form uses rounded domain quotas of 59 People, 74 Process and 47 Business Environment. Three original linked cases provide 12 questions in the first section. The remaining 168 items are split evenly for practice; the official case-section length is not asserted. The timer uses 240 active minutes and two optional breaks of up to 10 minutes with locked prior sections. Official pretest scoring, precise predictive/agile/hybrid proportions, drag-and-drop and hands-on practicums remain gaps. All additional questions are draft, not PMI-authored or independently calibrated.
+
+## V7 expanded ISACA coverage
+
+333 original draft questions added: CISA +132, CRISC +134, COBIT 7 +67. CISA and CRISC use their [current CISA outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline) and [current CRISC outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline). COBIT 7 uses the November 2026 [certificate candidate guide](https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/exam-candidate-guides/2026/certificate-program-exam-guide.pdf), page 4, and the [official framework overview](https://www.isaca.org/resources/cobit). Domain allocations use largest-remainder rounding. The 8 earlier COBIT items were reclassified under the new domains. No official exam questions or third-party banks were imported. Independent content review, distractor-quality review, and psychometric calibration are outstanding.
