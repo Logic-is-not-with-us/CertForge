@@ -1,0 +1,36 @@
+'use strict';
+const PREFIX='certforge-offline-',META=PREFIX+'meta-v1',ENTRY=new URL('index.html',self.registration.scope).href,KEY=new URL('__offline_metadata__',self.registration.scope).href;
+let serial=Promise.resolve();
+async function metadata(){const c=await caches.open(META),r=await c.match(KEY);return r?await r.json():null}
+function scoped(url){const u=new URL(url,self.registration.scope);return u.origin===self.location.origin&&u.href.startsWith(self.registration.scope)}
+async function prepare(){
+ const response=await fetch(ENTRY,{cache:'no-store'});if(!response.ok)throw Error('Cannot download the application entry point.');
+ const html=await response.clone().text(),urls=new Set([ENTRY]);
+ for(const m of html.matchAll(/<(?:script|link)\b[^>]*?\b(?:src|href)="([^"]+)"[^>]*>/gi)){if(scoped(m[1]))urls.add(new URL(m[1],ENTRY).href)}
+ if(![...urls].some(u=>/\/app-v2\.js\?/.test(u))||![...urls].some(u=>/\/catalog\.js\?/.test(u)))throw Error('Application assets were not found.');
+ const manifestURL=new URL('manifest.webmanifest',ENTRY).href,manifestResponse=await fetch(manifestURL,{cache:'no-store'});if(!manifestResponse.ok)throw Error('Manifest unavailable.');
+ const manifest=await manifestResponse.clone().json();for(const icon of manifest.icons||[]){if(scoped(icon.src))urls.add(new URL(icon.src,manifestURL).href)}
+ urls.add(manifestURL);
+ const name=PREFIX+'snapshot-'+crypto.randomUUID(),cache=await caches.open(name);
+ try{
+  await cache.put(ENTRY,response);await cache.put(manifestURL,manifestResponse);
+  for(const url of urls){if(url===ENTRY||url===manifestURL)continue;const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('Unable to cache '+new URL(url).pathname);await cache.put(url,r)}
+  const data={name,assets:urls.size,prepared:new Date().toISOString()};
+  const meta=await caches.open(META);await meta.put(KEY,new Response(JSON.stringify(data),{headers:{'Content-Type':'application/json'}}));
+  // Retain the preceding snapshot until the new one is committed. Cleanup is best effort.
+  try{for(const k of await caches.keys())if(k.startsWith(PREFIX+'snapshot-')&&k!==name)await caches.delete(k)}catch{}
+  return data;
+ }catch(e){await caches.delete(name);throw e}
+}
+async function remove(){const meta=await caches.open(META);await meta.delete(KEY);for(const name of await caches.keys())if(name.startsWith(PREFIX+'snapshot-'))await caches.delete(name);return null}
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
+self.addEventListener('message',e=>{const port=e.ports[0];if(!port)return;const action=e.data?.action;if(!['status','prepare','remove'].includes(action))return;
+ const run=serial.catch(()=>{}).then(()=>action==='prepare'?prepare():action==='remove'?remove():metadata());
+ serial=run;e.waitUntil(run.then(data=>port.postMessage({ok:true,data}),err=>port.postMessage({ok:false,error:err.message||'Offline storage unavailable.'})));
+});
+self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET'||!scoped(req.url))return;
+ const url=new URL(req.url),scope=new URL(self.registration.scope);const isEntry=req.mode==='navigate'&&(url.pathname===scope.pathname||url.pathname===new URL(ENTRY).pathname);
+ if(req.mode==='navigate'&&!isEntry)return;
+ e.respondWith((async()=>{try{return await fetch(req)}catch(err){const data=await metadata();if(data){const c=await caches.open(data.name),hit=await c.match(isEntry?ENTRY:req.url);if(hit)return hit}return new Response('This resource is not in the offline copy. Reconnect and download it again.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}})());
+});
