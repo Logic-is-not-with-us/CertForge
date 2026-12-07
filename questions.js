@@ -5446,7 +5446,7 @@ window.BANKS = {
   "cobit": [
     {
       "id": "cobit-001",
-      "domain": "Governance",
+      "domain": "Introduction",
       "question": "Which activity is primarily governance rather than management?",
       "options": [
         "Evaluate stakeholder needs and set enterprise technology direction",
@@ -5456,11 +5456,14 @@ window.BANKS = {
       ],
       "answer": "Evaluate stakeholder needs and set enterprise technology direction",
       "explanation": "Governance evaluates, directs and monitors; management plans, builds, runs and monitors in line with direction.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-002",
-      "domain": "Governance",
+      "domain": "Design",
       "question": "Why should an enterprise tailor its governance system?",
       "options": [
         "Different objectives, risks, resources and context require different priorities",
@@ -5470,11 +5473,14 @@ window.BANKS = {
       ],
       "answer": "Different objectives, risks, resources and context require different priorities",
       "explanation": "Context determines which governance and management practices matter most.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-003",
-      "domain": "Value",
+      "domain": "Introduction",
       "question": "A technology programme is technically successful but expected business benefits are unmeasured. What should governance request?",
       "options": [
         "Benefit ownership, targets and evidence of realized value",
@@ -5484,11 +5490,14 @@ window.BANKS = {
       ],
       "answer": "Benefit ownership, targets and evidence of realized value",
       "explanation": "Governance evaluates value delivery, not only completed technical outputs.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-004",
-      "domain": "Risk",
+      "domain": "Design",
       "question": "An AI initiative introduces new data and model risks. How should the governance system respond?",
       "options": [
         "Integrate the risks into enterprise risk decisions and accountability",
@@ -5498,7 +5507,10 @@ window.BANKS = {
       ],
       "answer": "Integrate the risks into enterprise risk decisions and accountability",
       "explanation": "Technology risk should be aligned with enterprise risk appetite.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-005",
@@ -5512,11 +5524,14 @@ window.BANKS = {
       ],
       "answer": "Evaluate actual practice performance and supporting evidence",
       "explanation": "Assessment should reflect demonstrated implementation and performance.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-006",
-      "domain": "Accountability",
+      "domain": "Components",
       "question": "Which statement about assigning governance responsibilities is best?",
       "options": [
         "Decision authority and accountability should be explicit",
@@ -5526,11 +5541,14 @@ window.BANKS = {
       ],
       "answer": "Decision authority and accountability should be explicit",
       "explanation": "Clear roles support effective decisions and oversight.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-007",
-      "domain": "Alignment",
+      "domain": "Components",
       "question": "What is the purpose of connecting enterprise goals to technology objectives?",
       "options": [
         "Translate stakeholder priorities into relevant governance and management focus",
@@ -5540,11 +5558,14 @@ window.BANKS = {
       ],
       "answer": "Translate stakeholder priorities into relevant governance and management focus",
       "explanation": "Goal alignment makes technology contributions traceable to enterprise outcomes.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
     },
     {
       "id": "cobit-008",
-      "domain": "Resources",
+      "domain": "Introduction",
       "question": "An organization lacks capacity to implement every proposed control improvement. What should it do?",
       "options": [
         "Prioritize improvements using business value, risk and resource constraints",
@@ -5554,7 +5575,1216 @@ window.BANKS = {
       ],
       "answer": "Prioritize improvements using business value, risk and resource constraints",
       "explanation": "Governance balances benefits, risk and resources.",
-      "origin": "original draft"
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit"
+      ]
+    },
+    {
+      "id": "cobit-009",
+      "domain": "Introduction",
+      "question": "What is the scope of enterprise governance of information and technology?",
+      "options": [
+        "Information and technology across the entire enterprise, not only the IT department",
+        "Only systems owned by the CIO",
+        "Only IT infrastructure operated internally"
+      ],
+      "answer": "Information and technology across the entire enterprise, not only the IT department",
+      "explanation": "EGIT encompasses all enterprise use of information and technology, including business functions and outsourced services.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-010",
+      "domain": "Introduction",
+      "question": "Which activity is outside COBIT's intended role as a governance framework?",
+      "options": [
+        "Making a specific enterprise's technology investment decisions on its behalf",
+        "Providing guidance for governance objectives",
+        "Supporting a tailored governance system"
+      ],
+      "answer": "Making a specific enterprise's technology investment decisions on its behalf",
+      "explanation": "COBIT provides guidance; accountable enterprise decision makers retain authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-011",
+      "domain": "Introduction",
+      "question": "Which combination represents the central outcomes sought by enterprise I&T governance?",
+      "options": [
+        "Benefits realization, risk optimization and resource optimization",
+        "Process automation, cost reduction and technical standardization",
+        "Audit completion, incident reduction and software procurement"
+      ],
+      "answer": "Benefits realization, risk optimization and resource optimization",
+      "explanation": "The three outcomes balance value, exposure and use of enterprise resources.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-012",
+      "domain": "Introduction",
+      "question": "How many governance and management objectives does COBIT 7 organize into five domains?",
+      "options": [
+        "40",
+        "37",
+        "50"
+      ],
+      "answer": "40",
+      "explanation": "ISACA's COBIT 7 overview retains forty objectives across five domains.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-013",
+      "domain": "Introduction",
+      "question": "What is a significant delivery change introduced with COBIT 7 in November 2026?",
+      "options": [
+        "An integrated digital platform with updated guidance and assessment tools",
+        "Replacement of governance objectives with a service desk standard",
+        "Restriction of the framework to cybersecurity management"
+      ],
+      "answer": "An integrated digital platform with updated guidance and assessment tools",
+      "explanation": "The refreshed digital platform connects framework materials and adds enhanced tools.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-014",
+      "domain": "Principles",
+      "question": "A governance design considers processes, people, culture, information and organizational arrangements together. Which system principle does this illustrate?",
+      "options": [
+        "Holistic approach",
+        "Governance distinct from management",
+        "Dynamic governance system"
+      ],
+      "answer": "Holistic approach",
+      "explanation": "A holistic governance system considers interacting components rather than treating processes alone as sufficient.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-015",
+      "domain": "Principles",
+      "question": "An acquisition materially changes business strategy and risk exposure. Which principle most directly requires reassessing the governance design?",
+      "options": [
+        "Dynamic governance system",
+        "End-to-end governance",
+        "Based on a conceptual model"
+      ],
+      "answer": "Dynamic governance system",
+      "explanation": "The dynamic principle recognizes that changes in design factors can require changes to the system.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-016",
+      "domain": "Principles",
+      "question": "A company applies governance only to infrastructure operated by IT, excluding business-managed SaaS. Which principle is most clearly violated?",
+      "options": [
+        "End-to-end governance system",
+        "Dynamic governance system",
+        "Governance distinct from management"
+      ],
+      "answer": "End-to-end governance system",
+      "explanation": "Governance covers all enterprise I&T, regardless of the organizational owner.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-017",
+      "domain": "Principles",
+      "question": "A board focuses on stakeholder outcomes rather than maximizing the maturity of every process. Which principle is most directly reflected?",
+      "options": [
+        "Provide stakeholder value",
+        "Open and flexible framework",
+        "Governance distinct from management"
+      ],
+      "answer": "Provide stakeholder value",
+      "explanation": "Stakeholder value is the purpose; capability improvement is a means to that end.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-018",
+      "domain": "Principles",
+      "question": "An enterprise chooses governance priorities according to its strategy, size and risk context rather than implementing all guidance identically. Which principle is illustrated?",
+      "options": [
+        "Tailored to enterprise needs",
+        "Holistic approach",
+        "Based on a conceptual model"
+      ],
+      "answer": "Tailored to enterprise needs",
+      "explanation": "Tailoring selects a governance design suited to enterprise context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-019",
+      "domain": "Principles",
+      "question": "A framework is structured so its guidance can evolve and accommodate emerging technologies without losing coherence. Which framework principle does this illustrate?",
+      "options": [
+        "Open and flexible",
+        "End-to-end governance system",
+        "Governance distinct from management"
+      ],
+      "answer": "Open and flexible",
+      "explanation": "An open and flexible framework can incorporate new content while maintaining a consistent structure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-020",
+      "domain": "Components",
+      "question": "Which governance component describes an organized set of practices and activities that deliver outcomes?",
+      "options": [
+        "Processes",
+        "Organizational structures",
+        "Culture, ethics and behavior"
+      ],
+      "answer": "Processes",
+      "explanation": "Processes describe how work is performed to achieve an objective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-021",
+      "domain": "Components",
+      "question": "A technology steering committee has delegated authority to prioritize investments. Which component primarily represents that committee?",
+      "options": [
+        "Organizational structures",
+        "Information",
+        "Principles, policies and frameworks"
+      ],
+      "answer": "Organizational structures",
+      "explanation": "Organizational structures define decision-making entities and responsibilities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-022",
+      "domain": "Components",
+      "question": "An enterprise mandates review of significant technology changes through a formal standard. Which component primarily contains that requirement?",
+      "options": [
+        "Principles, policies and frameworks",
+        "Services, infrastructure and applications",
+        "People, skills and competencies"
+      ],
+      "answer": "Principles, policies and frameworks",
+      "explanation": "Policies and standards translate direction into guiding requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-023",
+      "domain": "Components",
+      "question": "A risk assessment identifies an environment where managers discourage disclosure of bad news. Which component is most directly deficient?",
+      "options": [
+        "Culture, ethics and behavior",
+        "Information",
+        "Processes"
+      ],
+      "answer": "Culture, ethics and behavior",
+      "explanation": "Culture shapes behavior and the practical operation of governance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-024",
+      "domain": "Components",
+      "question": "A board dashboard omits material supplier risk. Which component most directly concerns the quality and availability of the dashboard's content?",
+      "options": [
+        "Information",
+        "Organizational structures",
+        "Services, infrastructure and applications"
+      ],
+      "answer": "Information",
+      "explanation": "Information must be suitable and available for decision-making.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-025",
+      "domain": "Components",
+      "question": "A governance review identifies a lack of qualified cloud architects. Which component is primarily affected?",
+      "options": [
+        "People, skills and competencies",
+        "Processes",
+        "Principles, policies and frameworks"
+      ],
+      "answer": "People, skills and competencies",
+      "explanation": "Competencies support effective execution of governance and management activities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-026",
+      "domain": "Components",
+      "question": "A control workflow requires a reliable identity platform to enforce approvals. Which component includes the enabling platform?",
+      "options": [
+        "Services, infrastructure and applications",
+        "Culture, ethics and behavior",
+        "Organizational structures"
+      ],
+      "answer": "Services, infrastructure and applications",
+      "explanation": "Technology services and applications enable governance activities and controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-027",
+      "domain": "Components",
+      "question": "A procurement process is well documented, but conflicting incentives cause staff to bypass it. What does this illustrate?",
+      "options": [
+        "Governance components interact, so a process alone may be insufficient",
+        "Process documentation automatically ensures effectiveness",
+        "Organizational structures replace culture"
+      ],
+      "answer": "Governance components interact, so a process alone may be insufficient",
+      "explanation": "The system requires complementary components, including culture and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-028",
+      "domain": "Components",
+      "question": "A goals cascade starts from changing stakeholder needs. What is its purpose?",
+      "options": [
+        "Translate needs into enterprise goals, alignment goals and relevant objectives",
+        "Assign every employee a process capability rating",
+        "Replace enterprise objectives with technical metrics"
+      ],
+      "answer": "Translate needs into enterprise goals, alignment goals and relevant objectives",
+      "explanation": "The cascade traces stakeholder needs to governance and management priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-029",
+      "domain": "Components",
+      "question": "What is the principal purpose of alignment goals in a goals cascade?",
+      "options": [
+        "Connect I&T contribution to enterprise goals",
+        "Replace enterprise strategy with IT purchasing targets",
+        "Define mandatory identical controls for every organization"
+      ],
+      "answer": "Connect I&T contribution to enterprise goals",
+      "explanation": "Alignment goals make the contribution of information and technology traceable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-030",
+      "domain": "Components",
+      "question": "A governance system is tailored for an enterprise that competes primarily through innovation. Which design input most directly captures that strategic direction?",
+      "options": [
+        "Enterprise strategy",
+        "Threat landscape",
+        "Compliance requirements"
+      ],
+      "answer": "Enterprise strategy",
+      "explanation": "Enterprise strategy shapes governance priorities and desired technology outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-031",
+      "domain": "Components",
+      "question": "A firm is subject to unusually strict regulatory controls. Which design factor most directly captures that situation?",
+      "options": [
+        "Compliance requirements",
+        "Enterprise size",
+        "Technology adoption strategy"
+      ],
+      "answer": "Compliance requirements",
+      "explanation": "Applicable compliance demands influence the governance system.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-032",
+      "domain": "Components",
+      "question": "An organization relies on external vendors for most technology operations. Which factor most directly reflects this arrangement?",
+      "options": [
+        "I&T sourcing model",
+        "Enterprise goals",
+        "Threat landscape"
+      ],
+      "answer": "I&T sourcing model",
+      "explanation": "The sourcing model describes how technology capabilities are obtained and operated.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-033",
+      "domain": "Components",
+      "question": "An enterprise wants to evaluate how its approach to data management influences governance priorities. Which new COBIT 7 design factor is most relevant?",
+      "options": [
+        "Information/Data Management Strategies",
+        "Technology Adoption Strategy",
+        "Enterprise Size"
+      ],
+      "answer": "Information/Data Management Strategies",
+      "explanation": "The refreshed framework explicitly adds information and data management strategies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-034",
+      "domain": "Components",
+      "question": "Which additional COBIT 7 design factor addresses aspects of organizational health?",
+      "options": [
+        "Organizational Health Context",
+        "Threat Landscape",
+        "I&T Implementation Methods"
+      ],
+      "answer": "Organizational Health Context",
+      "explanation": "Organizational Health Context is one of the two newly introduced factors.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-035",
+      "domain": "Components",
+      "question": "Which existing design factor was expanded to include AI-related risk scenarios?",
+      "options": [
+        "I&T Risk Profile",
+        "Enterprise Size",
+        "I&T Sourcing Model"
+      ],
+      "answer": "I&T Risk Profile",
+      "explanation": "ISACA identifies AI risk scenarios as an update to the risk profile design factor.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-036",
+      "domain": "Components",
+      "question": "A governance design must reflect an organization's adoption of AI and cloud in how technology solutions are delivered. Which updated factor is most directly relevant?",
+      "options": [
+        "I&T Implementation Methods",
+        "Enterprise Size",
+        "Compliance Requirements"
+      ],
+      "answer": "I&T Implementation Methods",
+      "explanation": "COBIT 7 expands implementation-method considerations to include AI and cloud.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-037",
+      "domain": "Components",
+      "question": "A group wants specific guidance on governing cybersecurity within its broader governance system. Which COBIT concept provides a topic-specific area of guidance?",
+      "options": [
+        "Focus area",
+        "Alignment goal",
+        "Organizational structure"
+      ],
+      "answer": "Focus area",
+      "explanation": "Focus areas apply governance guidance to particular topics or contexts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-038",
+      "domain": "Components",
+      "question": "A proposed governance change affects policies, reporting and decision rights. What should the designer consider?",
+      "options": [
+        "The combined effects across relevant governance components",
+        "Only the process activity list",
+        "Only the new reporting application"
+      ],
+      "answer": "The combined effects across relevant governance components",
+      "explanation": "Holistic system design accounts for dependencies between components.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-039",
+      "domain": "Components",
+      "question": "A governance design identifies an enterprise's current deficiencies and intended future direction. What is a relevant COBIT 7 improvement to design-factor scoring?",
+      "options": [
+        "Distinguishing current-state and forward-looking design inputs",
+        "Assigning identical scores to every factor",
+        "Removing design factors from tailoring"
+      ],
+      "answer": "Distinguishing current-state and forward-looking design inputs",
+      "explanation": "Updated scoring recognizes different temporal perspectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-040",
+      "domain": "Components",
+      "question": "COBIT 7 presents organizational structures differently from the previous framework version. What is the stated change?",
+      "options": [
+        "Presentation by role rather than task",
+        "Elimination of organizational structure guidance",
+        "Replacement of roles by software products"
+      ],
+      "answer": "Presentation by role rather than task",
+      "explanation": "ISACA describes role-oriented presentation as a change in the refreshed objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-041",
+      "domain": "Objectives",
+      "question": "Which domain is responsible for governance rather than management in COBIT?",
+      "options": [
+        "EDM",
+        "APO",
+        "MEA"
+      ],
+      "answer": "EDM",
+      "explanation": "Evaluate, Direct and Monitor is the governance domain.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-042",
+      "domain": "Objectives",
+      "question": "Which management domain primarily addresses organization, strategy and planning?",
+      "options": [
+        "APO",
+        "BAI",
+        "DSS"
+      ],
+      "answer": "APO",
+      "explanation": "Align, Plan and Organize covers planning and organizational management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-043",
+      "domain": "Objectives",
+      "question": "Which domain is most directly concerned with acquiring and implementing solutions?",
+      "options": [
+        "BAI",
+        "MEA",
+        "EDM"
+      ],
+      "answer": "BAI",
+      "explanation": "Build, Acquire and Implement addresses solution delivery and change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-044",
+      "domain": "Objectives",
+      "question": "Which domain focuses on operational service delivery and support?",
+      "options": [
+        "DSS",
+        "APO",
+        "BAI"
+      ],
+      "answer": "DSS",
+      "explanation": "Deliver, Service and Support covers operational execution and support.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-045",
+      "domain": "Objectives",
+      "question": "Which management domain evaluates performance, conformance and assurance?",
+      "options": [
+        "MEA",
+        "BAI",
+        "DSS"
+      ],
+      "answer": "MEA",
+      "explanation": "Monitor, Evaluate and Assess covers monitoring and assurance activities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-046",
+      "domain": "Objectives",
+      "question": "Which objective most directly concerns governing the realization of enterprise benefits?",
+      "options": [
+        "EDM02",
+        "EDM03",
+        "APO12"
+      ],
+      "answer": "EDM02",
+      "explanation": "EDM02 addresses ensuring benefits delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-047",
+      "domain": "Objectives",
+      "question": "Which objective most directly addresses governance oversight of risk optimization?",
+      "options": [
+        "EDM03",
+        "APO13",
+        "DSS05"
+      ],
+      "answer": "EDM03",
+      "explanation": "EDM03 focuses on governance of risk optimization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-048",
+      "domain": "Objectives",
+      "question": "Which objective most directly addresses governance of resource optimization?",
+      "options": [
+        "EDM04",
+        "APO07",
+        "BAI09"
+      ],
+      "answer": "EDM04",
+      "explanation": "EDM04 is governance-level resource optimization rather than specific management activities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-049",
+      "domain": "Objectives",
+      "question": "Which objective most directly concerns governance-level stakeholder engagement?",
+      "options": [
+        "EDM05",
+        "APO08",
+        "DSS02"
+      ],
+      "answer": "EDM05",
+      "explanation": "EDM05 addresses stakeholder engagement from a governance perspective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-050",
+      "domain": "Objectives",
+      "question": "Which management objective addresses managed I&T risk?",
+      "options": [
+        "APO12",
+        "EDM03",
+        "APO13"
+      ],
+      "answer": "APO12",
+      "explanation": "APO12 manages risk; EDM03 provides governance oversight.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-051",
+      "domain": "Objectives",
+      "question": "Which management objective is directly concerned with managed security?",
+      "options": [
+        "APO13",
+        "DSS04",
+        "EDM02"
+      ],
+      "answer": "APO13",
+      "explanation": "APO13 covers management of security, while operational security services are addressed separately.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-052",
+      "domain": "Objectives",
+      "question": "Which objective most directly concerns managing service agreements?",
+      "options": [
+        "APO09",
+        "APO10",
+        "DSS02"
+      ],
+      "answer": "APO09",
+      "explanation": "APO09 covers service agreements; APO10 concerns vendor management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-053",
+      "domain": "Objectives",
+      "question": "Which objective most directly concerns managing vendors?",
+      "options": [
+        "APO10",
+        "APO09",
+        "BAI09"
+      ],
+      "answer": "APO10",
+      "explanation": "APO10 is the vendor management objective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-054",
+      "domain": "Objectives",
+      "question": "A new production release must be risk-assessed and authorized. Which management objective most directly covers IT changes?",
+      "options": [
+        "BAI06",
+        "BAI10",
+        "DSS03"
+      ],
+      "answer": "BAI06",
+      "explanation": "BAI06 covers managing IT changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-055",
+      "domain": "Objectives",
+      "question": "Which management objective most directly addresses managed assets?",
+      "options": [
+        "BAI09",
+        "BAI10",
+        "APO07"
+      ],
+      "answer": "BAI09",
+      "explanation": "BAI09 is asset management; configuration information is addressed by BAI10.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-056",
+      "domain": "Objectives",
+      "question": "An incident team restores service, while another investigates recurring causes. Which objective covers managing problems?",
+      "options": [
+        "DSS03",
+        "DSS02",
+        "BAI06"
+      ],
+      "answer": "DSS03",
+      "explanation": "DSS03 addresses problems; DSS02 addresses service requests and incidents.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-057",
+      "domain": "Objectives",
+      "question": "Which objective most directly addresses managing continuity?",
+      "options": [
+        "DSS04",
+        "DSS05",
+        "MEA01"
+      ],
+      "answer": "DSS04",
+      "explanation": "DSS04 covers continuity arrangements and resilience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-058",
+      "domain": "Objectives",
+      "question": "Which objective most directly covers managing security services in operations?",
+      "options": [
+        "DSS05",
+        "APO13",
+        "EDM03"
+      ],
+      "answer": "DSS05",
+      "explanation": "DSS05 focuses on operational security services, distinct from security management and risk governance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-059",
+      "domain": "Objectives",
+      "question": "Which objective focuses on monitoring performance and conformance?",
+      "options": [
+        "MEA01",
+        "MEA02",
+        "MEA03"
+      ],
+      "answer": "MEA01",
+      "explanation": "MEA01 addresses performance and conformance monitoring.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-060",
+      "domain": "Performance",
+      "question": "COBIT 7 introduces assessment guidance at which three levels?",
+      "options": [
+        "Board-level, high-level and detailed",
+        "Project, sprint and task",
+        "Financial, operational and technical only"
+      ],
+      "answer": "Board-level, high-level and detailed",
+      "explanation": "The refreshed assessment approach offers three levels of granularity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-061",
+      "domain": "Performance",
+      "question": "Which perspective is most appropriate when a board wants an initial overview of significant governance gaps?",
+      "options": [
+        "Board-level assessment",
+        "Detailed assessment of every activity",
+        "An individual developer performance review"
+      ],
+      "answer": "Board-level assessment",
+      "explanation": "Board-level assessment supports leadership-level visibility and prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-062",
+      "domain": "Performance",
+      "question": "A practitioner needs a granular evaluation of processes and supporting governance components. Which assessment level is most relevant?",
+      "options": [
+        "Detailed assessment",
+        "Board-level assessment only",
+        "A supplier satisfaction questionnaire"
+      ],
+      "answer": "Detailed assessment",
+      "explanation": "Detailed assessment provides more granular evidence than executive-level screening.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-063",
+      "domain": "Performance",
+      "question": "What is the primary purpose of governance performance management?",
+      "options": [
+        "Evaluate actual system performance and guide evidence-based improvements",
+        "Maximize every assessment score regardless of enterprise priorities",
+        "Replace the governance system with an annual audit"
+      ],
+      "answer": "Evaluate actual system performance and guide evidence-based improvements",
+      "explanation": "Performance management supports evaluation and improvement toward relevant objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-064",
+      "domain": "Performance",
+      "question": "A design toolkit suggests achievement targets for objectives. What should an enterprise do with those suggestions?",
+      "options": [
+        "Validate and tailor them against its objectives, constraints and risk",
+        "Treat them as automatically binding regulatory requirements",
+        "Set every target to the maximum possible level"
+      ],
+      "answer": "Validate and tailor them against its objectives, constraints and risk",
+      "explanation": "Suggested targets inform design; enterprise judgment and priorities remain necessary.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-065",
+      "domain": "Performance",
+      "question": "A control owner provides a documented procedure as evidence of strong process capability. What further evidence is important?",
+      "options": [
+        "Actual execution and results of relevant practices and activities",
+        "A higher page count in the procedure",
+        "An unsigned copy of a supplier brochure"
+      ],
+      "answer": "Actual execution and results of relevant practices and activities",
+      "explanation": "Capability and achievement require evidence beyond documentation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-066",
+      "domain": "Performance",
+      "question": "Why should assessment scope and criteria be agreed before rating governance performance?",
+      "options": [
+        "To ensure the evidence and resulting ratings are relevant and comparable",
+        "To guarantee all objectives achieve the same rating",
+        "To eliminate the need to examine actual operation"
+      ],
+      "answer": "To ensure the evidence and resulting ratings are relevant and comparable",
+      "explanation": "Defined scope and criteria establish a meaningful basis for evaluation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-067",
+      "domain": "Design",
+      "question": "How many steps are in the simplified COBIT 7 governance design workflow announced in November 2026?",
+      "options": [
+        "Three",
+        "Four",
+        "Seven"
+      ],
+      "answer": "Three",
+      "explanation": "ISACA states that the updated workflow was simplified from four steps to three.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-068",
+      "domain": "Design",
+      "question": "What is the main purpose of applying design factors in governance system design?",
+      "options": [
+        "Prioritize and tailor objectives and target achievement according to enterprise context",
+        "Select every objective at the same target level",
+        "Replace stakeholder goals with technical maturity scores"
+      ],
+      "answer": "Prioritize and tailor objectives and target achievement according to enterprise context",
+      "explanation": "Design factors guide prioritization and tailoring to enterprise needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-069",
+      "domain": "Business case",
+      "question": "What should a business case for governance improvement establish?",
+      "options": [
+        "Expected benefits, costs, risks, ownership and how outcomes will be measured",
+        "Only the price of governance software",
+        "A commitment to achieve maximum capability for all objectives"
+      ],
+      "answer": "Expected benefits, costs, risks, ownership and how outcomes will be measured",
+      "explanation": "A business case justifies improvement using value, resources and risk, with measurable results.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-070",
+      "domain": "Implementation",
+      "question": "An organization begins a governance improvement initiative without executive sponsorship. What is most important to establish?",
+      "options": [
+        "Accountable leadership support and a clear reason for change",
+        "A detailed tool configuration before discussing objectives",
+        "A requirement to implement all practices at once"
+      ],
+      "answer": "Accountable leadership support and a clear reason for change",
+      "explanation": "Sponsorship and a credible change rationale support implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-071",
+      "domain": "Implementation",
+      "question": "A governance improvement programme has no reliable baseline. What should it establish before setting improvement targets?",
+      "options": [
+        "Current conditions and evidence of relevant capability or achievement",
+        "The highest possible target for every objective",
+        "An arbitrary completion date for all activities"
+      ],
+      "answer": "Current conditions and evidence of relevant capability or achievement",
+      "explanation": "A baseline allows realistic target setting and evaluation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-072",
+      "domain": "Implementation",
+      "question": "A prioritized improvement addresses technology risk but depends on changes in business approval behavior. What should implementation include?",
+      "options": [
+        "Organizational change enablement, role clarity and practical adoption support",
+        "Technical deployment without business participation",
+        "A separate maturity score unrelated to adoption"
+      ],
+      "answer": "Organizational change enablement, role clarity and practical adoption support",
+      "explanation": "Governance implementation involves people and behavior as well as processes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-073",
+      "domain": "Implementation",
+      "question": "An improvement pilot meets its target in one department. What should happen before enterprise-wide rollout?",
+      "options": [
+        "Evaluate scalability, lessons and contextual differences",
+        "Apply it unchanged everywhere without review",
+        "End all measurement because the pilot succeeded"
+      ],
+      "answer": "Evaluate scalability, lessons and contextual differences",
+      "explanation": "Evidence from a pilot informs adaptation and scaling.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-074",
+      "domain": "Implementation",
+      "question": "A governance programme has implemented the first set of improvements. What should it do to sustain results?",
+      "options": [
+        "Embed ownership, monitoring and ongoing improvement into normal operations",
+        "Disband all governance structures",
+        "Stop reviewing changes to enterprise context"
+      ],
+      "answer": "Embed ownership, monitoring and ongoing improvement into normal operations",
+      "explanation": "Sustainment requires continuous ownership and feedback.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
+    },
+    {
+      "id": "cobit-075",
+      "domain": "Implementation",
+      "question": "A governance improvement roadmap contains more activities than the enterprise can resource. What is the best implementation approach?",
+      "options": [
+        "Prioritize by value, risk, dependencies and feasible increments",
+        "Start every activity simultaneously",
+        "Select only activities with the shortest documentation"
+      ],
+      "answer": "Prioritize by value, risk, dependencies and feasible increments",
+      "explanation": "Incremental implementation should reflect enterprise priorities and capacity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/resources/cobit",
+        "https://www.isaca.org/about-us/newsroom/press-releases/2026/isaca-launches-updated-cobit-7-with-enhanced-assessment-model-and-modern-digital-platform"
+      ],
+      "examVersion": "7"
     }
   ],
   "cism": [
