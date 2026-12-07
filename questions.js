@@ -3645,6 +3645,747 @@ window.BANKS = {
         "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
       ],
       "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-077",
+      "domain": "Programme",
+      "topic": "Architecture",
+      "question": "A security architecture specifies centralized authentication, but an acquired application cannot support it. What should the security architect recommend first?",
+      "options": [
+        "Assess the integration options and residual risks against the architecture requirements",
+        "Mandate a replacement application before reviewing dependencies",
+        "Accept local authentication permanently because integration is difficult",
+        "Approve the application using the acquired company's existing risk assessment"
+      ],
+      "answer": "Assess the integration options and residual risks against the architecture requirements",
+      "explanation": "Evaluate design options against the control objective and business constraints before selecting or accepting an exception.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-078",
+      "domain": "Programme",
+      "topic": "Architecture",
+      "question": "A cloud landing zone supports business units with different regulatory obligations. Which approach best balances consistency and flexibility?",
+      "options": [
+        "Define a common baseline with additional controls driven by workload classification and obligations",
+        "Require identical controls for every workload regardless of exposure",
+        "Let each unit select its own controls without a shared baseline",
+        "Apply the strictest workload configuration to all resources without assessment"
+      ],
+      "answer": "Define a common baseline with additional controls driven by workload classification and obligations",
+      "explanation": "A common baseline provides consistency while risk-based overlays accommodate differentiated requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-079",
+      "domain": "Programme",
+      "topic": "Architecture",
+      "question": "A proposed network segmentation design protects servers but allows unrestricted management traffic between trust zones. What should be reviewed first?",
+      "options": [
+        "Whether administrative paths satisfy the intended isolation and privileged access objectives",
+        "Whether all servers use the same operating system version",
+        "Whether the segmentation vendor has adequate market share",
+        "Whether the network inventory includes interface speeds"
+      ],
+      "answer": "Whether administrative paths satisfy the intended isolation and privileged access objectives",
+      "explanation": "Administrative access can bypass the intended trust boundaries and must be included in architecture validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-080",
+      "domain": "Programme",
+      "topic": "Architecture",
+      "question": "An enterprise is replacing password-based access with a new authentication platform. Which requirement should receive particular attention during design?",
+      "options": [
+        "Secure account recovery and enrollment consistent with the assurance required",
+        "The number of authentication screens removed",
+        "The branding of the authentication interface",
+        "Identical token expiry for every resource"
+      ],
+      "answer": "Secure account recovery and enrollment consistent with the assurance required",
+      "explanation": "Weak enrollment or recovery can undermine stronger authentication mechanisms.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-081",
+      "domain": "Programme",
+      "topic": "Resources",
+      "question": "A security programme depends on a single specialist to operate several critical controls. What is the best long-term response?",
+      "options": [
+        "Develop backup competence, documented procedures and tested handover arrangements",
+        "Increase the specialist's on-call availability",
+        "Purchase additional tools operated by the same specialist",
+        "Transfer control ownership to procurement"
+      ],
+      "answer": "Develop backup competence, documented procedures and tested handover arrangements",
+      "explanation": "Sustainable security operations require continuity of skills, procedures and accountable ownership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-082",
+      "domain": "Programme",
+      "topic": "Resources",
+      "question": "A new monitoring tool is proposed, but analysts already have an unmanageable queue of alerts. What should be evaluated before approval?",
+      "options": [
+        "Detection coverage, analyst capacity, integration and expected operational workload",
+        "The number of extra rules included in the subscription",
+        "The vendor's maximum ingestion capacity alone",
+        "Whether the purchase can use the current year's remaining budget"
+      ],
+      "answer": "Detection coverage, analyst capacity, integration and expected operational workload",
+      "explanation": "The programme must be able to operate the capability effectively, not merely acquire it.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-083",
+      "domain": "Programme",
+      "topic": "Resources",
+      "question": "A business proposes outsourcing its first-line security monitoring. What should determine the retained internal capability?",
+      "options": [
+        "Required decision authority, escalation, assurance and response coordination",
+        "The number of analysts the supplier can employ",
+        "The supplier's preferred ticketing platform",
+        "The contractual reduction in internal headcount"
+      ],
+      "answer": "Required decision authority, escalation, assurance and response coordination",
+      "explanation": "Outsourcing operations still requires internal oversight, decision authority and coordination.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-084",
+      "domain": "Programme",
+      "topic": "Resources",
+      "question": "A security team has insufficient capacity to maintain every planned control enhancement. What is the most appropriate prioritization method?",
+      "options": [
+        "Rank work by material risk, mandatory obligations and dependencies, then agree resource allocation",
+        "Complete the oldest enhancement requests first",
+        "Distribute resources equally across all control areas",
+        "Prioritize tools with the shortest procurement lead time"
+      ],
+      "answer": "Rank work by material risk, mandatory obligations and dependencies, then agree resource allocation",
+      "explanation": "Resources should be directed toward the most consequential objectives and obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-085",
+      "domain": "Programme",
+      "topic": "Frameworks",
+      "question": "A company adopts a security framework containing more controls than it needs. What should the programme manager do?",
+      "options": [
+        "Tailor controls to risk and obligations while documenting applicability decisions",
+        "Implement every control without evaluating relevance",
+        "Remove controls that require additional funding",
+        "Adopt only the controls already implemented"
+      ],
+      "answer": "Tailor controls to risk and obligations while documenting applicability decisions",
+      "explanation": "Framework tailoring must be justified by risk and requirements, not convenience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-086",
+      "domain": "Programme",
+      "topic": "Frameworks",
+      "question": "An organization wants to evaluate its security programme against a maturity model. What is the most useful outcome?",
+      "options": [
+        "An evidence-based capability baseline and prioritized improvements aligned with business needs",
+        "The highest possible maturity rating in every area",
+        "A comparison of tool purchase costs with peer organizations",
+        "A single rating without supporting evidence"
+      ],
+      "answer": "An evidence-based capability baseline and prioritized improvements aligned with business needs",
+      "explanation": "Maturity assessment is useful when it identifies actionable capability gaps in context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-087",
+      "domain": "Programme",
+      "topic": "Documentation",
+      "question": "A policy establishes a general requirement for protecting restricted information. Which document should specify approved encryption parameters?",
+      "options": [
+        "A security standard",
+        "An incident status report",
+        "A strategic business case",
+        "A risk acceptance record"
+      ],
+      "answer": "A security standard",
+      "explanation": "Standards translate policy requirements into mandatory specifications.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-088",
+      "domain": "Programme",
+      "topic": "Documentation",
+      "question": "A business unit requests a temporary exemption from a mandatory logging standard. What should be established before approval?",
+      "options": [
+        "Justification, compensating measures, authorized acceptance and an expiry date",
+        "A permanent revision of the enterprise standard",
+        "An informal agreement with the system administrator",
+        "A change to the asset classification without owner involvement"
+      ],
+      "answer": "Justification, compensating measures, authorized acceptance and an expiry date",
+      "explanation": "Time-bound exceptions need clear risk decisions, ownership and review.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-089",
+      "domain": "Programme",
+      "topic": "Documentation",
+      "question": "A security procedure describes a product feature that was removed during an upgrade. What programme control is most relevant?",
+      "options": [
+        "Document ownership and controlled review triggered by material changes",
+        "More frequent distribution of the existing procedure",
+        "Additional training on the obsolete feature",
+        "Archiving the policy without replacing the procedure"
+      ],
+      "answer": "Document ownership and controlled review triggered by material changes",
+      "explanation": "Documentation must be maintained when its operational assumptions change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-090",
+      "domain": "Programme",
+      "topic": "Documentation",
+      "question": "A corporate policy uses terms that different business units interpret differently. What should the programme manager do?",
+      "options": [
+        "Clarify mandatory requirements and supporting standards with affected stakeholders",
+        "Allow each unit to define its own mandatory meaning",
+        "Replace the policy with vendor configuration documentation",
+        "Require every employee to acknowledge the ambiguous wording again"
+      ],
+      "answer": "Clarify mandatory requirements and supporting standards with affected stakeholders",
+      "explanation": "Clear requirements support consistent implementation; acknowledgment cannot resolve ambiguity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-091",
+      "domain": "Programme",
+      "topic": "Asset inventory",
+      "question": "A security assessment finds several internet-facing services absent from the inventory. Which programme improvement is most important?",
+      "options": [
+        "Reconcile discovery data with authoritative ownership and lifecycle records",
+        "Increase the frequency of manual inventory exports only",
+        "Ask the perimeter team to block all unidentified services without review",
+        "Assign every unknown service to the security department"
+      ],
+      "answer": "Reconcile discovery data with authoritative ownership and lifecycle records",
+      "explanation": "Discovery must be linked to ownership and lifecycle management so exposure can be addressed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-092",
+      "domain": "Programme",
+      "topic": "Asset inventory",
+      "question": "A retired application still appears in the asset inventory and its service account remains active. What should the programme manager strengthen?",
+      "options": [
+        "Decommissioning controls that reconcile assets, identities and retained data",
+        "The periodic review of application user interface design",
+        "The frequency of new asset procurement reporting",
+        "The classification of all retired systems as public"
+      ],
+      "answer": "Decommissioning controls that reconcile assets, identities and retained data",
+      "explanation": "Effective lifecycle closure includes removing obsolete access and managing data obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-093",
+      "domain": "Programme",
+      "topic": "Classification",
+      "question": "A data owner wants to downgrade a customer dataset's classification after masking selected fields. What should be verified first?",
+      "options": [
+        "Whether residual identifiability, sensitivity and contractual requirements justify the new classification",
+        "Whether the dataset occupies less storage space",
+        "Whether the masking software is licensed",
+        "Whether the original application has been decommissioned"
+      ],
+      "answer": "Whether residual identifiability, sensitivity and contractual requirements justify the new classification",
+      "explanation": "Classification depends on residual sensitivity and obligations, not merely the application of masking.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-094",
+      "domain": "Programme",
+      "topic": "Classification",
+      "question": "A single database contains records with several classifications. What should guide protection design?",
+      "options": [
+        "The highest applicable sensitivity where segregation is absent, or validated separation supporting differentiated protection",
+        "The most common classification by record count",
+        "The lowest sensitivity to reduce operational overhead",
+        "The classification of the database software itself"
+      ],
+      "answer": "The highest applicable sensitivity where segregation is absent, or validated separation supporting differentiated protection",
+      "explanation": "Protection must account for sensitive records and whether separation is effective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-095",
+      "domain": "Programme",
+      "topic": "Control design",
+      "question": "A company wants to prevent fraudulent supplier bank-account changes. Which control most directly addresses the business risk?",
+      "options": [
+        "Independent verification of the change through an established trusted channel before approval",
+        "Encryption of the supplier database at rest",
+        "A monthly report of the number of changed accounts",
+        "Increasing the minimum password length of all employees"
+      ],
+      "answer": "Independent verification of the change through an established trusted channel before approval",
+      "explanation": "Independent verification targets fraudulent changes; other measures do not establish payment instruction authenticity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-096",
+      "domain": "Programme",
+      "topic": "Control design",
+      "question": "A business requires that transactions cannot be altered without detection after submission. Which combination best meets the objective?",
+      "options": [
+        "Protected integrity records and independent reconciliation or verification",
+        "Additional storage encryption without integrity verification",
+        "Higher network availability and redundant links",
+        "An annual review of all user training records"
+      ],
+      "answer": "Protected integrity records and independent reconciliation or verification",
+      "explanation": "Integrity verification and protected records address unauthorized alteration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-097",
+      "domain": "Programme",
+      "topic": "Control design",
+      "question": "An application permits an administrator to create users and approve their privileges. What is the most relevant design concern?",
+      "options": [
+        "Concentration of incompatible duties and the need for independent authorization or compensating oversight",
+        "The performance of the user provisioning interface",
+        "The storage capacity of the identity database",
+        "The availability of additional password complexity rules"
+      ],
+      "answer": "Concentration of incompatible duties and the need for independent authorization or compensating oversight",
+      "explanation": "Segregation of duties limits unauthorized privilege creation by one actor.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-098",
+      "domain": "Programme",
+      "topic": "Control design",
+      "question": "A proposed detective control produces findings only after a critical payment has cleared. What should determine whether it is sufficient?",
+      "options": [
+        "The tolerated exposure and feasibility of timely preventive or compensating controls",
+        "The number of alerts it produces each month",
+        "The purchase cost compared with other detective tools",
+        "The preference of the audit team for retrospective evidence"
+      ],
+      "answer": "The tolerated exposure and feasibility of timely preventive or compensating controls",
+      "explanation": "A detective control may be too late where losses cannot be reversed within tolerance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-099",
+      "domain": "Programme",
+      "topic": "Metrics",
+      "question": "A patching dashboard counts every successfully deployed patch but does not identify critical systems overdue for remediation. Which metric is more useful for risk oversight?",
+      "options": [
+        "Percentage and count of critical assets exceeding their approved remediation deadline",
+        "Number of patch deployment jobs initiated",
+        "Average size of downloaded update packages",
+        "Total number of patches published by suppliers"
+      ],
+      "answer": "Percentage and count of critical assets exceeding their approved remediation deadline",
+      "explanation": "A risk-oriented metric measures material exposure and deadline breaches, not deployment activity alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-100",
+      "domain": "Programme",
+      "topic": "Metrics",
+      "question": "A security KPI improves because the organization removed a problematic subsidiary from its reporting scope. What should the programme manager do?",
+      "options": [
+        "Disclose the scope change and restate comparable results or provide a separate baseline",
+        "Treat the improvement as evidence of stronger controls",
+        "Change the previous report without noting the reason",
+        "Stop reporting metrics for the subsidiary indefinitely"
+      ],
+      "answer": "Disclose the scope change and restate comparable results or provide a separate baseline",
+      "explanation": "Scope changes can invalidate comparisons; reporting must preserve transparency.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-101",
+      "domain": "Programme",
+      "topic": "Metrics",
+      "question": "An executive wants security performance summarized by a single green status. What should the programme manager preserve?",
+      "options": [
+        "Visibility of material exceptions, trends and decision-required risks behind the summary",
+        "Only the status of the control with the highest compliance rate",
+        "A single average of every technical metric",
+        "The previous month's status to maintain consistency"
+      ],
+      "answer": "Visibility of material exceptions, trends and decision-required risks behind the summary",
+      "explanation": "Summaries must not conceal risks requiring decisions or materially different trends.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-102",
+      "domain": "Programme",
+      "topic": "Implementation",
+      "question": "A new identity governance solution is ready for deployment but the HR source data contain inaccurate employment status records. What should be addressed first?",
+      "options": [
+        "Correct or compensate for authoritative data quality and validate provisioning decisions",
+        "Enable automatic account termination immediately",
+        "Increase identity synchronization frequency",
+        "Disable all manual identity reviews after deployment"
+      ],
+      "answer": "Correct or compensate for authoritative data quality and validate provisioning decisions",
+      "explanation": "Automated controls inherit source-data errors; data quality must be addressed before relying on automation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-103",
+      "domain": "Programme",
+      "topic": "Implementation",
+      "question": "An endpoint control conflicts with software used in a critical manufacturing process. What should the security programme manager coordinate?",
+      "options": [
+        "Controlled testing, risk evaluation and approved alternative protection before broad deployment",
+        "Force deployment to all production hosts simultaneously",
+        "Exclude the entire facility permanently without risk review",
+        "Require the manufacturing team to disable its software"
+      ],
+      "answer": "Controlled testing, risk evaluation and approved alternative protection before broad deployment",
+      "explanation": "Implementation must preserve operational requirements and appropriate risk treatment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-104",
+      "domain": "Programme",
+      "topic": "Implementation",
+      "question": "A security control is deployed across different business units, but implementation settings vary materially. What should be verified?",
+      "options": [
+        "Whether each configuration meets the required control objective and approved baseline",
+        "Whether every implementation was completed on the same day",
+        "Whether the same project team performed each installation",
+        "Whether each unit purchased the same number of licenses"
+      ],
+      "answer": "Whether each configuration meets the required control objective and approved baseline",
+      "explanation": "Effective implementation is demonstrated by meeting requirements, not by identical project logistics.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-105",
+      "domain": "Programme",
+      "topic": "Testing",
+      "question": "A backup administrator reports that immutable backups are configured. What evidence best supports reliance on the control?",
+      "options": [
+        "Independent validation of retention and deletion restrictions using representative permissions and recovery tests",
+        "A screenshot of the product's configuration menu alone",
+        "A copy of the procurement invoice",
+        "A vendor statement describing supported immutability features"
+      ],
+      "answer": "Independent validation of retention and deletion restrictions using representative permissions and recovery tests",
+      "explanation": "Testing should establish that the intended protection actually operates in the deployed environment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-106",
+      "domain": "Programme",
+      "topic": "Testing",
+      "question": "A security control passed a design review but fails under peak transaction volume. What should the programme manager conclude?",
+      "options": [
+        "Operating effectiveness is not established under representative conditions",
+        "The control remains effective because design was approved",
+        "Peak conditions should be excluded from the control objective automatically",
+        "The control's ownership should transfer to the auditor"
+      ],
+      "answer": "Operating effectiveness is not established under representative conditions",
+      "explanation": "Design adequacy does not establish effectiveness during actual operations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-107",
+      "domain": "Programme",
+      "topic": "Testing",
+      "question": "An independent test identifies a configuration issue that the control owner immediately corrects. What should follow?",
+      "options": [
+        "Retest the correction and evaluate whether similar configurations are affected",
+        "Close the finding based on verbal confirmation",
+        "Discard the initial test evidence because the issue was fixed",
+        "Wait for the next annual assessment before recording the change"
+      ],
+      "answer": "Retest the correction and evaluate whether similar configurations are affected",
+      "explanation": "Retesting and scope assessment establish whether the remediation is effective and complete.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-108",
+      "domain": "Programme",
+      "topic": "Testing",
+      "question": "A penetration test is planned for a fragile operational technology environment. What should be agreed first?",
+      "options": [
+        "Authorized scope, safety restrictions, testing methods and stop conditions",
+        "The maximum number of vulnerabilities the tester should find",
+        "The public disclosure date of findings",
+        "A commitment to test every device with the same technique"
+      ],
+      "answer": "Authorized scope, safety restrictions, testing methods and stop conditions",
+      "explanation": "Testing must be authorized and appropriate to safety and availability constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-109",
+      "domain": "Programme",
+      "topic": "Training",
+      "question": "Executives have completed generic security training but lack knowledge of crisis decision responsibilities. What training is most appropriate?",
+      "options": [
+        "Role-based exercises covering escalation, decision authority and crisis scenarios",
+        "Repeating the generic employee awareness presentation",
+        "More frequent technical vulnerability demonstrations",
+        "A written test of password terminology alone"
+      ],
+      "answer": "Role-based exercises covering escalation, decision authority and crisis scenarios",
+      "explanation": "Training should develop the competencies required by the participant's actual role.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-110",
+      "domain": "Programme",
+      "topic": "Training",
+      "question": "A phishing exercise produces a high failure rate among new employees. What should guide the response?",
+      "options": [
+        "Investigate onboarding, message context and reporting barriers, then target improvement",
+        "Publish individual failure rankings to the entire company",
+        "Suspend all new employee network access indefinitely",
+        "Increase the difficulty of every future simulation immediately"
+      ],
+      "answer": "Investigate onboarding, message context and reporting barriers, then target improvement",
+      "explanation": "Targeted improvements address actual behavioral and onboarding gaps without undermining reporting culture.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-111",
+      "domain": "Programme",
+      "topic": "Training",
+      "question": "A programme introduces an AI coding assistant that can transmit sensitive code to a hosted service. Which awareness topic is most important?",
+      "options": [
+        "Approved usage boundaries, data handling requirements and reporting of unintended disclosure",
+        "The full list of features available in the assistant",
+        "The history of programming language development",
+        "The assistant's average response speed"
+      ],
+      "answer": "Approved usage boundaries, data handling requirements and reporting of unintended disclosure",
+      "explanation": "Training should address actual data handling risks and approved behaviors.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-112",
+      "domain": "Programme",
+      "topic": "Supplier",
+      "question": "A SaaS supplier relies on an undisclosed subcontractor to process regulated records. What should be the security manager's priority?",
+      "options": [
+        "Establish the subcontractor's role, obligations, risk exposure and contractual assurance arrangements",
+        "Ask the primary supplier to rename the subcontractor in reports",
+        "Terminate every unrelated supplier agreement",
+        "Rely on the primary supplier's marketing assurance alone"
+      ],
+      "answer": "Establish the subcontractor's role, obligations, risk exposure and contractual assurance arrangements",
+      "explanation": "Nth-party dependencies can create material exposure and require appropriate transparency and assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-113",
+      "domain": "Programme",
+      "topic": "Supplier",
+      "question": "A critical supplier's security certification expires during the contract term. What should the security manager do?",
+      "options": [
+        "Assess the loss of assurance, seek current evidence and apply contractual escalation or treatment",
+        "Assume the controls stopped operating on the expiry date",
+        "Treat the certificate as permanently valid because it was valid at onboarding",
+        "Immediately remove the supplier from every system without considering continuity"
+      ],
+      "answer": "Assess the loss of assurance, seek current evidence and apply contractual escalation or treatment",
+      "explanation": "Expired assurance evidence calls for reassessment, not an automatic assumption of failure or compliance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-114",
+      "domain": "Programme",
+      "topic": "Supplier",
+      "question": "A supplier's incident notification obligation is phrased as notification when convenient. What should the organization negotiate?",
+      "options": [
+        "Clear notification triggers, deadlines, communication channels and evidence cooperation",
+        "A promise to review the wording after a major incident",
+        "An agreement to notify only after public disclosure",
+        "A requirement to submit monthly infrastructure inventories instead"
+      ],
+      "answer": "Clear notification triggers, deadlines, communication channels and evidence cooperation",
+      "explanation": "Specific notification terms support coordinated incident response and compliance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-115",
+      "domain": "Programme",
+      "topic": "Supplier",
+      "question": "A supplier is being replaced after processing sensitive enterprise information for years. Which security requirement is most important during exit?",
+      "options": [
+        "Verified return or authorized deletion of data, removal of access and preservation of required records",
+        "Immediate destruction of all records regardless of legal retention",
+        "Transfer of the supplier's administrator passwords to the new provider",
+        "Continued access for the supplier until the next annual review"
+      ],
+      "answer": "Verified return or authorized deletion of data, removal of access and preservation of required records",
+      "explanation": "Supplier exit must address data lifecycle, access revocation, evidence and retention obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
     }
   ],
   "cgeit": [
