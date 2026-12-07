@@ -1,6 +1,6 @@
 # Bulk acquisition protocol
 
-Target: approximately 5,000 accepted distinct practice items per release, not 5,000 manufactured variants. Keep the 74 existing tracks unless a separate catalog expansion is authorized.
+Target: approximately 10,000 accepted distinct practice items per major release, not manufactured variants. See `docs/EXAM-FIDELITY.md` for bank depth and simulator fidelity requirements. Keep the 74 existing tracks unless a separate catalog expansion is authorized.
 
 1. Verify that the copyright owner explicitly permits redistribution of the QUESTION CONTENT, not just the software. Record source revision, author and exact license notice. MIT and CC BY 4.0 are supported; other licenses require an explicit compatibility review.
 2. Normalize supported textual single- and multiple-answer items into the existing question schema. Do not execute upstream scripts. Unsupported graphics, ordering and case formats are excluded unless the simulator supports them. Do not import recalled live exam items.

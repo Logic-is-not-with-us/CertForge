@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "targetPerBatch": 5000,
+  "targetPerBatch": 10000,
   "baseline": 4124,
   "batches": [
     {
