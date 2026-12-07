@@ -456,7 +456,7 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "note": "40-question open-book practice form matching published length and duration; original draft, objective coverage and difficulty not independently validated.",
     "practiceKind": "Official mocks (may require purchase)",
     "openBook": true,
     "formatVerified": "2026-12-07"
@@ -472,7 +472,7 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "note": "40-question open-book practice form matching published length and duration; original draft, objective coverage and difficulty not independently validated.",
     "practiceKind": "Official mocks (may require purchase)",
     "openBook": true,
     "formatVerified": "2026-12-07"
@@ -488,7 +488,7 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "note": "40-question open-book practice form matching published length and duration; original draft, objective coverage and difficulty not independently validated.",
     "practiceKind": "Official mocks (may require purchase)",
     "openBook": true,
     "formatVerified": "2026-12-07"
@@ -504,7 +504,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/certified-associate-capm",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "acp",
@@ -517,7 +517,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/agile-acp",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "pgmp",
@@ -530,7 +530,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/program-management-pgmp",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "pfmp",
@@ -543,7 +543,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "scrum",
@@ -556,7 +556,7 @@ window.CATALOG = [
     "source": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
     "format": "mixed",
     "practice": "https://www.scrum.org/open-assessments",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice"
   },
   {
@@ -570,7 +570,7 @@ window.CATALOG = [
     "source": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2%207%20Foundation%20Mock%20exam-3580",
-    "note": "PRINCE2 7 Foundation; original diagnostic bank.",
+    "note": "60-question PRINCE2 7 Foundation draft practice form; official weighting and difficulty not independently validated.",
     "openBook": false,
     "formatVerified": "2026-12-07"
   },
@@ -674,7 +674,7 @@ window.CATALOG = [
     "source": "https://www.giac.org/certifications/security-essentials-gsec/",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcih",
@@ -687,7 +687,7 @@ window.CATALOG = [
     "source": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcfa",
@@ -700,7 +700,7 @@ window.CATALOG = [
     "source": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcia",
@@ -713,7 +713,7 @@ window.CATALOG = [
     "source": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "ceh",
@@ -726,7 +726,7 @@ window.CATALOG = [
     "source": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "pentest",
@@ -739,7 +739,7 @@ window.CATALOG = [
     "source": "https://www.comptia.org/certifications/pentest",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "network",
@@ -752,7 +752,7 @@ window.CATALOG = [
     "source": "https://www.comptia.org/certifications/network",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "linuxplus",
@@ -765,7 +765,7 @@ window.CATALOG = [
     "source": "https://www.comptia.org/certifications/linux",
     "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "ccna",
@@ -778,7 +778,7 @@ window.CATALOG = [
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
     "format": "mixed",
     "practice": "https://learningnetwork.cisco.com/s/article/200-301-ccna-practice",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice"
   },
   {
@@ -792,7 +792,7 @@ window.CATALOG = [
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
     "format": "mixed",
     "practice": "https://u.cisco.com/exams/",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Official preparation resources"
   },
   {
@@ -885,7 +885,7 @@ window.CATALOG = [
     "source": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
     "format": "mixed",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
@@ -899,7 +899,7 @@ window.CATALOG = [
     "source": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
     "format": "mixed",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Official practice sets (free and paid resources)"
   },
   {
@@ -913,7 +913,7 @@ window.CATALOG = [
     "source": "https://cloud.google.com/learn/certification/cloud-architect",
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-architect",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Official preparation resources"
   },
   {
@@ -927,7 +927,7 @@ window.CATALOG = [
     "source": "https://cloud.google.com/learn/certification/cloud-security-engineer",
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-security-engineer",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Official preparation resources"
   },
   {
@@ -941,7 +941,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -955,7 +955,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-400/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -969,7 +969,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-200/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -983,7 +983,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-300/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -997,7 +997,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -1011,7 +1011,7 @@ window.CATALOG = [
     "source": "https://learn.microsoft.com/en-us/credentials/exams/ms-102/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Catalog entry; format and bank require review.",
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
     "practiceKind": "Free official practice assessments (where available)"
   },
   {
@@ -1025,7 +1025,7 @@ window.CATALOG = [
     "source": "https://pecb.com/",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "iso27005",
@@ -1038,7 +1038,7 @@ window.CATALOG = [
     "source": "https://pecb.com/",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "iso20000",
@@ -1051,7 +1051,7 @@ window.CATALOG = [
     "source": "https://pecb.com/",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "isa62443",
@@ -1064,7 +1064,7 @@ window.CATALOG = [
     "source": "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcpeng",
@@ -1078,7 +1078,7 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-engineer",
     "practiceKind": "Official sample questions via exam page",
-    "note": "Official sample questions linked; internal bank pending."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcpdev",
@@ -1092,7 +1092,7 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-developer",
     "practiceKind": "Official sample questions via exam page",
-    "note": "Official sample questions linked; internal bank pending."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcpnet",
@@ -1106,7 +1106,7 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-network-engineer",
     "practiceKind": "Official sample questions via exam page",
-    "note": "Official sample questions linked; internal bank pending."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   },
   {
     "id": "gcpops",
@@ -1120,6 +1120,6 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/security-operations-engineer",
     "practiceKind": "Official sample questions via exam page",
-    "note": "Official sample questions linked; internal bank pending."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
   }
 ];
