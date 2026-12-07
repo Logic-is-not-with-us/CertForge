@@ -6767,6 +6767,1070 @@ window.BANKS = {
         "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
       ],
       "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-095",
+      "domain": "Benefits",
+      "topic": "Performance",
+      "question": "A CIO dashboard shows lower cost per transaction but a significant increase in unresolved customer complaints. What should governance request?",
+      "options": [
+        "Evaluate cost efficiency together with service quality and customer outcomes",
+        "Increase the cost reduction target because efficiency improved",
+        "Replace customer complaints with a technical uptime measure",
+        "Separate the two measures and evaluate them independently"
+      ],
+      "answer": "Evaluate cost efficiency together with service quality and customer outcomes",
+      "explanation": "Performance oversight must detect trade-offs between local efficiency and enterprise outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-096",
+      "domain": "Benefits",
+      "topic": "Performance",
+      "question": "An enterprise's IT scorecard contains 80 measures, most unrelated to strategic objectives. What is the best improvement?",
+      "options": [
+        "Select a smaller set of outcome-linked indicators with actionable ownership and thresholds",
+        "Assign equal importance to every existing measure",
+        "Add further industry benchmark measures",
+        "Convert each measure to a percentage and average them"
+      ],
+      "answer": "Select a smaller set of outcome-linked indicators with actionable ownership and thresholds",
+      "explanation": "Decision-oriented measures should be linked to objectives and action, rather than accumulated for volume.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-097",
+      "domain": "Benefits",
+      "topic": "Performance",
+      "question": "A customer service platform meets availability targets but outages occur during the highest-value business periods. What should be reconsidered?",
+      "options": [
+        "Business-impact-weighted service measures and target definitions",
+        "The total number of monitoring agents",
+        "The average uptime of unrelated services",
+        "The supplier's annual certification status"
+      ],
+      "answer": "Business-impact-weighted service measures and target definitions",
+      "explanation": "Aggregate availability can conceal disproportionate business impact during critical periods.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-098",
+      "domain": "Benefits",
+      "topic": "Performance",
+      "question": "Two divisions claim different productivity improvements from the same platform using incompatible measurement methods. What should governance require?",
+      "options": [
+        "Consistent measurement definitions, comparable baselines and documented contextual differences",
+        "Average both reported percentages",
+        "Accept the larger improvement as the enterprise result",
+        "Mandate identical targets without examining context"
+      ],
+      "answer": "Consistent measurement definitions, comparable baselines and documented contextual differences",
+      "explanation": "Comparable evidence is necessary for aggregation; local differences should remain visible.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-099",
+      "domain": "Benefits",
+      "topic": "Performance",
+      "question": "A vendor proposes a bonus tied to number of closed incidents. What alternative better aligns incentives with value?",
+      "options": [
+        "Use restoration quality, business impact and recurrence indicators with appropriate safeguards",
+        "Increase the bonus for each ticket closed",
+        "Reward the shortest handling time regardless of quality",
+        "Pay a fixed penalty for every reported incident"
+      ],
+      "answer": "Use restoration quality, business impact and recurrence indicators with appropriate safeguards",
+      "explanation": "Volume-based incentives may encourage premature closure or underreporting; balanced outcomes reduce gaming.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-100",
+      "domain": "Benefits",
+      "topic": "Change",
+      "question": "An enterprise implements a new digital workflow, but management has no plan to address employees' adoption barriers. What should governance require?",
+      "options": [
+        "Accountable change leadership, stakeholder engagement and adoption measures tied to benefits",
+        "A larger hardware deployment budget",
+        "Project closure immediately after go-live",
+        "A technical certification for every user"
+      ],
+      "answer": "Accountable change leadership, stakeholder engagement and adoption measures tied to benefits",
+      "explanation": "Business change and adoption are essential to translating delivered capabilities into realized outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-101",
+      "domain": "Benefits",
+      "topic": "Change",
+      "question": "A new regulatory requirement changes the expected scope and benefits of an approved transformation. What is the best response?",
+      "options": [
+        "Reassess the business case, change impacts and continuation decision through governance",
+        "Approve all changes because the project is already funded",
+        "Cancel the project without reviewing alternatives",
+        "Retain the original business case for performance reporting"
+      ],
+      "answer": "Reassess the business case, change impacts and continuation decision through governance",
+      "explanation": "Material scope or context changes warrant transparent reappraisal.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-102",
+      "domain": "Benefits",
+      "topic": "Change",
+      "question": "A technology programme depends on several operating units adopting new processes simultaneously. One unit cannot transition on schedule. What should governance request?",
+      "options": [
+        "Assess dependency impacts, revise sequencing and validate the benefit realization plan",
+        "Force the unit to transition regardless of readiness",
+        "Record the technical deployment as full benefits realization",
+        "Exclude the unit from all future benefit reporting"
+      ],
+      "answer": "Assess dependency impacts, revise sequencing and validate the benefit realization plan",
+      "explanation": "Coordinated change and sequencing may be needed to realize interdependent benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-103",
+      "domain": "Benefits",
+      "topic": "Change",
+      "question": "A digital service is technically successful but business owners lack resources to implement its associated process changes. What should portfolio oversight do?",
+      "options": [
+        "Evaluate and fund the necessary complementary changes or revise expected benefits",
+        "Fund more software features instead",
+        "Transfer benefit ownership to developers",
+        "Recognize all benefits at technical acceptance"
+      ],
+      "answer": "Evaluate and fund the necessary complementary changes or revise expected benefits",
+      "explanation": "Technology capability creates potential value; business process changes may be necessary to realize it.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-104",
+      "domain": "Benefits",
+      "topic": "Monitoring",
+      "question": "A governance framework was implemented two years ago. What evidence best indicates that it continues to be effective?",
+      "options": [
+        "Documented decisions, follow-through, strategic alignment and measured outcomes",
+        "Number of governance policies and meeting invitations",
+        "Number of employees with framework qualifications",
+        "Continued existence of the original framework documentation"
+      ],
+      "answer": "Documented decisions, follow-through, strategic alignment and measured outcomes",
+      "explanation": "Governance effectiveness depends on actual decision operation and results, not merely activity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-105",
+      "domain": "Benefits",
+      "topic": "Monitoring",
+      "question": "A portfolio status is green because every project reports delivery on schedule, but expected aggregate benefits have declined. What should the oversight body do?",
+      "options": [
+        "Reassess the portfolio's value outlook and options for reallocation",
+        "Increase the number of schedule checkpoints",
+        "Retain green status until project completion",
+        "Compare the number of delivered features across projects"
+      ],
+      "answer": "Reassess the portfolio's value outlook and options for reallocation",
+      "explanation": "Programme and portfolio performance must consider future value as well as delivery progress.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-106",
+      "domain": "Benefits",
+      "topic": "Monitoring",
+      "question": "A board requests assurance that delegated technology investment decisions follow enterprise policy. Which evidence is most useful?",
+      "options": [
+        "A representative review of actual decisions against delegated criteria and exceptions",
+        "A list of policy documents approved by the board",
+        "The aggregate amount spent within the budget",
+        "The number of meetings held by local committees"
+      ],
+      "answer": "A representative review of actual decisions against delegated criteria and exceptions",
+      "explanation": "Testing decision operation against policy demonstrates whether governance requirements are being followed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-107",
+      "domain": "Benefits",
+      "topic": "Reporting",
+      "question": "A strategic IT programme faces several risks that require executive decisions, but reports list only completed activities. What should the CIO change?",
+      "options": [
+        "Highlight material deviations, decision requests, options and expected enterprise consequences",
+        "Increase technical detail about every completed task",
+        "Add a longer narrative of project team activities",
+        "Report only formally approved risks after they materialize"
+      ],
+      "answer": "Highlight material deviations, decision requests, options and expected enterprise consequences",
+      "explanation": "Executive reports should make the decisions and associated consequences explicit.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-108",
+      "domain": "Benefits",
+      "topic": "Reporting",
+      "question": "A benefit report combines actual savings and unverified future forecasts into a single total. What should governance require?",
+      "options": [
+        "Separate realized outcomes from forecasts, disclose assumptions and uncertainty",
+        "Present only the highest forecast scenario",
+        "Treat approved forecasts as realized benefits",
+        "Report only planned budget expenditure instead"
+      ],
+      "answer": "Separate realized outcomes from forecasts, disclose assumptions and uncertainty",
+      "explanation": "Distinguishing realized evidence from projections prevents misleading performance claims.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-109",
+      "domain": "Benefits",
+      "topic": "Reporting",
+      "question": "An enterprise reports IT cost savings after transferring support work to business departments. What should governance require?",
+      "options": [
+        "Include transferred costs and net enterprise impact in the performance report",
+        "Count savings only within the IT cost center",
+        "Treat business support costs as unrelated because ownership changed",
+        "Exclude all internal labor from cost reporting"
+      ],
+      "answer": "Include transferred costs and net enterprise impact in the performance report",
+      "explanation": "Local budget reductions may shift costs rather than create enterprise value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-110",
+      "domain": "Benefits",
+      "topic": "Assurance",
+      "question": "A project reports successful testing but its test scope excludes critical integrations. What should the investment committee request?",
+      "options": [
+        "Evidence that acceptance testing covers business-critical requirements and dependencies",
+        "Approval based on the percentage of planned tests completed",
+        "Additional cosmetic tests of the interface",
+        "A declaration from the supplier that the application is modern"
+      ],
+      "answer": "Evidence that acceptance testing covers business-critical requirements and dependencies",
+      "explanation": "Quality assurance must cover material requirements and end-to-end dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-111",
+      "domain": "Benefits",
+      "topic": "Assurance",
+      "question": "The same project team produces benefits estimates and signs off their accuracy after implementation. What would strengthen assurance?",
+      "options": [
+        "Independent or suitably separated validation using reliable operational evidence",
+        "A second estimate by the original project manager",
+        "A longer benefits report using the same assumptions",
+        "Automatic acceptance when the delivery budget was met"
+      ],
+      "answer": "Independent or suitably separated validation using reliable operational evidence",
+      "explanation": "Independent challenge and reliable measurements reduce self-assessment bias.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-112",
+      "domain": "Benefits",
+      "topic": "Assurance",
+      "question": "A quality assurance review identifies a high-impact control defect shortly before launch. The project is otherwise on time. What should governance require?",
+      "options": [
+        "An authorized release decision based on remediation options, residual risk and business impact",
+        "Release automatically to preserve schedule performance",
+        "Require internal audit to operate the defective control",
+        "Reclassify the defect to match the desired launch date"
+      ],
+      "answer": "An authorized release decision based on remediation options, residual risk and business impact",
+      "explanation": "Quality findings must inform the release and risk decision; schedule success does not eliminate material defects.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-113",
+      "domain": "Benefits",
+      "topic": "Improvement",
+      "question": "A service improvement project reduced processing time at one step but total lead time is unchanged. What should be investigated next?",
+      "options": [
+        "End-to-end flow, queues and the current system constraint",
+        "The performance of the improved step alone",
+        "Whether the project met its training targets",
+        "The number of process documents updated"
+      ],
+      "answer": "End-to-end flow, queues and the current system constraint",
+      "explanation": "Improving a nonconstraint can leave overall throughput unchanged.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-114",
+      "domain": "Benefits",
+      "topic": "Improvement",
+      "question": "A maturity review identifies ten capability gaps but resources permit only three improvements. What should governance prioritize?",
+      "options": [
+        "Gaps most relevant to strategic outcomes, risk and dependencies",
+        "The three lowest maturity ratings regardless of relevance",
+        "The least expensive three improvements",
+        "The improvements favored by the assessment provider"
+      ],
+      "answer": "Gaps most relevant to strategic outcomes, risk and dependencies",
+      "explanation": "Capability maturity is instrumental; prioritization should reflect enterprise needs and constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-115",
+      "domain": "Benefits",
+      "topic": "Improvement",
+      "question": "A newly automated procurement process reduces cycle time but increases incorrect orders. What should management evaluate?",
+      "options": [
+        "Control effectiveness, rework and net process outcomes before expanding automation",
+        "The number of manual tasks eliminated alone",
+        "Whether all staff use the same browser",
+        "Whether automation can be expanded before investigating errors"
+      ],
+      "answer": "Control effectiveness, rework and net process outcomes before expanding automation",
+      "explanation": "Process improvement must consider quality and risk as well as speed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-116",
+      "domain": "Benefits",
+      "topic": "Business case",
+      "question": "A project promises annual net cash inflows of 200,000 for three years against an initial 600,000 investment, with no terminal value. At a positive discount rate, what can be concluded?",
+      "options": [
+        "Net present value is negative",
+        "Net present value is exactly zero",
+        "Net present value equals 200,000",
+        "Net present value is necessarily positive"
+      ],
+      "answer": "Net present value is negative",
+      "explanation": "Undiscounted inflows equal the initial cost; discounting future inflows at a positive rate lowers their present value below that cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-117",
+      "domain": "Benefits",
+      "topic": "Business case",
+      "question": "An investment costs 300,000 immediately and generates net annual cash inflows of 100,000. What is the simple undiscounted payback period?",
+      "options": [
+        "Three years",
+        "Two years",
+        "Four years",
+        "One year"
+      ],
+      "answer": "Three years",
+      "explanation": "Simple payback divides initial investment by constant annual net inflows; it ignores time value and later cash flows.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-118",
+      "domain": "Benefits",
+      "topic": "Business case",
+      "question": "Two initiatives have the same expected net present value but different assumptions about market adoption. What should governance request?",
+      "options": [
+        "Sensitivity and scenario analysis of material assumptions and downside exposure",
+        "Select the initiative with the larger initial cost",
+        "Select the project with the longest payback period",
+        "Treat the initiatives as equally attractive without further analysis"
+      ],
+      "answer": "Sensitivity and scenario analysis of material assumptions and downside exposure",
+      "explanation": "Equal expected NPV does not imply equal uncertainty or downside exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-119",
+      "domain": "Benefits",
+      "topic": "Business case",
+      "question": "An initiative has an expected annual benefit of 240,000 and annual recurring costs of 90,000. Before initial investment and tax, what is the annual net benefit?",
+      "options": [
+        "150,000",
+        "330,000",
+        "240,000",
+        "90,000"
+      ],
+      "answer": "150,000",
+      "explanation": "Net annual benefit is gross annual benefit minus recurring annual cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-120",
+      "domain": "Benefits",
+      "topic": "Business case",
+      "question": "A project has a positive financial business case but depends on a scarce capability already allocated to a mandatory initiative. What should governance consider?",
+      "options": [
+        "Opportunity cost, capacity constraints and sequencing alternatives",
+        "Positive NPV as sufficient authority to proceed",
+        "The project sponsor's preference only",
+        "Whether both projects have the same technical architecture"
+      ],
+      "answer": "Opportunity cost, capacity constraints and sequencing alternatives",
+      "explanation": "Investment appraisal must consider feasible resource allocation and mandatory dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-121",
+      "domain": "Benefits",
+      "topic": "Investment",
+      "question": "A proposal includes a mandatory compliance project with no direct revenue benefit. How should it be evaluated?",
+      "options": [
+        "Compare compliant options on cost, risk, effectiveness and strategic impact",
+        "Reject it because no revenue increase is forecast",
+        "Require a fabricated financial return to obtain funding",
+        "Treat every available solution as equally valuable"
+      ],
+      "answer": "Compare compliant options on cost, risk, effectiveness and strategic impact",
+      "explanation": "Mandatory investments still require appraisal, but avoided exposure and compliance can justify them.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-122",
+      "domain": "Benefits",
+      "topic": "Investment",
+      "question": "An enterprise allocates funds equally among departments despite major differences in expected outcomes and constraints. What is the best governance improvement?",
+      "options": [
+        "Prioritize the portfolio by strategic contribution, risk, obligations and capacity",
+        "Retain equal budgets as the primary measure of fairness",
+        "Allocate all funds to the department with the highest previous spending",
+        "Fund projects in the order proposals arrive"
+      ],
+      "answer": "Prioritize the portfolio by strategic contribution, risk, obligations and capacity",
+      "explanation": "Enterprise portfolio optimization should direct resources toward strategic value within constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-123",
+      "domain": "Benefits",
+      "topic": "Investment",
+      "question": "A long-running project faces rising remaining costs and falling expected benefits. Which factor should NOT justify continued funding by itself?",
+      "options": [
+        "The amount already spent on the project",
+        "Expected future cash flows",
+        "The cost of ending the project",
+        "Mandatory obligations that require completion"
+      ],
+      "answer": "The amount already spent on the project",
+      "explanation": "Sunk expenditure cannot establish the value of continuing; future costs and consequences matter.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-124",
+      "domain": "Benefits",
+      "topic": "Metrics",
+      "question": "A business case claims staff time savings but does not specify how the released hours will be used. What should be added?",
+      "options": [
+        "A measurable capacity utilization or cost reduction plan with accountable ownership",
+        "A statement that every saved hour equals an immediate cash saving",
+        "A count of the number of users trained",
+        "A technical benchmark of the new platform"
+      ],
+      "answer": "A measurable capacity utilization or cost reduction plan with accountable ownership",
+      "explanation": "Released time becomes a realized benefit only through actual productive redeployment or cost reduction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-125",
+      "domain": "Benefits",
+      "topic": "Metrics",
+      "question": "A new digital service is expected to reduce customer abandonment. Which measure best reflects that benefit?",
+      "options": [
+        "Change in abandonment rate for comparable customer journeys and periods",
+        "Number of application releases",
+        "Total volume of infrastructure logs",
+        "Number of features delivered before launch"
+      ],
+      "answer": "Change in abandonment rate for comparable customer journeys and periods",
+      "explanation": "The measure should reflect the intended customer outcome and enable meaningful comparison.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-126",
+      "domain": "Benefits",
+      "topic": "Evaluation",
+      "question": "A digital transformation's results improve during a broader market recovery. What should the benefits evaluator do?",
+      "options": [
+        "Assess plausible attribution, baseline changes and external influences",
+        "Attribute the entire improvement to the transformation",
+        "Discard all evidence because conditions changed",
+        "Treat project expenditure as the benefit value"
+      ],
+      "answer": "Assess plausible attribution, baseline changes and external influences",
+      "explanation": "Outcome observation and causal attribution are distinct; evaluation should account for external influences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-127",
+      "domain": "Benefits",
+      "topic": "Evaluation",
+      "question": "A completed technology investment has no post-implementation review scheduled. What should governance require?",
+      "options": [
+        "A planned review of realized benefits, total cost, assumptions and lessons with accountable owners",
+        "Automatic recognition of the approved business case",
+        "A financial audit of supplier invoices only",
+        "Closure of all performance measurement after go-live"
+      ],
+      "answer": "A planned review of realized benefits, total cost, assumptions and lessons with accountable owners",
+      "explanation": "Post-implementation evaluation tests investment assumptions and informs future allocation decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-128",
+      "domain": "Risk",
+      "topic": "Framework",
+      "question": "An enterprise adopts a risk management framework but its technology teams use unrelated definitions of impact. What should governance establish?",
+      "options": [
+        "Common risk criteria and mapping from technical exposure to enterprise consequences",
+        "A separate enterprise risk appetite for every system administrator",
+        "A universal technical vulnerability rating as the business impact score",
+        "A fixed risk score for every technology asset"
+      ],
+      "answer": "Common risk criteria and mapping from technical exposure to enterprise consequences",
+      "explanation": "Comparable enterprise criteria are needed while preserving relevant technical context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-129",
+      "domain": "Risk",
+      "topic": "Framework",
+      "question": "A business proposes adopting a new risk framework because peers use it. What should determine the choice?",
+      "options": [
+        "Fit with enterprise objectives, obligations, existing governance and risk capabilities",
+        "The number of organizations using the framework alone",
+        "Whether it contains the most control descriptions",
+        "Whether it has the lowest training cost"
+      ],
+      "answer": "Fit with enterprise objectives, obligations, existing governance and risk capabilities",
+      "explanation": "Framework suitability depends on enterprise context and effective integration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-130",
+      "domain": "Risk",
+      "topic": "Framework",
+      "question": "An organization maintains separate compliance, operational and cybersecurity risk registers with overlapping scenarios. What should governance prioritize?",
+      "options": [
+        "Integrated taxonomy, ownership and aggregation of related exposures",
+        "A mandatory single spreadsheet without reconciling definitions",
+        "Deleting risks that appear in multiple registers",
+        "Assigning all exposure to the security function"
+      ],
+      "answer": "Integrated taxonomy, ownership and aggregation of related exposures",
+      "explanation": "Integrated risk governance requires consistent definitions, ownership and aggregation, not merely one file.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-131",
+      "domain": "Risk",
+      "topic": "ERM",
+      "question": "An enterprise risk register excludes technology risks because they are managed by IT. What is the primary governance concern?",
+      "options": [
+        "Material business exposure may be absent from enterprise-level decisions",
+        "The IT department may be maintaining too many records",
+        "Technical risk mitigation may take longer",
+        "The risk register may not include software license details"
+      ],
+      "answer": "Material business exposure may be absent from enterprise-level decisions",
+      "explanation": "Technology risks affecting enterprise objectives belong in enterprise risk oversight.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-132",
+      "domain": "Risk",
+      "topic": "ERM",
+      "question": "Several individually acceptable projects rely on the same external infrastructure provider. What should the risk committee evaluate?",
+      "options": [
+        "Aggregate and correlated exposure against enterprise tolerance",
+        "Only each project's approved risk rating",
+        "Average technical severity across projects",
+        "The provider's price compared with competitors alone"
+      ],
+      "answer": "Aggregate and correlated exposure against enterprise tolerance",
+      "explanation": "Common dependencies can produce enterprise-wide exposure not visible in individual assessments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-133",
+      "domain": "Risk",
+      "topic": "ERM",
+      "question": "A strategic initiative creates both opportunity and new cyber exposure. What should governance do?",
+      "options": [
+        "Evaluate expected value and risk together within authorized decision boundaries",
+        "Reject the opportunity whenever cyber exposure increases",
+        "Approve the opportunity whenever projected revenue increases",
+        "Evaluate the risk only after implementation"
+      ],
+      "answer": "Evaluate expected value and risk together within authorized decision boundaries",
+      "explanation": "Risk optimization balances value and exposure within appetite rather than minimizing risk at any cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-134",
+      "domain": "Risk",
+      "topic": "Appetite",
+      "question": "The board states that it has a low appetite for data loss but provides no operational guidance. What should follow?",
+      "options": [
+        "Translate the appetite into measurable tolerances, decision limits and escalation triggers",
+        "Require every risk to be eliminated",
+        "Allow each technology team to define enterprise appetite",
+        "Treat the statement as a substitute for all control standards"
+      ],
+      "answer": "Translate the appetite into measurable tolerances, decision limits and escalation triggers",
+      "explanation": "Operational thresholds and authority make a high-level appetite actionable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-135",
+      "domain": "Risk",
+      "topic": "Appetite",
+      "question": "A business owner proposes accepting a risk within the organization's appetite but beyond the owner's delegated limit. Who should decide?",
+      "options": [
+        "The authority designated for the exposure under the enterprise risk policy",
+        "The owner automatically because the risk is within overall appetite",
+        "The technical control operator",
+        "The independent auditor"
+      ],
+      "answer": "The authority designated for the exposure under the enterprise risk policy",
+      "explanation": "Risk appetite and delegated acceptance authority are separate governance constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-136",
+      "domain": "Risk",
+      "topic": "Appetite",
+      "question": "A risk is within tolerance under normal demand but exceeds tolerance under a plausible peak scenario. What should governance request?",
+      "options": [
+        "Evaluate scenario-dependent exposure and treatment options against approved boundaries",
+        "Accept the average exposure as the only relevant measure",
+        "Exclude peak demand because it is infrequent",
+        "Change the tolerance to the maximum observed exposure"
+      ],
+      "answer": "Evaluate scenario-dependent exposure and treatment options against approved boundaries",
+      "explanation": "Risk decisions should reflect material variability and plausible adverse scenarios.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-137",
+      "domain": "Risk",
+      "topic": "Appetite",
+      "question": "A board approves a strategic expansion that changes the enterprise's exposure to technology failure. What should be reassessed?",
+      "options": [
+        "Risk appetite, tolerances and controls in light of changed objectives and capacity",
+        "Only the list of approved software vendors",
+        "The existing appetite solely at its scheduled annual renewal",
+        "The risk thresholds of unrelated minor incidents"
+      ],
+      "answer": "Risk appetite, tolerances and controls in light of changed objectives and capacity",
+      "explanation": "Strategic change can alter risk capacity and the exposures the enterprise is willing to accept.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-138",
+      "domain": "Risk",
+      "topic": "Capabilities",
+      "question": "A critical digital service depends on a single shared platform. Its recovery target is shorter than the platform's tested recovery time. What should governance direct?",
+      "options": [
+        "Resolve the dependency and recovery capability gap through business-approved options",
+        "Accept the service target because it was formally documented",
+        "Report the platform's average availability instead",
+        "Require the service team to accept the risk without escalation"
+      ],
+      "answer": "Resolve the dependency and recovery capability gap through business-approved options",
+      "explanation": "Dependencies must support business recovery objectives; gaps require treatment or authorized acceptance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-139",
+      "domain": "Risk",
+      "topic": "Capabilities",
+      "question": "An enterprise outsources transaction processing but cannot obtain evidence of the supplier's controls. What is the best governance response?",
+      "options": [
+        "Assess assurance limitations and require contractual remedies or authorized risk treatment",
+        "Assume compliance because processing is outsourced",
+        "Transfer risk ownership to the external auditor",
+        "Replace every supplier report with internal uptime statistics"
+      ],
+      "answer": "Assess assurance limitations and require contractual remedies or authorized risk treatment",
+      "explanation": "Outsourcing does not eliminate accountability; assurance gaps create residual risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-140",
+      "domain": "Risk",
+      "topic": "Capabilities",
+      "question": "An AI-enabled workflow can commit transactions without human intervention. What should governance evaluate before expansion?",
+      "options": [
+        "Authority boundaries, failure modes, monitoring and impact of unintended actions",
+        "Only model accuracy in a benchmark dataset",
+        "The number of transactions processed per minute",
+        "The supplier's maximum model size"
+      ],
+      "answer": "Authority boundaries, failure modes, monitoring and impact of unintended actions",
+      "explanation": "Autonomous actions introduce risk through authority and failure consequences beyond model accuracy.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-141",
+      "domain": "Risk",
+      "topic": "Threats",
+      "question": "A threat report describes attacks on a technology the enterprise plans to retire next year. What should determine interim treatment?",
+      "options": [
+        "Actual exposure, business impact, retirement certainty and available safeguards",
+        "Automatic acceptance because retirement is planned",
+        "Immediate replacement regardless of operational consequences",
+        "The reported attack frequency alone"
+      ],
+      "answer": "Actual exposure, business impact, retirement certainty and available safeguards",
+      "explanation": "Exposure remains until retirement is effective; interim treatment should reflect context and timeline uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-142",
+      "domain": "Risk",
+      "topic": "Threats",
+      "question": "A new dependency allows a supplier outage to interrupt several business services. What should risk assessment consider?",
+      "options": [
+        "Concentration, cascading consequences and resilience alternatives",
+        "Only the supplier's average service uptime",
+        "The number of contracts signed with the supplier",
+        "Whether individual services use different application names"
+      ],
+      "answer": "Concentration, cascading consequences and resilience alternatives",
+      "explanation": "Shared infrastructure can create correlated and cascading failures.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-143",
+      "domain": "Risk",
+      "topic": "Threats",
+      "question": "A technology risk assessment identifies high financial impact but omits a plausible safety consequence. What should be corrected?",
+      "options": [
+        "Include relevant safety and operational consequences using appropriate impact criteria",
+        "Convert safety impact to the existing financial score without stakeholder input",
+        "Exclude financial impact instead",
+        "Record safety concerns only after an incident occurs"
+      ],
+      "answer": "Include relevant safety and operational consequences using appropriate impact criteria",
+      "explanation": "Enterprise risk assessment should reflect all material impact categories.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-144",
+      "domain": "Risk",
+      "topic": "Lifecycle",
+      "question": "A treatment plan is approved but its implementation date is postponed by six months. What should governance require?",
+      "options": [
+        "Reassess interim exposure, temporary measures and validity of risk acceptance",
+        "Retain the original post-treatment risk rating",
+        "Assume the delay has no risk effect because funding is approved",
+        "Close the risk entry until implementation restarts"
+      ],
+      "answer": "Reassess interim exposure, temporary measures and validity of risk acceptance",
+      "explanation": "Treatment approval does not reduce exposure until safeguards operate effectively.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-145",
+      "domain": "Risk",
+      "topic": "Lifecycle",
+      "question": "A risk has been formally accepted but its underlying likelihood has materially increased. What should happen?",
+      "options": [
+        "Trigger reassessment and review acceptance with the authorized decision maker",
+        "Wait until the original acceptance expires",
+        "Keep the original rating to preserve comparability",
+        "Transfer ownership automatically to internal audit"
+      ],
+      "answer": "Trigger reassessment and review acceptance with the authorized decision maker",
+      "explanation": "Acceptance is based on assumptions and may become invalid when conditions change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-146",
+      "domain": "Risk",
+      "topic": "Lifecycle",
+      "question": "A mitigation action is marked complete after a control is installed. What is required before treating residual risk as reduced?",
+      "options": [
+        "Evidence that the control operates effectively against the identified scenario",
+        "Confirmation that the procurement invoice was paid",
+        "A statement that no incident occurred on installation day",
+        "Approval of the control's documentation format"
+      ],
+      "answer": "Evidence that the control operates effectively against the identified scenario",
+      "explanation": "Installation alone does not establish actual risk reduction; effectiveness must be validated.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-147",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A risk scenario has an estimated 5% annual probability and a financial loss magnitude of 2 million. What is the simple expected annual loss?",
+      "options": [
+        "100,000",
+        "400,000",
+        "1,900,000",
+        "2,000,000"
+      ],
+      "answer": "100,000",
+      "explanation": "Probability multiplied by loss magnitude gives 100,000, conditional on the estimate's assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-148",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A proposed control reduces annual expected loss from 500,000 to 200,000 and costs 120,000 annually. What is the estimated net annual risk-reduction benefit?",
+      "options": [
+        "180,000",
+        "300,000",
+        "380,000",
+        "80,000"
+      ],
+      "answer": "180,000",
+      "explanation": "Expected loss reduction is 300,000; subtract annual control cost to obtain 180,000, before other relevant impacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-149",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "Two risk scenarios have the same expected annual loss, but one has rare catastrophic consequences and the other frequent small losses. What should governance consider?",
+      "options": [
+        "Loss distribution, tail consequences, risk capacity and appetite",
+        "Treat the risks as interchangeable based on expected loss",
+        "Select the more frequent risk for treatment automatically",
+        "Ignore the catastrophic scenario because it is less frequent"
+      ],
+      "answer": "Loss distribution, tail consequences, risk capacity and appetite",
+      "explanation": "Expected loss can hide severe tail exposure; appetite and capacity may justify different responses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-150",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A quantitative risk estimate relies on uncertain probability and loss magnitude. What should be provided to the board?",
+      "options": [
+        "Ranges or scenarios, assumptions, uncertainty and decision implications",
+        "A single precise estimate without assumptions",
+        "Only the largest possible loss regardless of likelihood",
+        "A technical vulnerability score instead of any business analysis"
+      ],
+      "answer": "Ranges or scenarios, assumptions, uncertainty and decision implications",
+      "explanation": "Transparent uncertainty supports risk-informed decisions and avoids false precision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
     }
   ],
   "cisa": [
