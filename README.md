@@ -2,11 +2,11 @@
 
 Free, independent certification practice for IT management, governance, cybersecurity, cloud and infrastructure professionals.
 
-## V4 checkpoint
+## V5 checkpoint
 
-- 74 certification catalog entries, 25 internal question banks, 472 original draft questions (including 10 multiple-response items).
+- 74 certification catalog entries, 25 internal question banks, 598 original draft questions (including 10 multiple-response items).
 - 36 certification entries link to provider-hosted preparation resources; some require purchase.
-- Four full-length-by-question-count sets: three ITIL tracks and CISM (150 questions, 240 minutes, exact rounded November 2026 domain allocations 27/30/50/43). Other banks are diagnostic only. CISM currently has one full set, not multiple independent exam forms.
+- Five full-length-by-question-count sets: three ITIL tracks, CISM and CGEIT. CISM and CGEIT each have 150 questions, 240 minutes and one complete draft form matching rounded published domain weights. Other banks are diagnostic only.
 - Responsive desktop/mobile UI, light/dark themes, exam and study modes, multi-select support, explanations, saved sessions, domain scores, attempt review, and mistake practice.
 - Five verified published domain-weight profiles (PMP, CISM, CGEIT, CISA, CRISC); visible bank shortfalls and fallback-sampling disclosures.
 - Local question-exposure tracking and explicit warnings when there are fewer than two disjoint full-length forms.
