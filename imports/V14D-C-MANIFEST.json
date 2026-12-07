@@ -1,0 +1,54 @@
+{
+  "version": "v14d-c",
+  "baseline": "c4f91933d04347a5f691757c553f9d1ef5a24203",
+  "source": "Jamonygr/az400-azure-devops-engineer-labs",
+  "revision": "63d897409ade6eb39903832a989cebf464fccd37",
+  "license": "MIT",
+  "staged": 250,
+  "files": [
+    "questions-licensed-v14d-c-21.js",
+    "questions-licensed-v14d-c-22.js",
+    "questions-licensed-v14d-c-23.js",
+    "questions-licensed-v14d-c-24.js",
+    "questions-licensed-v14d-c-25.js"
+  ],
+  "tracks": [
+    {
+      "track": "az400",
+      "path": "labs/21-secrets-federation/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/22-security-scanning/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/23-advanced-security-defender/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/24-monitoring-alerts/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/25-kql-distributed-tracing/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Curriculum assessment items parsed as JSON without execution. Source IDs, objective references and per-option rationales preserved. Domain mapping and independent technical review pending."
+}

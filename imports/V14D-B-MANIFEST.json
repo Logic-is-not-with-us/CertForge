@@ -1,0 +1,94 @@
+{
+  "version": "v14d-b",
+  "baseline": "df5e062291a3e5aa068a4efe17ab64774b400a7c",
+  "source": "Jamonygr/az400-azure-devops-engineer-labs",
+  "revision": "63d897409ade6eb39903832a989cebf464fccd37",
+  "license": "MIT",
+  "staged": 500,
+  "files": [
+    "questions-licensed-v14d-b-11.js",
+    "questions-licensed-v14d-b-12.js",
+    "questions-licensed-v14d-b-13.js",
+    "questions-licensed-v14d-b-14.js",
+    "questions-licensed-v14d-b-15.js",
+    "questions-licensed-v14d-b-16.js",
+    "questions-licensed-v14d-b-17.js",
+    "questions-licensed-v14d-b-18.js",
+    "questions-licensed-v14d-b-19.js",
+    "questions-licensed-v14d-b-20.js"
+  ],
+  "tracks": [
+    {
+      "track": "az400",
+      "path": "labs/11-reusable-yaml/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/12-runners-agents/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/13-environments-approvals/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/14-ordered-releases-databases/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/15-deployment-strategies/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/16-feature-flags-resilience/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/17-bicep-infrastructure/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/18-configuration-self-service/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/19-pipeline-optimization/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/20-identity-permissions/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Curriculum assessment items parsed as JSON without execution. Source IDs, objective references and per-option rationales preserved. Domain mapping and independent technical review pending."
+}

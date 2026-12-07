@@ -1,0 +1,104 @@
+{
+  "version": "v14e-a",
+  "baseline": "dd40e95a22c7c088234c699f1e95350d1ff167ab",
+  "source": "Jamonygr/az900-azure-fundamentals-labs",
+  "revision": "9ef68a537fe4928dd8583e5c6776ec077763329d",
+  "license": "MIT",
+  "staged": 300,
+  "files": [
+    "questions-licensed-v14e-a-01.js",
+    "questions-licensed-v14e-a-02.js",
+    "questions-licensed-v14e-a-03.js",
+    "questions-licensed-v14e-a-04.js",
+    "questions-licensed-v14e-a-05.js",
+    "questions-licensed-v14e-a-06.js",
+    "questions-licensed-v14e-a-07.js",
+    "questions-licensed-v14e-a-08.js",
+    "questions-licensed-v14e-a-09.js",
+    "questions-licensed-v14e-a-10.js"
+  ],
+  "tracks": [
+    {
+      "track": "az900",
+      "path": "labs/01-cloud-responsibility/questions.json",
+      "domain": "Describe cloud concepts",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/02-cloud-models/questions.json",
+      "domain": "Describe cloud concepts",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/03-consumption-pricing/questions.json",
+      "domain": "Describe cloud concepts",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/04-cloud-benefits/questions.json",
+      "domain": "Describe cloud concepts",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/05-service-models/questions.json",
+      "domain": "Describe cloud concepts",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/06-azure-architecture/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/07-compute-hosting/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/08-virtual-networking/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/09-storage-services/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/10-file-migration/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Source curriculum domain mapped to current official top-level syllabus; independent review pending."
+}
