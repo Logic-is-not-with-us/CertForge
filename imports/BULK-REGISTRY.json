@@ -116,6 +116,24 @@
         "questions-licensed-v13d-b-7.js",
         "questions-licensed-v13d-b-8.js"
       ]
+    },
+    {
+      "id": "V13E",
+      "manifest": "imports/V13E-MANIFEST.json",
+      "staged": 179,
+      "files": [
+        "questions-licensed-v13e-1.js",
+        "questions-licensed-v13e-2.js"
+      ]
+    },
+    {
+      "id": "V13F",
+      "manifest": "imports/V13F-MANIFEST.json",
+      "staged": 142,
+      "files": [
+        "questions-licensed-v13f-1.js",
+        "questions-licensed-v13f-2.js"
+      ]
     }
   ]
 }
