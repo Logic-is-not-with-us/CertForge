@@ -14005,6 +14005,1176 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
       ]
+    },
+    {
+      "id": "crisc-017",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A risk function is asked to eliminate every technology risk before a digital transformation proceeds. What should the practitioner clarify?",
+      "options": [
+        "Risk management supports objectives by balancing exposure and opportunity within appetite",
+        "The risk function should independently veto every new investment",
+        "All technology exposure is inherently unacceptable",
+        "Risk assessments replace business cases"
+      ],
+      "answer": "Risk management supports objectives by balancing exposure and opportunity within appetite",
+      "explanation": "Risk management enables informed decisions, not absolute risk elimination.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-018",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A business unit plans to expand into a market with materially different regulatory obligations. What should happen before technology risk priorities are set?",
+      "options": [
+        "Evaluate the new strategic objectives, obligations and operating context",
+        "Reuse the previous market's risk priorities unchanged",
+        "Ask the technology supplier to define enterprise appetite",
+        "Set priorities solely by the existing scanner scores"
+      ],
+      "answer": "Evaluate the new strategic objectives, obligations and operating context",
+      "explanation": "Context and objectives determine which risks matter.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-019",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "The board approves a strategy emphasizing uninterrupted critical operations. What should risk governance establish?",
+      "options": [
+        "Risk criteria and tolerances reflecting continuity objectives and business impact",
+        "A uniform vulnerability deadline without considering criticality",
+        "A fixed annual security budget without risk assessment",
+        "A target to eliminate all reported incidents"
+      ],
+      "answer": "Risk criteria and tolerances reflecting continuity objectives and business impact",
+      "explanation": "Risk criteria should translate strategic objectives into usable decision boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-020",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A technology risk programme reports that all assessments were completed, but investment decisions rarely use them. What should be improved?",
+      "options": [
+        "Integrate risk evidence into relevant business and portfolio decision processes",
+        "Increase the number of completed assessments",
+        "Assign every risk to the technical assessment team",
+        "Replace business decisions with scanner reports"
+      ],
+      "answer": "Integrate risk evidence into relevant business and portfolio decision processes",
+      "explanation": "Risk management creates value when evidence informs decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-021",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "A business sponsor asks a risk practitioner to accept the residual risk for a new product. Who should decide?",
+      "options": [
+        "The designated risk owner or authorized acceptance body",
+        "The practitioner who performed the assessment",
+        "The external control tester",
+        "The supplier's account manager"
+      ],
+      "answer": "The designated risk owner or authorized acceptance body",
+      "explanation": "Assessment and acceptance are distinct; the decision requires delegated authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-022",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "An enterprise has a first-line control team, second-line risk team and internal audit. Who normally provides independent third-line assurance?",
+      "options": [
+        "Internal audit",
+        "The control operator",
+        "The second-line risk facilitator",
+        "The project sponsor"
+      ],
+      "answer": "Internal audit",
+      "explanation": "Internal audit provides independent assurance, separate from operating and overseeing risks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-023",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "A risk committee approves exceptions but its authority is undocumented. What should be established?",
+      "options": [
+        "Mandate, delegated decision limits and escalation arrangements",
+        "A larger committee membership",
+        "A requirement to approve every technology change",
+        "An informal agreement that seniority determines authority"
+      ],
+      "answer": "Mandate, delegated decision limits and escalation arrangements",
+      "explanation": "Clear decision rights enable accountable acceptance and escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-024",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "A risk register names an IT engineer as owner of a risk that could suspend a major business process. What should be reviewed?",
+      "options": [
+        "Whether the owner has authority over the business consequences and treatment decision",
+        "Whether the engineer has the newest technical certification",
+        "Whether the register uses a numeric identifier",
+        "Whether the engineer entered the risk first"
+      ],
+      "answer": "Whether the owner has authority over the business consequences and treatment decision",
+      "explanation": "Ownership should follow accountability and authority over exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-025",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "A subsidiary has its own risk appetite, but its exposures can affect the parent organization's balance sheet. What should governance require?",
+      "options": [
+        "Alignment with enterprise appetite and escalation of material aggregate exposure",
+        "Complete independence of subsidiary risk decisions",
+        "The same numeric threshold for every local risk regardless of context",
+        "Reporting only after the subsidiary experiences a loss"
+      ],
+      "answer": "Alignment with enterprise appetite and escalation of material aggregate exposure",
+      "explanation": "Local autonomy must respect enterprise-wide exposure and oversight.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-026",
+      "domain": "Governance",
+      "topic": "Structure",
+      "question": "An enterprise has outsourced its entire security operations center. Who retains accountability for enterprise risk?",
+      "options": [
+        "The relevant enterprise risk owners and governing authorities",
+        "The outsourced analysts",
+        "The supplier's insurer",
+        "The external financial auditor"
+      ],
+      "answer": "The relevant enterprise risk owners and governing authorities",
+      "explanation": "Outsourcing execution does not transfer enterprise accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-027",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "The risk policy states that high risks require approval, but does not define high risk. What is the most important improvement?",
+      "options": [
+        "Define risk criteria, thresholds and associated authority",
+        "Add more descriptive policy language without thresholds",
+        "Require the same approver for all decisions",
+        "Delete the requirement because it is ambiguous"
+      ],
+      "answer": "Define risk criteria, thresholds and associated authority",
+      "explanation": "Usable criteria are essential for consistent decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-028",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "A regulatory requirement conflicts with an approved internal risk policy. What should the practitioner recommend?",
+      "options": [
+        "Obtain authoritative interpretation and coordinate policy correction through governance",
+        "Apply the internal policy because it was approved first",
+        "Apply the cheaper requirement",
+        "Allow the risk owner to waive applicable law"
+      ],
+      "answer": "Obtain authoritative interpretation and coordinate policy correction through governance",
+      "explanation": "Risk acceptance does not override binding obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-029",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "A business has a documented exception process, but permanent exceptions are granted without review. What should governance address?",
+      "options": [
+        "Time limits, review triggers and reassessment of continued justification",
+        "Automatic approval of all future exceptions",
+        "Removal of all exception records after approval",
+        "Conversion of exceptions into standard controls without assessment"
+      ],
+      "answer": "Time limits, review triggers and reassessment of continued justification",
+      "explanation": "Exceptions should remain controlled and reviewed as conditions change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-030",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "Several departments use conflicting definitions of likelihood. What should governance establish?",
+      "options": [
+        "A common taxonomy and calibrated criteria with documented contextual variation",
+        "A universal likelihood score of three",
+        "Independent definitions with no mapping",
+        "A rule that the highest score always prevails"
+      ],
+      "answer": "A common taxonomy and calibrated criteria with documented contextual variation",
+      "explanation": "Consistent criteria support meaningful comparison and aggregation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-031",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "Employees avoid reporting near misses because managers penalize negative metrics. Which change is most relevant?",
+      "options": [
+        "Align incentives with transparent reporting and constructive learning",
+        "Increase penalties for late reporting",
+        "Publish individual incident rankings",
+        "Require every risk to be reported anonymously"
+      ],
+      "answer": "Align incentives with transparent reporting and constructive learning",
+      "explanation": "A reporting culture depends on incentives and leadership behavior.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-032",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "A new risk policy is acknowledged by every employee, yet risk decisions continue to bypass it. What should be evaluated?",
+      "options": [
+        "Whether responsibilities, decision workflows and leadership behavior reinforce the policy",
+        "Whether the acknowledgment form has enough fields",
+        "Whether the policy was emailed twice",
+        "Whether employees remember the document number"
+      ],
+      "answer": "Whether responsibilities, decision workflows and leadership behavior reinforce the policy",
+      "explanation": "Acknowledgment does not establish effective implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-033",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "An executive insists all project dashboards remain green until delivery. What should the risk practitioner do?",
+      "options": [
+        "Preserve accurate reporting and escalate pressure to conceal material exposure",
+        "Reclassify all unresolved risks as low",
+        "Report risks only after they materialize",
+        "Remove the executive from every project meeting"
+      ],
+      "answer": "Preserve accurate reporting and escalate pressure to conceal material exposure",
+      "explanation": "Risk governance requires transparent, accurate information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-034",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A risk practitioner has a financial interest in a vendor being assessed. What is appropriate?",
+      "options": [
+        "Disclose the conflict and follow independent assessment or recusal rules",
+        "Continue without disclosure if technically competent",
+        "Ask the vendor to reduce its price",
+        "Disclose only after the contract is awarded"
+      ],
+      "answer": "Disclose the conflict and follow independent assessment or recusal rules",
+      "explanation": "Conflicts require transparent safeguards to preserve objectivity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-035",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A manager requests that a material risk be removed from reports because disclosure might reduce project funding. What should the practitioner do?",
+      "options": [
+        "Maintain accurate risk records and use the appropriate escalation process",
+        "Delete the entry and preserve it privately",
+        "Wait until the project receives funding",
+        "Replace the risk with a neutral operational metric"
+      ],
+      "answer": "Maintain accurate risk records and use the appropriate escalation process",
+      "explanation": "Professional integrity requires accurate reporting even when unwelcome.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-036",
+      "domain": "Governance",
+      "topic": "Appetite",
+      "question": "Risk capacity is best described as which concept?",
+      "options": [
+        "The maximum exposure the enterprise can sustain before viability or obligations are threatened",
+        "The amount of risk management prefers to accept",
+        "The current residual rating of one scenario",
+        "The number of controls the organization can implement"
+      ],
+      "answer": "The maximum exposure the enterprise can sustain before viability or obligations are threatened",
+      "explanation": "Capacity is an upper ability-to-bear boundary; appetite expresses willingness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-037",
+      "domain": "Governance",
+      "topic": "Appetite",
+      "question": "A board's approved appetite permits limited service disruption, but operational teams have no measurable limits. What is needed?",
+      "options": [
+        "Translate appetite into tolerances, thresholds and escalation triggers",
+        "Assign each team an independent enterprise appetite",
+        "Require zero incidents regardless of impact",
+        "Set all limits equal to last year's average"
+      ],
+      "answer": "Translate appetite into tolerances, thresholds and escalation triggers",
+      "explanation": "Tolerances operationalize appetite for decisions and monitoring.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-038",
+      "domain": "Governance",
+      "topic": "Appetite",
+      "question": "A proposed risk falls within enterprise appetite but exceeds a manager's delegated acceptance limit. What is required?",
+      "options": [
+        "Escalation to the authorized acceptance authority",
+        "Automatic acceptance by the manager because appetite permits it",
+        "Approval by the control tester",
+        "Removal of the risk from reporting"
+      ],
+      "answer": "Escalation to the authorized acceptance authority",
+      "explanation": "Appetite and decision authority are separate boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-039",
+      "domain": "Governance",
+      "topic": "Appetite",
+      "question": "A financial downturn reduces the organization's ability to absorb losses. What should governance reassess?",
+      "options": [
+        "Risk capacity, appetite and tolerances in the changed context",
+        "Only technical severity scoring",
+        "The numbering scheme of the risk register",
+        "The definition of an incident"
+      ],
+      "answer": "Risk capacity, appetite and tolerances in the changed context",
+      "explanation": "Capacity can change as financial and operational conditions evolve.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-040",
+      "domain": "Governance",
+      "topic": "ERM",
+      "question": "A business risk register excludes technology risks because IT maintains its own register. What should be corrected?",
+      "options": [
+        "Integrate material technology exposures into enterprise risk reporting",
+        "Transfer all business risks to IT",
+        "Eliminate the IT register without migrating its contents",
+        "Report only cybersecurity incidents that have occurred"
+      ],
+      "answer": "Integrate material technology exposures into enterprise risk reporting",
+      "explanation": "Technology risks affecting enterprise objectives need enterprise-level visibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-041",
+      "domain": "Governance",
+      "topic": "ERM",
+      "question": "Two services have separately accepted supplier risks, but use the same critical subcontractor. What should the enterprise evaluate?",
+      "options": [
+        "Aggregate exposure and common-cause failure against appetite",
+        "Only the higher of the two individual scores",
+        "The sum of supplier invoice amounts",
+        "The age of each contract"
+      ],
+      "answer": "Aggregate exposure and common-cause failure against appetite",
+      "explanation": "Shared dependencies can produce correlated enterprise losses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-042",
+      "domain": "Governance",
+      "topic": "ERM",
+      "question": "An enterprise maintains separate risk registers for privacy, operations and security. What supports meaningful aggregation?",
+      "options": [
+        "Common scenario identifiers, ownership and mapped criteria",
+        "A single spreadsheet without reconciling definitions",
+        "Counting duplicate scenarios as separate losses",
+        "Assigning all risks to one administrator"
+      ],
+      "answer": "Common scenario identifiers, ownership and mapped criteria",
+      "explanation": "Aggregation requires consistent semantics and avoidance of double counting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-043",
+      "domain": "Governance",
+      "topic": "ERM",
+      "question": "A portfolio includes several small investments whose individual risks are within tolerance. What could still justify escalation?",
+      "options": [
+        "Combined exposure exceeds enterprise tolerance or creates concentration risk",
+        "Each investment has a different manager",
+        "The projects use different document templates",
+        "The total number of risk entries is even"
+      ],
+      "answer": "Combined exposure exceeds enterprise tolerance or creates concentration risk",
+      "explanation": "Individually acceptable decisions can produce unacceptable aggregate exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-044",
+      "domain": "Governance",
+      "topic": "Business impact",
+      "question": "A critical business process is being assessed solely by replacement cost of its servers. What is the best correction?",
+      "options": [
+        "Assess disruption consequences across financial, operational, safety and legal dimensions",
+        "Use the depreciation value instead",
+        "Use only the number of installed servers",
+        "Treat server replacement cost as the maximum possible loss"
+      ],
+      "answer": "Assess disruption consequences across financial, operational, safety and legal dimensions",
+      "explanation": "Business impact includes consequences beyond asset replacement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-045",
+      "domain": "Governance",
+      "topic": "Business impact",
+      "question": "A shared platform supports services with different disruption tolerances. What should risk governance establish?",
+      "options": [
+        "Dependencies and recovery requirements linked to affected business objectives",
+        "The average recovery target across all services regardless of dependency",
+        "A single target based on platform purchase cost",
+        "Independent targets that ignore upstream services"
+      ],
+      "answer": "Dependencies and recovery requirements linked to affected business objectives",
+      "explanation": "Shared dependencies must support critical downstream recovery needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-046",
+      "domain": "Governance",
+      "topic": "Business impact",
+      "question": "A business impact analysis was last updated before a major acquisition. What should the practitioner recommend?",
+      "options": [
+        "Reassess affected processes, dependencies and impact assumptions",
+        "Retain the analysis because the approved recovery targets remain documented",
+        "Replace it with a vulnerability scan",
+        "Update only the company name"
+      ],
+      "answer": "Reassess affected processes, dependencies and impact assumptions",
+      "explanation": "Organizational change can invalidate business impact assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-047",
+      "domain": "Governance",
+      "topic": "Resilience",
+      "question": "An enterprise has approved continuity objectives but recovery tests consistently miss them. What should governance do?",
+      "options": [
+        "Evaluate treatment options and ensure an authorized decision on remaining exposure",
+        "Change the published targets without business approval",
+        "Declare the plans effective because tests were performed",
+        "Require the recovery team to accept all business risk"
+      ],
+      "answer": "Evaluate treatment options and ensure an authorized decision on remaining exposure",
+      "explanation": "Capability gaps require informed remediation or acceptance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-048",
+      "domain": "Governance",
+      "topic": "Resilience",
+      "question": "A critical supplier's continuity plan has never been tested with the enterprise. What should governance request?",
+      "options": [
+        "Relevant recovery assurance and coordinated dependency testing where appropriate",
+        "A copy of the supplier's marketing brochure",
+        "An indefinite contract renewal",
+        "Only the provider's average uptime"
+      ],
+      "answer": "Relevant recovery assurance and coordinated dependency testing where appropriate",
+      "explanation": "Third-party resilience needs evidence matching enterprise requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-049",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A new data protection obligation applies to a planned service. Who should interpret its applicability?",
+      "options": [
+        "Qualified legal or compliance stakeholders with relevant business and technical input",
+        "The vulnerability scanner operator alone",
+        "The external product salesperson",
+        "The risk practitioner acting without legal input"
+      ],
+      "answer": "Qualified legal or compliance stakeholders with relevant business and technical input",
+      "explanation": "Risk management coordinates obligations but should obtain appropriate authoritative interpretation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-050",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A contract requires notification of certain incidents within a defined period. What should risk governance ensure?",
+      "options": [
+        "Accountable notification roles, triggers and operational escalation arrangements",
+        "Notification only after every investigation is complete",
+        "Removal of the requirement from incident procedures",
+        "A generic annual supplier report instead"
+      ],
+      "answer": "Accountable notification roles, triggers and operational escalation arrangements",
+      "explanation": "Binding reporting obligations must be operationalized.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-051",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A supplier presents a certificate with a scope excluding the service being purchased. What should the risk practitioner conclude?",
+      "options": [
+        "The certificate alone does not provide the required service assurance",
+        "All supplier controls are necessarily ineffective",
+        "The certificate proves every service is compliant",
+        "The enterprise may transfer all risk to the certifier"
+      ],
+      "answer": "The certificate alone does not provide the required service assurance",
+      "explanation": "Assurance is limited to its actual scope.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-052",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "An organization uses a control framework to address multiple regulatory regimes. What is the best governance approach?",
+      "options": [
+        "Map common controls to applicable obligations while preserving distinct requirements",
+        "Treat certification against one framework as proof of all legal compliance",
+        "Adopt only the least restrictive requirements",
+        "Duplicate every control independently without evaluating overlap"
+      ],
+      "answer": "Map common controls to applicable obligations while preserving distinct requirements",
+      "explanation": "Mapped controls can reduce duplication while preserving specific obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-053",
+      "domain": "Assessment",
+      "topic": "Scenario",
+      "question": "Which risk statement is most useful for assessment?",
+      "options": [
+        "A compromised supplier identity could alter payment instructions, causing unauthorized transfers and financial loss",
+        "The supplier is risky",
+        "The firewall is old",
+        "The security department needs more budget"
+      ],
+      "answer": "A compromised supplier identity could alter payment instructions, causing unauthorized transfers and financial loss",
+      "explanation": "A scenario connects a threat event, affected objective and potential consequence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-054",
+      "domain": "Assessment",
+      "topic": "Scenario",
+      "question": "A risk register lists missing MFA as the entire risk description. What should be added?",
+      "options": [
+        "Plausible misuse scenarios and their business consequences",
+        "The manufacturer's logo",
+        "Only the number of MFA licenses",
+        "A statement that all missing controls have identical risk"
+      ],
+      "answer": "Plausible misuse scenarios and their business consequences",
+      "explanation": "A control deficiency is not a complete risk scenario.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-055",
+      "domain": "Assessment",
+      "topic": "Scenario",
+      "question": "A threat model identifies that two apparently separate weaknesses must be combined to affect a critical process. What should assessment consider?",
+      "options": [
+        "The combined attack path, likelihood and resulting impact",
+        "Only the average severity of the weaknesses",
+        "Only the first weakness discovered",
+        "The number of controls unrelated to the path"
+      ],
+      "answer": "The combined attack path, likelihood and resulting impact",
+      "explanation": "Risk assessment considers plausible chains and business outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-056",
+      "domain": "Assessment",
+      "topic": "Threat",
+      "question": "A threat intelligence report describes active exploitation of software not present in the enterprise. What should the practitioner do?",
+      "options": [
+        "Validate asset and dependency exposure before changing risk ratings",
+        "Rate every enterprise asset critical immediately",
+        "Treat the report as proof of an incident",
+        "Remove all threat intelligence from assessments"
+      ],
+      "answer": "Validate asset and dependency exposure before changing risk ratings",
+      "explanation": "Threat information must be relevant to actual exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-057",
+      "domain": "Assessment",
+      "topic": "Threat",
+      "question": "A new supplier compromise increases the plausibility of credential misuse in an existing scenario. What should happen?",
+      "options": [
+        "Update the likelihood assumptions and evaluate current controls",
+        "Change every risk to the highest rating",
+        "Ignore the information until a scheduled annual review",
+        "Close the risk because it was previously accepted"
+      ],
+      "answer": "Update the likelihood assumptions and evaluate current controls",
+      "explanation": "Material changes in threats warrant reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-058",
+      "domain": "Assessment",
+      "topic": "Threat",
+      "question": "A vulnerability is publicly known but requires network access unavailable to the attacker under tested controls. What should assessment distinguish?",
+      "options": [
+        "Technical severity from contextual likelihood and residual exposure",
+        "The vulnerability identifier from its publication date only",
+        "The purchase price of the firewall from its depreciation",
+        "The number of analysts from the number of assets"
+      ],
+      "answer": "Technical severity from contextual likelihood and residual exposure",
+      "explanation": "Technical severity alone does not establish actual enterprise risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-059",
+      "domain": "Assessment",
+      "topic": "Assets",
+      "question": "A cloud application processes customer data through an undocumented third-party API. What should assessment establish?",
+      "options": [
+        "Data flows, dependencies, information sensitivity and applicable obligations",
+        "Only the application's user interface features",
+        "The API vendor's advertising budget",
+        "The number of code commits in the application"
+      ],
+      "answer": "Data flows, dependencies, information sensitivity and applicable obligations",
+      "explanation": "Understanding data and dependency boundaries supports complete scenarios.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-060",
+      "domain": "Assessment",
+      "topic": "Assets",
+      "question": "An inventory lists 500 servers but cannot identify which support safety-critical operations. What is the assessment limitation?",
+      "options": [
+        "Asset criticality and business impact cannot be reliably prioritized",
+        "Every server must have equal risk",
+        "All inventory entries are necessarily false",
+        "The number of servers cannot be counted"
+      ],
+      "answer": "Asset criticality and business impact cannot be reliably prioritized",
+      "explanation": "Business relationships and criticality are essential to prioritizing exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-061",
+      "domain": "Assessment",
+      "topic": "Vulnerability",
+      "question": "A patch scanner reports identical severity for an isolated test system and a public payment platform. Which factor most explains differing risk?",
+      "options": [
+        "Exposure, business criticality and effectiveness of compensating controls",
+        "The number of letters in the hostnames",
+        "The operating system's marketing name",
+        "The number of previous audits"
+      ],
+      "answer": "Exposure, business criticality and effectiveness of compensating controls",
+      "explanation": "Context determines likelihood and consequences beyond technical severity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-062",
+      "domain": "Assessment",
+      "topic": "Vulnerability",
+      "question": "A control assessment finds an access review process is performed but no resulting removals occur. What should be assessed?",
+      "options": [
+        "The control's actual operating effectiveness against the access objective",
+        "Whether the review has a formatted spreadsheet",
+        "Whether the policy has a signature",
+        "The average age of the review participants"
+      ],
+      "answer": "The control's actual operating effectiveness against the access objective",
+      "explanation": "A control must achieve its intended effect, not merely perform an activity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-063",
+      "domain": "Assessment",
+      "topic": "Vulnerability",
+      "question": "A testing team identifies a critical weakness in an operational technology device that cannot be patched during production. What should assessment include?",
+      "options": [
+        "Safety and availability constraints, exposure and alternative controls",
+        "Automatic assumption that no risk exists",
+        "Only the vulnerability score",
+        "An immediate patch regardless of operational consequences"
+      ],
+      "answer": "Safety and availability constraints, exposure and alternative controls",
+      "explanation": "Risk assessment must reflect operational constraints and possible treatment options.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-064",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A scenario has a 4% annual likelihood and an estimated loss of 2,500,000. What is the simple annual expected loss?",
+      "options": [
+        "100,000",
+        "625,000",
+        "2,400,000",
+        "10,000"
+      ],
+      "answer": "100,000",
+      "explanation": "Expected loss equals probability times magnitude under the stated assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-065",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "An asset is worth 400,000 and a loss event is expected to affect 25% of that value. What is the single loss expectancy?",
+      "options": [
+        "100,000",
+        "400,000",
+        "300,000",
+        "1,600,000"
+      ],
+      "answer": "100,000",
+      "explanation": "SLE equals asset value multiplied by the exposure factor.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-066",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A loss event has SLE 80,000 and an annual rate of occurrence of 0.5. What is ALE?",
+      "options": [
+        "40,000",
+        "160,000",
+        "80,000",
+        "20,000"
+      ],
+      "answer": "40,000",
+      "explanation": "ALE equals single loss expectancy times annual occurrence rate.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-067",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "An event occurs an estimated four times annually, with mean loss 12,500 per event. What is expected annual loss?",
+      "options": [
+        "50,000",
+        "3,125",
+        "12,500",
+        "62,500"
+      ],
+      "answer": "50,000",
+      "explanation": "Multiply frequency by mean loss per occurrence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-068",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "Two risks have identical expected annual loss but different loss distributions. What should the assessment also consider?",
+      "options": [
+        "Tail losses, uncertainty and risk capacity",
+        "Only average annual loss",
+        "The total number of controls",
+        "The age of the affected systems"
+      ],
+      "answer": "Tail losses, uncertainty and risk capacity",
+      "explanation": "Identical expectations can conceal different catastrophic consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-069",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A qualitative matrix combines an ordinal likelihood score and impact score. What limitation should be recognized?",
+      "options": [
+        "The resulting score is a prioritization convention, not necessarily a precise quantitative loss estimate",
+        "The score always represents actual currency",
+        "Ordinal scales cannot support any prioritization",
+        "All risks with the same score have identical consequences"
+      ],
+      "answer": "The resulting score is a prioritization convention, not necessarily a precise quantitative loss estimate",
+      "explanation": "Ordinal scoring helps compare risks but should not imply unsupported precision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-070",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "Historical incidents are rare because the enterprise recently introduced the affected service. How should likelihood be assessed?",
+      "options": [
+        "Use relevant scenarios, external evidence and explicit uncertainty rather than zero occurrence assumptions",
+        "Assign a zero likelihood",
+        "Use only losses from the previous year",
+        "Assume every potential incident is certain"
+      ],
+      "answer": "Use relevant scenarios, external evidence and explicit uncertainty rather than zero occurrence assumptions",
+      "explanation": "Limited internal history does not demonstrate absence of risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-071",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A risk estimate relies on a supplier's optimistic recovery time with no testing evidence. What should be done?",
+      "options": [
+        "Assess assumption uncertainty and seek evidence or scenario ranges",
+        "Treat the claimed time as a verified fact",
+        "Use the exact estimate without qualification",
+        "Exclude continuity from assessment"
+      ],
+      "answer": "Assess assumption uncertainty and seek evidence or scenario ranges",
+      "explanation": "Risk estimates should disclose uncertain inputs and seek validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-072",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A control reduces expected frequency but increases potential loss magnitude if it fails. What should the practitioner assess?",
+      "options": [
+        "The combined change in risk distribution and residual consequences",
+        "Only the reduction in frequency",
+        "Only the control's installation date",
+        "The number of control owners"
+      ],
+      "answer": "The combined change in risk distribution and residual consequences",
+      "explanation": "Treatment effects may change multiple risk dimensions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-073",
+      "domain": "Assessment",
+      "topic": "Analysis",
+      "question": "A proposed control prevents most ordinary failures but not a rare correlated provider outage. What should residual assessment include?",
+      "options": [
+        "Remaining common-cause outage scenarios",
+        "Only the most frequent ordinary failures",
+        "A zero risk rating because most failures are prevented",
+        "The provider's total revenue"
+      ],
+      "answer": "Remaining common-cause outage scenarios",
+      "explanation": "Residual risk includes scenarios not addressed by controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-074",
+      "domain": "Assessment",
+      "topic": "Inherent risk",
+      "question": "What does inherent risk represent in a framework defining it as exposure before controls?",
+      "options": [
+        "The assessed exposure without considering the specified controls",
+        "The exposure remaining after tested controls",
+        "The approved tolerance for the scenario",
+        "The cost of implementing controls"
+      ],
+      "answer": "The assessed exposure without considering the specified controls",
+      "explanation": "Inherent risk provides a pre-control assessment basis.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-075",
+      "domain": "Assessment",
+      "topic": "Residual risk",
+      "question": "A planned control is not yet implemented, but the register shows its expected reduced rating as current residual risk. What should be corrected?",
+      "options": [
+        "Distinguish current residual risk from target or projected risk",
+        "Remove the inherent risk assessment",
+        "Use the projected rating as the only reported value",
+        "Mark the control as effective based on its purchase order"
+      ],
+      "answer": "Distinguish current residual risk from target or projected risk",
+      "explanation": "Current residual risk must reflect controls actually operating.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-076",
+      "domain": "Assessment",
+      "topic": "Control assessment",
+      "question": "A control design is adequate on paper, but its operator frequently bypasses it. Which distinction matters most?",
+      "options": [
+        "Design effectiveness versus operating effectiveness",
+        "Preventive versus financial accounting risk only",
+        "Asset value versus depreciation",
+        "Risk appetite versus a project charter"
+      ],
+      "answer": "Design effectiveness versus operating effectiveness",
+      "explanation": "A suitable design does not establish consistent operation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-077",
+      "domain": "Assessment",
+      "topic": "Control assessment",
+      "question": "A supplier's assurance report covers only the previous financial year, while a major architecture change occurred afterward. What should be assessed?",
+      "options": [
+        "Whether current assurance evidence covers the changed control environment",
+        "Whether the report's title is unchanged",
+        "Whether the previous auditor is still employed",
+        "Whether every report must be rejected permanently"
+      ],
+      "answer": "Whether current assurance evidence covers the changed control environment",
+      "explanation": "Material changes can invalidate assurance from an earlier period.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-078",
+      "domain": "Assessment",
+      "topic": "Evaluation",
+      "question": "A residual risk score exceeds tolerance, but the estimated loss is highly uncertain. What should be reported?",
+      "options": [
+        "The threshold breach, assumptions, uncertainty and available treatment options",
+        "Only the lowest plausible loss",
+        "No risk until uncertainty is eliminated",
+        "A precise loss figure with no qualifications"
+      ],
+      "answer": "The threshold breach, assumptions, uncertainty and available treatment options",
+      "explanation": "Uncertainty should inform rather than prevent an authorized decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-079",
+      "domain": "Assessment",
+      "topic": "Evaluation",
+      "question": "A practitioner discovers a risk scenario already recorded by another business unit. What should happen?",
+      "options": [
+        "Reconcile related records, ownership and possible aggregate impact",
+        "Delete both records",
+        "Count the same loss twice without analysis",
+        "Treat the risk as unrelated because owners differ"
+      ],
+      "answer": "Reconcile related records, ownership and possible aggregate impact",
+      "explanation": "Reconciliation avoids duplication while preserving relevant dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-080",
+      "domain": "Assessment",
+      "topic": "Evaluation",
+      "question": "An assessment identifies a low-frequency scenario with potentially severe safety consequences. What should determine its priority?",
+      "options": [
+        "Applicable safety constraints, risk criteria and consequence severity",
+        "Frequency alone",
+        "The cost of the affected device",
+        "The number of previous cyber incidents"
+      ],
+      "answer": "Applicable safety constraints, risk criteria and consequence severity",
+      "explanation": "Severe safety consequences can be material despite low estimated frequency.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-081",
+      "domain": "Assessment",
+      "topic": "Evaluation",
+      "question": "A control assessment uses a sample of only successful transactions provided by the operator. What should be improved?",
+      "options": [
+        "Representative evidence covering failures and relevant population scope",
+        "Increase the number of selected successes only",
+        "Exclude failed transactions permanently",
+        "Use the operator's verbal assurance instead"
+      ],
+      "answer": "Representative evidence covering failures and relevant population scope",
+      "explanation": "Biased sampling can overstate control effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
     }
   ],
   "cissp": [
