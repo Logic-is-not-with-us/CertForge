@@ -4377,6 +4377,806 @@ window.BANKS = {
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ],
       "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-141",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Predictive",
+      "question": "A project requires a statutory inspection before equipment can operate. The schedule assumes inspection will be waived, but no waiver exists. What should the manager do?",
+      "options": [
+        "Plan for inspection and resolve any waiver through the authorized regulatory process",
+        "Treat the assumed waiver as approval",
+        "Ask the contractor to operate the equipment before inspection",
+        "Remove inspection from the risk register"
+      ],
+      "answer": "Plan for inspection and resolve any waiver through the authorized regulatory process",
+      "explanation": "Mandatory obligations remain applicable until a valid authorized exception exists.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-142",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Hybrid",
+      "question": "A privacy regulation changes while a customer data platform is being developed. What should happen first?",
+      "options": [
+        "Assess applicability and impact with privacy specialists and accountable business owners",
+        "Suspend all unrelated development permanently",
+        "Allow developers to decide the legal interpretation",
+        "Wait until formal acceptance testing"
+      ],
+      "answer": "Assess applicability and impact with privacy specialists and accountable business owners",
+      "explanation": "Determine obligations and implications before selecting an implementation response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-143",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Agile",
+      "question": "A product team identifies that its analytics feature collects more personal data than necessary. What is the best response?",
+      "options": [
+        "Review purpose and required data with relevant owners and adjust the design",
+        "Retain all collection because it may have future value",
+        "Treat consent as a substitute for every protection requirement",
+        "Defer the issue until user adoption is measured"
+      ],
+      "answer": "Review purpose and required data with relevant owners and adjust the design",
+      "explanation": "Data minimization and lawful purpose must inform the design.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-144",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Predictive",
+      "question": "A contract requires independent inspection but the supplier offers self-certification to save time. What should the manager do?",
+      "options": [
+        "Preserve the requirement unless an authorized contractual and regulatory change permits an alternative",
+        "Accept self-certification because delivery is urgent",
+        "Allow the supplier to decide inspection scope",
+        "Remove the requirement from the test plan without authorization"
+      ],
+      "answer": "Preserve the requirement unless an authorized contractual and regulatory change permits an alternative",
+      "explanation": "Schedule pressure does not supersede contractual or regulatory requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-145",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Hybrid",
+      "question": "Two regions have incompatible data residency requirements for the same product. What should the team evaluate?",
+      "options": [
+        "Region-specific compliant deployment options and associated cost, value and risk",
+        "Select the cheapest region for all workloads",
+        "Apply only the headquarters policy",
+        "Ask users to accept all legal risks"
+      ],
+      "answer": "Region-specific compliant deployment options and associated cost, value and risk",
+      "explanation": "Regional compliance may require differentiated architecture and delivery decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-146",
+      "domain": "Business environment",
+      "topic": "Compliance",
+      "approach": "Predictive",
+      "question": "Evidence needed for regulatory acceptance is incomplete because a key subcontractor has ceased trading. What should the manager do?",
+      "options": [
+        "Coordinate with compliance and contracting owners to obtain acceptable alternative evidence or remediation",
+        "Create replacement evidence based on assumptions",
+        "Accept the deliverable because the supplier no longer exists",
+        "Delete the requirement from the traceability matrix"
+      ],
+      "answer": "Coordinate with compliance and contracting owners to obtain acceptable alternative evidence or remediation",
+      "explanation": "Acceptance evidence must be genuine, sufficient and authorized.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-147",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Agile",
+      "question": "A new service increases active users by 20%, but most users abandon the intended workflow. What should guide product investment?",
+      "options": [
+        "Evidence of completed valuable outcomes and barriers to adoption",
+        "Active user count alone",
+        "Number of new user interface screens",
+        "The original feature delivery plan"
+      ],
+      "answer": "Evidence of completed valuable outcomes and barriers to adoption",
+      "explanation": "Usage volume can be a misleading proxy for realized value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-148",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Hybrid",
+      "question": "A digital approval workflow saves two minutes per transaction but creates an extra manual reconciliation step. What should be measured?",
+      "options": [
+        "Net end-to-end time, error rate and operating cost",
+        "Time saved by the automated step alone",
+        "Number of transactions entering the system",
+        "Initial implementation budget only"
+      ],
+      "answer": "Net end-to-end time, error rate and operating cost",
+      "explanation": "Benefits must consider downstream costs and effects across the value stream.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-149",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Predictive",
+      "question": "A project costs 450,000 and is expected to generate annual net cash benefits of 150,000. What is its simple payback period, ignoring discounting?",
+      "options": [
+        "Three years",
+        "Two years",
+        "Four years",
+        "Six years"
+      ],
+      "answer": "Three years",
+      "explanation": "Payback equals the initial investment divided by annual net cash benefit.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-150",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Predictive",
+      "question": "A project is funded to avoid a regulatory penalty rather than generate revenue. How should success be assessed?",
+      "options": [
+        "Compliance achieved, residual exposure, cost and operational outcomes",
+        "Revenue increase only",
+        "Whether the entire budget is spent",
+        "Number of technical components purchased"
+      ],
+      "answer": "Compliance achieved, residual exposure, cost and operational outcomes",
+      "explanation": "Mandatory projects can create value through avoided loss and compliant operations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-151",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Agile",
+      "question": "Feedback suggests the most valuable product outcome could be delivered without two planned features. What should the product owner consider?",
+      "options": [
+        "Reprioritize work based on validated value and update expectations",
+        "Deliver the features because they appear in the original plan",
+        "Delete every remaining backlog item",
+        "Increase scope to compensate for fewer features"
+      ],
+      "answer": "Reprioritize work based on validated value and update expectations",
+      "explanation": "Value-based adaptation avoids unnecessary output.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-152",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Hybrid",
+      "question": "A sponsor claims savings immediately when an automation platform goes live. What evidence is still needed?",
+      "options": [
+        "Actual resource redeployment or reduced cost against an agreed baseline",
+        "Confirmation that software licenses were purchased",
+        "A technical screenshot showing the workflow",
+        "A list of project team members"
+      ],
+      "answer": "Actual resource redeployment or reduced cost against an agreed baseline",
+      "explanation": "Delivered automation does not establish realized savings without operational evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-153",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Predictive",
+      "question": "A revised business case shows the remaining investment exceeds expected future benefits. What should the manager recommend?",
+      "options": [
+        "Evaluate continuation, redesign or termination using future costs and benefits",
+        "Continue because much of the original budget is spent",
+        "Ignore the forecast until project closure",
+        "Cancel without considering exit obligations"
+      ],
+      "answer": "Evaluate continuation, redesign or termination using future costs and benefits",
+      "explanation": "Sunk costs do not justify continuation, but termination has consequences to assess.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-154",
+      "domain": "Business environment",
+      "topic": "Value",
+      "approach": "Agile",
+      "question": "A product experiment disproves the original customer value hypothesis. What is the best response?",
+      "options": [
+        "Use the evidence to decide whether to pivot, stop or test a revised hypothesis",
+        "Increase the experiment duration until results become favorable",
+        "Remove unfavorable feedback",
+        "Continue the original roadmap unchanged"
+      ],
+      "answer": "Use the evidence to decide whether to pivot, stop or test a revised hypothesis",
+      "explanation": "Learning should influence decisions rather than be treated as failure to conceal.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-155",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Predictive",
+      "question": "A supplier's currency depreciates substantially, changing the economics of an indexed contract. What should the manager do?",
+      "options": [
+        "Review contractual exposure and update forecasts with procurement and finance",
+        "Assume all exchange-rate gains belong to the project",
+        "Rewrite the contract price independently",
+        "Ignore the change because scope remains fixed"
+      ],
+      "answer": "Review contractual exposure and update forecasts with procurement and finance",
+      "explanation": "Currency changes can affect cost depending on contractual terms.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-156",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Hybrid",
+      "question": "An emerging competitor releases a feature that affects the planned product's differentiation. What should happen?",
+      "options": [
+        "Evaluate market impact, customer evidence and possible product or business-case changes",
+        "Copy the competitor immediately",
+        "Ignore it until the project completes",
+        "Cancel the product without analysis"
+      ],
+      "answer": "Evaluate market impact, customer evidence and possible product or business-case changes",
+      "explanation": "External changes require an informed assessment, not automatic imitation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-157",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Agile",
+      "question": "A platform provider announces retirement of an API used in the backlog's planned features. What is the best response?",
+      "options": [
+        "Assess migration options, timing and backlog impact before committing dependent work",
+        "Continue building against the retired API",
+        "Remove all integrations from the product",
+        "Wait until the API becomes unavailable"
+      ],
+      "answer": "Assess migration options, timing and backlog impact before committing dependent work",
+      "explanation": "External technical dependencies require proactive adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-158",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Predictive",
+      "question": "A new import restriction threatens equipment delivery, but an approved local alternative exists. What should the manager evaluate?",
+      "options": [
+        "Availability, equivalence, cost, schedule and required contractual approvals",
+        "Switch suppliers immediately without verification",
+        "Assume the restriction will be withdrawn",
+        "Ask the original supplier to ignore the restriction"
+      ],
+      "answer": "Availability, equivalence, cost, schedule and required contractual approvals",
+      "explanation": "Alternative sourcing must be evaluated against requirements and authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-159",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Hybrid",
+      "question": "A severe labor market shortage makes a planned resource strategy unrealistic. What should the manager do?",
+      "options": [
+        "Reassess capacity, sourcing and delivery commitments with stakeholders",
+        "Increase utilization targets without reviewing capacity",
+        "Leave commitments unchanged until missed",
+        "Treat the shortage as an individual performance problem"
+      ],
+      "answer": "Reassess capacity, sourcing and delivery commitments with stakeholders",
+      "explanation": "External resource changes can invalidate delivery assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-160",
+      "domain": "Business environment",
+      "topic": "External environment",
+      "approach": "Agile",
+      "question": "New customer accessibility expectations emerge after early product feedback. What should the team do?",
+      "options": [
+        "Evaluate accessibility requirements and incorporate prioritized improvements and acceptance tests",
+        "Treat accessibility solely as a marketing issue",
+        "Wait until all planned features are complete",
+        "Remove feedback from users needing accessibility support"
+      ],
+      "answer": "Evaluate accessibility requirements and incorporate prioritized improvements and acceptance tests",
+      "explanation": "External expectations can affect product value and requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-161",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Hybrid",
+      "question": "A system rollout changes responsibilities in several departments, but role descriptions remain unchanged. What should the manager coordinate?",
+      "options": [
+        "Role and process changes, training, ownership and transition readiness with business leaders",
+        "Only software deployment tasks",
+        "Immediate replacement of department managers",
+        "A reduction in technical acceptance testing"
+      ],
+      "answer": "Role and process changes, training, ownership and transition readiness with business leaders",
+      "explanation": "Organizational adoption requires changes to roles and supporting processes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-162",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Predictive",
+      "question": "A new enterprise operating model changes the intended owner of a project deliverable. What should happen?",
+      "options": [
+        "Confirm the revised owner and update handover, acceptance and benefit responsibilities",
+        "Retain obsolete ownership until closure",
+        "Assign ownership to the project manager permanently",
+        "Cancel the handover process"
+      ],
+      "answer": "Confirm the revised owner and update handover, acceptance and benefit responsibilities",
+      "explanation": "Ownership and acceptance must reflect the actual operating organization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-163",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Agile",
+      "question": "An increment is ready, but users report that the new workflow conflicts with existing performance incentives. What should the project manager facilitate?",
+      "options": [
+        "Engagement with managers to address incentive conflicts and adoption barriers",
+        "Deploy without assessing the conflict",
+        "Increase user training frequency alone",
+        "Remove adoption measures from the backlog"
+      ],
+      "answer": "Engagement with managers to address incentive conflicts and adoption barriers",
+      "explanation": "Organizational incentives can prevent adoption even when technology works.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-164",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Hybrid",
+      "question": "A pilot succeeds because an exceptional support team is present on site. What must be validated before scaling?",
+      "options": [
+        "Whether normal operational support can reproduce the outcomes at scale",
+        "Whether the pilot met its technical deadline",
+        "Whether all pilot participants liked the interface",
+        "Whether the support team can remain assigned indefinitely"
+      ],
+      "answer": "Whether normal operational support can reproduce the outcomes at scale",
+      "explanation": "Pilot success may depend on conditions that are not sustainable at scale.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-165",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Predictive",
+      "question": "A sponsor leaves during implementation, and no successor owns the business case. What should the project manager do?",
+      "options": [
+        "Escalate the sponsorship gap and secure accountable ownership through governance",
+        "Assume the project manager now owns strategic benefits",
+        "Continue all commitments indefinitely without sponsorship",
+        "Cancel the project unilaterally"
+      ],
+      "answer": "Escalate the sponsorship gap and secure accountable ownership through governance",
+      "explanation": "Governance must preserve sponsorship and authorized investment decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-166",
+      "domain": "Business environment",
+      "topic": "Organizational change",
+      "approach": "Agile",
+      "question": "A department rejects a feature that transfers work from another team into its process. What should happen?",
+      "options": [
+        "Assess cross-team effects and agree process responsibilities and trade-offs",
+        "Require immediate adoption because the feature meets criteria",
+        "Exclude the department from feedback",
+        "Report the originating team's saving as the entire benefit"
+      ],
+      "answer": "Assess cross-team effects and agree process responsibilities and trade-offs",
+      "explanation": "Local improvements can shift burdens; change management should address enterprise impacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-167",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Predictive",
+      "question": "Two infrastructure designs meet requirements; one uses more energy but has a lower initial price. What should the business case compare?",
+      "options": [
+        "Lifecycle cost, energy use, emissions implications and operational requirements",
+        "Initial purchase price only",
+        "Energy consumption without considering performance",
+        "Supplier brand recognition"
+      ],
+      "answer": "Lifecycle cost, energy use, emissions implications and operational requirements",
+      "explanation": "Sustainability decisions should evaluate lifecycle trade-offs rather than one isolated measure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-168",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Hybrid",
+      "question": "A project promises reduced emissions from a new production process. What should be established before claiming success?",
+      "options": [
+        "A defined emissions boundary, baseline, measurement method and accountable owner",
+        "A count of installed devices",
+        "An estimated saving without documented assumptions",
+        "A supplier marketing statement"
+      ],
+      "answer": "A defined emissions boundary, baseline, measurement method and accountable owner",
+      "explanation": "Environmental benefits require transparent boundaries and evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-169",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Agile",
+      "question": "A team discovers that a high-value feature increases processing demand considerably. What should guide design refinement?",
+      "options": [
+        "Customer value, resource consumption, performance and feasible efficiency improvements",
+        "Remove the feature automatically",
+        "Ignore consumption because the feature is valuable",
+        "Optimize only the number of lines of code"
+      ],
+      "answer": "Customer value, resource consumption, performance and feasible efficiency improvements",
+      "explanation": "Sustainable design considers resource impact alongside value and performance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-170",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Predictive",
+      "question": "A procurement specification includes responsible disposal requirements. What should the manager ensure at supplier selection?",
+      "options": [
+        "Evaluate disposal capability and evidence as part of lifecycle and acceptance criteria",
+        "Assess purchase price alone",
+        "Transfer all disposal obligations to the buyer without review",
+        "Defer the requirement until equipment retirement"
+      ],
+      "answer": "Evaluate disposal capability and evidence as part of lifecycle and acceptance criteria",
+      "explanation": "Lifecycle requirements should be incorporated into procurement and verified.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-171",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Hybrid",
+      "question": "An environmental improvement target conflicts with a mandatory safety requirement. What should the team do?",
+      "options": [
+        "Evaluate alternatives preserving safety and seek an authorized trade-off decision",
+        "Reduce the safety requirement without authorization",
+        "Ignore environmental objectives permanently",
+        "Choose the option with the best publicity"
+      ],
+      "answer": "Evaluate alternatives preserving safety and seek an authorized trade-off decision",
+      "explanation": "Sustainability must be pursued within mandatory constraints and transparent trade-offs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-172",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Agile",
+      "question": "A product team measures environmental impact solely by hosting cost. What is the limitation?",
+      "options": [
+        "Cost is not necessarily a reliable measure of energy use or emissions",
+        "Hosting cost always increases with emissions",
+        "Environmental measures are relevant only to physical products",
+        "Cost data cannot support any useful operational decisions"
+      ],
+      "answer": "Cost is not necessarily a reliable measure of energy use or emissions",
+      "explanation": "Environmental outcomes require appropriate measures; cost may be a separate indicator.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-173",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Hybrid",
+      "question": "An AI assistant will summarize confidential project records. What should be verified before adoption?",
+      "options": [
+        "Authorized data handling, access controls, retention and human verification requirements",
+        "The model's popularity among project managers",
+        "The number of summaries it can generate daily",
+        "Whether the tool can replace every status meeting"
+      ],
+      "answer": "Authorized data handling, access controls, retention and human verification requirements",
+      "explanation": "AI adoption must address information governance and output reliability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-174",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Agile",
+      "question": "An AI-generated estimate is materially lower than estimates from experienced team members. What should the manager do?",
+      "options": [
+        "Review assumptions and evidence, and use informed human judgment before relying on it",
+        "Accept the AI estimate because it is automated",
+        "Discard every human estimate",
+        "Commit to the estimate without uncertainty"
+      ],
+      "answer": "Review assumptions and evidence, and use informed human judgment before relying on it",
+      "explanation": "AI outputs support judgment but do not remove the need to validate assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-175",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Predictive",
+      "question": "A vendor uses an AI scoring model to evaluate procurement candidates. What governance concern is most relevant?",
+      "options": [
+        "Fairness, explainability, data quality and accountable review of consequential decisions",
+        "The interface layout of the scoring system",
+        "Whether the vendor uses the largest available model",
+        "The number of generated reports"
+      ],
+      "answer": "Fairness, explainability, data quality and accountable review of consequential decisions",
+      "explanation": "Consequential automated decisions require appropriate assurance and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-176",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Agile",
+      "question": "A pilot AI feature performs poorly for a small but important user segment. What should the team do?",
+      "options": [
+        "Assess segment-specific performance and agree safeguards or improvements before scaling",
+        "Use aggregate accuracy as sufficient evidence",
+        "Exclude the affected users from evaluation",
+        "Deploy because the average meets the target"
+      ],
+      "answer": "Assess segment-specific performance and agree safeguards or improvements before scaling",
+      "explanation": "Aggregate accuracy can conceal material subgroup impacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-177",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Hybrid",
+      "question": "An AI tool produces convincing but unsupported statements in project reports. What is the best control?",
+      "options": [
+        "Require source verification and human approval for material reported facts",
+        "Improve the visual formatting of generated reports",
+        "Increase generation frequency",
+        "Allow the tool to publish reports without review"
+      ],
+      "answer": "Require source verification and human approval for material reported facts",
+      "explanation": "Plausible AI output is not evidence; important claims need verification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-178",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Predictive",
+      "question": "A contract includes an AI solution whose model may change after acceptance. What should the agreement address?",
+      "options": [
+        "Change notification, ongoing performance assurance, data obligations and accountability",
+        "Only initial demonstration accuracy",
+        "A prohibition on all future maintenance",
+        "Only the original model's name"
+      ],
+      "answer": "Change notification, ongoing performance assurance, data obligations and accountability",
+      "explanation": "Model changes can affect performance and compliance over the lifecycle.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-179",
+      "domain": "Business environment",
+      "topic": "Strategic alignment",
+      "approach": "Hybrid",
+      "question": "A portfolio review identifies that two projects are building duplicate capabilities. What should their managers do?",
+      "options": [
+        "Provide dependency and duplication evidence for a coordinated portfolio decision",
+        "Continue both because both charters are approved",
+        "Merge the projects without governance",
+        "Hide overlap to protect individual funding"
+      ],
+      "answer": "Provide dependency and duplication evidence for a coordinated portfolio decision",
+      "explanation": "Portfolio governance can resolve duplication and optimize shared value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-180",
+      "domain": "Business environment",
+      "topic": "Strategic alignment",
+      "approach": "Agile",
+      "question": "A product's strategic objective changes from rapid growth to retention. What should the product team update?",
+      "options": [
+        "Product goals, backlog priorities and outcome measures with stakeholders",
+        "Only the sprint length",
+        "The team's velocity history",
+        "The technical architecture automatically"
+      ],
+      "answer": "Product goals, backlog priorities and outcome measures with stakeholders",
+      "explanation": "Strategic change requires realignment of goals and evidence of value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
     }
   ],
   "cobit": [
