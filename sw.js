@@ -3,7 +3,7 @@ const PREFIX='certforge-offline-',META=PREFIX+'meta-v1',ENTRY=new URL('index.htm
 let serial=Promise.resolve();
 async function metadata(){const c=await caches.open(META),r=await c.match(KEY);return r?await r.json():null}
 function scoped(url){const u=new URL(url,self.registration.scope);return u.origin===self.location.origin&&u.href.startsWith(self.registration.scope)}
-async function prepare(){
+async function prepare(progress=()=>{}){
  const response=await fetch(ENTRY,{cache:'no-store'});if(!response.ok)throw Error('Cannot download the application entry point.');
  const html=await response.clone().text(),urls=new Set([ENTRY]);
  for(const m of html.matchAll(/<(?:script|link)\b[^>]*?\b(?:src|href)="([^"]+)"[^>]*>/gi)){if(scoped(m[1]))urls.add(new URL(m[1],ENTRY).href)}
@@ -14,7 +14,11 @@ async function prepare(){
  const name=PREFIX+'snapshot-'+crypto.randomUUID(),cache=await caches.open(name);
  try{
   await cache.put(ENTRY,response);await cache.put(manifestURL,manifestResponse);
-  for(const url of urls){if(url===ENTRY||url===manifestURL)continue;const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('Unable to cache '+new URL(url).pathname);await cache.put(url,r)}
+  const pending=[...urls].filter(url=>url!==ENTRY&&url!==manifestURL);let next=0,completed=2,failure=null;
+  progress({completed,total:urls.size});
+  async function download(){while(!failure&&next<pending.length){const url=pending[next++];try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('Unable to cache '+new URL(url).pathname);await cache.put(url,r);completed++;if(completed%5===0||completed===urls.size)progress({completed,total:urls.size})}catch(err){failure=err}}}
+  // All workers settle before cleanup, so a failed download cannot repopulate a deleted staging cache.
+  await Promise.all(Array.from({length:Math.min(6,pending.length)},download));if(failure)throw failure;
   const data={name,assets:urls.size,prepared:new Date().toISOString()};
   const meta=await caches.open(META);await meta.put(KEY,new Response(JSON.stringify(data),{headers:{'Content-Type':'application/json'}}));
   // Retain the preceding snapshot until the new one is committed. Cleanup is best effort.
@@ -26,7 +30,7 @@ async function remove(){const meta=await caches.open(META);await meta.delete(KEY
 self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('message',e=>{const port=e.ports[0];if(!port)return;const action=e.data?.action;if(!['status','prepare','remove'].includes(action))return;
- const run=serial.catch(()=>{}).then(()=>action==='prepare'?prepare():action==='remove'?remove():metadata());
+ const run=serial.catch(()=>{}).then(()=>action==='prepare'?prepare(progress=>port.postMessage({progress})):action==='remove'?remove():metadata());
  serial=run;e.waitUntil(run.then(data=>port.postMessage({ok:true,data}),err=>port.postMessage({ok:false,error:err.message||'Offline storage unavailable.'})));
 });
 self.addEventListener('fetch',e=>{const req=e.request;if(req.method!=='GET'||!scoped(req.url))return;

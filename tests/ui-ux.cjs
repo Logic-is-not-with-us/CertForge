@@ -14,9 +14,11 @@ assert(E.correct(order,['A','B','C']));assert(!E.correct(order,['B','A','C']));a
 assert(E.correct(match,{A:'1',B:'2',C:'2'}));assert(!E.correct(match,{A:'2',B:'1',C:'2'}));assert(!E.complete(match,{A:'1'}));assert(!E.validResponse(match,{A:'1',X:'2'}));
 assert.equal(E.grade([order,match],{o:['A','B'],m:{A:'1',B:'2',C:'2'}}).answered,1);
 
+let failOfflineAsset=false;
 const server=http.createServer((req,res)=>{
  const file=path.resolve(root,'.'+(new URL(req.url,'http://localhost').pathname==='/'?'/index.html':new URL(req.url,'http://localhost').pathname));
  if(!file.startsWith(root+path.sep))return res.writeHead(403).end();
+ if(failOfflineAsset&&file===path.join(root,'catalog.js'))return res.writeHead(503).end('Simulated download failure');
  try{res.writeHead(200,{'Content-Type':({'.html':'text/html','.js':'application/javascript','.css':'text/css'})[path.extname(file)]||'text/plain'});res.end(fs.readFileSync(file))}catch{res.writeHead(404).end()}
 });
 (async()=>{
@@ -215,6 +217,11 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('#offlineRemove').isVisible());
    const snapshot=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return new Promise(resolve=>{const c=new MessageChannel();c.port1.onmessage=e=>resolve(e.data);r.active.postMessage({action:'status'},[c.port2])})});
    assert(snapshot.ok&&snapshot.data.assets>=20);
+   // Refresh failure must preserve the last complete snapshot and leave no staging cache.
+   failOfflineAsset=true;
+   try{await page.locator('#offlinePrepare').click();await page.waitForFunction(()=>document.querySelector('#offlineStatus').textContent.includes('Unable to cache catalog.js')||document.querySelector('#offlineStatus').textContent.includes('Unable to cache /catalog.js'),{},{timeout:120000});}finally{failOfflineAsset=false}
+   const retained=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return new Promise(resolve=>{const c=new MessageChannel();c.port1.onmessage=e=>resolve(e.data);r.active.postMessage({action:'status'},[c.port2])})});
+   assert.equal(retained.data.name,snapshot.data.name);
    await page.context().setOffline(true);
    await page.reload({waitUntil:'load'});
    await page.locator('#resume').waitFor();
