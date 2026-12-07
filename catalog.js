@@ -560,14 +560,17 @@ window.CATALOG = [
     "name": "Professional Scrum Master I",
     "provider": "Scrum.org",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
+    "count": 80,
+    "minutes": 60,
+    "pass": 85,
     "source": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
     "format": "mixed",
     "practice": "https://www.scrum.org/open-assessments",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice"
+    "note": "Original draft full-length practice: multiple choice, multiple answer and true/false. Published focus areas covered; no official weight allocation is assumed.",
+    "practiceKind": "Free official practice",
+    "formatSource": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+    "blueprintSource": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+    "blueprintVerified": "2026-12-07"
   },
   {
     "id": "prince2f",

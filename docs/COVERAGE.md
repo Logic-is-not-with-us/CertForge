@@ -1,6 +1,6 @@
-# CertForge coverage register — V9
+# CertForge coverage register — V10
 
-1893 original draft questions across all 74 certification tracks; minimum bank size 10. 15 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
+1963 original draft questions across all 74 certification tracks; minimum bank size 10. 16 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
 
 A full-length label reflects published count and, where available, domain quotas. It does not establish calibrated difficulty, authentic exam items, or independently reviewed objective coverage. Practical tasks require a separate authorized environment; they are not hosted or automatically graded. Unknown or adaptive exam lengths are not treated as fixed forms. The five-form target is a minimum volume planning aid, not an exam-readiness guarantee. PMP capacity is capped at one because the case section repeats.
 
@@ -70,7 +70,7 @@ A full-length label reflects published count and, where available, domain quotas
 | PgMP | 10 | — | — | 0 | — |
 | PMI-ACP | 10 | — | — | 0 | — |
 | PRINCE2 Practitioner | 10 | 56 | 0 | 0 | 270 |
-| Professional Scrum Master I | 10 | — | — | 0 | — |
+| Professional Scrum Master I | 80 | 80 | 1 | 0 | 320 |
 | RHCE | 10 | — | — | 3 | — |
 | RHCSA | 10 | — | — | 3 | — |
 | SC-100 Cybersecurity Architect | 10 | — | — | 0 | — |
