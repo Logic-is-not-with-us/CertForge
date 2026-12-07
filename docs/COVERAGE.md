@@ -1,82 +1,82 @@
-# Question coverage register
+# CertForge coverage register — V8
 
-V7 checkpoint: 1093 original draft questions; 25 active banks; 9 full-length-by-count banks across 74 catalog tracks.
+1783 original draft questions across all 74 certification tracks; minimum bank size 10. 13 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
 
-Form capacity is limited by the smallest available domain-to-required-quota ratio, or question count where no verified weighting exists. PMP capacity is capped at one because its current case section repeats. This is not proof of semantic independence or calibrated difficulty. Unknown lengths, practical and adaptive exams are not counted as full fixed-length forms. Five-form targets below are volume targets only, not readiness claims.
+A full-length label reflects published count and, where available, domain quotas. It does not establish calibrated difficulty, authentic exam items, or independently reviewed objective coverage. Practical tasks require a separate authorized environment; they are not hosted or automatically graded. Unknown or adaptive exam lengths are not treated as fixed forms. The five-form target is a minimum volume planning aid, not an exam-readiness guarantee. PMP capacity is capped at one because the case section repeats.
 
-| Certification | Items | Fixed exam length | Non-overlapping form capacity | Additional items to reach 5× exam count |
-|---|---:|---:|---:|---:|
-| PMP (July 2026) | 192 | 180 | 1 | 708 |
-| CGEIT | 150 | 150 | 1 | 600 |
-| CISA | 150 | 150 | 1 | 600 |
-| CISM | 150 | 150 | 1 | 600 |
-| CRISC | 150 | 150 | 1 | 600 |
-| COBIT 7 Foundation | 75 | 75 | 1 | 300 |
-| ITIL Foundation v5 | 40 | 40 | 1 | 160 |
-| ITIL Strategy v5 | 40 | 40 | 1 | 160 |
-| ITIL Transformation v5 | 40 | 40 | 1 | 160 |
-| AZ-104 Azure Administrator | 10 | — | — | — |
-| AWS Security Specialty (SCS-C03) | 8 | 65 | 0 | 317 |
-| CCSP (August 2026) | 8 | — | — | — |
-| CISSP | 8 | — | — | — |
-| ISO 27001 Lead Implementer | 8 | — | — | — |
-| AWS Solutions Architect Professional (SAP-C03) | 7 | 75 | 0 | 368 |
-| SC-100 Cybersecurity Architect | 7 | — | — | — |
-| Security+ | 7 | — | — | — |
-| AZ-305 Azure Architect | 6 | — | — | — |
-| CySA+ | 6 | — | — | — |
-| SecurityX | 6 | — | — | — |
-| AZ-900 Azure Fundamentals | 5 | — | — | — |
-| CAPM | 5 | — | — | — |
-| ISO 22301 Lead Implementer | 5 | — | — | — |
-| Network+ | 5 | — | — | — |
-| Professional Scrum Master I | 5 | — | — | — |
-| AAIA | 0 | — | — | — |
-| AWS DevOps Engineer Professional | 0 | — | — | — |
-| AWS Solutions Architect Associate | 0 | — | — | — |
-| AZ-400 DevOps Engineer | 0 | — | — | — |
-| CCIE Enterprise Infrastructure | 0 | — | — | — |
-| CCNA | 0 | — | — | — |
-| CCNP Enterprise | 0 | — | — | — |
-| CCNP Security | 0 | — | — | — |
-| CEH | 0 | — | — | — |
-| Certified in Cybersecurity (CC) | 0 | — | — | — |
-| Certified Kubernetes Administrator | 0 | — | — | — |
-| Certified Kubernetes Application Developer | 0 | — | — | — |
-| Certified Kubernetes Security Specialist | 0 | — | — | — |
-| CGRC | 0 | — | — | — |
-| CSSLP | 0 | — | — | — |
-| GCFA | 0 | — | — | — |
-| GCIA | 0 | — | — | — |
-| GCIH | 0 | — | — | — |
-| Google Associate Cloud Engineer | 0 | — | — | — |
-| Google Professional Cloud Architect | 0 | — | — | — |
-| Google Professional Cloud Developer | 0 | — | — | — |
-| Google Professional Cloud Network Engineer | 0 | — | — | — |
-| Google Professional Cloud Security Engineer | 0 | — | — | — |
-| Google Professional Security Operations Engineer | 0 | — | — | — |
-| GSEC | 0 | — | — | — |
-| ISA/IEC 62443 Cybersecurity | 0 | — | — | — |
-| ISO 20000 Lead Implementer | 0 | — | — | — |
-| ISO 27001 Lead Auditor | 0 | — | — | — |
-| ISO 27005 Risk Manager | 0 | — | — | — |
-| ISSMP | 0 | — | — | — |
-| ITIL Experience v5 | 0 | — | — | — |
-| ITIL Product v5 | 0 | — | — | — |
-| ITIL Service v5 | 0 | — | — | — |
-| Linux+ | 0 | — | — | — |
-| MD-102 Endpoint Administrator | 0 | — | — | — |
-| MS-102 Microsoft 365 Administrator | 0 | — | — | — |
-| OSCP / OSCP+ | 0 | — | — | — |
-| PenTest+ | 0 | — | — | — |
-| PfMP | 0 | — | — | — |
-| PgMP | 0 | — | — | — |
-| PMI-ACP | 0 | — | — | — |
-| PRINCE2 Foundation | 0 | — | — | — |
-| PRINCE2 Practitioner | 0 | — | — | — |
-| RHCE | 0 | — | — | — |
-| RHCSA | 0 | — | — | — |
-| SC-200 Security Operations Analyst | 0 | — | — | — |
-| SC-300 Identity and Access Administrator | 0 | — | — | — |
-| SSCP | 0 | — | — | — |
-| TOGAF Enterprise Architecture | 0 | — | — | — |
+| Certification | Draft items | Published fixed length | Disjoint forms | Practical tasks | Additional items for 5× fixed length |
+|---|---:|---:|---:|---:|---:|
+| PMP (July 2026) | 192 | 180 | 1 | 0 | 708 |
+| CGEIT | 150 | 150 | 1 | 0 | 600 |
+| CISA | 150 | 150 | 1 | 0 | 600 |
+| CISM | 150 | 150 | 1 | 0 | 600 |
+| CRISC | 150 | 150 | 1 | 0 | 600 |
+| COBIT 7 Foundation | 75 | 75 | 1 | 0 | 300 |
+| PRINCE2 Foundation | 60 | 60 | 1 | 0 | 240 |
+| ITIL Experience v5 | 40 | 40 | 1 | 0 | 160 |
+| ITIL Foundation v5 | 40 | 40 | 1 | 0 | 160 |
+| ITIL Product v5 | 40 | 40 | 1 | 0 | 160 |
+| ITIL Service v5 | 40 | 40 | 1 | 0 | 160 |
+| ITIL Strategy v5 | 40 | 40 | 1 | 0 | 160 |
+| ITIL Transformation v5 | 40 | 40 | 1 | 0 | 160 |
+| CCSP (August 2026) | 12 | — | — | 0 | — |
+| CISSP | 12 | — | — | 0 | — |
+| ISO 27001 Lead Implementer | 12 | — | — | 0 | — |
+| AAIA | 10 | 90 | 0 | 0 | 440 |
+| AWS DevOps Engineer Professional | 10 | — | — | 0 | — |
+| AWS Security Specialty (SCS-C03) | 10 | 65 | 0 | 0 | 315 |
+| AWS Solutions Architect Associate | 10 | — | — | 0 | — |
+| AWS Solutions Architect Professional (SAP-C03) | 10 | 75 | 0 | 0 | 365 |
+| AZ-104 Azure Administrator | 10 | — | — | 0 | — |
+| AZ-305 Azure Architect | 10 | — | — | 0 | — |
+| AZ-400 DevOps Engineer | 10 | — | — | 0 | — |
+| AZ-900 Azure Fundamentals | 10 | — | — | 0 | — |
+| CAPM | 10 | — | — | 0 | — |
+| CCIE Enterprise Infrastructure | 10 | — | — | 3 | — |
+| CCNA | 10 | — | — | 0 | — |
+| CCNP Enterprise | 10 | — | — | 0 | — |
+| CCNP Security | 10 | — | — | 0 | — |
+| CEH | 10 | — | — | 0 | — |
+| Certified in Cybersecurity (CC) | 10 | — | — | 0 | — |
+| Certified Kubernetes Administrator | 10 | — | — | 3 | — |
+| Certified Kubernetes Application Developer | 10 | — | — | 3 | — |
+| Certified Kubernetes Security Specialist | 10 | — | — | 3 | — |
+| CGRC | 10 | 125 | 0 | 0 | 615 |
+| CSSLP | 10 | 125 | 0 | 0 | 615 |
+| CySA+ | 10 | — | — | 0 | — |
+| GCFA | 10 | — | — | 0 | — |
+| GCIA | 10 | — | — | 0 | — |
+| GCIH | 10 | — | — | 0 | — |
+| Google Associate Cloud Engineer | 10 | — | — | 0 | — |
+| Google Professional Cloud Architect | 10 | — | — | 0 | — |
+| Google Professional Cloud Developer | 10 | — | — | 0 | — |
+| Google Professional Cloud Network Engineer | 10 | — | — | 0 | — |
+| Google Professional Cloud Security Engineer | 10 | — | — | 0 | — |
+| Google Professional Security Operations Engineer | 10 | — | — | 0 | — |
+| GSEC | 10 | — | — | 0 | — |
+| ISA/IEC 62443 Cybersecurity | 10 | — | — | 0 | — |
+| ISO 20000 Lead Implementer | 10 | — | — | 0 | — |
+| ISO 22301 Lead Implementer | 10 | — | — | 0 | — |
+| ISO 27001 Lead Auditor | 10 | — | — | 0 | — |
+| ISO 27005 Risk Manager | 10 | — | — | 0 | — |
+| ISSMP | 10 | 125 | 0 | 0 | 615 |
+| Linux+ | 10 | — | — | 0 | — |
+| MD-102 Endpoint Administrator | 10 | — | — | 0 | — |
+| MS-102 Microsoft 365 Administrator | 10 | — | — | 0 | — |
+| Network+ | 10 | — | — | 0 | — |
+| OSCP / OSCP+ | 10 | — | — | 3 | — |
+| PenTest+ | 10 | — | — | 0 | — |
+| PfMP | 10 | — | — | 0 | — |
+| PgMP | 10 | — | — | 0 | — |
+| PMI-ACP | 10 | — | — | 0 | — |
+| PRINCE2 Practitioner | 10 | 56 | 0 | 0 | 270 |
+| Professional Scrum Master I | 10 | — | — | 0 | — |
+| RHCE | 10 | — | — | 3 | — |
+| RHCSA | 10 | — | — | 3 | — |
+| SC-100 Cybersecurity Architect | 10 | — | — | 0 | — |
+| SC-200 Security Operations Analyst | 10 | — | — | 0 | — |
+| SC-300 Identity and Access Administrator | 10 | — | — | 0 | — |
+| Security+ | 10 | — | — | 0 | — |
+| SecurityX | 10 | — | — | 0 | — |
+| SSCP | 10 | — | — | 0 | — |
+| TOGAF Enterprise Architecture | 10 | — | — | 0 | — |
