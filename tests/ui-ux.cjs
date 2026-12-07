@@ -119,6 +119,15 @@ const server=http.createServer((req,res)=>{
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);
    await page.locator('#exit').click();
+   await page.goto('http://127.0.0.1:'+server.address().port+'/#cert/itil');
+   await page.locator('#begin').waitFor();
+   assert.equal(await page.locator('#pageTitle').innerText(),await page.evaluate(()=>window.CATALOG.find(x=>x.id==='itil').name));
+   await page.locator('#back').click();
+   assert.equal(new URL(page.url()).hash,'');
+   await page.goBack();
+   await page.locator('#begin').waitFor();
+   await page.goForward();
+   await page.locator('#resume').waitFor();
    await page.locator('#offlinePrepare').waitFor({state:'visible',timeout:30000});
    await page.locator('#offlinePrepare').click();
    await page.waitForFunction(()=>document.querySelector('#offlineStatus').textContent.includes('Offline copy saved'),{},{timeout:120000});
