@@ -195,3 +195,15 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
 @media(max-width:400px){.planform{grid-template-columns:minmax(0,1fr)}.plantoday{padding:12px}.plantoday button{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media(forced-colors:active){.choice.selected,.palette .current,.categorytabs button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:2px}.progress>div{background:Highlight}}
+
+
+/* Final navigation and theme consistency */
+:root{--warning:#875b0d}
+:root[data-theme=dark]{--warning:#efc36d}
+.headnav button[aria-current=page]{color:var(--accent);background:var(--soft)}
+.headnav button[aria-current=page]:hover{border-color:var(--accent)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.certcard h3,.pagehead h1,.questionpanel h2{overflow-wrap:anywhere}
+fieldset{min-width:0}
+#app{scroll-margin-top:88px}
+@media(max-width:400px){.headnav button[aria-current=page]{box-shadow:inset 0 -2px var(--accent)}}
