@@ -344,3 +344,67 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  :where(button,input,select,a,summary):focus-visible{scroll-margin:76px 0 145px}
 }
 @media(max-width:360px){.catalog-title .quietlink{font-size:11px}.catalog-title h1{font-size:25px}.certmain{gap:8px}.certmonogram{width:30px;height:30px;font-size:11px}.certbody strong{font-size:14px}.examquick button{min-width:32px}.examtop{gap:4px}.studytools .filterfield{flex-basis:100%}.questionactions button{font-size:12px}}
+
+
+/* Mobile workspace refinement: compact setup, native navigator sheet, quick review. */
+.pagehead .eyebrow:empty{display:none}
+.setup-facts{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--muted);font-size:13px;margin:-5px 0 18px}
+.setup-facts span+span:before{content:'·';margin-right:12px;color:var(--muted)}
+.setup-session .modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.setup-session .mode{align-items:center;min-width:0;padding:12px}
+.setup-session .mode>span{min-width:0}
+.setup-session .mode:nth-child(n+3){grid-column:1/-1;min-height:44px;padding:7px 10px}
+.setup-session .mode:nth-child(n+3)>span{display:flex;align-items:center;gap:8px;flex:1;justify-content:space-between}
+.setup-session .mode:nth-child(n+3) small{margin:0;white-space:nowrap}
+.setup-session .mode.unavailable{opacity:.55;background:transparent}
+.setup-start{display:flex;align-items:center;gap:16px;padding-top:10px}
+.setup-start span{color:var(--muted);font-size:12px;flex:1}
+.setup-start #begin{width:auto;flex:1;margin:0}
+.navigator-sheet{padding:0;max-height:min(80dvh,720px);width:min(540px,94vw);overflow:auto;border-radius:14px}
+.navigator-sheet .navpanel{position:static;margin:0;border:0;padding:14px 16px 18px;background:var(--panel)}
+.sheet-header{position:sticky;top:0;z-index:2;background:var(--panel);display:flex;align-items:center;justify-content:space-between;padding:6px 16px;border-bottom:1px solid var(--edge)}
+.sheet-close{border:0;font-size:25px;min-width:44px;padding:0}
+.navigator-sheet .palette{max-height:35dvh}
+.section-jumps{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px}
+.section-jumps button{flex:none;font-size:13px;min-height:38px;padding:7px 12px;border-radius:7px}
+.history-title{margin:22px 0 10px}
+#answerReview,.planpanel,.progresssummary,.historylist,.portability{scroll-margin-top:75px}
+.result-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.result-actions button{min-width:0}
+.resultpanel .score{font-size:clamp(48px,6vw,74px);letter-spacing:-.06em}
+@media(max-width:780px){
+ .setup-facts{font-size:12px;margin:-4px 0 12px;gap:4px 9px}
+ .setup-facts span+span:before{margin-right:7px}
+ .setup-session{background:transparent;border:0;padding:0}
+ .setup-session h2{font-size:17px;margin-bottom:7px}
+ .setup-session>p{margin:0 0 10px}
+ .setup-session .modes{gap:6px;margin-bottom:12px}
+ .setup-session .mode{background:var(--panel);padding:10px;gap:7px}
+ .setup-session .mode:has(input:checked){background:var(--soft)}
+ .setup-session .mode strong{font-size:14px;line-height:1.25}
+ .setup-session .mode small{font-size:11px}
+ .setup-session .mode:nth-child(n+3){padding:7px 10px;min-height:43px}
+ .setup-session .mode:nth-child(n+3) strong{font-size:13px}
+ .setup-session legend{font-size:13px;margin-bottom:4px}
+ .setup-session .field{gap:5px;margin-bottom:8px;font-size:13px}
+ .setup-session #examSettings>p{font-size:11px;margin-bottom:8px}
+ body[data-screen=setup] main{padding-bottom:160px}
+ .setup-start{position:fixed;bottom:calc(62px + env(safe-area-inset-bottom,0px));left:0;right:0;z-index:40;padding:8px 14px;background:var(--panel);border-top:1px solid var(--edge);gap:10px}
+ .setup-start #begin{min-height:46px;flex:1.15;font-size:14px}
+ .navigator-sheet{position:fixed;inset:auto 0 0;margin:0;width:100%;max-width:none;border-radius:14px 14px 0 0;border-bottom:0;max-height:80dvh;padding-bottom:env(safe-area-inset-bottom,0px)}
+ .navigator-sheet .palette{grid-template-columns:repeat(6,minmax(0,1fr));max-height:32dvh}
+ .navigator-sheet .navpanel{padding:10px 14px 16px}
+ .navigator-sheet .shortcuthelp{margin-top:6px}
+ .resultpanel .score{font-size:54px;margin:7px 0}
+ .resultpanel .resultmetrics{margin:12px 0}
+ .result-actions button{min-height:42px;padding:8px}
+ .resultinsights .progressmetrics{gap:7px}
+ .reviewhead{margin-top:20px}
+ .review summary{display:grid;grid-template-columns:1fr;gap:5px}
+ .review summary .tag{justify-self:start}
+ .section-jumps{margin-right:-14px;padding-right:14px}
+ .section-jumps button{min-height:38px}
+ .progresssummary,.planpanel,.analyticsfilters,.certanalytics{margin-bottom:12px}
+ .history-title{font-size:17px}
+}
+@media(max-width:360px){.setup-session .mode{gap:6px;padding:8px}.setup-session .mode strong{font-size:13px}.setup-session .mode small{font-size:10px}.navigator-sheet .palette{grid-template-columns:repeat(5,minmax(0,1fr))}}

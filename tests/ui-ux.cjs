@@ -45,6 +45,8 @@ const server=http.createServer((req,res)=>{
    await page.locator('#resetFilters').click();
    await page.locator('#search').fill('foundation itil');
    await page.locator('[data-cert="itil"]').click();
+   if(viewport.width<=780){const start=await page.locator('#begin').boundingBox();assert(start&&start.y+start.height<=viewport.height-45);}
+   await capture(page,'exam-setup',viewport);
    await page.locator('input[value=study]').check();
    const domain=await page.locator('#studyDomain option').nth(1).getAttribute('value');
    await page.locator('#studyDomain').selectOption(domain);
@@ -52,6 +54,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#begin').click();
    if(viewport.width<=780){assert(await page.locator('#quickExit').isVisible());assert(await page.locator('#jumpNav').isVisible());const next=await page.locator('#next').boundingBox();assert(next&&next.y+next.height<=viewport.height);}
    await capture(page,'study-question',viewport);
+   if(viewport.width<=780){await page.locator('#jumpNav').click();assert(await page.locator('.navigator-sheet').isVisible());await capture(page,'navigator-sheet',viewport);await page.locator('.sheet-close').click();assert.equal(await page.locator('.navigator-sheet').count(),0);}
    const state=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')));
    assert(state.items.length>0&&state.items.every(q=>q.domain===domain));
    await page.locator('[data-answer="0"]').focus();
