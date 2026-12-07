@@ -139,3 +139,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14F cloud and infrastructure source
 
 415 normalized CC BY 4.0 practice candidates from [PatrickWiloak/cloud-zero-to-hero](https://github.com/PatrickWiloak/cloud-zero-to-hero), pinned 794fd0827ea7d2994515f9e05249e7ec42342377. Attribution, full license, adaptation notices, answer rationales and references retained. Unmapped source objectives, independent version/technical review pending. Practical-track questions are theory diagnostics, not hands-on exams. See `imports/V14F-MANIFEST.json`.
+
+## V14G GCP and ISC2 expansion
+
+462 original MIT practice candidates from [GCP PCA](https://github.com/sanda82/gcp-pca) and [ISC2 CC simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator). Pinned revisions and notices retained. Case-study-dependent PCA questions excluded; ISC2 items are not claimed as validated for the current adaptive blueprint. See `imports/V14G-MANIFEST.json`.

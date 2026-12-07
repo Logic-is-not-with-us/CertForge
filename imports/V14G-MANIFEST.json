@@ -1,0 +1,37 @@
+{
+  "version": "14g",
+  "baseline": "4edff569aa998ac82f23dcc95be8f2a024f7100b",
+  "staged": 462,
+  "files": [
+    "questions-licensed-v14g-gcpca-1.js",
+    "questions-licensed-v14g-gcpca-2.js",
+    "questions-licensed-v14g-gcpca-3.js",
+    "questions-licensed-v14g-cc-1.js",
+    "questions-licensed-v14g-cc-2.js",
+    "questions-licensed-v14g-cc-3.js",
+    "questions-licensed-v14g-cc-4.js"
+  ],
+  "tracks": [
+    {
+      "track": "gcpca",
+      "source": "sanda82/gcp-pca",
+      "revision": "2029d44ebfab93f17043bd9201ffbdb38beef719",
+      "path": "questions_js.txt",
+      "found": 300,
+      "accepted": 212,
+      "excluded": 88
+    },
+    {
+      "track": "cc",
+      "source": "MRG-Hazmatz/isc2-cc-exam-simulator",
+      "revision": "325e95cd84bb367d9b2f57b7280f4ec40d0112eb",
+      "path": "src/data/questions.js",
+      "found": 250,
+      "accepted": 250,
+      "excluded": 0
+    }
+  ],
+  "license": "MIT",
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Parsed static data without execution. GCP case-study items deferred until case context is supported and licensed. Official version and technical review pending."
+}
