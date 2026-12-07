@@ -503,3 +503,21 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .historylist{gap:6px}
  .historyrow{border-radius:8px}
 }
+
+
+/* Mobile9: restrained provider identifiers and clear theme controls. */
+#theme{display:grid;place-items:center}
+#theme svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.certmonogram{background:#edf0f3;color:#455369;font-size:12px;font-weight:700}
+.certmonogram[data-provider="microsoft"]{background:#e7eff9;color:#205c9e}
+.certmonogram[data-provider="amazon-web-services"],.certmonogram[data-provider="aws"]{background:#f9ecdc;color:#8d4b08}
+.certmonogram[data-provider="google-cloud"]{background:#e5eefb;color:#275b9c}
+.certmonogram[data-provider="peoplecert"]{background:#f0e9fa;color:#6343a3}
+.certmonogram[data-provider="pmi"]{background:#eee9fa;color:#604294}
+.certmonogram[data-provider="isc2"],.certmonogram[data-provider="isaca"]{background:#e4f1ed;color:#21644d}
+:root[data-theme=dark] .certmonogram{background:#303844;color:#c5d2e6}
+:root[data-theme=dark] .certmonogram[data-provider="microsoft"],:root[data-theme=dark] .certmonogram[data-provider="google-cloud"]{background:#243954;color:#a8ccff}
+:root[data-theme=dark] .certmonogram[data-provider="amazon-web-services"],:root[data-theme=dark] .certmonogram[data-provider="aws"]{background:#4b3621;color:#ffd19a}
+:root[data-theme=dark] .certmonogram[data-provider="peoplecert"],:root[data-theme=dark] .certmonogram[data-provider="pmi"]{background:#403352;color:#d7c1ff}
+:root[data-theme=dark] .certmonogram[data-provider="isc2"],:root[data-theme=dark] .certmonogram[data-provider="isaca"]{background:#243e37;color:#9de4c7}
+@media(max-width:780px){.certmonogram{border-radius:7px}.certprovider{font-size:11px}.certbody strong{font-weight:650}.certmeta{font-variant-numeric:tabular-nums}}

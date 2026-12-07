@@ -34,6 +34,8 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('#extraFilters').isHidden());
    await capture(page,'library-light',viewport);
    await page.locator('#theme').click();
+   assert.equal(await page.locator('#theme').getAttribute('aria-label'),'Switch to light mode');
+   assert.equal(await page.locator('meta[name=theme-color]').getAttribute('content'),'#191d24');
    await capture(page,'library-dark',viewport);
    await page.locator('#theme').click();
    await page.locator('[data-favorite="itil"]').click();
