@@ -1,0 +1,112 @@
+{
+  "version": "14b",
+  "baseline": "8fa83b52eeba67d2c8344a95d961bf047e790dea",
+  "staged": 500,
+  "files": [
+    "questions-licensed-v14b-awsassoc-1.js",
+    "questions-licensed-v14b-awsassoc-2.js",
+    "questions-licensed-v14b-awsassoc-3.js",
+    "questions-licensed-v14b-awsassoc-4.js",
+    "questions-licensed-v14b-awssec-1.js",
+    "questions-licensed-v14b-awssec-2.js",
+    "questions-licensed-v14b-awssec-3.js",
+    "questions-licensed-v14b-awssec-4.js",
+    "questions-licensed-v14b-awssec-5.js",
+    "questions-licensed-v14b-awssec-6.js"
+  ],
+  "tracks": [
+    {
+      "track": "awsassoc",
+      "path": "data/d1.js",
+      "source": "zghanw/aws-solutions-architect-associate",
+      "revision": "68976650414b8465af0383ef51fc88d5618310ae",
+      "domain": "Design Secure Architectures",
+      "found": 60,
+      "accepted": 60
+    },
+    {
+      "track": "awsassoc",
+      "path": "data/d2.js",
+      "source": "zghanw/aws-solutions-architect-associate",
+      "revision": "68976650414b8465af0383ef51fc88d5618310ae",
+      "domain": "Design Resilient Architectures",
+      "found": 52,
+      "accepted": 52
+    },
+    {
+      "track": "awsassoc",
+      "path": "data/d3.js",
+      "source": "zghanw/aws-solutions-architect-associate",
+      "revision": "68976650414b8465af0383ef51fc88d5618310ae",
+      "domain": "Design High-Performing Architectures",
+      "found": 48,
+      "accepted": 48
+    },
+    {
+      "track": "awsassoc",
+      "path": "data/d4.js",
+      "source": "zghanw/aws-solutions-architect-associate",
+      "revision": "68976650414b8465af0383ef51fc88d5618310ae",
+      "domain": "Design Cost-Optimized Architectures",
+      "found": 40,
+      "accepted": 40
+    },
+    {
+      "track": "awssec",
+      "path": "data/d1.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Detection",
+      "found": 50,
+      "accepted": 50
+    },
+    {
+      "track": "awssec",
+      "path": "data/d2.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Incident Response",
+      "found": 50,
+      "accepted": 50
+    },
+    {
+      "track": "awssec",
+      "path": "data/d3.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Infrastructure Security",
+      "found": 50,
+      "accepted": 50
+    },
+    {
+      "track": "awssec",
+      "path": "data/d4.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Identity and Access Management",
+      "found": 50,
+      "accepted": 50
+    },
+    {
+      "track": "awssec",
+      "path": "data/d5.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Data Protection",
+      "found": 50,
+      "accepted": 50
+    },
+    {
+      "track": "awssec",
+      "path": "data/d6.js",
+      "source": "zghanw/aws-security-specialty",
+      "revision": "2d6c71b79c7bbcfa279eba87a397060464ada963",
+      "domain": "Security Foundations and Governance",
+      "found": 50,
+      "accepted": 50
+    }
+  ],
+  "license": "MIT",
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Parsed data only, never executed upstream scripts; official domain names match configured catalog weights; all per-option rationales retained; independent review pending."
+}

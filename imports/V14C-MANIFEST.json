@@ -1,0 +1,154 @@
+{
+  "version": "14c",
+  "baseline": "132e70fba37060c81a369cbd46c84c114e08d452",
+  "source": "Bazeeza/Comptia-Exam-Practice",
+  "revision": "71c87ad02f8345a1745c8832fa95de73ca5d6990",
+  "license": "MIT",
+  "staged": 543,
+  "files": [
+    "questions-licensed-v14c-network-1.js",
+    "questions-licensed-v14c-network-2.js",
+    "questions-licensed-v14c-network-3.js",
+    "questions-licensed-v14c-network-4.js",
+    "questions-licensed-v14c-network-5.js",
+    "questions-licensed-v14c-secplus-1.js",
+    "questions-licensed-v14c-secplus-2.js",
+    "questions-licensed-v14c-secplus-3.js",
+    "questions-licensed-v14c-secplus-4.js",
+    "questions-licensed-v14c-secplus-5.js"
+  ],
+  "tracks": [
+    {
+      "track": "network",
+      "path": "Network+-Exam-Practice/data/domain-1.json",
+      "exam": "N10-009",
+      "domain": "Networking Concepts",
+      "found": 140,
+      "accepted": 60,
+      "excluded": {
+        "drill": 76,
+        "structured": 4,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "network",
+      "path": "Network+-Exam-Practice/data/domain-2.json",
+      "exam": "N10-009",
+      "domain": "Network Implementation",
+      "found": 74,
+      "accepted": 52,
+      "excluded": {
+        "drill": 20,
+        "structured": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "network",
+      "path": "Network+-Exam-Practice/data/domain-3.json",
+      "exam": "N10-009",
+      "domain": "Network Operations",
+      "found": 76,
+      "accepted": 50,
+      "excluded": {
+        "drill": 24,
+        "structured": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "network",
+      "path": "Network+-Exam-Practice/data/domain-4.json",
+      "exam": "N10-009",
+      "domain": "Network Security",
+      "found": 55,
+      "accepted": 38,
+      "excluded": {
+        "drill": 15,
+        "structured": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "network",
+      "path": "Network+-Exam-Practice/data/domain-5.json",
+      "exam": "N10-009",
+      "domain": "Network Troubleshooting",
+      "found": 73,
+      "accepted": 62,
+      "excluded": {
+        "drill": 8,
+        "structured": 3,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "secplus",
+      "path": "Security+-Exam-Practice/data/domain-1.json",
+      "exam": "SY0-801",
+      "domain": "General Security Concepts",
+      "found": 55,
+      "accepted": 43,
+      "excluded": {
+        "drill": 10,
+        "structured": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "secplus",
+      "path": "Security+-Exam-Practice/data/domain-2.json",
+      "exam": "SY0-801",
+      "domain": "Threats, Vulnerabilities, and Attacks",
+      "found": 98,
+      "accepted": 68,
+      "excluded": {
+        "drill": 27,
+        "structured": 3,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "secplus",
+      "path": "Security+-Exam-Practice/data/domain-3.json",
+      "exam": "SY0-801",
+      "domain": "Security Architecture",
+      "found": 70,
+      "accepted": 53,
+      "excluded": {
+        "drill": 15,
+        "structured": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "secplus",
+      "path": "Security+-Exam-Practice/data/domain-4.json",
+      "exam": "SY0-801",
+      "domain": "Security Operations",
+      "found": 117,
+      "accepted": 74,
+      "excluded": {
+        "drill": 37,
+        "structured": 6,
+        "invalid": 0
+      }
+    },
+    {
+      "track": "secplus",
+      "path": "Security+-Exam-Practice/data/domain-5.json",
+      "exam": "SY0-801",
+      "domain": "Security Program Management and Oversight",
+      "found": 66,
+      "accepted": 43,
+      "excluded": {
+        "drill": 21,
+        "structured": 2,
+        "invalid": 0
+      }
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Excluded quick drills and unsupported PBQs. Text exhibits retained in question text. Source objective/difficulty tags preserved, not independently calibrated. Official objectives checked 2026-12-07."
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "scopeTracks": 74,
+  "acceptedItemsPerMajorRelease": 10000,
+  "longTermItems": 60000,
+  "minimumDisjointForms": 5,
+  "preferredDisjointForms": 10,
+  "baseline": {
+    "commit": "5ab2eefa35bd560104cf366494f67ac716c47a10",
+    "activeQuestions": 9166,
+    "ciRun": 47882522992
+  },
+  "rules": {
+    "countOnlyDistinctItems": true,
+    "doNotInventOfficialParameters": true,
+    "prioritizeUndersizedBanks": true,
+    "requireIndependentReviewForFidelityClaim": true
+  }
+}

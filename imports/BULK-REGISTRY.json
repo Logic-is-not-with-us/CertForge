@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "targetPerBatch": 5000,
+  "targetPerBatch": 10000,
   "baseline": 4124,
   "batches": [
     {
@@ -141,6 +141,40 @@
       "staged": 28,
       "files": [
         "questions-licensed-v14a-1.js"
+      ]
+    },
+    {
+      "id": "V14B",
+      "manifest": "imports/V14B-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v14b-awsassoc-1.js",
+        "questions-licensed-v14b-awsassoc-2.js",
+        "questions-licensed-v14b-awsassoc-3.js",
+        "questions-licensed-v14b-awsassoc-4.js",
+        "questions-licensed-v14b-awssec-1.js",
+        "questions-licensed-v14b-awssec-2.js",
+        "questions-licensed-v14b-awssec-3.js",
+        "questions-licensed-v14b-awssec-4.js",
+        "questions-licensed-v14b-awssec-5.js",
+        "questions-licensed-v14b-awssec-6.js"
+      ]
+    },
+    {
+      "id": "V14C",
+      "manifest": "imports/V14C-MANIFEST.json",
+      "staged": 543,
+      "files": [
+        "questions-licensed-v14c-network-1.js",
+        "questions-licensed-v14c-network-2.js",
+        "questions-licensed-v14c-network-3.js",
+        "questions-licensed-v14c-network-4.js",
+        "questions-licensed-v14c-network-5.js",
+        "questions-licensed-v14c-secplus-1.js",
+        "questions-licensed-v14c-secplus-2.js",
+        "questions-licensed-v14c-secplus-3.js",
+        "questions-licensed-v14c-secplus-4.js",
+        "questions-licensed-v14c-secplus-5.js"
       ]
     }
   ]

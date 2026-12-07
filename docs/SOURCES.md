@@ -107,3 +107,11 @@ Added 2,500 staged Google Professional Cloud Security Engineer practice items fr
 ## V13E/F recovery continuation
 
 The previously completed V13 corpus and UI release were verified against the main branch and successful CI. Added 179 MIT Certilum candidates for CGEIT, CISA, CISM, CRISC, SAA-C03 and Google ACE, with source domains explicitly unmapped pending current blueprint review; 142 CC BY 4.0 candidates from security-zero-to-hero for CC, SSCP, CCSP, CKS and CISSP. Five items expressly targeting the future April 2027 CISSP outline were excluded. One additional CISSP row and one CISA row were not normalized. Full license notices and per-item source attribution are retained. No confidential historical exam items are claimed.
+
+## V14B AWS expansion
+
+500 original practice candidates from zghanw's MIT-licensed [SAA-C03](https://github.com/zghanw/aws-solutions-architect-associate) and [SCS-C03](https://github.com/zghanw/aws-security-specialty) banks, pinned revisions in `imports/V14B-MANIFEST.json`. Upstream declares no actual exam, paid course, or dump questions. All option rationales retained; domain labels match existing verified blueprint configuration. Independent technical/semantic duplicate review remains pending. Final exact acceptance is reconciled in CI.
+
+## V14C CompTIA expansion
+
+543 normalized original MIT practice candidates from [Bazeeza/Comptia-Exam-Practice](https://github.com/Bazeeza/Comptia-Exam-Practice), pinned 71c87ad02f8345a1745c8832fa95de73ca5d6990. Quick drills and unsupported PBQs excluded. Text exhibits, source objective and difficulty tags, and answer rationales retained. Network+ N10-009 and Security+ SY0-801 official objective documents verify maximum 90 items, 90 minutes and domain weights; the catalog configures a 90-item maximum-length approximation. PBQ counts and scaled scoring are not reproduced; older unmapped content is not counted toward weighted form capacity. See `imports/V14C-MANIFEST.json` for exact source counts and exclusions. Independent technical review pending.
