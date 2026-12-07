@@ -15175,6 +15175,1248 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
       ]
+    },
+    {
+      "id": "crisc-082",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A control is expected to reduce annual loss from 180,000 to 60,000 and costs 85,000 per year. What is the estimated net annual benefit?",
+      "options": [
+        "35,000",
+        "120,000",
+        "95,000",
+        "25,000"
+      ],
+      "answer": "35,000",
+      "explanation": "Expected loss reduction of 120,000 minus annual control cost of 85,000 gives 35,000, ignoring other impacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-083",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A firm can discontinue a low-value service rather than implement expensive controls. Which response is represented if it stops the activity entirely?",
+      "options": [
+        "Avoidance",
+        "Transfer",
+        "Mitigation",
+        "Acceptance"
+      ],
+      "answer": "Avoidance",
+      "explanation": "Avoidance removes the activity producing the exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-084",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A company buys cyber insurance with a deductible and exclusions. What must the practitioner evaluate?",
+      "options": [
+        "Retained exposure, exclusions, limits and insurer dependencies",
+        "Assume all cyber risk has been transferred",
+        "Replace security controls with policy renewal",
+        "Treat the premium as the maximum possible loss"
+      ],
+      "answer": "Retained exposure, exclusions, limits and insurer dependencies",
+      "explanation": "Insurance transfers specified financial consequences, not all risk or accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-085",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A business proposes accepting a risk because treatment costs exceed expected loss. What is still necessary?",
+      "options": [
+        "Check mandatory obligations, tail consequences, tolerance and approval authority",
+        "Approve whenever treatment is more expensive than mean loss",
+        "Require the control regardless of consequences",
+        "Remove the risk from the register"
+      ],
+      "answer": "Check mandatory obligations, tail consequences, tolerance and approval authority",
+      "explanation": "Cost-benefit is one consideration; risk acceptance must satisfy applicable boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-086",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A mitigation plan lowers one risk but creates a material dependency on a sole supplier. What should the practitioner do?",
+      "options": [
+        "Assess secondary exposure and compare net treatment outcomes",
+        "Approve because the original risk decreases",
+        "Record supplier exposure only after an outage",
+        "Ignore secondary risk when caused by a control"
+      ],
+      "answer": "Assess secondary exposure and compare net treatment outcomes",
+      "explanation": "Treatment can introduce new risk that must be evaluated.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-087",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "An approved control will take six months to implement. Current exposure exceeds tolerance. What should be established?",
+      "options": [
+        "Interim safeguards or authorized time-bound acceptance and escalation",
+        "Immediately record the target rating as actual residual risk",
+        "Wait for deployment without monitoring",
+        "Treat project approval as risk acceptance"
+      ],
+      "answer": "Interim safeguards or authorized time-bound acceptance and escalation",
+      "explanation": "Exposure remains until effective controls operate; interim risk needs an authorized decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-088",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A technology owner proposes transferring risk to a SaaS provider through its service contract. What should be clarified?",
+      "options": [
+        "Which obligations and financial consequences transfer and which remain with the enterprise",
+        "All customer-side responsibilities disappear",
+        "The supplier automatically becomes the enterprise risk owner",
+        "Contracting removes the need for assurance"
+      ],
+      "answer": "Which obligations and financial consequences transfer and which remain with the enterprise",
+      "explanation": "Contracts can allocate responsibilities without eliminating retained enterprise exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-089",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "An approved treatment is repeatedly delayed because no resources are assigned. What is the best response?",
+      "options": [
+        "Escalate the overdue treatment and reassess current exposure and decision options",
+        "Mark it complete because funding was requested",
+        "Reduce the reported severity to avoid escalation",
+        "Replace the owner with internal audit"
+      ],
+      "answer": "Escalate the overdue treatment and reassess current exposure and decision options",
+      "explanation": "Overdue actions can leave material exposure unresolved and require an accountable decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-090",
+      "domain": "Response",
+      "topic": "Treatment",
+      "question": "A mitigation option costs little but makes the underlying process unusable at peak demand. What should determine selection?",
+      "options": [
+        "Risk reduction, operational consequences and alternative control feasibility",
+        "Select the lowest acquisition cost",
+        "Require the option because it reduces technical risk",
+        "Allow the operator to waive the control without review"
+      ],
+      "answer": "Risk reduction, operational consequences and alternative control feasibility",
+      "explanation": "Effective treatment should be proportionate and support business objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-091",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "A payment application allows the same employee to create and approve supplier changes. Which design best addresses the exposure?",
+      "options": [
+        "Independent approval enforced before sensitive changes take effect",
+        "Quarterly review of employee training records",
+        "Encryption of the supplier database alone",
+        "An annual asset count"
+      ],
+      "answer": "Independent approval enforced before sensitive changes take effect",
+      "explanation": "Segregation of duties directly addresses unauthorized or fraudulent changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-092",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "A preventive restriction is technically infeasible on a legacy platform. What should be evaluated?",
+      "options": [
+        "Compensating controls that achieve the objective with acceptable residual risk",
+        "Remove the objective from the risk assessment",
+        "Use the same unsupported technical setting anyway",
+        "Accept every related risk permanently"
+      ],
+      "answer": "Compensating controls that achieve the objective with acceptable residual risk",
+      "explanation": "Compensating safeguards should be evaluated against the underlying objective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-093",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "A control detects a prohibited transaction three days after irrevocable settlement. What is the key design concern?",
+      "options": [
+        "Detection may be too late to prevent unacceptable loss",
+        "Detective controls cannot ever be useful",
+        "The settlement system needs a new user interface",
+        "The alert requires a different color"
+      ],
+      "answer": "Detection may be too late to prevent unacceptable loss",
+      "explanation": "Control timing must suit consequences and available response opportunities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-094",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "An approval workflow can be bypassed through a direct API call. What control improvement addresses the weakness?",
+      "options": [
+        "Enforce authorization at the service boundary for all relevant transaction paths",
+        "Add another approval button to the interface",
+        "Train users to avoid the API",
+        "Review the application's branding"
+      ],
+      "answer": "Enforce authorization at the service boundary for all relevant transaction paths",
+      "explanation": "An effective control must cover alternative paths, not only the visible workflow.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-095",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "A data center uses two redundant UPS units fed by the same unprotected electrical source. What should be evaluated?",
+      "options": [
+        "Whether common-cause failure undermines the resilience objective",
+        "Whether both UPS units have the same manufacturer",
+        "Whether their displays use identical units",
+        "Whether redundancy removes all power risk"
+      ],
+      "answer": "Whether common-cause failure undermines the resilience objective",
+      "explanation": "Redundancy is ineffective against shared failure modes without appropriate safeguards.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-096",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "An organization wants to restrict sensitive production access without blocking urgent incident response. Which approach best balances the objectives?",
+      "options": [
+        "Controlled time-limited elevation with approved emergency access and monitoring",
+        "Permanent administrator access for all responders",
+        "Prohibit emergency access under every circumstance",
+        "Allow shared credentials without accountability"
+      ],
+      "answer": "Controlled time-limited elevation with approved emergency access and monitoring",
+      "explanation": "Just-in-time privileges and governed emergency access can balance security and recovery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-097",
+      "domain": "Response",
+      "topic": "Control design",
+      "question": "A proposed logging control collects sensitive personal information not required for its purpose. What should be addressed?",
+      "options": [
+        "Data minimization, authorized access, retention and control effectiveness",
+        "Collect every available field because logs are useful",
+        "Remove all logging controls",
+        "Permit unlimited retention for every log"
+      ],
+      "answer": "Data minimization, authorized access, retention and control effectiveness",
+      "explanation": "Control design should account for privacy obligations and proportionality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-098",
+      "domain": "Response",
+      "topic": "Control ownership",
+      "question": "A control owner and risk owner disagree about whether a control is effective. What should the practitioner facilitate?",
+      "options": [
+        "Evidence-based evaluation and escalation of the resulting residual risk decision if needed",
+        "Let the control owner accept every associated risk",
+        "Ask the auditor to operate the control",
+        "Delete the disputed assessment"
+      ],
+      "answer": "Evidence-based evaluation and escalation of the resulting residual risk decision if needed",
+      "explanation": "Control operation and acceptance are separate; evidence should inform accountable decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-099",
+      "domain": "Response",
+      "topic": "Control ownership",
+      "question": "A shared identity platform supports multiple business units. Who should own its enterprise-wide technical control operation?",
+      "options": [
+        "A designated platform control owner with defined responsibility, while business risk owners retain their exposure accountability",
+        "Every user independently",
+        "The external auditor",
+        "The supplier's marketing representative"
+      ],
+      "answer": "A designated platform control owner with defined responsibility, while business risk owners retain their exposure accountability",
+      "explanation": "Shared controls need accountable operation without transferring business risk ownership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-100",
+      "domain": "Response",
+      "topic": "Control ownership",
+      "question": "A control is outsourced but the contract does not identify responsibility for testing. What should be established?",
+      "options": [
+        "Assurance obligations, evidence access and accountable oversight",
+        "A permanent assumption that supplier controls work",
+        "An audit prohibition",
+        "A requirement that every employee inspect the supplier's network"
+      ],
+      "answer": "Assurance obligations, evidence access and accountable oversight",
+      "explanation": "Outsourcing needs explicit assurance and accountability arrangements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-101",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A test confirms that an access review procedure exists and is appropriately designed. What further evidence is required to assess operation?",
+      "options": [
+        "Representative executed reviews and resulting corrective actions",
+        "Another unsigned copy of the procedure",
+        "A list of software vendors",
+        "A management statement that reviews are planned"
+      ],
+      "answer": "Representative executed reviews and resulting corrective actions",
+      "explanation": "Operating effectiveness requires evidence of actual execution and outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-102",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A sample of privileged access requests contains one unauthorized grant. What should happen before concluding the population is effective?",
+      "options": [
+        "Investigate the exception, assess its significance and extend testing where appropriate",
+        "Ignore it because most requests passed",
+        "Declare every request unauthorized",
+        "Delete the exception from the sample"
+      ],
+      "answer": "Investigate the exception, assess its significance and extend testing where appropriate",
+      "explanation": "Exceptions need evaluation in the context of population, cause and consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-103",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A control test uses only conditions deliberately selected to produce success. What is the limitation?",
+      "options": [
+        "Evidence does not establish effectiveness under relevant failure or adverse conditions",
+        "The results automatically prove intentional fraud",
+        "Testing should never include successful cases",
+        "The control is necessarily incapable of working"
+      ],
+      "answer": "Evidence does not establish effectiveness under relevant failure or adverse conditions",
+      "explanation": "Representative evidence must include relevant conditions, including plausible failures.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-104",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A patch control is tested by examining scheduled deployment jobs. What additional evidence is most useful?",
+      "options": [
+        "Actual installed versions, failed deployments and population reconciliation",
+        "A longer list of scheduled jobs",
+        "The patch supplier's marketing statement",
+        "An increase in dashboard refresh frequency"
+      ],
+      "answer": "Actual installed versions, failed deployments and population reconciliation",
+      "explanation": "Scheduled work alone does not establish remediation coverage.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-105",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A supplier's assurance report includes exceptions in a control relevant to the enterprise. What should the risk practitioner do?",
+      "options": [
+        "Evaluate the exceptions' applicability, consequences and needed remediation or compensating controls",
+        "Reject all supplier services automatically",
+        "Ignore exceptions if the report has an audit opinion",
+        "Remove the affected risk from the register"
+      ],
+      "answer": "Evaluate the exceptions' applicability, consequences and needed remediation or compensating controls",
+      "explanation": "Assurance exceptions must be assessed against the enterprise's use and risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-106",
+      "domain": "Response",
+      "topic": "Control testing",
+      "question": "A control was tested before a major upgrade changed its logic. What should be done?",
+      "options": [
+        "Revalidate the affected control after the change",
+        "Rely on the previous test without qualification",
+        "Test only unrelated controls",
+        "Assume the upgrade improved effectiveness"
+      ],
+      "answer": "Revalidate the affected control after the change",
+      "explanation": "Material changes may invalidate earlier assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-107",
+      "domain": "Response",
+      "topic": "Control monitoring",
+      "question": "A preventive control records denied attempts but no successful exceptions. What should monitoring verify?",
+      "options": [
+        "Completeness of coverage and whether bypass routes or authorized exceptions are captured",
+        "Only the number of denied attempts",
+        "Whether the dashboard is aesthetically consistent",
+        "Whether the control generates fewer messages each month"
+      ],
+      "answer": "Completeness of coverage and whether bypass routes or authorized exceptions are captured",
+      "explanation": "A partial metric may conceal unmonitored paths.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-108",
+      "domain": "Response",
+      "topic": "Control monitoring",
+      "question": "A control owner reports 99% compliance but the omitted 1% contains all critical systems. What should be improved?",
+      "options": [
+        "Risk-weighted segmentation and visibility of critical exceptions",
+        "Round 99% to 100%",
+        "Exclude critical systems permanently",
+        "Report only aggregate compliance"
+      ],
+      "answer": "Risk-weighted segmentation and visibility of critical exceptions",
+      "explanation": "Aggregate metrics can conceal material exposure concentrated in critical assets.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-109",
+      "domain": "Response",
+      "topic": "Control monitoring",
+      "question": "An access policy requires quarterly reviews, and a KCI shows 100% completed. What outcome should also be checked?",
+      "options": [
+        "Whether inappropriate access was identified and removed promptly",
+        "Whether the spreadsheet has a consistent filename",
+        "Whether every reviewer completed the same training course",
+        "Whether reviews were initiated in alphabetical order"
+      ],
+      "answer": "Whether inappropriate access was identified and removed promptly",
+      "explanation": "Completion is a useful activity indicator but does not prove corrective effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-110",
+      "domain": "Response",
+      "topic": "Control monitoring",
+      "question": "A key control indicator falls below threshold after a system migration. What should happen?",
+      "options": [
+        "Investigate the cause, assess exposure and follow the escalation and remediation process",
+        "Raise the threshold to restore green status",
+        "Wait for the next yearly audit",
+        "Remove the migrated system from measurement"
+      ],
+      "answer": "Investigate the cause, assess exposure and follow the escalation and remediation process",
+      "explanation": "Threshold breaches are intended to trigger accountable action.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-111",
+      "domain": "Response",
+      "topic": "KRI",
+      "question": "Which measure is most directly a risk indicator for supplier concentration?",
+      "options": [
+        "Proportion of critical service capacity dependent on a single provider",
+        "Number of procurement meetings",
+        "Total number of supplier invoices",
+        "Number of contract templates"
+      ],
+      "answer": "Proportion of critical service capacity dependent on a single provider",
+      "explanation": "The concentration measure indicates exposure to common provider failure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-112",
+      "domain": "Response",
+      "topic": "KRI",
+      "question": "Which measure is best suited to indicate growing ransomware recovery exposure?",
+      "options": [
+        "Percentage of critical recovery points failing integrity or restore validation",
+        "Number of backup jobs initiated",
+        "Number of backup software licenses",
+        "Total storage purchased"
+      ],
+      "answer": "Percentage of critical recovery points failing integrity or restore validation",
+      "explanation": "Failed validation indicates reduced recoverability and increased exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-113",
+      "domain": "Response",
+      "topic": "KRI",
+      "question": "A risk dashboard shows average remediation time improving while the oldest critical vulnerabilities remain open. What should be added?",
+      "options": [
+        "Age distribution and overdue critical exposure",
+        "A higher target for average speed alone",
+        "Only total vulnerability counts",
+        "The purchase price of endpoint software"
+      ],
+      "answer": "Age distribution and overdue critical exposure",
+      "explanation": "Tail and critical exceptions can matter more than the aggregate average.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-114",
+      "domain": "Response",
+      "topic": "KRI",
+      "question": "A KRI has no assigned owner, threshold or response procedure. What is the principal weakness?",
+      "options": [
+        "It cannot reliably trigger accountable risk decisions",
+        "It necessarily measures the wrong phenomenon",
+        "It must be converted to a financial KPI",
+        "It should be published more frequently"
+      ],
+      "answer": "It cannot reliably trigger accountable risk decisions",
+      "explanation": "An indicator needs ownership and action criteria to support management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-115",
+      "domain": "Response",
+      "topic": "KRI",
+      "question": "A threshold is breached repeatedly during predictable seasonal demand. What should be evaluated?",
+      "options": [
+        "Whether the threshold and response remain aligned with risk criteria and seasonal exposure",
+        "Automatically disable the KRI during every peak period",
+        "Raise the threshold without review",
+        "Classify all breaches as false positives"
+      ],
+      "answer": "Whether the threshold and response remain aligned with risk criteria and seasonal exposure",
+      "explanation": "Threshold changes need evidence and governed alignment with risk tolerance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-116",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "An executive risk report combines inherent, current residual and target scores without labels. What is the best correction?",
+      "options": [
+        "Distinguish assessment states, dates and assumptions clearly",
+        "Use only the lowest score for each risk",
+        "Average all three scores",
+        "Replace all scores with control counts"
+      ],
+      "answer": "Distinguish assessment states, dates and assumptions clearly",
+      "explanation": "Different assessment states answer different questions; conflating them misleads decision makers.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-117",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "A board asks for an aggregate risk figure from incomparable ordinal scales. What should the practitioner recommend?",
+      "options": [
+        "Normalize criteria where feasible and present limitations or scenarios rather than false precision",
+        "Add all ordinal scores and report them as currency",
+        "Average departmental scores without qualification",
+        "Exclude every department with high ratings"
+      ],
+      "answer": "Normalize criteria where feasible and present limitations or scenarios rather than false precision",
+      "explanation": "Aggregation must respect scale properties and uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-118",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "A critical risk is accepted by an authorized owner but exceeds a reporting threshold. Should it be removed from the dashboard?",
+      "options": [
+        "No; acceptance does not eliminate exposure or reporting obligations",
+        "Yes; approved risks no longer exist",
+        "Yes; acceptance replaces ongoing monitoring",
+        "Only if the control cost is documented"
+      ],
+      "answer": "No; acceptance does not eliminate exposure or reporting obligations",
+      "explanation": "Accepted risk remains subject to monitoring and relevant reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-119",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "A treatment dashboard lists all actions as green, but control tests reveal they have not reduced the identified exposure. What should reporting emphasize?",
+      "options": [
+        "Actual effectiveness, residual exposure and corrective decisions",
+        "Percentage of actions administratively closed",
+        "Number of purchase orders approved",
+        "The original target risk rating as fact"
+      ],
+      "answer": "Actual effectiveness, residual exposure and corrective decisions",
+      "explanation": "Risk reporting should reflect treatment outcomes, not activity completion alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-120",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "A report states that risk decreased after a scoring-method change. What should be disclosed?",
+      "options": [
+        "Methodology change and comparable recalculated results where possible",
+        "Only the new lower scores",
+        "A statement that every control improved",
+        "The names of all report designers"
+      ],
+      "answer": "Methodology change and comparable recalculated results where possible",
+      "explanation": "Changes in measurement may create apparent improvement without a real change in exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-121",
+      "domain": "Response",
+      "topic": "Reporting",
+      "question": "A severe supplier risk requires a decision by the board next week. What information is most useful?",
+      "options": [
+        "Business impact, current exposure, options, uncertainty and a clear decision request",
+        "Raw technical logs without context",
+        "The supplier's full product catalog",
+        "A summary only after the meeting"
+      ],
+      "answer": "Business impact, current exposure, options, uncertainty and a clear decision request",
+      "explanation": "Decision-oriented reporting should provide actionable evidence before the decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-122",
+      "domain": "Response",
+      "topic": "Review",
+      "question": "An accepted risk is scheduled for annual review, but a new exploit materially increases its likelihood today. What should occur?",
+      "options": [
+        "Trigger event-driven reassessment and review the acceptance",
+        "Wait for the annual review date",
+        "Retain the rating to preserve trends",
+        "Ask the control operator to delete the exploit information"
+      ],
+      "answer": "Trigger event-driven reassessment and review the acceptance",
+      "explanation": "Material changes can invalidate earlier acceptance assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-123",
+      "domain": "Response",
+      "topic": "Review",
+      "question": "After a control is retired, the risk register still assumes its reduction in likelihood. What should be corrected?",
+      "options": [
+        "Recalculate residual risk using the controls that remain effective",
+        "Maintain the old score until the next annual audit",
+        "Record the retired control as a compensating safeguard",
+        "Remove the risk because one control was retired"
+      ],
+      "answer": "Recalculate residual risk using the controls that remain effective",
+      "explanation": "Risk assessment must reflect the current control environment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-124",
+      "domain": "Technology",
+      "topic": "Architecture",
+      "question": "An organization connects an acquired network directly to its trusted network before assessing identity and security controls. What exposure should be evaluated first?",
+      "options": [
+        "Uncontrolled trust relationships and paths to critical assets",
+        "The acquired office's furniture costs",
+        "The number of printers in each network",
+        "The branding of network equipment"
+      ],
+      "answer": "Uncontrolled trust relationships and paths to critical assets",
+      "explanation": "Integration can introduce inherited trust and lateral access exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-125",
+      "domain": "Technology",
+      "topic": "Architecture",
+      "question": "Two applications have independent network zones but use the same unrestricted deployment credential. What is the key risk?",
+      "options": [
+        "A shared privileged path can undermine isolation",
+        "Different network zones necessarily eliminate credential risk",
+        "Each application must use a separate programming language",
+        "The credential cannot affect deployed software"
+      ],
+      "answer": "A shared privileged path can undermine isolation",
+      "explanation": "Privileged management paths must be included in trust-boundary analysis.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-126",
+      "domain": "Technology",
+      "topic": "Architecture",
+      "question": "A critical service uses a single DNS dependency with no recovery alternative. What should be assessed?",
+      "options": [
+        "Impact of dependency failure and achievable resilience arrangements",
+        "Only the DNS record naming format",
+        "The number of unrelated application features",
+        "The service's user-interface color"
+      ],
+      "answer": "Impact of dependency failure and achievable resilience arrangements",
+      "explanation": "Critical supporting services can create common failure points.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-127",
+      "domain": "Technology",
+      "topic": "Identity",
+      "question": "A company introduces phishing-resistant authentication but allows weak password recovery. What should be assessed?",
+      "options": [
+        "Whether recovery can bypass the intended authentication assurance",
+        "Only the strength of the main authentication protocol",
+        "The number of login screens",
+        "The age of the recovery help desk"
+      ],
+      "answer": "Whether recovery can bypass the intended authentication assurance",
+      "explanation": "Account recovery should provide assurance proportionate to the account's privileges.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-128",
+      "domain": "Technology",
+      "topic": "Identity",
+      "question": "A service account has broad privileges and uses a long-lived credential in a shared script. What treatment is most appropriate to evaluate?",
+      "options": [
+        "Scoped workload identity or managed credential with rotation and restricted access",
+        "A longer script filename",
+        "A shared password reused by more services",
+        "Disable all monitoring of the account"
+      ],
+      "answer": "Scoped workload identity or managed credential with rotation and restricted access",
+      "explanation": "Least privilege and managed identities can reduce persistent credential exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-129",
+      "domain": "Technology",
+      "topic": "Identity",
+      "question": "An identity provider synchronizes employee status from an inaccurate HR dataset. What risk should be assessed?",
+      "options": [
+        "Automated provisioning and deprovisioning errors arising from authoritative data quality",
+        "The visual layout of the HR form",
+        "The identity provider's geographic branding",
+        "The number of identity policies alone"
+      ],
+      "answer": "Automated provisioning and deprovisioning errors arising from authoritative data quality",
+      "explanation": "Automation inherits inaccurate source data, affecting access lifecycle decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-130",
+      "domain": "Technology",
+      "topic": "Cloud",
+      "question": "A cloud provider offers infrastructure resilience but the customer configures a single-zone data tier. Who should assess the customer's workload resilience?",
+      "options": [
+        "The enterprise workload and risk owners under the applicable shared-responsibility model",
+        "Only the cloud provider's support team",
+        "The provider's external marketing department",
+        "No one because infrastructure is outsourced"
+      ],
+      "answer": "The enterprise workload and risk owners under the applicable shared-responsibility model",
+      "explanation": "Shared responsibility requires customers to assess their own architecture and configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-131",
+      "domain": "Technology",
+      "topic": "Cloud",
+      "question": "A public object store policy permits broad access despite an internal classification requiring restriction. What should be evaluated?",
+      "options": [
+        "Actual effective authorization, information sensitivity and remediation urgency",
+        "The amount of storage capacity purchased",
+        "The file names used for objects",
+        "The cloud console's theme"
+      ],
+      "answer": "Actual effective authorization, information sensitivity and remediation urgency",
+      "explanation": "Cloud exposure depends on effective policy and data sensitivity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-132",
+      "domain": "Technology",
+      "topic": "Cloud",
+      "question": "An enterprise moves from capital expenditure to variable cloud usage charges. Which risk deserves specific monitoring?",
+      "options": [
+        "Cost volatility, unbounded consumption and commitment exposure",
+        "Only physical server depreciation",
+        "Whether all invoices use the same font",
+        "The number of cloud provider logos"
+      ],
+      "answer": "Cost volatility, unbounded consumption and commitment exposure",
+      "explanation": "Consumption-based services introduce financial and resource-governance risks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-133",
+      "domain": "Technology",
+      "topic": "Cloud",
+      "question": "A SaaS provider offers no reliable data export on termination. What should the enterprise assess?",
+      "options": [
+        "Exit feasibility, data portability, continuity and contractual leverage",
+        "Only current monthly subscription cost",
+        "The provider's current customer count",
+        "Whether users like the interface"
+      ],
+      "answer": "Exit feasibility, data portability, continuity and contractual leverage",
+      "explanation": "Vendor lock-in and exit constraints can materially affect lifecycle risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-134",
+      "domain": "Technology",
+      "topic": "Data",
+      "question": "A new analytics system combines records from several sources with inconsistent identifiers. What risk should be assessed?",
+      "options": [
+        "Incorrect linkage, unreliable outputs and decisions based on poor data quality",
+        "Only storage volume",
+        "The number of report pages",
+        "Whether the database is open source"
+      ],
+      "answer": "Incorrect linkage, unreliable outputs and decisions based on poor data quality",
+      "explanation": "Data quality and semantic consistency affect downstream decision reliability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-135",
+      "domain": "Technology",
+      "topic": "Data",
+      "question": "An organization anonymizes records by removing direct identifiers but retains rare combinations of attributes. What should be evaluated?",
+      "options": [
+        "Reidentification likelihood and appropriate protection measures",
+        "Assume anonymity because names are absent",
+        "Treat the data as public automatically",
+        "Delete the assessment because encryption is available"
+      ],
+      "answer": "Reidentification likelihood and appropriate protection measures",
+      "explanation": "Indirect identifiers can still enable reidentification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-136",
+      "domain": "Technology",
+      "topic": "Data",
+      "question": "A system deletes production records but retains indefinite copies in backups and analytics stores. What risk is most relevant?",
+      "options": [
+        "Failure to enforce applicable retention and disposal obligations across copies",
+        "Only production database performance",
+        "The number of backup vendors",
+        "The cost of printing the retention policy"
+      ],
+      "answer": "Failure to enforce applicable retention and disposal obligations across copies",
+      "explanation": "Data lifecycle governance must consider all relevant copies and exceptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-137",
+      "domain": "Technology",
+      "topic": "Data",
+      "question": "Encryption keys for critical backups are stored only in the primary environment. What exposure should be assessed?",
+      "options": [
+        "Loss of recovery capability if the primary environment or keys are unavailable",
+        "The encryption algorithm's name alone",
+        "Whether backup file names are readable",
+        "The color of the recovery dashboard"
+      ],
+      "answer": "Loss of recovery capability if the primary environment or keys are unavailable",
+      "explanation": "Key availability is a recovery dependency as well as a confidentiality concern.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-138",
+      "domain": "Technology",
+      "topic": "SDLC",
+      "question": "A software pipeline deploys dependencies automatically without validating their provenance. What risk is most important?",
+      "options": [
+        "Unauthorized or compromised components entering production through the supply chain",
+        "Too many software commits",
+        "Inconsistent application icon sizes",
+        "The choice of issue-tracking interface"
+      ],
+      "answer": "Unauthorized or compromised components entering production through the supply chain",
+      "explanation": "Dependency provenance and integrity support trusted releases.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-139",
+      "domain": "Technology",
+      "topic": "SDLC",
+      "question": "Developers can bypass mandatory tests and directly release production code. Which risk should be assessed?",
+      "options": [
+        "Unauthorized or insufficiently verified changes reaching production",
+        "Whether automated tests use the same programming language",
+        "The number of project status reports",
+        "The color of the release button"
+      ],
+      "answer": "Unauthorized or insufficiently verified changes reaching production",
+      "explanation": "Bypass paths undermine intended change and quality controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-140",
+      "domain": "Technology",
+      "topic": "SDLC",
+      "question": "A new feature accesses production data in a test environment with weaker controls. What should risk assessment address?",
+      "options": [
+        "Data exposure, purpose limitations and equivalent protection or synthetic alternatives",
+        "Only the time needed to create test cases",
+        "Whether test reports are printed",
+        "The purchase cost of the test server"
+      ],
+      "answer": "Data exposure, purpose limitations and equivalent protection or synthetic alternatives",
+      "explanation": "Nonproduction processing can create additional exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-141",
+      "domain": "Technology",
+      "topic": "Operations",
+      "question": "A monitoring platform loses telemetry from critical endpoints after an upgrade. What should be evaluated?",
+      "options": [
+        "Detection coverage gap, interim safeguards and restoration urgency",
+        "The number of dashboards remaining online",
+        "Whether the upgrade changed the product logo",
+        "The average age of unaffected endpoints"
+      ],
+      "answer": "Detection coverage gap, interim safeguards and restoration urgency",
+      "explanation": "Missing telemetry can delay detection and response for material scenarios.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-142",
+      "domain": "Technology",
+      "topic": "Operations",
+      "question": "A critical batch can be retried after partial completion but does not prevent duplicate transactions. What is the risk?",
+      "options": [
+        "Duplicate or inconsistent business processing after failures",
+        "Loss of the system's public DNS name",
+        "Insufficient wireless coverage",
+        "The absence of a second graphical interface"
+      ],
+      "answer": "Duplicate or inconsistent business processing after failures",
+      "explanation": "Retries need idempotency or reconciliation to preserve transactional integrity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-143",
+      "domain": "Technology",
+      "topic": "Operations",
+      "question": "A system has a low average resource utilization but experiences daily queue saturation. What risk analysis is appropriate?",
+      "options": [
+        "Peak workload, capacity thresholds and service impact",
+        "Average utilization alone",
+        "The processor's original price",
+        "The number of administrative accounts"
+      ],
+      "answer": "Peak workload, capacity thresholds and service impact",
+      "explanation": "Averages can conceal critical periods of saturation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-144",
+      "domain": "Technology",
+      "topic": "Resilience",
+      "question": "A synchronous replication arrangement copies malicious deletions to the standby system. What safeguard should be assessed?",
+      "options": [
+        "Independent protected recovery points and tested restoration",
+        "Add another identical synchronous replica only",
+        "Remove all historic backups",
+        "Use a shared unrestricted backup administrator"
+      ],
+      "answer": "Independent protected recovery points and tested restoration",
+      "explanation": "Replication alone does not protect against replicated corruption or deletion.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-145",
+      "domain": "Technology",
+      "topic": "Resilience",
+      "question": "A recovery environment uses the production identity system, which may be compromised during an incident. What should be assessed?",
+      "options": [
+        "Independent trusted recovery access and credential dependencies",
+        "The number of users in the production directory",
+        "Whether recovery machines use the same desktop wallpaper",
+        "The size of the primary data center"
+      ],
+      "answer": "Independent trusted recovery access and credential dependencies",
+      "explanation": "Shared identity dependencies may prevent safe recovery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-146",
+      "domain": "Technology",
+      "topic": "Resilience",
+      "question": "A service targets a 30-minute RPO but its only backups run every four hours. What risk exists?",
+      "options": [
+        "Potential loss of data beyond approved tolerance",
+        "Guaranteed recovery within 30 minutes",
+        "A mismatch only in server CPU utilization",
+        "No risk because backups exist"
+      ],
+      "answer": "Potential loss of data beyond approved tolerance",
+      "explanation": "Backup frequency alone cannot meet the specified data-loss target.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-147",
+      "domain": "Technology",
+      "topic": "Emerging technology",
+      "question": "An autonomous agent may initiate purchases using an unrestricted API credential. What is most important to assess?",
+      "options": [
+        "Decision authority, transaction limits, oversight and unintended action consequences",
+        "Only its average language accuracy",
+        "The model's release date",
+        "The number of generated summaries"
+      ],
+      "answer": "Decision authority, transaction limits, oversight and unintended action consequences",
+      "explanation": "Autonomous execution creates authority and financial exposure beyond output accuracy.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-148",
+      "domain": "Technology",
+      "topic": "Emerging technology",
+      "question": "A generative AI service retrieves internal documents without preserving source access permissions. What is the principal risk?",
+      "options": [
+        "Cross-user or cross-role disclosure of restricted information",
+        "A decrease in model response length",
+        "Increased image rendering latency",
+        "The number of indexed documents alone"
+      ],
+      "answer": "Cross-user or cross-role disclosure of restricted information",
+      "explanation": "Retrieval should enforce access boundaries of underlying information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-149",
+      "domain": "Technology",
+      "topic": "Emerging technology",
+      "question": "A model's data distribution changes after deployment and its error rate rises for one region. What should be assessed?",
+      "options": [
+        "Performance drift, segment-specific consequences and governed response thresholds",
+        "Only the original validation score",
+        "The number of model parameters",
+        "Whether the region uses a different browser"
+      ],
+      "answer": "Performance drift, segment-specific consequences and governed response thresholds",
+      "explanation": "Ongoing model risk depends on performance in actual conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-150",
+      "domain": "Technology",
+      "topic": "Privacy",
+      "question": "A vendor uses customer support records to train a general-purpose model without a clearly authorized purpose. What should risk assessment address?",
+      "options": [
+        "Processing authority, contractual constraints, retention and potential disclosure or reuse",
+        "Only training speed",
+        "Whether the model's interface is attractive",
+        "The number of vendor employees"
+      ],
+      "answer": "Processing authority, contractual constraints, retention and potential disclosure or reuse",
+      "explanation": "Secondary use of personal or confidential information requires appropriate authorization and safeguards.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
     }
   ],
   "cissp": [
