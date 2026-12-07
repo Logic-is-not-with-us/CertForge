@@ -4386,6 +4386,671 @@ window.BANKS = {
         "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
       ],
       "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-116",
+      "domain": "Incident",
+      "topic": "Readiness",
+      "question": "A company maintains separate incident response and disaster recovery plans. During an exercise, security containment prevents the recovery team from activating its designated environment. What should management do?",
+      "options": [
+        "Reconcile activation criteria, dependencies and decision authority across both plans",
+        "Give the recovery team unconditional priority in every incident",
+        "Require the security team to abandon containment during recovery",
+        "Combine all procedures into one document without reviewing responsibilities"
+      ],
+      "answer": "Reconcile activation criteria, dependencies and decision authority across both plans",
+      "explanation": "Coordinated plans must resolve conflicts between containment, recovery and business priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-117",
+      "domain": "Incident",
+      "topic": "Readiness",
+      "question": "A response plan assumes the corporate email system will be available during a cyber incident. What improvement is most important?",
+      "options": [
+        "Establish and test alternative secure communication channels independent of the affected service",
+        "Increase the size of corporate mailboxes",
+        "Require responders to monitor email more frequently",
+        "Add all employees to the incident distribution list"
+      ],
+      "answer": "Establish and test alternative secure communication channels independent of the affected service",
+      "explanation": "Response communications must remain usable if normal enterprise services are compromised.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-118",
+      "domain": "Incident",
+      "topic": "Readiness",
+      "question": "A security incident playbook defines technical activities but does not say who may order a business service shutdown. What should be added?",
+      "options": [
+        "Defined shutdown authority, escalation criteria and consultation requirements",
+        "A detailed inventory of every firewall rule",
+        "A mandatory approval by every affected employee",
+        "A longer list of detection signatures"
+      ],
+      "answer": "Defined shutdown authority, escalation criteria and consultation requirements",
+      "explanation": "Disruptive actions need clear decision rights and coordination with accountable business and safety owners.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-119",
+      "domain": "Incident",
+      "topic": "Readiness",
+      "question": "A multinational enterprise is developing a common response plan. Local laws impose different notification obligations. What is the best approach?",
+      "options": [
+        "Use a shared response framework with documented jurisdiction-specific procedures and contacts",
+        "Require all locations to follow headquarters notification deadlines",
+        "Allow each analyst to interpret local laws during incidents",
+        "Create entirely independent plans without shared escalation"
+      ],
+      "answer": "Use a shared response framework with documented jurisdiction-specific procedures and contacts",
+      "explanation": "A common framework can coordinate incidents while preserving applicable local obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-120",
+      "domain": "Incident",
+      "topic": "BIA",
+      "question": "A business impact analysis estimates financial loss from an outage but excludes safety consequences. What should be corrected?",
+      "options": [
+        "Include all material impact categories and assess how consequences change over time",
+        "Replace financial estimates with a technical vulnerability score",
+        "Calculate safety impact only after an incident occurs",
+        "Reduce the number of business processes included in the analysis"
+      ],
+      "answer": "Include all material impact categories and assess how consequences change over time",
+      "explanation": "BIA should address relevant financial, operational, safety, legal and other impacts over time.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-121",
+      "domain": "Incident",
+      "topic": "BIA",
+      "question": "Two services have identical recovery targets, but one supplies essential data to the other. What should the BIA clarify?",
+      "options": [
+        "The dependency and required sequencing or earlier recovery of the upstream service",
+        "Which service has more registered users",
+        "Which service was purchased first",
+        "Whether both services use the same backup software"
+      ],
+      "answer": "The dependency and required sequencing or earlier recovery of the upstream service",
+      "explanation": "Recovery objectives must account for dependencies, not just individual service targets.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-122",
+      "domain": "Incident",
+      "topic": "BIA",
+      "question": "An approved recovery point objective is 30 minutes. Backups are created every four hours and no other replication exists. What should the manager conclude?",
+      "options": [
+        "The documented backup arrangement cannot reliably meet the recovery point objective",
+        "The recovery time objective must be exactly four hours",
+        "The arrangement is acceptable if backups restore successfully",
+        "The objective relates only to the duration of the restoration"
+      ],
+      "answer": "The documented backup arrangement cannot reliably meet the recovery point objective",
+      "explanation": "RPO concerns tolerated data loss measured in time, not how long restoration takes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-123",
+      "domain": "Incident",
+      "topic": "Continuity",
+      "question": "A department's alternate workplace shares power and telecommunications infrastructure with its primary location. What should the continuity team examine?",
+      "options": [
+        "Common-cause failures that could disable both locations",
+        "Whether both locations use identical office layouts",
+        "The age of equipment at the alternate location",
+        "Whether employees prefer the primary location"
+      ],
+      "answer": "Common-cause failures that could disable both locations",
+      "explanation": "Alternate arrangements must be assessed for correlated dependencies and failure scenarios.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-124",
+      "domain": "Incident",
+      "topic": "Continuity",
+      "question": "A business continuity plan depends on manual transaction processing during an outage. Which assurance activity is most useful?",
+      "options": [
+        "Test realistic volumes, reconciliation, staffing and control operation under manual procedures",
+        "Confirm that the manual procedure has been printed",
+        "Measure only the time required to locate the procedure",
+        "Ask a supplier to certify the primary application"
+      ],
+      "answer": "Test realistic volumes, reconciliation, staffing and control operation under manual procedures",
+      "explanation": "Manual continuity arrangements must demonstrate workable capacity and adequate controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-125",
+      "domain": "Incident",
+      "topic": "Continuity",
+      "question": "A service is restored within its recovery time objective but downstream transaction processing remains unavailable. What should management assess?",
+      "options": [
+        "Whether the actual business activity has resumed at the required capacity",
+        "Only the restored server's uptime",
+        "Whether the recovery team met its internal ticket deadline",
+        "Whether the application uses the original hardware"
+      ],
+      "answer": "Whether the actual business activity has resumed at the required capacity",
+      "explanation": "Continuity concerns business functionality, including dependent services and usable capacity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-126",
+      "domain": "Incident",
+      "topic": "Recovery planning",
+      "question": "A new backup platform has not been included in the disaster recovery exercise. What is the best next step?",
+      "options": [
+        "Update recovery procedures and validate representative restores using the new platform",
+        "Assume the old exercise results remain applicable",
+        "Wait until the next actual disruption before testing",
+        "Replace the recovery objectives with the platform's advertised recovery times"
+      ],
+      "answer": "Update recovery procedures and validate representative restores using the new platform",
+      "explanation": "Material changes to recovery arrangements require renewed validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-127",
+      "domain": "Incident",
+      "topic": "Recovery planning",
+      "question": "The recovery environment requires authentication from the same compromised directory as production. Which design concern is most significant?",
+      "options": [
+        "Recovery access may fail or be compromised through a shared identity dependency",
+        "The recovery environment has fewer user interface features",
+        "Directory replication increases the number of log entries",
+        "Both environments require different hardware vendors"
+      ],
+      "answer": "Recovery access may fail or be compromised through a shared identity dependency",
+      "explanation": "Independent trusted recovery access helps preserve recoverability when production identities are compromised.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-128",
+      "domain": "Incident",
+      "topic": "Recovery planning",
+      "question": "A business requests a recovery time of ten minutes but the tested design can recover in one hour. What should the manager do?",
+      "options": [
+        "Present the capability gap, options, cost and residual risk for an authorized business decision",
+        "Change the business target to one hour without approval",
+        "Report the ten-minute target as achieved",
+        "Require the recovery team to promise faster recovery without design changes"
+      ],
+      "answer": "Present the capability gap, options, cost and residual risk for an authorized business decision",
+      "explanation": "Recovery objectives and demonstrated capability must be reconciled through informed decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-129",
+      "domain": "Incident",
+      "topic": "Classification",
+      "question": "A monitoring alert indicates possible malware on a workstation used to control critical plant operations. The technical alert severity is low. What should guide incident classification?",
+      "options": [
+        "Potential business and safety impact, confidence and urgency in context",
+        "The monitoring tool's default severity alone",
+        "The number of alerts received from the workstation",
+        "The workstation's age and purchase price"
+      ],
+      "answer": "Potential business and safety impact, confidence and urgency in context",
+      "explanation": "Incident severity must reflect actual or plausible consequences, not merely a technical alert label.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-130",
+      "domain": "Incident",
+      "topic": "Classification",
+      "question": "Two incident records describe different symptoms affecting the same service at the same time. What should responders determine?",
+      "options": [
+        "Whether evidence supports linking them to a common incident while preserving individual observations",
+        "Whether the older record should automatically be deleted",
+        "Whether both records have the same reporter",
+        "Whether the incident category should be based on the first ticket title"
+      ],
+      "answer": "Whether evidence supports linking them to a common incident while preserving individual observations",
+      "explanation": "Correlation can improve coordination, but should be based on evidence rather than assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-131",
+      "domain": "Incident",
+      "topic": "Classification",
+      "question": "An initially low-severity event is found to involve a privileged account and multiple systems. What should happen?",
+      "options": [
+        "Reclassify and escalate according to the updated scope and impact",
+        "Retain the original severity until the incident is closed",
+        "Create unrelated low-severity tickets for each system",
+        "Wait for proof of financial loss before escalating"
+      ],
+      "answer": "Reclassify and escalate according to the updated scope and impact",
+      "explanation": "Classification should evolve with new evidence about scope and potential consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-132",
+      "domain": "Incident",
+      "topic": "Exercises",
+      "question": "An incident exercise has been announced with a detailed sequence of expected events. What limitation should management recognize?",
+      "options": [
+        "It provides limited evidence of detection and response to unanticipated events",
+        "It cannot assess any aspect of response readiness",
+        "It automatically proves every participant can handle a real attack",
+        "It is equivalent to an independent penetration test"
+      ],
+      "answer": "It provides limited evidence of detection and response to unanticipated events",
+      "explanation": "Announced exercises can validate coordination and procedures but may not test spontaneous detection or adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-133",
+      "domain": "Incident",
+      "topic": "Exercises",
+      "question": "During a simulation, participants perform technical tasks correctly but fail to contact the business decision maker. What should the follow-up prioritize?",
+      "options": [
+        "Correct and retest escalation responsibilities and communication paths",
+        "Repeat only the technical tasks at higher difficulty",
+        "Replace every participant's technical training",
+        "Remove the business decision maker from the response plan"
+      ],
+      "answer": "Correct and retest escalation responsibilities and communication paths",
+      "explanation": "The exercise revealed a coordination failure that needs targeted correction and validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-134",
+      "domain": "Incident",
+      "topic": "Exercises",
+      "question": "A response exercise identifies several gaps, but none has an assigned owner or due date. What is the most important improvement?",
+      "options": [
+        "Create accountable corrective actions with deadlines and verification criteria",
+        "Increase the number of exercise scenarios",
+        "Publish a longer attendance report",
+        "Schedule another exercise without addressing the gaps"
+      ],
+      "answer": "Create accountable corrective actions with deadlines and verification criteria",
+      "explanation": "Exercises create value when findings lead to owned and verified improvements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-135",
+      "domain": "Incident",
+      "topic": "Detection",
+      "question": "A SIEM alert rule relies on logs from a source that was recently migrated. Which action best establishes continuing detection coverage?",
+      "options": [
+        "Validate log ingestion, field mapping and alert behavior against representative test events",
+        "Confirm that the SIEM dashboard remains accessible",
+        "Increase retention of unrelated log sources",
+        "Assume the original detection remains effective because the rule still exists"
+      ],
+      "answer": "Validate log ingestion, field mapping and alert behavior against representative test events",
+      "explanation": "Detection requires functioning telemetry and validated rule behavior after changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-136",
+      "domain": "Incident",
+      "topic": "Detection",
+      "question": "A security orchestration playbook automatically isolates hosts after a particular alert. Several false positives disrupt critical services. What is the best corrective action?",
+      "options": [
+        "Reassess decision thresholds and introduce appropriate risk-based validation or approvals",
+        "Disable all incident automation permanently",
+        "Retain the playbook unchanged because containment is fast",
+        "Require manual review of every low-risk monitoring event"
+      ],
+      "answer": "Reassess decision thresholds and introduce appropriate risk-based validation or approvals",
+      "explanation": "Automation needs proportionate safeguards and confidence thresholds, particularly for disruptive actions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-137",
+      "domain": "Incident",
+      "topic": "Investigation",
+      "question": "A responder receives conflicting timestamps from different systems. What should the investigation team do?",
+      "options": [
+        "Establish time offsets and synchronization status, preserve originals and document normalized chronology",
+        "Overwrite original timestamps to match the central log server",
+        "Discard the system with the oldest clock",
+        "Use the first timestamp recorded as authoritative"
+      ],
+      "answer": "Establish time offsets and synchronization status, preserve originals and document normalized chronology",
+      "explanation": "Preserving original evidence and documenting time normalization supports defensible event reconstruction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-138",
+      "domain": "Incident",
+      "topic": "Investigation",
+      "question": "A suspected compromise may require legal proceedings. Which action most directly protects evidence integrity?",
+      "options": [
+        "Preserve originals or verified forensic copies with documented custody and access",
+        "Distribute evidence widely to accelerate analysis",
+        "Modify original files to annotate suspected indicators",
+        "Keep only screenshots of the most interesting records"
+      ],
+      "answer": "Preserve originals or verified forensic copies with documented custody and access",
+      "explanation": "Evidence handling should preserve integrity, traceability and controlled access.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-139",
+      "domain": "Incident",
+      "topic": "Investigation",
+      "question": "An investigation discovers that an administrator account was used in suspicious activity. What should responders avoid concluding prematurely?",
+      "options": [
+        "That the legitimate account owner personally performed the activity",
+        "That the account requires investigation",
+        "That account usage logs may help establish scope",
+        "That privileged access increases potential impact"
+      ],
+      "answer": "That the legitimate account owner personally performed the activity",
+      "explanation": "Account activity is not proof of a person's identity or intent; credentials may have been misused.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-140",
+      "domain": "Incident",
+      "topic": "Investigation",
+      "question": "A security manager receives a report that customer data was exfiltrated, but evidence confirms only unauthorized access. What should be communicated?",
+      "options": [
+        "Confirmed facts, the unverified exfiltration hypothesis and investigation actions",
+        "A definitive statement that data was exfiltrated",
+        "A statement that no data was compromised",
+        "Only the technical team should know about the report until closure"
+      ],
+      "answer": "Confirmed facts, the unverified exfiltration hypothesis and investigation actions",
+      "explanation": "Communications must distinguish verified findings from hypotheses while escalating uncertainty appropriately.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-141",
+      "domain": "Incident",
+      "topic": "Containment",
+      "question": "A compromised application is supporting a critical business deadline. Full isolation would stop the service, but restricted network access may contain the identified threat. What should determine the choice?",
+      "options": [
+        "Evidence of containment effectiveness, ongoing exposure and authorized business impact decisions",
+        "The lowest immediate operational cost alone",
+        "A rule that every affected system must always be disconnected",
+        "The preference of the application developer"
+      ],
+      "answer": "Evidence of containment effectiveness, ongoing exposure and authorized business impact decisions",
+      "explanation": "Containment must reduce harm while accounting for service consequences and appropriate decision authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-142",
+      "domain": "Incident",
+      "topic": "Containment",
+      "question": "A compromised identity is actively accessing cloud resources. What should response coordination prioritize?",
+      "options": [
+        "Revoke or restrict compromised access and active sessions as appropriate while preserving evidence",
+        "Wait until all historical activity has been attributed",
+        "Delete the identity and all associated audit records immediately",
+        "Change only the display name of the identity"
+      ],
+      "answer": "Revoke or restrict compromised access and active sessions as appropriate while preserving evidence",
+      "explanation": "Containment addresses ongoing unauthorized access; evidence remains important for scoping and investigation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-143",
+      "domain": "Incident",
+      "topic": "Containment",
+      "question": "A security team blocks one observed malicious destination, but affected hosts may have other communication paths. What should responders do?",
+      "options": [
+        "Validate containment across relevant paths and monitor for continuing malicious activity",
+        "Declare the incident contained because one indicator is blocked",
+        "Stop collecting telemetry to reduce alert volume",
+        "Restore every affected host immediately"
+      ],
+      "answer": "Validate containment across relevant paths and monitor for continuing malicious activity",
+      "explanation": "Containment requires evidence that relevant ongoing threat paths have been addressed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-144",
+      "domain": "Incident",
+      "topic": "Communications",
+      "question": "A journalist requests confirmation of an ongoing incident directly from a technical responder. What is the appropriate response?",
+      "options": [
+        "Refer the inquiry to authorized communications personnel under the incident communication plan",
+        "Provide unverified technical details to demonstrate transparency",
+        "Deny any incident regardless of evidence",
+        "Share internal investigation records without authorization"
+      ],
+      "answer": "Refer the inquiry to authorized communications personnel under the incident communication plan",
+      "explanation": "External communication should be coordinated through designated authority, with verified and approved information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-145",
+      "domain": "Incident",
+      "topic": "Communications",
+      "question": "A regulator's reporting deadline may occur before an incident investigation is complete. What should management do?",
+      "options": [
+        "Coordinate timely reporting of available required information with legal and compliance owners",
+        "Wait until every affected record is identified before considering notification",
+        "Publish all raw evidence to the regulator and public",
+        "Assume the deadline is suspended until root cause is known"
+      ],
+      "answer": "Coordinate timely reporting of available required information with legal and compliance owners",
+      "explanation": "Reporting obligations may require initial notification before full investigation; legal and compliance coordination is essential.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-146",
+      "domain": "Incident",
+      "topic": "Communications",
+      "question": "A third-party provider reports an incident that might affect several enterprise customers. Which internal action is most useful?",
+      "options": [
+        "Activate coordinated assessment and escalation based on affected services, data and contractual obligations",
+        "Notify all customers with identical statements before assessing impact",
+        "Wait for the provider's final public incident report",
+        "Treat the provider as solely responsible for every downstream notification"
+      ],
+      "answer": "Activate coordinated assessment and escalation based on affected services, data and contractual obligations",
+      "explanation": "The enterprise must evaluate its own exposure and obligations rather than relying entirely on a supplier.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-147",
+      "domain": "Incident",
+      "topic": "Eradication",
+      "question": "A compromised server has been rebuilt, but the vulnerability that enabled initial access remains present in its replacement image. What should happen?",
+      "options": [
+        "Remediate the underlying entry condition and validate the rebuilt system before reconnecting",
+        "Reconnect immediately because the original malware was removed",
+        "Close the vulnerability finding because the hardware was replaced",
+        "Increase the frequency of backup jobs without correcting the image"
+      ],
+      "answer": "Remediate the underlying entry condition and validate the rebuilt system before reconnecting",
+      "explanation": "Eradication must address persistence and root enabling conditions, not just remove visible artifacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-148",
+      "domain": "Incident",
+      "topic": "Recovery",
+      "question": "A recovered application passes functional tests, but security monitoring is not yet operational. What should inform the return-to-service decision?",
+      "options": [
+        "Risk assessment of the monitoring gap, required compensating measures and authorized acceptance",
+        "Functional testing alone",
+        "The application owner's requested launch time as the only criterion",
+        "A requirement to restore all unrelated security tools first"
+      ],
+      "answer": "Risk assessment of the monitoring gap, required compensating measures and authorized acceptance",
+      "explanation": "Recovery decisions should account for residual security gaps and approved operating conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-149",
+      "domain": "Incident",
+      "topic": "Review",
+      "question": "A post-incident review identifies a human error as the immediate trigger. What should management examine next?",
+      "options": [
+        "Contributing process, control, workload and organizational factors",
+        "Only the individual's disciplinary history",
+        "The number of incident emails sent",
+        "Whether the incident can be classified as a user training issue"
+      ],
+      "answer": "Contributing process, control, workload and organizational factors",
+      "explanation": "Root-cause analysis should identify systemic conditions, not stop at the immediate human action.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-150",
+      "domain": "Incident",
+      "topic": "Review",
+      "question": "A corrective action following a major incident has been marked complete after a policy update. What is needed before closing the action?",
+      "options": [
+        "Evidence that the revised control operates effectively against the identified cause",
+        "Confirmation that the updated policy has a new version number",
+        "A statement that no similar incident has yet been reported",
+        "Approval of the policy's formatting"
+      ],
+      "answer": "Evidence that the revised control operates effectively against the identified cause",
+      "explanation": "Corrective action closure requires evidence of effectiveness, not simply completion of documentation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
     }
   ],
   "cgeit": [
