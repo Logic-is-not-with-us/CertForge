@@ -1,0 +1,88 @@
+{
+  "version": "12b",
+  "baseline": "f2d327bd0b2e7b0928ef9b629cc9dcdb2050ccef",
+  "source": "Certilum/free-certification-practice-questions",
+  "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+  "license": "MIT",
+  "staged": 360,
+  "tracks": [
+    {
+      "track": "awsdevops",
+      "path": "certifications/Amazon Web Services/AWS Certified DevOps Engineer – Professional/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "ccnp",
+      "path": "certifications/Cisco/CCNP Enterprise/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "ccie",
+      "path": "certifications/Cisco/CCIE Enterprise Infrastructure/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "ceh",
+      "path": "certifications/EC-Council/Certified Ethical Hacker v13/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "gcpca",
+      "path": "certifications/Google Cloud/Professional Cloud Architect/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "gcpsec",
+      "path": "certifications/Google Cloud/Professional Cloud Security Engineer/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "gcpnet",
+      "path": "certifications/Google Cloud/Professional Cloud Network Engineer/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "cgrc",
+      "path": "certifications/ISC2/ISC2 CGRC/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "sscp",
+      "path": "certifications/ISC2/ISC2 SSCP/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "cc",
+      "path": "certifications/ISC2/ISC2 Certified in Cybersecurity/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "network",
+      "path": "certifications/CompTIA/CompTIA Network+/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "az104",
+      "path": "certifications/Microsoft/Microsoft Certified: Azure Administrator Associate/foundation.md",
+      "found": 30,
+      "accepted": 30
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in structural CI",
+  "files": [
+    "questions-licensed-v12b-1.js",
+    "questions-licensed-v12b-2.js",
+    "questions-licensed-v12b-3.js"
+  ]
+}

@@ -1,0 +1,7 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),E=require('../engine.js');
+const root=path.join(__dirname,'..'),get=n=>fs.readFileSync(path.join(root,n),'utf8'),html=get('index.html'),box={window:{}};
+for(const m of html.matchAll(/<script src="([^"?]+)\?[^"]*"/g)){if(m[1]==='catalog.js'||m[1]==='labs.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(get(m[1]),box,{filename:m[1]});}
+const {CATALOG:c,BANKS:b,LABS:l}=box.window;const items=Object.values(b).flat();
+const rows=c.map(p=>({id:p.id,name:p.name,items:b[p.id].length,external:b[p.id].filter(q=>q.origin==='licensed practice draft').length,configuredLength:p.count,forms:p.count&&!['adaptive','lab'].includes(p.format)?Math.min(p.id==='pmp'?1:Infinity,E.formCapacity(b[p.id],p.count,p.weights)):null,labs:l?.[p.id]?.length||0}));
+console.log(JSON.stringify({total:items.length,internal:items.filter(q=>q.origin==='original draft').length,external:items.filter(q=>q.origin==='licensed practice draft').length,tracks:rows.length,fullLength:rows.filter(r=>r.forms>0).length,rows},null,2));

@@ -2,11 +2,11 @@
 
 Free, independent certification practice for IT management, governance, cybersecurity, cloud and infrastructure professionals.
 
-## V11 checkpoint
+## V12 checkpoint
 
-- 74 certification catalog entries, 74 internal question banks, 3,013 practice items (1,963 internal drafts; 1,050 MIT-licensed external drafts). Every bank has at least 10 items.
+- 74 certification catalog entries, 74 internal question banks, 3,013 previously validated items plus 1,111 newly normalized licensed candidates, activated with exact-stem deduplication. Run `node tests/coverage-report.cjs` for the exact live bank totals. Every bank has at least 10 items.
 - 38 certification entries link to provider-hosted preparation resources; some require purchase.
-- Sixteen full-length-by-question-count sets: all six ITIL v5 tracks, PMP, CISM, CGEIT, CISA, CRISC, COBIT 7, PRINCE2 7 Foundation, AWS SAA-C03, AWS SCS-C03 and PSM I. The other 58 tracks remain short diagnostics, including seven performance-based tracks.
+- Sixteen full-length-by-question-count sets: all six ITIL v5 tracks, PMP, CISM, CGEIT, CISA, CRISC, COBIT 7, PRINCE2 7 Foundation, AWS SAA-C03, AWS SCS-C03 and PSM I. The remaining tracks require profile verification, blueprint mapping or performance-based simulations; larger banks do not imply fixed-length fidelity.
 - 21 self-assessed practical exercises across OSCP, CCIE, RHCE, RHCSA, CKA, CKS and CKAD. A separate authorized lab environment is required; no automated execution or grading.
 - Responsive desktop/mobile UI, light/dark themes, exam and study modes, multi-select support, explanations, saved sessions, domain scores, attempt review, and mistake practice.
 - Eight verified published domain-weight profiles (PMP, CISM, CGEIT, CISA, CRISC, COBIT 7, AWS SAA-C03 and SCS-C03); visible bank shortfalls and fallback-sampling disclosures.
