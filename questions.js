@@ -5177,6 +5177,270 @@ window.BANKS = {
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ],
       "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-181",
+      "domain": "People",
+      "topic": "Stakeholder engagement",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-01",
+      "context": "A regional hospital is replacing its appointment platform. The privacy review and clinical safety acceptance are fixed milestones; appointment workflow improvements are delivered iteratively. A pilot has reduced missed appointments from 18% to 14%, but the target is 10%. The reception team reports extra manual reconciliation work. A supplier interface is two weeks late, and a patient representative requests more accessible booking options.",
+      "question": "What should the project manager do about the accessibility request first?",
+      "options": [
+        "Engage representative patients and reception staff to clarify the need and prioritize it with the product owner",
+        "Reject the request because the original scope is approved",
+        "Promise a release date before the impact is assessed",
+        "Ask the interface supplier to set accessibility priorities"
+      ],
+      "answer": "Engage representative patients and reception staff to clarify the need and prioritize it with the product owner",
+      "explanation": "Engagement clarifies the need and supports value-based prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-182",
+      "domain": "Process",
+      "topic": "Dependency management",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-01",
+      "context": "A regional hospital is replacing its appointment platform. The privacy review and clinical safety acceptance are fixed milestones; appointment workflow improvements are delivered iteratively. A pilot has reduced missed appointments from 18% to 14%, but the target is 10%. The reception team reports extra manual reconciliation work. A supplier interface is two weeks late, and a patient representative requests more accessible booking options.",
+      "question": "What should the project manager do about the late supplier interface?",
+      "options": [
+        "Assess dependent work and the milestone forecast, then evaluate sequencing or mitigation with the supplier",
+        "Extend the regulatory milestone unilaterally",
+        "Stop every adaptive workstream",
+        "Mark the integration complete based on the supplier's forecast"
+      ],
+      "answer": "Assess dependent work and the milestone forecast, then evaluate sequencing or mitigation with the supplier",
+      "explanation": "The dependency needs an integrated impact assessment and feasible response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-183",
+      "domain": "Business environment",
+      "topic": "Benefits",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-01",
+      "context": "A regional hospital is replacing its appointment platform. The privacy review and clinical safety acceptance are fixed milestones; appointment workflow improvements are delivered iteratively. A pilot has reduced missed appointments from 18% to 14%, but the target is 10%. The reception team reports extra manual reconciliation work. A supplier interface is two weeks late, and a patient representative requests more accessible booking options.",
+      "question": "Which evidence best establishes whether the pilot creates net value?",
+      "options": [
+        "Missed appointment rates, reconciliation effort, service quality and actual operating impact",
+        "Only the four-percentage-point reduction in missed appointments",
+        "Number of completed backlog items",
+        "Percentage of the project budget spent"
+      ],
+      "answer": "Missed appointment rates, reconciliation effort, service quality and actual operating impact",
+      "explanation": "Benefits must include the downstream workload and actual outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-184",
+      "domain": "Process",
+      "topic": "Compliance gates",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-01",
+      "context": "A regional hospital is replacing its appointment platform. The privacy review and clinical safety acceptance are fixed milestones; appointment workflow improvements are delivered iteratively. A pilot has reduced missed appointments from 18% to 14%, but the target is 10%. The reception team reports extra manual reconciliation work. A supplier interface is two weeks late, and a patient representative requests more accessible booking options.",
+      "question": "The product owner requests a release before the mandatory privacy review. What should happen?",
+      "options": [
+        "Retain the mandatory gate and assess compliant incremental release options",
+        "Release because the pilot shows some benefit",
+        "Move the privacy review to project closure without authorization",
+        "Ask patients to waive all privacy requirements"
+      ],
+      "answer": "Retain the mandatory gate and assess compliant incremental release options",
+      "explanation": "Mandatory constraints must be preserved; compliant options may still deliver value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-185",
+      "domain": "Process",
+      "topic": "Earned value",
+      "approach": "Predictive",
+      "caseId": "pmp-case-02",
+      "context": "A manufacturer is installing an energy monitoring system under a fixed-price equipment contract. The project BAC is 800,000; at the current reporting date EV is 320,000, AC is 400,000 and PV is 360,000. The sponsor expects annual energy savings, but the baseline excludes seasonal changes. Two workstream leads dispute access to a shared commissioning engineer.",
+      "question": "What is the current cost performance index?",
+      "options": [
+        "0.80",
+        "0.89",
+        "1.25",
+        "1.11"
+      ],
+      "answer": "0.80",
+      "explanation": "CPI = EV/AC = 320,000/400,000 = 0.80.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-186",
+      "domain": "Process",
+      "topic": "Forecasting",
+      "approach": "Predictive",
+      "caseId": "pmp-case-02",
+      "context": "A manufacturer is installing an energy monitoring system under a fixed-price equipment contract. The project BAC is 800,000; at the current reporting date EV is 320,000, AC is 400,000 and PV is 360,000. The sponsor expects annual energy savings, but the baseline excludes seasonal changes. Two workstream leads dispute access to a shared commissioning engineer.",
+      "question": "If current cost efficiency continues, what is EAC using BAC/CPI?",
+      "options": [
+        "1,000,000",
+        "880,000",
+        "800,000",
+        "640,000"
+      ],
+      "answer": "1,000,000",
+      "explanation": "EAC = 800,000/0.8 = 1,000,000.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-187",
+      "domain": "People",
+      "topic": "Conflict",
+      "approach": "Predictive",
+      "caseId": "pmp-case-02",
+      "context": "A manufacturer is installing an energy monitoring system under a fixed-price equipment contract. The project BAC is 800,000; at the current reporting date EV is 320,000, AC is 400,000 and PV is 360,000. The sponsor expects annual energy savings, but the baseline excludes seasonal changes. Two workstream leads dispute access to a shared commissioning engineer.",
+      "question": "What should the manager do first about the commissioning engineer conflict?",
+      "options": [
+        "Facilitate discussion of work priorities, dependencies and feasible shared allocation",
+        "Assign the engineer to the lead who complained first",
+        "Escalate without discussing the constraints",
+        "Extend both workstreams without evaluating alternatives"
+      ],
+      "answer": "Facilitate discussion of work priorities, dependencies and feasible shared allocation",
+      "explanation": "Direct coordination may resolve competing resource needs before escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-188",
+      "domain": "Business environment",
+      "topic": "Sustainability",
+      "approach": "Predictive",
+      "caseId": "pmp-case-02",
+      "context": "A manufacturer is installing an energy monitoring system under a fixed-price equipment contract. The project BAC is 800,000; at the current reporting date EV is 320,000, AC is 400,000 and PV is 360,000. The sponsor expects annual energy savings, but the baseline excludes seasonal changes. Two workstream leads dispute access to a shared commissioning engineer.",
+      "question": "What should be improved before claiming energy savings?",
+      "options": [
+        "Establish a comparable baseline adjusted for relevant seasonal and production differences",
+        "Compare only the first week before and after installation",
+        "Use the vendor's estimated savings as realized benefit",
+        "Count the number of installed monitoring devices"
+      ],
+      "answer": "Establish a comparable baseline adjusted for relevant seasonal and production differences",
+      "explanation": "Meaningful environmental benefit measurement requires comparable conditions and defined boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-189",
+      "domain": "Business environment",
+      "topic": "Responsible AI",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-03",
+      "context": "A software company is piloting an AI assistant for customer support. The team works in two-week sprints and has a fixed quarterly investment review. The pilot resolves 70% of routine queries, but audit finds that some responses expose restricted information and certain languages receive less accurate answers. The sponsor wants immediate expansion to all regions; the product owner proposes a limited controlled rollout.",
+      "question": "What should guide the expansion decision?",
+      "options": [
+        "Segment-specific reliability, disclosure risk, safeguards and authorized rollout criteria",
+        "Aggregate resolution rate alone",
+        "The sponsor's desired launch date alone",
+        "Number of queries processed during the pilot"
+      ],
+      "answer": "Segment-specific reliability, disclosure risk, safeguards and authorized rollout criteria",
+      "explanation": "Aggregate success can conceal material risks and unequal outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-190",
+      "domain": "People",
+      "topic": "Stakeholders",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-03",
+      "context": "A software company is piloting an AI assistant for customer support. The team works in two-week sprints and has a fixed quarterly investment review. The pilot resolves 70% of routine queries, but audit finds that some responses expose restricted information and certain languages receive less accurate answers. The sponsor wants immediate expansion to all regions; the product owner proposes a limited controlled rollout.",
+      "question": "How should the project manager address disagreement about immediate expansion?",
+      "options": [
+        "Facilitate an evidence-based discussion of outcomes, constraints and decision authority",
+        "Approve the sponsor's request without consulting risk owners",
+        "Allow the development team to decide the risk acceptance independently",
+        "Suspend all communication until the product owner agrees"
+      ],
+      "answer": "Facilitate an evidence-based discussion of outcomes, constraints and decision authority",
+      "explanation": "Facilitation should surface evidence and ensure the authorized parties decide.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-191",
+      "domain": "Process",
+      "topic": "Risk response",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-03",
+      "context": "A software company is piloting an AI assistant for customer support. The team works in two-week sprints and has a fixed quarterly investment review. The pilot resolves 70% of routine queries, but audit finds that some responses expose restricted information and certain languages receive less accurate answers. The sponsor wants immediate expansion to all regions; the product owner proposes a limited controlled rollout.",
+      "question": "What is the most appropriate next step for the restricted-information finding?",
+      "options": [
+        "Assess the disclosure mechanism, implement safeguards and validate them before affected expansion",
+        "Hide the finding until a larger sample is collected",
+        "Remove privacy acceptance tests to preserve the schedule",
+        "Assume the model will improve without intervention"
+      ],
+      "answer": "Assess the disclosure mechanism, implement safeguards and validate them before affected expansion",
+      "explanation": "Risk treatment and verification must precede exposure to unacceptable risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-192",
+      "domain": "Business environment",
+      "topic": "Investment governance",
+      "approach": "Hybrid",
+      "caseId": "pmp-case-03",
+      "context": "A software company is piloting an AI assistant for customer support. The team works in two-week sprints and has a fixed quarterly investment review. The pilot resolves 70% of routine queries, but audit finds that some responses expose restricted information and certain languages receive less accurate answers. The sponsor wants immediate expansion to all regions; the product owner proposes a limited controlled rollout.",
+      "question": "What evidence should be presented at the quarterly review?",
+      "options": [
+        "Measured benefit, unresolved risks, safeguarded rollout options and remaining resource needs",
+        "Only sprint velocity and feature count",
+        "The original business case without pilot findings",
+        "A guarantee of future accuracy based on the average pilot result"
+      ],
+      "answer": "Measured benefit, unresolved risks, safeguarded rollout options and remaining resource needs",
+      "explanation": "Updated evidence supports an informed continuation decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
     }
   ],
   "cobit": [
