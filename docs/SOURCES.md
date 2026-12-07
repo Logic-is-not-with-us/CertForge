@@ -147,3 +147,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14H-A CISA expansion
 
 134 original CISA practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. The adapted content files in `imports/V14H-A-MANIFEST.json` are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), separately from the software and other question packs. Source attribution, adaptation statement, rationales and license notice preserved. No official ISACA questions are reproduced. Independent technical review pending.
+
+## V14H-B CISA expansion
+
+218 original audit practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. Adapted content packs in `imports/V14H-B-MANIFEST.json` remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending.

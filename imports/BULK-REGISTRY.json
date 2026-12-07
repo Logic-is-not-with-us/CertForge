@@ -299,6 +299,17 @@
         "questions-licensed-v14h-a-2.js",
         "questions-licensed-v14h-a-3.js"
       ]
+    },
+    {
+      "id": "V14H-B",
+      "manifest": "imports/V14H-B-MANIFEST.json",
+      "staged": 218,
+      "files": [
+        "questions-licensed-v14h-b-1.js",
+        "questions-licensed-v14h-b-2.js",
+        "questions-licensed-v14h-b-3.js",
+        "questions-licensed-v14h-b-4.js"
+      ]
     }
   ]
 }
