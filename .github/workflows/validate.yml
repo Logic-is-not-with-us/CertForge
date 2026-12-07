@@ -14,3 +14,6 @@ jobs:
         with:
           node-version: '24'
       - run: node tests/validate.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
