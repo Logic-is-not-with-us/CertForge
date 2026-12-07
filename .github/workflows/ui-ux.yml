@@ -1,0 +1,25 @@
+name: UI UX regression
+on:
+  push:
+    branches: [feature/ui-ux-finalisation]
+  pull_request:
+    paths:
+      - 'app-v2.js'
+      - 'styles-v2.css'
+      - 'index.html'
+      - 'tests/ui-ux.cjs'
+      - '.github/workflows/ui-ux.yml'
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check app-v2.js
+      - run: node --check tests/ui-ux.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/ui-ux.cjs
