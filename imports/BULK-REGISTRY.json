@@ -193,6 +193,23 @@
         "questions-licensed-v14d-a-09.js",
         "questions-licensed-v14d-a-10.js"
       ]
+    },
+    {
+      "id": "V14D-B",
+      "manifest": "imports/V14D-B-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v14d-b-11.js",
+        "questions-licensed-v14d-b-12.js",
+        "questions-licensed-v14d-b-13.js",
+        "questions-licensed-v14d-b-14.js",
+        "questions-licensed-v14d-b-15.js",
+        "questions-licensed-v14d-b-16.js",
+        "questions-licensed-v14d-b-17.js",
+        "questions-licensed-v14d-b-18.js",
+        "questions-licensed-v14d-b-19.js",
+        "questions-licensed-v14d-b-20.js"
+      ]
     }
   ]
 }
