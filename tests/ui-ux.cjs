@@ -1,6 +1,8 @@
 'use strict';
 const {chromium}=require('playwright'), assert=require('node:assert/strict'), http=require('node:http'), fs=require('node:fs'), path=require('node:path');
-const root=path.resolve(__dirname,'..');
+const root=path.resolve(__dirname,'..'),shots=process.env.CF_SCREENSHOTS;
+if(shots)fs.mkdirSync(shots,{recursive:true});
+async function capture(page,name,viewport){if(shots)await page.screenshot({path:path.join(shots,viewport.width+'-'+name+'.png'),animations:'disabled',fullPage:false})}
 const E=require('../engine.js');
 const order={id:'o',domain:'D',kind:'ordering',options:['A','B','C'],answer:['A','B','C']};
 const match={id:'m',domain:'D',kind:'matching',options:['1','2'],pairs:{A:'1',B:'2',C:'2'}};
@@ -23,6 +25,10 @@ const server=http.createServer((req,res)=>{
    page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:'+server.address().port);
    await page.locator('[data-cert="itil"]').waitFor();
+   await capture(page,'library-light',viewport);
+   await page.locator('#theme').click();
+   await capture(page,'library-dark',viewport);
+   await page.locator('#theme').click();
    await page.locator('[data-favorite="itil"]').click();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
    await page.locator('#coverageFilter').selectOption('favorites');
@@ -39,6 +45,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#studyDomain').selectOption(domain);
    await page.locator('#unseenOnly').check();
    await page.locator('#begin').click();
+   await capture(page,'study-question',viewport);
    const state=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')));
    assert(state.items.length>0&&state.items.every(q=>q.domain===domain));
    await page.locator('[data-answer="0"]').focus();
@@ -71,6 +78,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#submit').click();
    assert(await page.locator('.resultmetrics').isVisible());
    assert(await page.locator('.resultinsights').isVisible());
+   await capture(page,'result',viewport);
    assert((await page.locator('.resultinsights').innerText()).includes('Confidence and accuracy'));
    await page.locator('#reviewStatus').selectOption('incomplete');
    assert.equal(await page.locator('#reviews details').count(),state.items.length-1);
@@ -104,6 +112,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#planTarget').selectOption('10');
    await page.locator('#studyPlanForm button[type=submit]').click();
    assert(await page.locator('#startPlan').isVisible());
+   await capture(page,'learning-target',viewport);
    assert((await page.locator('.planheadline').innerText()).includes('1 / 10'));
    const target=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.plan')));
    assert.deepEqual(target,{id:'itil',target:10});
