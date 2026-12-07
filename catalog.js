@@ -9,7 +9,7 @@ window.CATALOG = [
     "pass": 65,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
     "note": "Foundation concepts; original practice",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null
   },
@@ -23,7 +23,7 @@ window.CATALOG = [
     "pass": 70,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175",
     "note": "Open-book official exam",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null
   },
@@ -37,7 +37,7 @@ window.CATALOG = [
     "pass": 70,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173",
     "note": "Open-book official exam",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null
   },
@@ -216,27 +216,27 @@ window.CATALOG = [
   },
   {
     "id": "awspro",
-    "name": "AWS Solutions Architect Professional",
+    "name": "AWS Solutions Architect Professional (SAP-C03)",
     "provider": "AWS",
     "category": "Cloud",
-    "count": null,
-    "minutes": null,
+    "count": 75,
+    "minutes": 180,
     "pass": null,
-    "source": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
-    "note": "Verify current exam code before studying",
+    "source": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03.html",
+    "note": "SAP-C03 effective 17 November 2026. Draft bank; not version-reviewed.",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
     "versionNote": null
   },
   {
     "id": "awssec",
-    "name": "AWS Security Specialty",
+    "name": "AWS Security Specialty (SCS-C03)",
     "provider": "AWS",
     "category": "Cloud",
     "count": null,
     "minutes": null,
     "pass": null,
-    "source": "https://aws.amazon.com/certification/certified-security-specialty/",
+    "source": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03.html",
     "note": "Verify current exam code before studying",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
@@ -364,7 +364,7 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "note": "Catalog entry; format and bank require review."
   },
   {
@@ -377,7 +377,7 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "note": "Catalog entry; format and bank require review."
   },
   {
@@ -390,7 +390,7 @@ window.CATALOG = [
     "pass": null,
     "source": "https://www.peoplecert.org/",
     "format": "fixed",
-    "practice": null,
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "note": "Catalog entry; format and bank require review."
   },
   {
