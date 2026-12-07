@@ -2847,6 +2847,804 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
       ]
+    },
+    {
+      "id": "cism-035",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "A decentralized company has inconsistent security practices after several acquisitions. Before selecting a common governance model, what should the CISO assess?",
+      "options": [
+        "Business unit operating models, obligations and existing decision rights",
+        "The maturity of the largest subsidiary's endpoint controls",
+        "The cost of replacing local security tools",
+        "The availability of a single policy template"
+      ],
+      "answer": "Business unit operating models, obligations and existing decision rights",
+      "explanation": "Governance design must fit the enterprise context; standardization decisions follow that assessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-036",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "Employees report security concerns only through anonymous channels because previous reporters were penalized. Which action should management prioritize?",
+      "options": [
+        "Establish and reinforce a nonretaliatory reporting culture with leadership support",
+        "Increase the number of anonymous reporting channels",
+        "Require mandatory quarterly incident reporting statistics",
+        "Expand technical monitoring of employee communications"
+      ],
+      "answer": "Establish and reinforce a nonretaliatory reporting culture with leadership support",
+      "explanation": "The underlying governance issue is fear of reporting; additional channels do not correct incentives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-037",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "A new CISO inherits an organization in which security is viewed as the IT department's sole responsibility. Which initiative best addresses the issue?",
+      "options": [
+        "Establish shared business accountability through executive sponsorship and defined responsibilities",
+        "Publish a more detailed technical security policy",
+        "Increase the security department's staffing",
+        "Move security reporting to the IT service desk"
+      ],
+      "answer": "Establish shared business accountability through executive sponsorship and defined responsibilities",
+      "explanation": "Security governance requires accountability across business functions, supported by leadership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-038",
+      "domain": "Governance",
+      "topic": "Obligations",
+      "question": "An enterprise plans to enter a market with new cybersecurity regulations. What should the security manager do before proposing a compliance budget?",
+      "options": [
+        "Determine applicable obligations with legal and business stakeholders and assess current gaps",
+        "Use the budget of an existing market as the baseline",
+        "Select a certification recognized in the new market",
+        "Commission a technical penetration test of all applications"
+      ],
+      "answer": "Determine applicable obligations with legal and business stakeholders and assess current gaps",
+      "explanation": "Applicable obligations and gap analysis establish the basis for investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-039",
+      "domain": "Governance",
+      "topic": "Obligations",
+      "question": "A new contractual requirement conflicts with an existing internal security standard. What is the best first action?",
+      "options": [
+        "Determine the binding obligations and resolve the conflict through the authorized governance process",
+        "Automatically apply the more restrictive technical control",
+        "Grant a permanent exception to the internal standard",
+        "Ask the vendor to waive the contractual requirement"
+      ],
+      "answer": "Determine the binding obligations and resolve the conflict through the authorized governance process",
+      "explanation": "Conflicts need legal and governance evaluation; apparent strictness alone does not establish compliance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-040",
+      "domain": "Governance",
+      "topic": "Obligations",
+      "question": "Two regulations impose different retention periods on overlapping data sets. Which action is most appropriate?",
+      "options": [
+        "Obtain an authoritative interpretation and define a defensible retention schedule",
+        "Always retain all affected data for the longer period",
+        "Apply the shorter period to minimize storage cost",
+        "Allow system administrators to select retention periods"
+      ],
+      "answer": "Obtain an authoritative interpretation and define a defensible retention schedule",
+      "explanation": "Retention can involve both minimum and maximum requirements; legal interpretation and governance are essential.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-041",
+      "domain": "Governance",
+      "topic": "Accountability",
+      "question": "A security manager is appointed as the owner of all risks identified by the programme. What is the most significant concern?",
+      "options": [
+        "Business risk accountability may be assigned to someone without authority over the affected objectives",
+        "Risk reports may contain too many technical findings",
+        "Control testing may become more frequent",
+        "Security policies may require more revisions"
+      ],
+      "answer": "Business risk accountability may be assigned to someone without authority over the affected objectives",
+      "explanation": "Risk owners need authority over business consequences and treatment decisions; security management facilitates the process.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-042",
+      "domain": "Governance",
+      "topic": "Accountability",
+      "question": "The CISO reports through the executive responsible for meeting aggressive release deadlines. What governance safeguard is most important?",
+      "options": [
+        "An independent escalation route for material security risks and conflicts",
+        "A larger development security budget",
+        "A mandatory approval by the CISO for every code change",
+        "A quarterly review of individual developer performance"
+      ],
+      "answer": "An independent escalation route for material security risks and conflicts",
+      "explanation": "Independent escalation protects risk transparency when objectives conflict.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-043",
+      "domain": "Governance",
+      "topic": "Accountability",
+      "question": "An enterprise creates a security council. What should establish whether it can approve a proposed risk exception?",
+      "options": [
+        "Its formally delegated authority and the applicable risk acceptance policy",
+        "The number of senior executives attending the meeting",
+        "Whether the exception concerns a security product",
+        "The urgency expressed by the project sponsor"
+      ],
+      "answer": "Its formally delegated authority and the applicable risk acceptance policy",
+      "explanation": "Committee composition or urgency does not replace documented decision authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-044",
+      "domain": "Governance",
+      "topic": "Accountability",
+      "question": "The CEO requests that the security manager attest to enterprise compliance. What is most important before providing the attestation?",
+      "options": [
+        "Confirm its scope, supporting assurance evidence and the manager's authority to attest",
+        "Obtain verbal confirmation from each IT team lead",
+        "Reference the previous year's attestation",
+        "Confirm that all security policies are published"
+      ],
+      "answer": "Confirm its scope, supporting assurance evidence and the manager's authority to attest",
+      "explanation": "Attestations must be evidence-based and issued within appropriate authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-045",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "The organization's strategic plan emphasizes rapid entry into new markets. Which security objective best supports that goal?",
+      "options": [
+        "Establish repeatable, risk-based security capabilities that enable compliant market entry",
+        "Maximize the number of controls deployed globally",
+        "Require every new market to use the existing headquarters architecture",
+        "Reduce all security exceptions to zero regardless of impact"
+      ],
+      "answer": "Establish repeatable, risk-based security capabilities that enable compliant market entry",
+      "explanation": "Security strategy should enable business direction while maintaining acceptable risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-046",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "Senior leadership has approved a security strategy but has not allocated funding or resources. What should the CISO prioritize?",
+      "options": [
+        "Translate strategic objectives into a prioritized roadmap and investment case for leadership approval",
+        "Publish the strategy as a mandatory policy",
+        "Begin implementation using available operational staff",
+        "Commission another external maturity assessment"
+      ],
+      "answer": "Translate strategic objectives into a prioritized roadmap and investment case for leadership approval",
+      "explanation": "An approved direction needs a funded and accountable execution plan.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-047",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A proposed security strategy uses technical control targets without relating them to enterprise goals. What is the best correction?",
+      "options": [
+        "Define measurable security outcomes linked to business objectives and risk appetite",
+        "Add more detailed control implementation milestones",
+        "Replace all technical targets with industry benchmarks",
+        "Increase reporting frequency to senior management"
+      ],
+      "answer": "Define measurable security outcomes linked to business objectives and risk appetite",
+      "explanation": "Strategic outcomes establish why controls matter; milestones and benchmarking are supporting measures.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-048",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "The business introduces a new revenue model based on sharing data with partners. What should trigger an update to security strategy?",
+      "options": [
+        "The changed information flows, business dependencies and risk assumptions",
+        "The next scheduled annual policy review",
+        "Completion of the first partner integration",
+        "The purchase of a new data classification tool"
+      ],
+      "answer": "The changed information flows, business dependencies and risk assumptions",
+      "explanation": "Material business changes can invalidate security strategy assumptions before annual review.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-049",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "Enterprise architecture mandates shared cloud services, but security architecture requires isolation for a regulated workload. What should the security manager recommend?",
+      "options": [
+        "Evaluate a governed architecture exception or a compliant shared-service design",
+        "Require a separate cloud provider for every regulated workload",
+        "Accept the enterprise standard without further assessment",
+        "Replace the security architecture with the enterprise architecture"
+      ],
+      "answer": "Evaluate a governed architecture exception or a compliant shared-service design",
+      "explanation": "Alignment requires resolution of conflicting requirements through informed design and governance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-050",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "An enterprise has independently acquired several security platforms with overlapping capabilities. Which strategic activity is most useful?",
+      "options": [
+        "Map existing capabilities to target architecture and identify consolidation opportunities",
+        "Renew the lowest-cost platforms immediately",
+        "Standardize all contracts on the same renewal date",
+        "Measure each platform by its number of enabled features"
+      ],
+      "answer": "Map existing capabilities to target architecture and identify consolidation opportunities",
+      "explanation": "Capability mapping identifies duplication and gaps against the intended architecture.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-051",
+      "domain": "Governance",
+      "topic": "Frameworks",
+      "question": "A company must demonstrate compliance with several overlapping security frameworks. Which approach is most efficient?",
+      "options": [
+        "Establish a common control baseline mapped to applicable requirements",
+        "Maintain fully independent controls for each framework",
+        "Choose the framework with the greatest number of requirements",
+        "Rely on the certificate of its main technology supplier"
+      ],
+      "answer": "Establish a common control baseline mapped to applicable requirements",
+      "explanation": "A mapped control baseline can support multiple obligations while preserving unique requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-052",
+      "domain": "Governance",
+      "topic": "Frameworks",
+      "question": "A newly acquired business has a mature security framework different from the parent's. What should determine whether it is retained?",
+      "options": [
+        "Equivalence of control objectives, risk coverage and governance requirements",
+        "Which framework has the most published controls",
+        "Which framework was adopted most recently",
+        "Which framework is easiest for the parent to audit"
+      ],
+      "answer": "Equivalence of control objectives, risk coverage and governance requirements",
+      "explanation": "Framework selection should follow organizational needs and control outcomes, not brand preference.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-053",
+      "domain": "Governance",
+      "topic": "Investment",
+      "question": "Two security investments address the same material risk; one offers lower implementation cost but higher ongoing operational effort. What is the best comparison basis?",
+      "options": [
+        "Lifecycle cost, expected risk reduction and operational feasibility",
+        "Acquisition cost only",
+        "The number of features in the initial release",
+        "The supplier's market share"
+      ],
+      "answer": "Lifecycle cost, expected risk reduction and operational feasibility",
+      "explanation": "Investment decisions require total cost and expected outcomes, not only upfront price.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-054",
+      "domain": "Governance",
+      "topic": "Investment",
+      "question": "The board requests justification for a security programme with benefits that are difficult to quantify. What should the manager present?",
+      "options": [
+        "A business case describing exposure, plausible loss ranges, obligations and expected control outcomes",
+        "An exact return percentage without explaining assumptions",
+        "A list of competing companies' security budgets",
+        "A technical architecture diagram alone"
+      ],
+      "answer": "A business case describing exposure, plausible loss ranges, obligations and expected control outcomes",
+      "explanation": "Security business cases can combine quantitative and qualitative evidence with explicit uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-055",
+      "domain": "Risk",
+      "topic": "Threat landscape",
+      "question": "An intelligence provider reports widespread exploitation of a product that the enterprise uses only in a disconnected test network. What should the security manager do first?",
+      "options": [
+        "Validate exposure and assess whether the reported threat changes the risk scenario",
+        "Immediately apply the emergency patch to all disconnected systems",
+        "Classify every installation as an active incident",
+        "Request more intelligence subscriptions before assessment"
+      ],
+      "answer": "Validate exposure and assess whether the reported threat changes the risk scenario",
+      "explanation": "Threat intelligence must be evaluated against actual exposure and business context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-056",
+      "domain": "Risk",
+      "topic": "Threat landscape",
+      "question": "A business is introducing autonomous AI agents with access to customer records. What risk assessment activity is most important before rollout?",
+      "options": [
+        "Model misuse, excessive permissions, unintended actions and data disclosure against business impact",
+        "Compare the agents' response accuracy with competitor products",
+        "Review only the supplier's availability commitment",
+        "Assess only risks already covered by the previous chatbot review"
+      ],
+      "answer": "Model misuse, excessive permissions, unintended actions and data disclosure against business impact",
+      "explanation": "New autonomy and access patterns can create distinct risks requiring scenario-based assessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-057",
+      "domain": "Risk",
+      "topic": "Threat landscape",
+      "question": "A previously low-priority credential theft scenario becomes more likely following a supplier compromise. What is the appropriate response?",
+      "options": [
+        "Review the affected scenario and test whether existing treatment remains sufficient",
+        "Increase every credential-related risk rating by the same amount",
+        "Open a high-severity incident for all enterprise accounts",
+        "Wait for the next scheduled risk workshop"
+      ],
+      "answer": "Review the affected scenario and test whether existing treatment remains sufficient",
+      "explanation": "A material change in threat likelihood warrants targeted reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-058",
+      "domain": "Risk",
+      "topic": "Threat landscape",
+      "question": "A new threat feed produces indicators that are frequently irrelevant to the enterprise. What should guide whether to retain the feed?",
+      "options": [
+        "Its demonstrated contribution to relevant risk assessment and detection decisions",
+        "Its volume of unique indicators",
+        "The number of countries represented in the feed",
+        "The number of analysts who can access it"
+      ],
+      "answer": "Its demonstrated contribution to relevant risk assessment and detection decisions",
+      "explanation": "Intelligence value depends on actionable relevance and quality, not volume.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-059",
+      "domain": "Risk",
+      "topic": "Deficiencies",
+      "question": "A vulnerability assessment finds an unsupported operating system used by a safety-critical controller. What should the manager do before recommending replacement?",
+      "options": [
+        "Assess exposure, safety constraints, business impact and compensating measures with the owner",
+        "Mandate immediate replacement based on vendor support status",
+        "Remove the controller from vulnerability reporting",
+        "Treat the risk as acceptable because it is safety-critical"
+      ],
+      "answer": "Assess exposure, safety constraints, business impact and compensating measures with the owner",
+      "explanation": "Treatment must address both cybersecurity and safety consequences, including operational constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-060",
+      "domain": "Risk",
+      "topic": "Deficiencies",
+      "question": "An audit identifies that access reviews are performed but reviewed accounts are not removed when flagged. What is the primary deficiency?",
+      "options": [
+        "Control operation does not achieve its intended access removal objective",
+        "The review frequency is necessarily too low",
+        "The access policy is necessarily incomplete",
+        "The identity system must be replaced"
+      ],
+      "answer": "Control operation does not achieve its intended access removal objective",
+      "explanation": "Execution of a review is insufficient if resulting corrective actions are not completed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-061",
+      "domain": "Risk",
+      "topic": "Deficiencies",
+      "question": "A penetration test identifies a route to a privileged account through several individually low-rated weaknesses. What should drive risk evaluation?",
+      "options": [
+        "The combined attack scenario and potential business impact",
+        "The arithmetic mean of individual vulnerability ratings",
+        "Only the most severe single weakness",
+        "The number of vulnerabilities closed last quarter"
+      ],
+      "answer": "The combined attack scenario and potential business impact",
+      "explanation": "Attack chains can create significant aggregate exposure beyond individual severity scores.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-062",
+      "domain": "Risk",
+      "topic": "Deficiencies",
+      "question": "A new control prevents unauthorized changes but produces no usable evidence of its operation. What should be assessed?",
+      "options": [
+        "Whether the preventive objective is met and whether assurance evidence is adequate",
+        "Whether the control can be classified as a detective control",
+        "Whether audit can be postponed indefinitely",
+        "Whether the policy can omit the control"
+      ],
+      "answer": "Whether the preventive objective is met and whether assurance evidence is adequate",
+      "explanation": "Control effectiveness and the ability to substantiate it are distinct assurance considerations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-063",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A business estimates a single data breach could cost 800,000 and has a 10% annual likelihood. What does a simple expected-loss estimate show?",
+      "options": [
+        "80,000 annual expected loss, subject to assumptions",
+        "800,000 guaranteed annual loss",
+        "720,000 annual expected loss",
+        "8,000 annual expected loss"
+      ],
+      "answer": "80,000 annual expected loss, subject to assumptions",
+      "explanation": "Multiplying loss magnitude by annual probability gives 80,000; it is an expectation, not a prediction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-064",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "The same vulnerability exists in a public-facing payment system and a development sandbox with synthetic data. What best explains different risk ratings?",
+      "options": [
+        "Different exposure, asset criticality and consequences",
+        "Different vulnerability identifiers must be assigned",
+        "The technical severity score must be changed for each system",
+        "The systems must have different security owners"
+      ],
+      "answer": "Different exposure, asset criticality and consequences",
+      "explanation": "Business context changes risk even when the underlying technical weakness is identical.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-065",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A qualitative risk workshop produces inconsistent ratings between departments. What should the manager establish?",
+      "options": [
+        "Shared criteria, calibrated examples and documented assumptions",
+        "A mandatory average score across departments",
+        "A rule that the highest rating always prevails",
+        "A separate methodology for each individual assessor"
+      ],
+      "answer": "Shared criteria, calibrated examples and documented assumptions",
+      "explanation": "Consistent definitions and calibration improve comparability without suppressing contextual differences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-066",
+      "domain": "Risk",
+      "topic": "Assessment",
+      "question": "A risk analysis excludes a rare but catastrophic operational disruption because there is little historical data. What is the best correction?",
+      "options": [
+        "Include the plausible scenario with explicit uncertainty and evaluate its consequences",
+        "Assign it a probability of zero",
+        "Replace it with the most frequent incident type",
+        "Record only risks that have occurred within the last year"
+      ],
+      "answer": "Include the plausible scenario with explicit uncertainty and evaluate its consequences",
+      "explanation": "Limited historical evidence does not eliminate plausible severe risks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-067",
+      "domain": "Risk",
+      "topic": "Response",
+      "question": "A business process is discontinued because no feasible control brings its risk within tolerance. Which response is this?",
+      "options": [
+        "Avoidance",
+        "Transfer",
+        "Mitigation",
+        "Acceptance"
+      ],
+      "answer": "Avoidance",
+      "explanation": "Avoidance removes the activity giving rise to the exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-068",
+      "domain": "Risk",
+      "topic": "Response",
+      "question": "A cyber insurance policy excludes losses involving unpatched critical systems. What is the most important risk-management implication?",
+      "options": [
+        "Transfer is conditional and uncovered residual exposure still needs treatment or acceptance",
+        "The policy transfers all cybersecurity risk once premiums are paid",
+        "Patch governance can be discontinued after coverage begins",
+        "Only the insurer needs to assess patch compliance"
+      ],
+      "answer": "Transfer is conditional and uncovered residual exposure still needs treatment or acceptance",
+      "explanation": "Insurance transfers specified financial consequences under its terms; excluded exposure remains.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-069",
+      "domain": "Risk",
+      "topic": "Response",
+      "question": "A risk treatment plan is approved but depends on a control that will not be operational for nine months. What should be addressed?",
+      "options": [
+        "Interim exposure, temporary safeguards and authorized acceptance until implementation",
+        "Only the expected post-treatment risk rating",
+        "The control's final implementation cost",
+        "Whether the treatment plan has a project identifier"
+      ],
+      "answer": "Interim exposure, temporary safeguards and authorized acceptance until implementation",
+      "explanation": "Risk remains during the implementation period and needs explicit management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-070",
+      "domain": "Risk",
+      "topic": "Response",
+      "question": "A risk is below tolerance today, but its business owner wants additional controls because of an anticipated acquisition. What should determine the response?",
+      "options": [
+        "Updated risk assumptions, future exposure and cost-benefit of the proposed treatment",
+        "Current risk tolerance as the sole decision factor",
+        "The owner's preference without evaluating evidence",
+        "The historical cost of existing controls"
+      ],
+      "answer": "Updated risk assumptions, future exposure and cost-benefit of the proposed treatment",
+      "explanation": "Future changes may affect exposure and justify proportionate treatment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-071",
+      "domain": "Risk",
+      "topic": "Ownership",
+      "question": "A control owner reports that a safeguard is effective, while the business risk owner disputes the residual risk estimate. What should the security manager facilitate?",
+      "options": [
+        "Review evidence and scenario assumptions with both owners and document the authorized risk decision",
+        "Accept the control owner's judgment automatically",
+        "Allow the risk owner to change control test results",
+        "Transfer ownership of the risk to the control tester"
+      ],
+      "answer": "Review evidence and scenario assumptions with both owners and document the authorized risk decision",
+      "explanation": "Control effectiveness informs residual risk; risk acceptance and evidence responsibilities must remain distinct.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-072",
+      "domain": "Risk",
+      "topic": "Ownership",
+      "question": "A supplier manages the technical controls for a service hosting critical business data. Who should retain accountability for the enterprise's residual risk?",
+      "options": [
+        "The authorized enterprise business risk owner",
+        "The supplier's technical account manager",
+        "The external assurance auditor",
+        "The internal security control tester"
+      ],
+      "answer": "The authorized enterprise business risk owner",
+      "explanation": "Third-party operation does not remove the enterprise's own risk accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-073",
+      "domain": "Risk",
+      "topic": "Ownership",
+      "question": "A risk register assigns a critical risk to a committee rather than an accountable owner. What is the most effective improvement?",
+      "options": [
+        "Specify an accountable owner with authority, supported by the committee's oversight",
+        "Require unanimous approval of every mitigation task",
+        "Assign every committee member as a separate risk owner",
+        "Replace committee reporting with technical monitoring"
+      ],
+      "answer": "Specify an accountable owner with authority, supported by the committee's oversight",
+      "explanation": "A named accountable owner clarifies decision responsibility and follow-through.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-074",
+      "domain": "Risk",
+      "topic": "Monitoring",
+      "question": "A previously accepted exposure is now above tolerance because the system's user population doubled. What should trigger action?",
+      "options": [
+        "A defined change in risk assumptions or threshold breach",
+        "The date on which the original control was installed",
+        "The next renewal date of the security tool",
+        "The completion of the annual audit report"
+      ],
+      "answer": "A defined change in risk assumptions or threshold breach",
+      "explanation": "Changes in exposure and breached thresholds require reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-075",
+      "domain": "Risk",
+      "topic": "Monitoring",
+      "question": "A risk dashboard shows 90% of treatment plans are on schedule, but several high-impact risks remain overdue. Which change is most valuable?",
+      "options": [
+        "Highlight overdue exposure by severity, ownership and escalation status",
+        "Report the overall completion percentage more frequently",
+        "Count only actions completed within the current month",
+        "Combine all overdue actions into one low-priority finding"
+      ],
+      "answer": "Highlight overdue exposure by severity, ownership and escalation status",
+      "explanation": "Aggregate progress can hide material exposure; reporting should support risk-based decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
+    },
+    {
+      "id": "cism-076",
+      "domain": "Risk",
+      "topic": "Monitoring",
+      "question": "A key risk indicator has exceeded its threshold for three successive reporting periods without action. What should the manager investigate first?",
+      "options": [
+        "Whether escalation responsibilities and response triggers are operating as designed",
+        "Whether the visualization uses an appropriate chart type",
+        "Whether the threshold should be raised to restore a green status",
+        "Whether the metric can be replaced with a control activity count"
+      ],
+      "answer": "Whether escalation responsibilities and response triggers are operating as designed",
+      "explanation": "A KRI is valuable only when breaches lead to appropriate decisions and responses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ],
+      "examVersion": "2026-11"
     }
   ],
   "cgeit": [
