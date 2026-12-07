@@ -1,0 +1,2562 @@
+window.BANKS = {
+  "itil": [
+    {
+      "id": "itil-001",
+      "domain": "Value",
+      "question": "A service provider offers automated payroll. Which outcome best represents value from the consumer's perspective?",
+      "options": [
+        "Employees receive accurate pay on time",
+        "The provider deploys a new server",
+        "The payroll database grows",
+        "The support team closes more tickets"
+      ],
+      "answer": "Employees receive accurate pay on time",
+      "explanation": "Value is assessed through desired consumer outcomes, costs and risks, not technology outputs alone.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-002",
+      "domain": "Value",
+      "question": "A backup service meets its capacity target but cannot restore data in time for operations. Which aspect is most directly deficient?",
+      "options": [
+        "Warranty",
+        "Utility",
+        "Demand",
+        "Service consumption"
+      ],
+      "answer": "Warranty",
+      "explanation": "Warranty concerns fitness for use, including availability, capacity, continuity and security; the restore-time issue is continuity.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-003",
+      "domain": "Value",
+      "question": "A collaboration service lets remote employees share files, which they could not do previously. What does this primarily demonstrate?",
+      "options": [
+        "Utility",
+        "Warranty",
+        "Governance",
+        "Service relationship management"
+      ],
+      "answer": "Utility",
+      "explanation": "Utility is fitness for purpose: functionality that helps achieve an outcome.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-004",
+      "domain": "Value",
+      "question": "Which statement best distinguishes an output from an outcome?",
+      "options": [
+        "An output is a deliverable; an outcome is a resulting effect for a stakeholder",
+        "An output is always financial; an outcome is always technical",
+        "An output is created by a customer; an outcome by a supplier",
+        "An output is a risk; an outcome is a control"
+      ],
+      "answer": "An output is a deliverable; an outcome is a resulting effect for a stakeholder",
+      "explanation": "A deliverable contributes to effects experienced by stakeholders.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-005",
+      "domain": "Value",
+      "question": "A business moves its email to a managed provider. What is an example of risk transferred to the provider?",
+      "options": [
+        "Responsibility for operating resilient mail infrastructure under the contract",
+        "All legal responsibility for employee data",
+        "The obligation to select a business owner",
+        "Every risk associated with communication"
+      ],
+      "answer": "Responsibility for operating resilient mail infrastructure under the contract",
+      "explanation": "Services may remove or transfer specific risks, but not all consumer accountability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-006",
+      "domain": "Value",
+      "question": "Which action best supports value co-creation?",
+      "options": [
+        "Provider and consumer jointly review desired outcomes and adjust service arrangements",
+        "Provider defines value solely from its operating budget",
+        "Consumer delegates all decisions to the provider",
+        "Provider measures only completed technical activities"
+      ],
+      "answer": "Provider and consumer jointly review desired outcomes and adjust service arrangements",
+      "explanation": "Value emerges through interaction and collaboration, not unilateral delivery.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-007",
+      "domain": "Guiding principles",
+      "question": "A team wants to redesign its service desk. Existing routing data is accurate and useful. What should it do first?",
+      "options": [
+        "Assess existing capabilities and reuse what works",
+        "Replace the ticket system immediately",
+        "Create a new organization chart before examining evidence",
+        "Suspend all current practices during redesign"
+      ],
+      "answer": "Assess existing capabilities and reuse what works",
+      "explanation": "Start where you are means assess the current state objectively and retain useful assets.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-008",
+      "domain": "Guiding principles",
+      "question": "A new self-service portal is uncertain to meet user needs. Which approach best reflects progress iteratively with feedback?",
+      "options": [
+        "Release a limited pilot, collect feedback and adapt",
+        "Build the complete portal before showing users",
+        "Avoid releases until all future needs are known",
+        "Measure adoption only after final rollout"
+      ],
+      "answer": "Release a limited pilot, collect feedback and adapt",
+      "explanation": "Small increments with feedback reduce uncertainty and improve outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-009",
+      "domain": "Guiding principles",
+      "question": "Three teams independently optimize their own ticket queues, but handoffs delay restoration. Which principle is most relevant?",
+      "options": [
+        "Think and work holistically",
+        "Keep it simple and practical",
+        "Start where you are",
+        "Optimize and automate"
+      ],
+      "answer": "Think and work holistically",
+      "explanation": "End-to-end performance matters more than local optimization.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-010",
+      "domain": "Guiding principles",
+      "question": "A team plans to automate a complicated approval process with many redundant checks. What should it do first?",
+      "options": [
+        "Remove unnecessary steps before automating",
+        "Automate every existing step unchanged",
+        "Buy a workflow platform before reviewing the process",
+        "Increase approval levels to match the automation"
+      ],
+      "answer": "Remove unnecessary steps before automating",
+      "explanation": "Optimize before automating; automation can amplify waste.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-011",
+      "domain": "Guiding principles",
+      "question": "A dashboard reports ticket count but stakeholders care about service availability. Which principle guides the correction?",
+      "options": [
+        "Focus on value",
+        "Start where you are",
+        "Keep it simple and practical",
+        "Progress iteratively with feedback"
+      ],
+      "answer": "Focus on value",
+      "explanation": "Measures should connect to stakeholder value and outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-012",
+      "domain": "Guiding principles",
+      "question": "A service improvement is stalled because affected teams cannot see decisions. Which action is most appropriate?",
+      "options": [
+        "Share work and invite relevant stakeholders into decisions",
+        "Limit communication to the project sponsor",
+        "Add a second approval board",
+        "Publish only final success metrics"
+      ],
+      "answer": "Share work and invite relevant stakeholders into decisions",
+      "explanation": "Collaborate and promote visibility supports shared understanding.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-013",
+      "domain": "Guiding principles",
+      "question": "A reporting workflow includes five approvals that serve no control objective. What is the best response?",
+      "options": [
+        "Remove steps that contribute no useful purpose",
+        "Retain all steps for consistency",
+        "Add automated reminders for every approver",
+        "Replace the reporting platform"
+      ],
+      "answer": "Remove steps that contribute no useful purpose",
+      "explanation": "Keep it simple and practical means eliminate unnecessary complexity while preserving value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-014",
+      "domain": "Dimensions",
+      "question": "A supplier outage exposes a single-provider dependency. Which dimension most directly addresses the relationship?",
+      "options": [
+        "Partners and suppliers",
+        "Organizations and people",
+        "Information and technology",
+        "Value streams and processes"
+      ],
+      "answer": "Partners and suppliers",
+      "explanation": "Supplier relationships and sourcing arrangements belong to partners and suppliers.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-015",
+      "domain": "Dimensions",
+      "question": "An automated monitoring service fails because staff cannot interpret alerts. Which dimension is most directly deficient?",
+      "options": [
+        "Organizations and people",
+        "Partners and suppliers",
+        "Value streams and processes",
+        "Information and technology"
+      ],
+      "answer": "Organizations and people",
+      "explanation": "Skills, roles and culture are part of organizations and people.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-016",
+      "domain": "Dimensions",
+      "question": "A service team cannot determine where work waits between departments. Which dimension should it examine?",
+      "options": [
+        "Value streams and processes",
+        "Organizations and people",
+        "Partners and suppliers",
+        "Information and technology"
+      ],
+      "answer": "Value streams and processes",
+      "explanation": "The flow of activities and handoffs is addressed by value streams and processes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-017",
+      "domain": "Dimensions",
+      "question": "A service uses outdated inventory records and incompatible monitoring tools. Which dimension is directly implicated?",
+      "options": [
+        "Information and technology",
+        "Partners and suppliers",
+        "Organizations and people",
+        "Value streams and processes"
+      ],
+      "answer": "Information and technology",
+      "explanation": "Data quality, tools and supporting technology are central to this dimension.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-018",
+      "domain": "Governance",
+      "question": "Who is ultimately responsible for evaluating stakeholder needs, setting direction and monitoring organizational performance?",
+      "options": [
+        "The governing body",
+        "The service desk",
+        "The change implementer",
+        "The incident coordinator"
+      ],
+      "answer": "The governing body",
+      "explanation": "Governance provides direction and oversight; management executes within that direction.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-019",
+      "domain": "Continual improvement",
+      "question": "A service team proposes a new metric. What must be established to determine whether later improvement occurred?",
+      "options": [
+        "A baseline and a measurable target",
+        "A larger incident budget",
+        "A new escalation hierarchy",
+        "A complete software replacement"
+      ],
+      "answer": "A baseline and a measurable target",
+      "explanation": "A baseline and target make progress measurable.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-020",
+      "domain": "Continual improvement",
+      "question": "A team has achieved its improvement target. What should it do next?",
+      "options": [
+        "Embed successful changes and look for further opportunities",
+        "Delete the baseline and stop measuring",
+        "Reverse all pilot changes",
+        "Close the improvement register permanently"
+      ],
+      "answer": "Embed successful changes and look for further opportunities",
+      "explanation": "Continual improvement sustains gains and identifies subsequent opportunities.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-021",
+      "domain": "Incident management",
+      "question": "An office-wide printing outage has a reliable workaround. What is the immediate incident-management priority?",
+      "options": [
+        "Restore an acceptable printing service",
+        "Complete a permanent root-cause analysis before restoring service",
+        "Renegotiate the printer supplier agreement",
+        "Approve a new print strategy"
+      ],
+      "answer": "Restore an acceptable printing service",
+      "explanation": "Incident management minimizes disruption by restoring normal or acceptable service quickly.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-022",
+      "domain": "Incident management",
+      "question": "Two incidents arrive simultaneously: one affects an entire payroll team before cutoff and one affects an unused meeting-room display. What should drive priority?",
+      "options": [
+        "Business impact and urgency",
+        "Alphabetical ticket order",
+        "Age of the affected hardware",
+        "The technician's preferred assignment"
+      ],
+      "answer": "Business impact and urgency",
+      "explanation": "Impact and urgency inform incident prioritization.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-023",
+      "domain": "Problem management",
+      "question": "Repeated VPN failures are restored by restarting a gateway. Which practice investigates the underlying cause?",
+      "options": [
+        "Problem management",
+        "Service request management",
+        "Service level management",
+        "Relationship management"
+      ],
+      "answer": "Problem management",
+      "explanation": "Problem management reduces incident likelihood and impact through cause investigation and workarounds.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-024",
+      "domain": "Problem management",
+      "question": "A root cause has been analyzed, but a permanent fix is not yet available. What is most useful to document?",
+      "options": [
+        "Known error and usable workaround",
+        "A completed change record for a fix not deployed",
+        "A closed supplier contract",
+        "A new service level agreement"
+      ],
+      "answer": "Known error and usable workaround",
+      "explanation": "A known error is an analyzed problem not yet resolved; a workaround may reduce its impact.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-025",
+      "domain": "Service requests",
+      "question": "An employee asks for standard access to an approved application. The request follows a predefined authorization workflow. Which practice handles it?",
+      "options": [
+        "Service request management",
+        "Incident management",
+        "Problem management",
+        "Availability management"
+      ],
+      "answer": "Service request management",
+      "explanation": "A predefined user-initiated service request is fulfilled through request management.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-026",
+      "domain": "Service desk",
+      "question": "Which function of a service desk is most important in a multi-team environment?",
+      "options": [
+        "Provide a point of communication between users and the provider",
+        "Own every technical root-cause investigation",
+        "Authorize all production changes",
+        "Approve corporate IT investment"
+      ],
+      "answer": "Provide a point of communication between users and the provider",
+      "explanation": "The service desk connects users to the service provider and captures demand.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-027",
+      "domain": "Change enablement",
+      "question": "A routine low-risk change has an established procedure and prior authorization. What type of change is this?",
+      "options": [
+        "Standard change",
+        "Emergency change",
+        "Normal change requiring individual authorization",
+        "Unplanned incident"
+      ],
+      "answer": "Standard change",
+      "explanation": "Standard changes are pre-authorized, low-risk and well understood.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-028",
+      "domain": "Change enablement",
+      "question": "A critical vulnerability requires a production patch outside the normal schedule. What is most appropriate?",
+      "options": [
+        "Use an expedited emergency change process with appropriate authorization",
+        "Bypass all controls because the vulnerability is critical",
+        "Delay action until the next routine change window regardless of risk",
+        "Classify the patch as a service request without evaluation"
+      ],
+      "answer": "Use an expedited emergency change process with appropriate authorization",
+      "explanation": "Emergency changes expedite assessment and authorization without eliminating accountability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-029",
+      "domain": "Change enablement",
+      "question": "What is the main purpose of change enablement?",
+      "options": [
+        "Maximize successful changes through risk assessment, authorization and scheduling",
+        "Prevent every change to a stable environment",
+        "Deploy all approved code automatically",
+        "Maintain a financial asset register"
+      ],
+      "answer": "Maximize successful changes through risk assessment, authorization and scheduling",
+      "explanation": "Change enablement balances successful delivery with appropriate risk control.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-030",
+      "domain": "Release and deployment",
+      "question": "A new version is installed in production but its feature flag remains disabled for users. Which activity has occurred?",
+      "options": [
+        "Deployment without release to users",
+        "Release without deployment",
+        "Incident restoration",
+        "Service retirement"
+      ],
+      "answer": "Deployment without release to users",
+      "explanation": "Deployment moves components into an environment; release makes functionality available for use.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-031",
+      "domain": "Monitoring",
+      "question": "Monitoring detects that a storage volume has crossed an alert threshold. No service has failed. What does this represent?",
+      "options": [
+        "An event that may require action",
+        "Necessarily a major incident",
+        "A known error with verified cause",
+        "A fulfilled service request"
+      ],
+      "answer": "An event that may require action",
+      "explanation": "An event is a significant change of state; not every event is an incident.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-032",
+      "domain": "Service level",
+      "question": "A service meets its contractual uptime but customers report unacceptable response time during peak hours. What should service level management do?",
+      "options": [
+        "Review service targets against actual business needs and experience",
+        "Ignore complaints because uptime is compliant",
+        "Replace incident management with monitoring",
+        "Increase the number of technical metrics without discussion"
+      ],
+      "answer": "Review service targets against actual business needs and experience",
+      "explanation": "Meaningful service targets reflect business needs, not only technical compliance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-033",
+      "domain": "Service configuration",
+      "question": "An engineer needs to know which applications depend on a database before a change. Which practice provides this information?",
+      "options": [
+        "Service configuration management",
+        "Service desk",
+        "Service financial management",
+        "Workforce management"
+      ],
+      "answer": "Service configuration management",
+      "explanation": "Configuration information describes components and their relationships.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-034",
+      "domain": "IT asset management",
+      "question": "A company must track license entitlements and avoid paying for unused software. Which practice is most directly relevant?",
+      "options": [
+        "IT asset management",
+        "Incident management",
+        "Service validation and testing",
+        "Monitoring and event management"
+      ],
+      "answer": "IT asset management",
+      "explanation": "Asset management covers lifecycle, value, cost and risk of IT assets.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-035",
+      "domain": "Information security",
+      "question": "A service stores sensitive personal information. Which activity best supports information security management?",
+      "options": [
+        "Identify security requirements and manage controls based on risk",
+        "Maximize public access to all records",
+        "Treat confidentiality as solely the user's responsibility",
+        "Focus only on service uptime"
+      ],
+      "answer": "Identify security requirements and manage controls based on risk",
+      "explanation": "Information security management protects information according to risk and business requirements.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-036",
+      "domain": "Relationship management",
+      "question": "A business sponsor feels the IT provider does not understand upcoming operational needs. Which practice best addresses this?",
+      "options": [
+        "Relationship management",
+        "Deployment management",
+        "IT asset management",
+        "Monitoring and event management"
+      ],
+      "answer": "Relationship management",
+      "explanation": "Relationship management establishes and nurtures stakeholder relationships.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-037",
+      "domain": "Supplier management",
+      "question": "A vendor meets its individual SLA but causes delays in the end-to-end service. What should supplier management prioritize?",
+      "options": [
+        "Review supplier performance against agreed business and service outcomes",
+        "Renew the contract solely because the vendor SLA was met",
+        "Transfer all user communication to the vendor",
+        "Stop measuring end-to-end performance"
+      ],
+      "answer": "Review supplier performance against agreed business and service outcomes",
+      "explanation": "Supplier management supports appropriate supplier performance and service value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-038",
+      "domain": "Availability and continuity",
+      "question": "A fire destroys a primary data center. Which practice focuses on restoring critical services following a disaster?",
+      "options": [
+        "Service continuity management",
+        "Service request management",
+        "Relationship management",
+        "Service catalog management"
+      ],
+      "answer": "Service continuity management",
+      "explanation": "Continuity planning addresses recovery from significant disruptions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-039",
+      "domain": "Capacity and performance",
+      "question": "An online service is slowing as transaction volume increases, without a current outage. Which practice is most directly concerned?",
+      "options": [
+        "Capacity and performance management",
+        "Problem management only",
+        "Service desk only",
+        "IT asset disposal"
+      ],
+      "answer": "Capacity and performance management",
+      "explanation": "Capacity and performance management ensures resources and service performance meet demand.",
+      "origin": "original draft"
+    },
+    {
+      "id": "itil-040",
+      "domain": "Service design",
+      "question": "A new service is technically functional but inaccessible to a segment of its users. What should the team do?",
+      "options": [
+        "Incorporate accessibility requirements and test representative user journeys",
+        "Accept it because technical tests passed",
+        "Ask affected users to use a different service without review",
+        "Measure only infrastructure availability"
+      ],
+      "answer": "Incorporate accessibility requirements and test representative user journeys",
+      "explanation": "Service design should address stakeholder needs and usability throughout the lifecycle.",
+      "origin": "original draft"
+    }
+  ],
+  "strategy": [
+    {
+      "id": "strategy-001",
+      "domain": "Strategy",
+      "question": "An executive asks IT to halve infrastructure costs while expanding digital sales. What should the strategy team clarify first?",
+      "options": [
+        "Business outcomes, constraints and trade-offs",
+        "Which servers can be removed immediately",
+        "Which vendor offers the largest discount",
+        "Which team has the most spare capacity"
+      ],
+      "answer": "Business outcomes, constraints and trade-offs",
+      "explanation": "Strategy begins with business direction and explicit trade-offs, not isolated cost reduction.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-002",
+      "domain": "Strategy",
+      "question": "A digital initiative has delivered features but failed to increase customer retention. Which response is best?",
+      "options": [
+        "Reassess the value hypothesis and adjust the strategy based on evidence",
+        "Increase feature throughput as the sole objective",
+        "Continue because the original roadmap was approved",
+        "Replace the project manager without examining outcomes"
+      ],
+      "answer": "Reassess the value hypothesis and adjust the strategy based on evidence",
+      "explanation": "Strategic success is measured through outcomes and learning.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-003",
+      "domain": "Operating model",
+      "question": "A company wants autonomous product teams but funding and decisions remain centralized. What should leadership examine?",
+      "options": [
+        "Alignment of funding, decision rights and accountability with the intended operating model",
+        "The number of sprint ceremonies",
+        "The branding of each team",
+        "Whether all teams use identical programming languages"
+      ],
+      "answer": "Alignment of funding, decision rights and accountability with the intended operating model",
+      "explanation": "Operating model elements must reinforce the desired strategic behavior.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-004",
+      "domain": "Risk",
+      "question": "A proposed AI service offers high value but introduces unknown regulatory exposure. What is the best first step?",
+      "options": [
+        "Assess the risks, constraints and acceptable experimentation boundaries",
+        "Deploy broadly before competitors do",
+        "Reject all AI services permanently",
+        "Delegate risk acceptance to the developer"
+      ],
+      "answer": "Assess the risks, constraints and acceptable experimentation boundaries",
+      "explanation": "Strategy integrates uncertainty and risk appetite with opportunity.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-005",
+      "domain": "Measurement",
+      "question": "Which measure best demonstrates whether a digital service strategy is effective?",
+      "options": [
+        "Change in agreed business outcomes attributable to the service",
+        "Number of roadmap slides",
+        "Number of software licenses purchased",
+        "Number of meetings held"
+      ],
+      "answer": "Change in agreed business outcomes attributable to the service",
+      "explanation": "Outcome measures connect strategy to realized value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-006",
+      "domain": "Strategic alignment",
+      "question": "Two divisions request competing initiatives for the same limited budget. What should decide priority?",
+      "options": [
+        "Transparent evaluation against strategic goals, value, risk and constraints",
+        "The seniority of the requester alone",
+        "Whichever request arrived first",
+        "Equal funding regardless of outcomes"
+      ],
+      "answer": "Transparent evaluation against strategic goals, value, risk and constraints",
+      "explanation": "Portfolio prioritization should make strategic trade-offs explicit.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-007",
+      "domain": "Leadership",
+      "question": "Market conditions change materially during execution of a three-year strategy. What is most appropriate?",
+      "options": [
+        "Review assumptions and adapt direction while preserving accountability",
+        "Continue unchanged until the end of the three years",
+        "Cancel all projects without assessment",
+        "Replace the strategy with individual team preferences"
+      ],
+      "answer": "Review assumptions and adapt direction while preserving accountability",
+      "explanation": "Strategy must evolve with evidence and changing conditions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-008",
+      "domain": "Ecosystems",
+      "question": "A provider plans to outsource a core digital capability. Which strategic consideration is most significant?",
+      "options": [
+        "Long-term dependency, retained capabilities and contribution to business differentiation",
+        "The supplier's office location alone",
+        "Whether the provider can eliminate all internal documentation",
+        "The number of supplier employees"
+      ],
+      "answer": "Long-term dependency, retained capabilities and contribution to business differentiation",
+      "explanation": "Sourcing choices affect strategic control, resilience and differentiation.",
+      "origin": "original draft"
+    }
+  ],
+  "transform": [
+    {
+      "id": "transform-001",
+      "domain": "Change",
+      "question": "A transformation initiative introduces a new workflow, but staff continue using spreadsheets. What should the transformation lead do first?",
+      "options": [
+        "Investigate adoption barriers with users and managers",
+        "Disable every spreadsheet immediately",
+        "Declare success because deployment finished",
+        "Increase the number of technical features"
+      ],
+      "answer": "Investigate adoption barriers with users and managers",
+      "explanation": "Adoption requires understanding actual barriers and behavior.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-002",
+      "domain": "Benefits",
+      "question": "A transformation programme has no agreed baseline. What is the best corrective action?",
+      "options": [
+        "Establish current performance and measurable desired outcomes",
+        "Count all releases as benefits",
+        "Delay measurement until the programme ends",
+        "Set targets equal to the project budget"
+      ],
+      "answer": "Establish current performance and measurable desired outcomes",
+      "explanation": "Benefits require baseline evidence and measurable outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-003",
+      "domain": "Change",
+      "question": "A pilot reveals unexpected operational risk. What should the team do?",
+      "options": [
+        "Adapt the rollout and controls using pilot evidence",
+        "Scale immediately to avoid delay",
+        "Suppress findings to protect sponsorship",
+        "Stop all organizational change indefinitely"
+      ],
+      "answer": "Adapt the rollout and controls using pilot evidence",
+      "explanation": "Iterative transformation uses feedback to manage risk.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-004",
+      "domain": "Stakeholders",
+      "question": "Middle managers oppose a new operating model because they expect loss of decision authority. What is the best action?",
+      "options": [
+        "Engage them to clarify roles, concerns and transition support",
+        "Exclude them from all future communication",
+        "Require immediate compliance without discussion",
+        "Transfer their responsibilities before defining the model"
+      ],
+      "answer": "Engage them to clarify roles, concerns and transition support",
+      "explanation": "Transformation includes organizational and human change, not only technology.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-005",
+      "domain": "Sustainment",
+      "question": "A team reaches its new process target during a temporary pilot. What is needed to sustain improvement?",
+      "options": [
+        "Embed ownership, measures, skills and feedback into ongoing operations",
+        "End measurement and remove process ownership",
+        "Keep the pilot team permanently responsible for all work",
+        "Restore the original procedure"
+      ],
+      "answer": "Embed ownership, measures, skills and feedback into ongoing operations",
+      "explanation": "Sustainable change requires integration into normal operations.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-006",
+      "domain": "Governance",
+      "question": "A transformation has many workstreams and no shared outcome owner. What should leadership establish?",
+      "options": [
+        "Clear accountability and coordinated outcome governance",
+        "Independent goals with no cross-team visibility",
+        "A separate dashboard for every individual",
+        "Additional technical approvals unrelated to outcomes"
+      ],
+      "answer": "Clear accountability and coordinated outcome governance",
+      "explanation": "Cross-workstream accountability prevents fragmented optimization.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-007",
+      "domain": "Value",
+      "question": "Automation reduces processing time but increases customer complaints. What is the best next step?",
+      "options": [
+        "Assess the trade-off across end-to-end outcomes and improve the design",
+        "Report only the processing-time reduction",
+        "Increase automation speed regardless of complaints",
+        "Remove customer feedback from the metrics"
+      ],
+      "answer": "Assess the trade-off across end-to-end outcomes and improve the design",
+      "explanation": "Transformation optimizes value holistically.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-008",
+      "domain": "Learning",
+      "question": "A team discovers that a key transformation assumption was wrong. Which culture supports the best response?",
+      "options": [
+        "Transparent learning and evidence-based adjustment",
+        "Punishing anyone who reports failure",
+        "Preserving the initial plan at all costs",
+        "Hiding the issue until the annual review"
+      ],
+      "answer": "Transparent learning and evidence-based adjustment",
+      "explanation": "Psychological safety and learning support effective adaptation.",
+      "origin": "original draft"
+    }
+  ],
+  "pmp": [
+    {
+      "id": "pmp-001",
+      "domain": "People",
+      "question": "Two experienced team members disagree on the technical approach and the conflict is delaying delivery. What should the project manager do first?",
+      "options": [
+        "Facilitate a discussion to understand interests and find a workable resolution",
+        "Escalate immediately to the sponsor",
+        "Replace both team members",
+        "Choose the preferred approach without consulting them"
+      ],
+      "answer": "Facilitate a discussion to understand interests and find a workable resolution",
+      "explanation": "Facilitating collaboration addresses the conflict at its source before escalation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-002",
+      "domain": "People",
+      "question": "A distributed agile team repeatedly misses handoffs because working hours overlap poorly. What should the project manager do?",
+      "options": [
+        "Help the team agree on communication and handoff norms",
+        "Require everyone to work the sponsor's local hours",
+        "Increase the number of status reports without changing handoffs",
+        "Assign all tasks to one location"
+      ],
+      "answer": "Help the team agree on communication and handoff norms",
+      "explanation": "Team agreements and adapted communication address the actual constraint.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-003",
+      "domain": "Process",
+      "question": "A predictive project receives a request to expand approved scope. What should the project manager do first?",
+      "options": [
+        "Assess impact and follow the agreed change-control process",
+        "Implement the request immediately",
+        "Reject every change to the baseline",
+        "Ask the team to absorb the work without recording it"
+      ],
+      "answer": "Assess impact and follow the agreed change-control process",
+      "explanation": "Integrated change control supports informed decisions on scope, cost and schedule.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-004",
+      "domain": "Process",
+      "question": "An agile product's latest increment meets acceptance criteria but users reveal an emerging need. What is the best response?",
+      "options": [
+        "Work with the product owner to refine and reprioritize the backlog",
+        "Freeze the backlog until project closure",
+        "Add all new work to the active sprint without discussion",
+        "Replace the acceptance criteria retrospectively"
+      ],
+      "answer": "Work with the product owner to refine and reprioritize the backlog",
+      "explanation": "Agile delivery adapts the backlog based on feedback and value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-005",
+      "domain": "Process",
+      "question": "A project has earned value 80,000 and actual cost 100,000. What is the cost performance index?",
+      "options": [
+        "0.80",
+        "1.25",
+        "20,000",
+        "0.20"
+      ],
+      "answer": "0.80",
+      "explanation": "CPI equals earned value divided by actual cost; below 1 indicates cost inefficiency.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-006",
+      "domain": "Process",
+      "question": "A vendor warns that a critical component may arrive two weeks late. The delay has not happened. How should this be treated?",
+      "options": [
+        "Record and assess it as a risk, then plan an appropriate response",
+        "Record it only as a realized issue",
+        "Change the baseline without approval",
+        "Close the procurement contract immediately"
+      ],
+      "answer": "Record and assess it as a risk, then plan an appropriate response",
+      "explanation": "An uncertain future event is a risk until it materializes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-007",
+      "domain": "Business environment",
+      "question": "A new regulation applies to the project's planned launch. What should the project manager do?",
+      "options": [
+        "Assess compliance impact with relevant experts and update the plan through governance",
+        "Wait until the regulator contacts the team",
+        "Ignore it because scope was already approved",
+        "Make legal interpretations independently"
+      ],
+      "answer": "Assess compliance impact with relevant experts and update the plan through governance",
+      "explanation": "Business environment requirements and compliance may require controlled changes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-008",
+      "domain": "Business environment",
+      "question": "A project remains on schedule, but a strategic change makes its expected benefits unlikely. What is the best action?",
+      "options": [
+        "Present the revised business case to the appropriate decision authority",
+        "Continue because the baseline is green",
+        "Stop work without governance",
+        "Hide the change from the sponsor"
+      ],
+      "answer": "Present the revised business case to the appropriate decision authority",
+      "explanation": "Projects exist to deliver business value; governance should reassess viability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-009",
+      "domain": "People",
+      "question": "A sponsor requests that an identified stakeholder be excluded from a workshop to avoid disagreement. What is the best response?",
+      "options": [
+        "Discuss the stakeholder's legitimate interests and agree on appropriate engagement",
+        "Remove the stakeholder without evaluation",
+        "Cancel all stakeholder workshops",
+        "Share confidential information with everyone"
+      ],
+      "answer": "Discuss the stakeholder's legitimate interests and agree on appropriate engagement",
+      "explanation": "Stakeholder engagement balances interests, communication needs and confidentiality.",
+      "origin": "original draft"
+    },
+    {
+      "id": "pmp-010",
+      "domain": "Process",
+      "question": "An agile team finishes a sprint with several incomplete items. What should happen to those items?",
+      "options": [
+        "Return them to the product backlog for reassessment and prioritization",
+        "Count them as done based on effort spent",
+        "Automatically extend the sprint until completion",
+        "Remove them permanently from scope"
+      ],
+      "answer": "Return them to the product backlog for reassessment and prioritization",
+      "explanation": "Incomplete items are not done and should be reconsidered in backlog planning.",
+      "origin": "original draft"
+    }
+  ],
+  "cobit": [
+    {
+      "id": "cobit-001",
+      "domain": "Governance",
+      "question": "Which activity is primarily governance rather than management?",
+      "options": [
+        "Evaluate stakeholder needs and set enterprise technology direction",
+        "Configure monitoring agents",
+        "Approve individual service requests",
+        "Implement routine patches"
+      ],
+      "answer": "Evaluate stakeholder needs and set enterprise technology direction",
+      "explanation": "Governance evaluates, directs and monitors; management plans, builds, runs and monitors in line with direction.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-002",
+      "domain": "Governance",
+      "question": "Why should an enterprise tailor its governance system?",
+      "options": [
+        "Different objectives, risks, resources and context require different priorities",
+        "Every organization must implement every practice identically",
+        "Tailoring eliminates the need for accountability",
+        "Tailoring replaces business objectives with IT objectives"
+      ],
+      "answer": "Different objectives, risks, resources and context require different priorities",
+      "explanation": "Context determines which governance and management practices matter most.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-003",
+      "domain": "Value",
+      "question": "A technology programme is technically successful but expected business benefits are unmeasured. What should governance request?",
+      "options": [
+        "Benefit ownership, targets and evidence of realized value",
+        "A larger infrastructure inventory",
+        "More technical certifications",
+        "A new ticketing workflow"
+      ],
+      "answer": "Benefit ownership, targets and evidence of realized value",
+      "explanation": "Governance evaluates value delivery, not only completed technical outputs.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-004",
+      "domain": "Risk",
+      "question": "An AI initiative introduces new data and model risks. How should the governance system respond?",
+      "options": [
+        "Integrate the risks into enterprise risk decisions and accountability",
+        "Treat them as unrelated to enterprise governance",
+        "Assign all acceptance decisions to the model developer",
+        "Eliminate oversight to encourage innovation"
+      ],
+      "answer": "Integrate the risks into enterprise risk decisions and accountability",
+      "explanation": "Technology risk should be aligned with enterprise risk appetite.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-005",
+      "domain": "Performance",
+      "question": "A control process is documented but execution evidence is inconsistent. What is the appropriate assessment approach?",
+      "options": [
+        "Evaluate actual practice performance and supporting evidence",
+        "Assume documentation proves capability",
+        "Rate capability only by tool purchase price",
+        "Exclude the process from assessment"
+      ],
+      "answer": "Evaluate actual practice performance and supporting evidence",
+      "explanation": "Assessment should reflect demonstrated implementation and performance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-006",
+      "domain": "Accountability",
+      "question": "Which statement about assigning governance responsibilities is best?",
+      "options": [
+        "Decision authority and accountability should be explicit",
+        "Every responsibility should be shared equally by all staff",
+        "Suppliers should accept every enterprise risk",
+        "A responsibility matrix substitutes for governance oversight"
+      ],
+      "answer": "Decision authority and accountability should be explicit",
+      "explanation": "Clear roles support effective decisions and oversight.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-007",
+      "domain": "Alignment",
+      "question": "What is the purpose of connecting enterprise goals to technology objectives?",
+      "options": [
+        "Translate stakeholder priorities into relevant governance and management focus",
+        "Maximize technical metrics independently",
+        "Avoid reporting business benefits",
+        "Replace strategic planning with audit testing"
+      ],
+      "answer": "Translate stakeholder priorities into relevant governance and management focus",
+      "explanation": "Goal alignment makes technology contributions traceable to enterprise outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cobit-008",
+      "domain": "Resources",
+      "question": "An organization lacks capacity to implement every proposed control improvement. What should it do?",
+      "options": [
+        "Prioritize improvements using business value, risk and resource constraints",
+        "Implement all improvements simultaneously regardless of capacity",
+        "Select the cheapest improvements without risk analysis",
+        "Defer governance indefinitely"
+      ],
+      "answer": "Prioritize improvements using business value, risk and resource constraints",
+      "explanation": "Governance balances benefits, risk and resources.",
+      "origin": "original draft"
+    }
+  ],
+  "cism": [
+    {
+      "id": "cism-001",
+      "domain": "Governance",
+      "question": "A new CISO discovers that the security strategy has no link to business objectives. What should be the first priority?",
+      "options": [
+        "Understand business direction and align security objectives with it",
+        "Purchase a security orchestration platform",
+        "Rewrite firewall rules across all sites",
+        "Increase phishing tests immediately"
+      ],
+      "answer": "Understand business direction and align security objectives with it",
+      "explanation": "Security governance begins with business alignment and direction.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-002",
+      "domain": "Risk",
+      "question": "A business owner wants to accept residual risk exceeding approved tolerance. What should the security manager do?",
+      "options": [
+        "Escalate to the appropriate risk decision authority",
+        "Accept the risk on the owner's behalf",
+        "Remove the risk from the register",
+        "Implement an unapproved control regardless of impact"
+      ],
+      "answer": "Escalate to the appropriate risk decision authority",
+      "explanation": "Risk acceptance must follow delegated authority and tolerance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-003",
+      "domain": "Programme",
+      "question": "Which evidence best demonstrates effectiveness of a security awareness programme?",
+      "options": [
+        "Measured changes in relevant behaviors and security outcomes",
+        "Number of slides distributed",
+        "Total training duration alone",
+        "Amount spent on training licenses"
+      ],
+      "answer": "Measured changes in relevant behaviors and security outcomes",
+      "explanation": "Outcome measures provide stronger evidence than activity counts.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-004",
+      "domain": "Incident",
+      "question": "A ransomware incident may affect safety-critical operations. What should the security manager prioritize?",
+      "options": [
+        "Coordinate incident response with business and safety priorities",
+        "Shut down every system without coordination",
+        "Notify the media before assessing impact",
+        "Wait for a complete root-cause analysis before acting"
+      ],
+      "answer": "Coordinate incident response with business and safety priorities",
+      "explanation": "Incident response prioritizes containment and safety with authorized business coordination.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-005",
+      "domain": "Risk",
+      "question": "A vulnerability scanner identifies thousands of findings. What should guide remediation priority?",
+      "options": [
+        "Risk considering asset criticality, exposure and exploitability",
+        "Alphabetical order of hostnames",
+        "Scanner vendor's default ordering alone",
+        "Age of the responsible employee"
+      ],
+      "answer": "Risk considering asset criticality, exposure and exploitability",
+      "explanation": "Risk-based prioritization accounts for business impact and likelihood.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-006",
+      "domain": "Programme",
+      "question": "A new security control is implemented by a third party. What should the manager obtain before relying on it?",
+      "options": [
+        "Evidence that the control operates effectively against requirements",
+        "The vendor's marketing brochure",
+        "A screenshot of the purchase order",
+        "An informal promise from sales"
+      ],
+      "answer": "Evidence that the control operates effectively against requirements",
+      "explanation": "Control assurance requires evidence of effectiveness.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-007",
+      "domain": "Governance",
+      "question": "A board asks whether security spending is producing value. Which reporting approach is best?",
+      "options": [
+        "Show risk reduction and progress toward agreed business-aligned objectives",
+        "List every daily security alert",
+        "Report tool counts without context",
+        "Provide only the security budget variance"
+      ],
+      "answer": "Show risk reduction and progress toward agreed business-aligned objectives",
+      "explanation": "Executive reporting should communicate outcomes, risk and business relevance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cism-008",
+      "domain": "Incident",
+      "question": "After an incident is contained and services recovered, what should management ensure?",
+      "options": [
+        "A lessons-learned review and tracked corrective actions",
+        "Immediate deletion of incident records",
+        "A permanent ban on all system changes",
+        "Closure of every unrelated risk entry"
+      ],
+      "answer": "A lessons-learned review and tracked corrective actions",
+      "explanation": "Post-incident learning strengthens response and prevention.",
+      "origin": "original draft"
+    }
+  ],
+  "cgeit": [
+    {
+      "id": "cgeit-001",
+      "domain": "Governance",
+      "question": "A board has delegated IT management to the CIO. Which responsibility remains with the board?",
+      "options": [
+        "Oversight of direction, value and risk within its governance authority",
+        "Individual help desk assignments",
+        "Configuration of production switches",
+        "Daily vendor ticket triage"
+      ],
+      "answer": "Oversight of direction, value and risk within its governance authority",
+      "explanation": "Delegation of management does not remove governance accountability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-002",
+      "domain": "Benefits",
+      "question": "A portfolio contains initiatives with unclear business benefit ownership. What should governance require?",
+      "options": [
+        "Named benefit owners and measurable targets",
+        "Technical completion reports only",
+        "An equal budget for every initiative",
+        "A larger project management tool"
+      ],
+      "answer": "Named benefit owners and measurable targets",
+      "explanation": "Benefits realization needs accountability and measurement.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-003",
+      "domain": "Resources",
+      "question": "A scarce engineering team is assigned to multiple strategic projects. What should governance oversee?",
+      "options": [
+        "Portfolio prioritization and resource allocation aligned with enterprise goals",
+        "Assignment based solely on request arrival",
+        "Equal engineer time for every project",
+        "Unrecorded reassignment by vendors"
+      ],
+      "answer": "Portfolio prioritization and resource allocation aligned with enterprise goals",
+      "explanation": "Resources should be allocated to maximize enterprise value within constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-004",
+      "domain": "Risk",
+      "question": "An enterprise's technology risk tolerance is not defined. What should governance establish?",
+      "options": [
+        "Risk appetite and decision boundaries aligned with enterprise objectives",
+        "A universal zero-risk rule for all services",
+        "A list of software defects only",
+        "Individual risk preferences for each technician"
+      ],
+      "answer": "Risk appetite and decision boundaries aligned with enterprise objectives",
+      "explanation": "Risk appetite and tolerance guide consistent decisions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-005",
+      "domain": "Governance",
+      "question": "The CIO reports that all IT projects are on budget. What additional evidence best supports governance oversight?",
+      "options": [
+        "Strategic alignment, benefits realization and risk performance",
+        "The number of internal emails",
+        "The number of developers hired",
+        "The amount of source code committed"
+      ],
+      "answer": "Strategic alignment, benefits realization and risk performance",
+      "explanation": "Budget compliance alone does not establish enterprise value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-006",
+      "domain": "Benefits",
+      "question": "An initiative delivered all agreed features but adoption is low. What should the portfolio body request?",
+      "options": [
+        "Analysis of adoption barriers and corrective actions for benefits realization",
+        "Automatic recognition of all planned benefits",
+        "Removal of the business sponsor",
+        "A higher count of delivered features"
+      ],
+      "answer": "Analysis of adoption barriers and corrective actions for benefits realization",
+      "explanation": "Delivered outputs do not guarantee realized outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-007",
+      "domain": "Risk",
+      "question": "A supplier provides critical cloud services. Which governance concern is most important?",
+      "options": [
+        "Accountability for enterprise exposure, resilience and contractual obligations",
+        "The supplier's internal office furniture",
+        "The number of vendor newsletters",
+        "Whether all vendor employees use the same device"
+      ],
+      "answer": "Accountability for enterprise exposure, resilience and contractual obligations",
+      "explanation": "Governance retains oversight of outsourced technology risk.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cgeit-008",
+      "domain": "Resources",
+      "question": "A legacy system is costly but supports essential business operations. What should guide replacement decisions?",
+      "options": [
+        "Lifecycle cost, business criticality, transition risk and strategic fit",
+        "Replacement based solely on age",
+        "Keeping the system indefinitely because it works today",
+        "Choosing the newest technology regardless of migration risk"
+      ],
+      "answer": "Lifecycle cost, business criticality, transition risk and strategic fit",
+      "explanation": "Resource optimization evaluates trade-offs across lifecycle value and risk.",
+      "origin": "original draft"
+    }
+  ],
+  "cisa": [
+    {
+      "id": "cisa-001",
+      "domain": "Audit process",
+      "question": "An auditor discovers that a manager approved a transaction after it was processed. What should the auditor do first?",
+      "options": [
+        "Assess the control exception and gather sufficient evidence",
+        "Change the production workflow personally",
+        "Issue an adverse opinion immediately",
+        "Remove the transaction from the audit sample"
+      ],
+      "answer": "Assess the control exception and gather sufficient evidence",
+      "explanation": "Audit conclusions require sufficient appropriate evidence and evaluation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-002",
+      "domain": "Governance",
+      "question": "Who is responsible for correcting control weaknesses identified by internal audit?",
+      "options": [
+        "Management responsible for the affected process",
+        "The auditor who identified the weakness",
+        "External customers",
+        "The audit software vendor"
+      ],
+      "answer": "Management responsible for the affected process",
+      "explanation": "Management owns controls; audit provides independent assurance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-003",
+      "domain": "Audit process",
+      "question": "Which source is generally strongest for verifying that access was actually revoked?",
+      "options": [
+        "System-generated access records independently obtained and reconciled",
+        "A manager's verbal assurance",
+        "The written access policy alone",
+        "An unverified screenshot from the account owner"
+      ],
+      "answer": "System-generated access records independently obtained and reconciled",
+      "explanation": "Direct, reliable evidence of control operation is stronger than intent or assertion.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-004",
+      "domain": "Systems acquisition",
+      "question": "A project has completed development but no user acceptance testing. What is the major audit concern?",
+      "options": [
+        "The solution may not satisfy agreed business requirements",
+        "The code repository has too many commits",
+        "The development team has insufficient monitors",
+        "The project uses a cloud service"
+      ],
+      "answer": "The solution may not satisfy agreed business requirements",
+      "explanation": "UAT validates business requirements before acceptance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-005",
+      "domain": "Operations",
+      "question": "A disaster recovery plan specifies a two-hour RTO, but the latest exercise took eight hours. What should the auditor conclude?",
+      "options": [
+        "Recovery capability has not demonstrated the required objective",
+        "The plan is effective because it exists",
+        "The objective can be ignored after testing",
+        "The test should be deleted from evidence"
+      ],
+      "answer": "Recovery capability has not demonstrated the required objective",
+      "explanation": "Actual exercise results must be compared with approved recovery objectives.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-006",
+      "domain": "Protection",
+      "question": "An administrator approves and executes their own privileged access requests. What is the main control weakness?",
+      "options": [
+        "Inadequate segregation of duties",
+        "Insufficient disk capacity",
+        "Excessive encryption strength",
+        "Lack of public documentation"
+      ],
+      "answer": "Inadequate segregation of duties",
+      "explanation": "Independent authorization reduces misuse and conflicts of interest.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-007",
+      "domain": "Audit process",
+      "question": "A finding is based on an unusually small nonrepresentative sample. What should the auditor do?",
+      "options": [
+        "Expand or redesign testing before generalizing the conclusion",
+        "Extrapolate the finding to every system automatically",
+        "Remove all exceptions from the report",
+        "Ask management to set the audit opinion"
+      ],
+      "answer": "Expand or redesign testing before generalizing the conclusion",
+      "explanation": "Sampling limitations affect confidence and scope of conclusions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cisa-008",
+      "domain": "Operations",
+      "question": "An application change is in production but no approved change record exists. What is the primary audit issue?",
+      "options": [
+        "The authorization and traceability control may have failed",
+        "The application is necessarily malicious",
+        "The database must be corrupt",
+        "The change must have improved availability"
+      ],
+      "answer": "The authorization and traceability control may have failed",
+      "explanation": "The evidence indicates a change-control exception that requires investigation.",
+      "origin": "original draft"
+    }
+  ],
+  "crisc": [
+    {
+      "id": "crisc-001",
+      "domain": "Governance",
+      "question": "A risk exceeds enterprise tolerance but the business unit wishes to proceed. Who should make the decision?",
+      "options": [
+        "The authorized risk acceptance authority under governance policy",
+        "The vulnerability scanner operator",
+        "Any developer assigned to the system",
+        "The external auditor"
+      ],
+      "answer": "The authorized risk acceptance authority under governance policy",
+      "explanation": "Risk acceptance follows delegated authority.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-002",
+      "domain": "Assessment",
+      "question": "A threat can exploit a vulnerability on a critical system. What additional information is most important for estimating risk?",
+      "options": [
+        "Likelihood and business impact in context",
+        "The system's hostname format",
+        "The number of staff in IT",
+        "The date the risk register was created"
+      ],
+      "answer": "Likelihood and business impact in context",
+      "explanation": "Risk assessment considers likelihood and consequences.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-003",
+      "domain": "Response",
+      "question": "A company purchases cyber insurance. Which risk response does this primarily represent?",
+      "options": [
+        "Risk transfer or sharing",
+        "Risk avoidance",
+        "Risk elimination",
+        "Risk identification"
+      ],
+      "answer": "Risk transfer or sharing",
+      "explanation": "Insurance transfers or shares certain financial consequences but does not remove all risk.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-004",
+      "domain": "Reporting",
+      "question": "A key risk indicator crosses a defined threshold. What should happen?",
+      "options": [
+        "Escalate and evaluate the exposure according to the response plan",
+        "Delete the indicator",
+        "Wait until the annual audit regardless of severity",
+        "Change the threshold without authorization"
+      ],
+      "answer": "Escalate and evaluate the exposure according to the response plan",
+      "explanation": "Threshold breaches should trigger agreed monitoring and response actions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-005",
+      "domain": "Assessment",
+      "question": "Inherent risk is high but tested controls reduce it to moderate. What does the moderate level represent?",
+      "options": [
+        "Residual risk",
+        "Risk appetite",
+        "Risk capacity",
+        "Control design"
+      ],
+      "answer": "Residual risk",
+      "explanation": "Residual risk remains after controls and responses.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-006",
+      "domain": "Response",
+      "question": "A proposed control costs more than its expected reduction in exposure. What should the risk owner do?",
+      "options": [
+        "Evaluate alternative responses and trade-offs within tolerance",
+        "Implement it regardless of cost",
+        "Accept the risk without authority",
+        "Remove the risk from reporting"
+      ],
+      "answer": "Evaluate alternative responses and trade-offs within tolerance",
+      "explanation": "Risk treatment should be proportionate and aligned with business objectives.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-007",
+      "domain": "Technology",
+      "question": "A new SaaS service processes confidential records. What should be assessed before adoption?",
+      "options": [
+        "Data flows, contractual obligations, access controls and third-party risk",
+        "Only the number of available interface themes",
+        "The vendor's logo",
+        "Only the user's preferred browser"
+      ],
+      "answer": "Data flows, contractual obligations, access controls and third-party risk",
+      "explanation": "Third-party technology risk involves data, controls, obligations and dependency.",
+      "origin": "original draft"
+    },
+    {
+      "id": "crisc-008",
+      "domain": "Reporting",
+      "question": "Which metric most directly signals increasing risk from unpatched critical systems?",
+      "options": [
+        "Percentage of critical assets exceeding the approved remediation window",
+        "Number of help desk calls",
+        "Number of printers replaced",
+        "Number of employees completing payroll"
+      ],
+      "answer": "Percentage of critical assets exceeding the approved remediation window",
+      "explanation": "A risk indicator should track exposure relative to an established limit.",
+      "origin": "original draft"
+    }
+  ],
+  "cissp": [
+    {
+      "id": "cissp-001",
+      "domain": "Risk",
+      "question": "A security architect proposes a control that reduces risk but disrupts a critical business function. What should guide selection?",
+      "options": [
+        "Business requirements, risk appetite and cost-benefit analysis",
+        "Maximum technical strength regardless of consequences",
+        "The most recent security product",
+        "The architect's personal preference"
+      ],
+      "answer": "Business requirements, risk appetite and cost-benefit analysis",
+      "explanation": "Security decisions must support organizational objectives and proportionate risk.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-002",
+      "domain": "Asset security",
+      "question": "Who normally determines the classification of business information?",
+      "options": [
+        "The designated information owner",
+        "Every end user independently",
+        "The network carrier",
+        "The hardware vendor"
+      ],
+      "answer": "The designated information owner",
+      "explanation": "Information owners define classification and protection requirements.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-003",
+      "domain": "Architecture",
+      "question": "Which design principle reduces the impact of a single failed security mechanism?",
+      "options": [
+        "Defense in depth",
+        "Security through obscurity alone",
+        "Shared administrator credentials",
+        "Implicit trust across networks"
+      ],
+      "answer": "Defense in depth",
+      "explanation": "Layered controls reduce dependence on one mechanism.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-004",
+      "domain": "Network",
+      "question": "Which mechanism best limits unnecessary east-west access between workloads?",
+      "options": [
+        "Network segmentation with explicitly allowed flows",
+        "A larger public IP range",
+        "A shared local administrator password",
+        "Disabling all internal logging"
+      ],
+      "answer": "Network segmentation with explicitly allowed flows",
+      "explanation": "Segmentation restricts lateral movement and isolates workloads.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-005",
+      "domain": "IAM",
+      "question": "A service account needs only read access to one storage location. What should be granted?",
+      "options": [
+        "A scoped read-only permission for that location",
+        "Global administrator access",
+        "Write access to all storage",
+        "The identity of an unrelated user"
+      ],
+      "answer": "A scoped read-only permission for that location",
+      "explanation": "Least privilege limits access to what is required.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-006",
+      "domain": "Assessment",
+      "question": "What distinguishes a vulnerability assessment from a penetration test?",
+      "options": [
+        "Assessment identifies weaknesses; penetration testing attempts authorized validation of exploitability",
+        "Assessment always modifies production data",
+        "Penetration testing never needs authorization",
+        "Both are identical in objective and method"
+      ],
+      "answer": "Assessment identifies weaknesses; penetration testing attempts authorized validation of exploitability",
+      "explanation": "The activities differ in depth and approach; both require appropriate scope.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-007",
+      "domain": "Operations",
+      "question": "A responder acquires an evidentiary disk image. Which step best preserves integrity?",
+      "options": [
+        "Record custody and calculate cryptographic hashes",
+        "Edit the original disk to label files",
+        "Send the image through unapproved personal email",
+        "Discard acquisition logs"
+      ],
+      "answer": "Record custody and calculate cryptographic hashes",
+      "explanation": "Chain of custody and hashes help demonstrate evidence integrity.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cissp-008",
+      "domain": "Software security",
+      "question": "A web application constructs SQL statements by concatenating user input. Which control best addresses the flaw?",
+      "options": [
+        "Parameterized queries with appropriate input handling",
+        "Increased password length only",
+        "A faster database server",
+        "Renaming the application"
+      ],
+      "answer": "Parameterized queries with appropriate input handling",
+      "explanation": "Parameterized queries separate SQL instructions from data.",
+      "origin": "original draft"
+    }
+  ],
+  "ccsp": [
+    {
+      "id": "ccsp-001",
+      "domain": "Cloud concepts",
+      "question": "In a typical IaaS deployment, who patches the customer-managed guest operating system?",
+      "options": [
+        "The customer",
+        "The cloud provider in every case",
+        "The internet service provider",
+        "The hardware manufacturer"
+      ],
+      "answer": "The customer",
+      "explanation": "Shared responsibility generally leaves guest OS management to the IaaS customer.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-002",
+      "domain": "Data security",
+      "question": "A cloud workload processes personal data across regions. What must be evaluated before replication?",
+      "options": [
+        "Data residency, transfer rules and contractual obligations",
+        "The color of the cloud console",
+        "The number of virtual CPUs alone",
+        "Whether the data is compressed"
+      ],
+      "answer": "Data residency, transfer rules and contractual obligations",
+      "explanation": "Cross-border replication may introduce legal and contractual constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-003",
+      "domain": "Infrastructure",
+      "question": "An organization wants to reduce blast radius across cloud environments. What is best?",
+      "options": [
+        "Separate accounts or subscriptions with scoped identities and network boundaries",
+        "Use one global administrator identity for all workloads",
+        "Store all secrets in a shared public repository",
+        "Allow unrestricted network peering"
+      ],
+      "answer": "Separate accounts or subscriptions with scoped identities and network boundaries",
+      "explanation": "Isolation reduces shared failure and compromise paths.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-004",
+      "domain": "Application security",
+      "question": "A cloud application needs to retrieve database credentials. Which approach is preferred?",
+      "options": [
+        "Use a managed identity and secret management service where appropriate",
+        "Embed credentials in source code",
+        "Send credentials in query strings",
+        "Use one permanent credential for all environments"
+      ],
+      "answer": "Use a managed identity and secret management service where appropriate",
+      "explanation": "Managed identities and controlled secret access reduce credential exposure.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-005",
+      "domain": "Operations",
+      "question": "Cloud audit logs are needed after a compromised administrator account deletes resources. What design best preserves logs?",
+      "options": [
+        "Export logs to a separately controlled protected destination",
+        "Keep logs only in the affected resource",
+        "Allow the workload administrator to delete every log",
+        "Disable logging after deployment"
+      ],
+      "answer": "Export logs to a separately controlled protected destination",
+      "explanation": "Separated, protected logging supports investigation despite account compromise.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-006",
+      "domain": "Legal and compliance",
+      "question": "A SaaS provider claims compliance with a standard. What should a customer verify?",
+      "options": [
+        "Scope, validity and applicability of the assurance evidence to its service",
+        "The provider's advertising budget",
+        "The age of the provider's website",
+        "Whether all employees have the same certificate"
+      ],
+      "answer": "Scope, validity and applicability of the assurance evidence to its service",
+      "explanation": "Compliance claims must be evaluated against relevant scope and obligations.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-007",
+      "domain": "Data security",
+      "question": "A customer wants control over encryption key lifecycle for sensitive cloud data. What should it assess?",
+      "options": [
+        "Key ownership, access, rotation, recovery and deletion requirements",
+        "Only the storage bucket name",
+        "Whether encryption uses a graphical interface",
+        "The number of developers using the service"
+      ],
+      "answer": "Key ownership, access, rotation, recovery and deletion requirements",
+      "explanation": "Key management controls determine effective cryptographic protection.",
+      "origin": "original draft"
+    },
+    {
+      "id": "ccsp-008",
+      "domain": "Operations",
+      "question": "An AI-enabled cloud service can retrieve confidential documents. What is a primary control objective?",
+      "options": [
+        "Enforce document authorization and prevent unauthorized disclosure through retrieval",
+        "Allow the model to access every document by default",
+        "Rely solely on a system prompt to protect data",
+        "Disable audit trails to improve latency"
+      ],
+      "answer": "Enforce document authorization and prevent unauthorized disclosure through retrieval",
+      "explanation": "Identity-aware retrieval and controls reduce information disclosure.",
+      "origin": "original draft"
+    }
+  ],
+  "iso27001": [
+    {
+      "id": "iso27001-001",
+      "domain": "ISMS planning",
+      "question": "What should be established when defining the scope of an ISMS?",
+      "options": [
+        "Relevant organizational boundaries, interfaces and dependencies",
+        "Only the number of computers",
+        "A list of antivirus brands",
+        "Every supplier's internal staffing plan"
+      ],
+      "answer": "Relevant organizational boundaries, interfaces and dependencies",
+      "explanation": "Scope defines the ISMS boundary and relevant relationships.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-002",
+      "domain": "Risk",
+      "question": "Which document explains necessary information security controls, inclusion justification and implementation status?",
+      "options": [
+        "Statement of Applicability",
+        "Asset purchase order",
+        "Incident ticket",
+        "Employee attendance report"
+      ],
+      "answer": "Statement of Applicability",
+      "explanation": "The Statement of Applicability documents applicable controls and justification, including exclusions from Annex A.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-003",
+      "domain": "Risk",
+      "question": "An identified risk remains above acceptance criteria after treatment. What should happen?",
+      "options": [
+        "Review treatment or obtain authorized acceptance in accordance with criteria",
+        "Delete it from the register",
+        "Declare it acceptable because treatment exists",
+        "Transfer accountability automatically to an auditor"
+      ],
+      "answer": "Review treatment or obtain authorized acceptance in accordance with criteria",
+      "explanation": "Residual risk requires proper treatment decisions and authorized acceptance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-004",
+      "domain": "Leadership",
+      "question": "Who must demonstrate leadership and commitment to the ISMS?",
+      "options": [
+        "Top management",
+        "Only the external auditor",
+        "Only the help desk manager",
+        "Only the information security software vendor"
+      ],
+      "answer": "Top management",
+      "explanation": "Management commitment is necessary for an effective management system.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-005",
+      "domain": "Performance",
+      "question": "A control has been deployed but no performance evidence exists. What should the implementer establish?",
+      "options": [
+        "Monitoring and measurement appropriate to its objectives",
+        "More policy documents without measurement",
+        "A mandatory new product purchase",
+        "A shorter audit report"
+      ],
+      "answer": "Monitoring and measurement appropriate to its objectives",
+      "explanation": "Performance evaluation requires evidence of control and ISMS effectiveness.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-006",
+      "domain": "Improvement",
+      "question": "An internal audit identifies a recurring nonconformity. What should the organization do?",
+      "options": [
+        "Address the nonconformity, investigate cause and verify corrective action effectiveness",
+        "Close it when a new ticket is created",
+        "Remove it from the report",
+        "Wait for the next certification audit without action"
+      ],
+      "answer": "Address the nonconformity, investigate cause and verify corrective action effectiveness",
+      "explanation": "Corrective action addresses cause and effectiveness, not merely symptoms.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-007",
+      "domain": "Support",
+      "question": "Employees with security responsibilities lack required skills. What should the ISMS address?",
+      "options": [
+        "Competence needs, actions and evidence of competence",
+        "Only the number of training invitations",
+        "An immediate change to the certification scope",
+        "Automatic reassignment of risk ownership to HR"
+      ],
+      "answer": "Competence needs, actions and evidence of competence",
+      "explanation": "The management system must ensure relevant competence and retain evidence.",
+      "origin": "original draft"
+    },
+    {
+      "id": "iso27001-008",
+      "domain": "Operations",
+      "question": "A supplier change affects processing of sensitive data. What should the ISMS do?",
+      "options": [
+        "Evaluate the change and manage resulting information security risks",
+        "Ignore it because a contract exists",
+        "Assume the supplier owns every risk",
+        "Delete the supplier from the scope without review"
+      ],
+      "answer": "Evaluate the change and manage resulting information security risks",
+      "explanation": "Operational changes and outsourced processes need risk-based control.",
+      "origin": "original draft"
+    }
+  ],
+  "az104": [
+    {
+      "id": "az104-001",
+      "domain": "Identity",
+      "question": "A user needs to restart VMs in one Azure resource group but not manage access. What is the best approach?",
+      "options": [
+        "Assign an appropriate VM role at the resource group scope",
+        "Assign Owner at tenant root",
+        "Share a global administrator account",
+        "Give access to all subscriptions"
+      ],
+      "answer": "Assign an appropriate VM role at the resource group scope",
+      "explanation": "Azure RBAC uses scoped role assignments to enforce least privilege.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-002",
+      "domain": "Storage",
+      "question": "A storage account must be reachable from a private network without public exposure. What is appropriate?",
+      "options": [
+        "Private endpoint with suitable private DNS and public access restrictions",
+        "Public endpoint with anonymous access",
+        "A new public IP on every client",
+        "Disable all storage encryption"
+      ],
+      "answer": "Private endpoint with suitable private DNS and public access restrictions",
+      "explanation": "Private Link provides private connectivity; DNS and public access settings matter.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-003",
+      "domain": "Network",
+      "question": "Two Azure virtual networks must communicate using private addresses. What is a common solution?",
+      "options": [
+        "Virtual network peering with appropriate routing and security rules",
+        "Publish all VMs through public IPs",
+        "Create a storage lifecycle policy",
+        "Enable anonymous blob access"
+      ],
+      "answer": "Virtual network peering with appropriate routing and security rules",
+      "explanation": "VNet peering connects networks privately subject to configuration.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-004",
+      "domain": "Compute",
+      "question": "A VM needs to access Key Vault without embedding credentials. What should be configured?",
+      "options": [
+        "Managed identity with scoped Key Vault authorization",
+        "A password stored in the VM image",
+        "A shared global administrator credential",
+        "A public SAS token with no expiration"
+      ],
+      "answer": "Managed identity with scoped Key Vault authorization",
+      "explanation": "Managed identities provide token-based authentication without stored secrets.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-005",
+      "domain": "Monitoring",
+      "question": "An administrator wants to receive notifications when VM CPU exceeds a threshold. What should be created?",
+      "options": [
+        "Azure Monitor metric alert with an action group",
+        "Azure Policy exemption only",
+        "A new resource group",
+        "A storage container lifecycle rule"
+      ],
+      "answer": "Azure Monitor metric alert with an action group",
+      "explanation": "Metric alerts evaluate signals and action groups deliver notifications.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-006",
+      "domain": "Governance",
+      "question": "Which Azure feature can enforce allowed resource locations at scale?",
+      "options": [
+        "Azure Policy assignment",
+        "Azure Monitor workbook",
+        "Azure Bastion",
+        "Azure DNS zone"
+      ],
+      "answer": "Azure Policy assignment",
+      "explanation": "Azure Policy evaluates and can restrict resource configuration.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-007",
+      "domain": "Backup",
+      "question": "A VM requires recoverable backups with retention policies. Which service is designed for this?",
+      "options": [
+        "Azure Backup",
+        "Azure DNS",
+        "Azure Traffic Manager",
+        "Azure Cost Management alone"
+      ],
+      "answer": "Azure Backup",
+      "explanation": "Azure Backup provides protected recovery points and retention.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az104-008",
+      "domain": "Network",
+      "question": "What is the purpose of an Azure network security group?",
+      "options": [
+        "Filter network traffic using inbound and outbound rules",
+        "Manage application source code",
+        "Encrypt storage account keys",
+        "Assign tenant-wide administrative roles"
+      ],
+      "answer": "Filter network traffic using inbound and outbound rules",
+      "explanation": "NSGs control network flows at supported scopes.",
+      "origin": "original draft"
+    }
+  ],
+  "az305": [
+    {
+      "id": "az305-001",
+      "domain": "Architecture",
+      "question": "An application must remain available if one availability zone fails. What design is appropriate?",
+      "options": [
+        "Deploy across multiple availability zones with resilient dependencies",
+        "Deploy all components to one VM",
+        "Use a larger disk in one zone",
+        "Place backups in the same failed VM"
+      ],
+      "answer": "Deploy across multiple availability zones with resilient dependencies",
+      "explanation": "Zone-resilient design distributes failure domains.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az305-002",
+      "domain": "Data",
+      "question": "A globally distributed read-heavy application needs low latency and defined consistency trade-offs. What should the architect evaluate?",
+      "options": [
+        "A globally distributed data platform and suitable consistency model",
+        "A single local disk in one region",
+        "One shared administrator password",
+        "Only the UI framework"
+      ],
+      "answer": "A globally distributed data platform and suitable consistency model",
+      "explanation": "Data architecture balances latency, consistency and availability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az305-003",
+      "domain": "Identity",
+      "question": "Several workloads require Azure resource access without stored credentials. What design should be preferred?",
+      "options": [
+        "Managed identities with scoped RBAC",
+        "Hard-coded tenant administrator secrets",
+        "One shared credential for all environments",
+        "Anonymous resource access"
+      ],
+      "answer": "Managed identities with scoped RBAC",
+      "explanation": "Managed identities and scoped permissions reduce credential exposure.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az305-004",
+      "domain": "Governance",
+      "question": "A company needs consistent policies across many subscriptions. Which structure is appropriate?",
+      "options": [
+        "Management groups with inherited policy assignments",
+        "A separate uncontrolled tenant for every VM",
+        "One manually maintained spreadsheet only",
+        "Public IP addresses as governance boundaries"
+      ],
+      "answer": "Management groups with inherited policy assignments",
+      "explanation": "Management groups enable hierarchy-wide governance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az305-005",
+      "domain": "Continuity",
+      "question": "A critical application has an RPO of 15 minutes and RTO of one hour. What should drive disaster recovery design?",
+      "options": [
+        "Replication and failover design validated against both objectives",
+        "Daily backups alone without recovery testing",
+        "Only the cheapest storage",
+        "The number of development teams"
+      ],
+      "answer": "Replication and failover design validated against both objectives",
+      "explanation": "RPO limits data loss; RTO limits restoration time.",
+      "origin": "original draft"
+    },
+    {
+      "id": "az305-006",
+      "domain": "Cost",
+      "question": "A predictable continuously running compute workload needs cost optimization. What should be evaluated?",
+      "options": [
+        "Commitment discounts, right-sizing and actual utilization",
+        "Increase all VM sizes",
+        "Buy unused public IP addresses",
+        "Disable monitoring to save money"
+      ],
+      "answer": "Commitment discounts, right-sizing and actual utilization",
+      "explanation": "Cost optimization depends on utilization, commitments and operational constraints.",
+      "origin": "original draft"
+    }
+  ],
+  "sc100": [
+    {
+      "id": "sc100-001",
+      "domain": "Zero trust",
+      "question": "A company assumes internal network access is sufficient proof of trust. What should the architect recommend?",
+      "options": [
+        "Explicit identity and device verification with least privilege",
+        "Allow all internal traffic by default",
+        "Remove authentication for employees",
+        "Trust any device with a corporate IP"
+      ],
+      "answer": "Explicit identity and device verification with least privilege",
+      "explanation": "Zero Trust verifies explicitly and assumes breach.",
+      "origin": "original draft"
+    },
+    {
+      "id": "sc100-002",
+      "domain": "Identity",
+      "question": "Privileged administrators need occasional elevation. Which design is most appropriate?",
+      "options": [
+        "Just-in-time privileged access with approval and monitoring",
+        "Permanent global admin access for every engineer",
+        "Shared credentials",
+        "Local accounts without logging"
+      ],
+      "answer": "Just-in-time privileged access with approval and monitoring",
+      "explanation": "Time-limited scoped elevation reduces standing privilege.",
+      "origin": "original draft"
+    },
+    {
+      "id": "sc100-003",
+      "domain": "Security operations",
+      "question": "Several security products generate disconnected alerts. What should the architect prioritize?",
+      "options": [
+        "Correlated signals, defined response workflows and centralized visibility",
+        "More alerts without integration",
+        "Disabling endpoint detection",
+        "Manual log deletion"
+      ],
+      "answer": "Correlated signals, defined response workflows and centralized visibility",
+      "explanation": "Integrated detection and response improve operational effectiveness.",
+      "origin": "original draft"
+    },
+    {
+      "id": "sc100-004",
+      "domain": "Data protection",
+      "question": "A sensitive document may be shared outside the organization. What controls should be evaluated?",
+      "options": [
+        "Classification, access restrictions, labeling and data loss prevention",
+        "Only the file extension",
+        "Disabling identity verification",
+        "Allowing unrestricted anonymous links"
+      ],
+      "answer": "Classification, access restrictions, labeling and data loss prevention",
+      "explanation": "Data protection should follow sensitivity and access context.",
+      "origin": "original draft"
+    },
+    {
+      "id": "sc100-005",
+      "domain": "Infrastructure",
+      "question": "A cloud landing zone must enforce security baselines. What is most appropriate?",
+      "options": [
+        "Policy-based guardrails, identity boundaries and monitored exceptions",
+        "Manual configuration by every developer without standards",
+        "One public network for all workloads",
+        "No logging to reduce cost"
+      ],
+      "answer": "Policy-based guardrails, identity boundaries and monitored exceptions",
+      "explanation": "Guardrails establish consistent secure configuration at scale.",
+      "origin": "original draft"
+    },
+    {
+      "id": "sc100-006",
+      "domain": "Resilience",
+      "question": "A ransomware attacker compromises a backup administrator. What design reduces recovery risk?",
+      "options": [
+        "Isolated immutable or protected backups with separate access controls",
+        "Backups writable by every production administrator",
+        "One backup copy on the affected server",
+        "Disable recovery testing"
+      ],
+      "answer": "Isolated immutable or protected backups with separate access controls",
+      "explanation": "Protected recovery assets reduce attacker ability to destroy backups.",
+      "origin": "original draft"
+    }
+  ],
+  "awspro": [
+    {
+      "id": "awspro-001",
+      "domain": "Governance",
+      "question": "A company operates many AWS accounts and needs to limit permitted services organization-wide. Which mechanism sets permission guardrails?",
+      "options": [
+        "Service control policies in AWS Organizations",
+        "Security groups alone",
+        "Route 53 health checks",
+        "S3 object tags alone"
+      ],
+      "answer": "Service control policies in AWS Organizations",
+      "explanation": "SCPs set maximum available permissions for member accounts; they do not grant access.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awspro-002",
+      "domain": "Resilience",
+      "question": "A workload must recover from a regional failure with minimal downtime. What should the architect choose based on requirements?",
+      "options": [
+        "A multi-region recovery strategy tested against RTO and RPO",
+        "A single larger instance in one region",
+        "A snapshot stored only on the instance",
+        "A single availability zone with more CPUs"
+      ],
+      "answer": "A multi-region recovery strategy tested against RTO and RPO",
+      "explanation": "Regional resilience requires independent recovery capability and testing.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awspro-003",
+      "domain": "Network",
+      "question": "Hundreds of VPCs require centralized connectivity and routing. Which service is often appropriate?",
+      "options": [
+        "AWS Transit Gateway",
+        "Amazon CloudFront alone",
+        "AWS IAM Access Analyzer",
+        "Amazon SQS"
+      ],
+      "answer": "AWS Transit Gateway",
+      "explanation": "Transit Gateway simplifies hub-and-spoke connectivity at scale.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awspro-004",
+      "domain": "Migration",
+      "question": "A legacy relational database must migrate with limited downtime. Which service is relevant?",
+      "options": [
+        "AWS Database Migration Service with appropriate replication and cutover testing",
+        "Amazon Route 53 Resolver only",
+        "AWS Config only",
+        "Amazon EFS lifecycle policies"
+      ],
+      "answer": "AWS Database Migration Service with appropriate replication and cutover testing",
+      "explanation": "DMS can replicate data during migrations; compatibility and validation remain necessary.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awspro-005",
+      "domain": "Cost",
+      "question": "An application has variable, interruptible batch processing. Which compute pricing option should be assessed?",
+      "options": [
+        "EC2 Spot Instances with interruption-tolerant design",
+        "Dedicated Hosts for every task",
+        "On-Demand only regardless of workload",
+        "A separate public IP for every job"
+      ],
+      "answer": "EC2 Spot Instances with interruption-tolerant design",
+      "explanation": "Spot can reduce cost for fault-tolerant workloads.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awspro-006",
+      "domain": "Security",
+      "question": "An application requires access to an S3 bucket from EC2. What is the best design?",
+      "options": [
+        "Instance role with narrowly scoped permissions",
+        "Hard-coded long-term access keys",
+        "Root account credentials",
+        "Public write permissions"
+      ],
+      "answer": "Instance role with narrowly scoped permissions",
+      "explanation": "Instance roles provide temporary credentials and support least privilege.",
+      "origin": "original draft"
+    }
+  ],
+  "awssec": [
+    {
+      "id": "awssec-001",
+      "domain": "Identity",
+      "question": "An application on EC2 needs access to AWS APIs. What is the preferred credential approach?",
+      "options": [
+        "IAM role with temporary credentials",
+        "Root access keys in a configuration file",
+        "Shared IAM user keys on every instance",
+        "Public resource permissions"
+      ],
+      "answer": "IAM role with temporary credentials",
+      "explanation": "Roles provide temporary credentials without embedding long-term keys.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awssec-002",
+      "domain": "Detection",
+      "question": "Which service analyzes supported AWS activity and telemetry for potential threats?",
+      "options": [
+        "Amazon GuardDuty",
+        "Amazon Route 53",
+        "AWS Direct Connect",
+        "Amazon EFS"
+      ],
+      "answer": "Amazon GuardDuty",
+      "explanation": "GuardDuty provides managed threat detection using supported data sources.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awssec-003",
+      "domain": "Logging",
+      "question": "A security team must retain AWS API activity in a protected central account. What should it use?",
+      "options": [
+        "Organization CloudTrail with controlled log storage and access",
+        "Only local application stdout",
+        "A public S3 bucket writable by everyone",
+        "Disable management events"
+      ],
+      "answer": "Organization CloudTrail with controlled log storage and access",
+      "explanation": "Central CloudTrail records supported API activity and protects investigation evidence.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awssec-004",
+      "domain": "Encryption",
+      "question": "A team needs centrally managed encryption keys with auditable use. Which service is appropriate?",
+      "options": [
+        "AWS KMS",
+        "Amazon VPC peering",
+        "Amazon CloudFront cache policies",
+        "AWS Auto Scaling alone"
+      ],
+      "answer": "AWS KMS",
+      "explanation": "KMS provides managed keys and cryptographic operations with access control.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awssec-005",
+      "domain": "Network",
+      "question": "A private workload needs S3 access without public internet traversal. Which solution may be appropriate?",
+      "options": [
+        "An S3 VPC endpoint with suitable endpoint and bucket policies",
+        "Public IP addresses on every instance",
+        "A public NAT instance without restrictions",
+        "Anonymous bucket access"
+      ],
+      "answer": "An S3 VPC endpoint with suitable endpoint and bucket policies",
+      "explanation": "VPC endpoints provide private service access subject to configuration.",
+      "origin": "original draft"
+    },
+    {
+      "id": "awssec-006",
+      "domain": "Response",
+      "question": "A long-term IAM access key is suspected compromised. What should be prioritized?",
+      "options": [
+        "Contain the credential exposure, investigate use and rotate or revoke as appropriate",
+        "Delete all CloudTrail logs",
+        "Wait until the next scheduled audit",
+        "Publish the credential for peer verification"
+      ],
+      "answer": "Contain the credential exposure, investigate use and rotate or revoke as appropriate",
+      "explanation": "Incident response should contain compromised access and preserve evidence.",
+      "origin": "original draft"
+    }
+  ],
+  "secplus": [
+    {
+      "id": "secplus-001",
+      "domain": "Threats",
+      "question": "A user receives an email directing them to a fake sign-in page. What is this attack?",
+      "options": [
+        "Phishing",
+        "Load balancing",
+        "Tokenization",
+        "Data deduplication"
+      ],
+      "answer": "Phishing",
+      "explanation": "Phishing uses deceptive communication to obtain information or induce action.",
+      "origin": "original draft"
+    },
+    {
+      "id": "secplus-002",
+      "domain": "Architecture",
+      "question": "Which control limits an attacker from moving freely between network segments?",
+      "options": [
+        "Segmentation",
+        "Larger broadcast domains",
+        "Shared passwords",
+        "Unrestricted routing"
+      ],
+      "answer": "Segmentation",
+      "explanation": "Segmentation limits lateral movement.",
+      "origin": "original draft"
+    },
+    {
+      "id": "secplus-003",
+      "domain": "Identity",
+      "question": "Which authentication option combines different factor categories?",
+      "options": [
+        "Password and hardware security key",
+        "Two different passwords",
+        "PIN and password",
+        "Two security questions"
+      ],
+      "answer": "Password and hardware security key",
+      "explanation": "A password is knowledge and a hardware key is possession.",
+      "origin": "original draft"
+    },
+    {
+      "id": "secplus-004",
+      "domain": "Cryptography",
+      "question": "Which property does a digital signature primarily help establish?",
+      "options": [
+        "Integrity and signer authenticity",
+        "Confidentiality of all message content",
+        "Guaranteed availability",
+        "Automatic data deletion"
+      ],
+      "answer": "Integrity and signer authenticity",
+      "explanation": "Digital signatures verify integrity and authenticity when properly validated.",
+      "origin": "original draft"
+    },
+    {
+      "id": "secplus-005",
+      "domain": "Operations",
+      "question": "A server exhibits signs of compromise. What should the responder do according to the incident plan?",
+      "options": [
+        "Contain appropriately while preserving evidence",
+        "Immediately wipe all disks without recording anything",
+        "Ignore the alert until a user complains",
+        "Disable all monitoring indefinitely"
+      ],
+      "answer": "Contain appropriately while preserving evidence",
+      "explanation": "Containment and evidence preservation support incident response.",
+      "origin": "original draft"
+    },
+    {
+      "id": "secplus-006",
+      "domain": "Risk",
+      "question": "A business decides to discontinue an activity because its risk is unacceptable. What is this response?",
+      "options": [
+        "Risk avoidance",
+        "Risk transfer",
+        "Risk acceptance",
+        "Risk detection"
+      ],
+      "answer": "Risk avoidance",
+      "explanation": "Avoidance removes the activity creating the risk.",
+      "origin": "original draft"
+    }
+  ],
+  "cysa": [
+    {
+      "id": "cysa-001",
+      "domain": "Detection",
+      "question": "An alert reports unusual PowerShell activity on a workstation. What should the analyst do before classifying it as malicious?",
+      "options": [
+        "Correlate process context, parent process, user activity and other telemetry",
+        "Assume every PowerShell invocation is malicious",
+        "Delete the endpoint logs",
+        "Close the alert without review"
+      ],
+      "answer": "Correlate process context, parent process, user activity and other telemetry",
+      "explanation": "Context and corroboration improve triage accuracy.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cysa-002",
+      "domain": "Vulnerability",
+      "question": "Two vulnerabilities have identical base severity scores. Which should generally be prioritized?",
+      "options": [
+        "The one with higher exposure, exploitability and criticality in the environment",
+        "The one with the alphabetically earlier CVE",
+        "The one assigned to the smaller team",
+        "The one with the longest description"
+      ],
+      "answer": "The one with higher exposure, exploitability and criticality in the environment",
+      "explanation": "Environmental context informs remediation priority.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cysa-003",
+      "domain": "Incident",
+      "question": "A compromised host is communicating with a suspicious external endpoint. What action should the analyst coordinate first?",
+      "options": [
+        "Containment consistent with the incident response plan",
+        "Public release of unverified findings",
+        "Delete all forensic data",
+        "Reinstall unrelated systems"
+      ],
+      "answer": "Containment consistent with the incident response plan",
+      "explanation": "Containment reduces ongoing harm while preserving evidence.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cysa-004",
+      "domain": "Reporting",
+      "question": "A vulnerability report is sent to executives. Which content is most useful?",
+      "options": [
+        "Business impact, prioritized remediation and accountable owners",
+        "Raw scanner output only",
+        "Every packet capture in hexadecimal",
+        "A list of unrelated software versions"
+      ],
+      "answer": "Business impact, prioritized remediation and accountable owners",
+      "explanation": "Audience-appropriate reporting supports action.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cysa-005",
+      "domain": "Operations",
+      "question": "An alert rule triggers frequently for expected administrator activity. What is the best next step?",
+      "options": [
+        "Tune the rule using validated context while preserving relevant detection",
+        "Disable all rules for administrators",
+        "Ignore all future alerts",
+        "Delete administrator logs"
+      ],
+      "answer": "Tune the rule using validated context while preserving relevant detection",
+      "explanation": "Careful tuning reduces false positives without removing useful coverage.",
+      "origin": "original draft"
+    },
+    {
+      "id": "cysa-006",
+      "domain": "Threat intelligence",
+      "question": "A threat indicator is several years old and no longer reliably associated with malicious infrastructure. What should be assessed?",
+      "options": [
+        "Relevance, confidence and current context before operational use",
+        "Only the indicator's length",
+        "The analyst's preferred threat actor name",
+        "Whether the indicator appears in a colorful dashboard"
+      ],
+      "answer": "Relevance, confidence and current context before operational use",
+      "explanation": "Intelligence must be timely, reliable and relevant.",
+      "origin": "original draft"
+    }
+  ],
+  "securityx": [
+    {
+      "id": "securityx-001",
+      "domain": "Architecture",
+      "question": "A multinational enterprise must consolidate identity while limiting blast radius. Which design is best?",
+      "options": [
+        "Federated identities with explicit trust boundaries, scoped access and monitoring",
+        "A single shared privileged account for all sites",
+        "Unrestricted trust between every directory",
+        "Disabling federation logs"
+      ],
+      "answer": "Federated identities with explicit trust boundaries, scoped access and monitoring",
+      "explanation": "Identity architecture must balance interoperability with least privilege and isolation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "securityx-002",
+      "domain": "Risk",
+      "question": "A critical system cannot be patched without violating safety constraints. What should the security architect recommend?",
+      "options": [
+        "Assess risk and implement approved compensating controls and a remediation plan",
+        "Force an immediate patch without operational coordination",
+        "Ignore the vulnerability permanently",
+        "Remove the system from the inventory"
+      ],
+      "answer": "Assess risk and implement approved compensating controls and a remediation plan",
+      "explanation": "Compensating controls reduce exposure when direct remediation is constrained.",
+      "origin": "original draft"
+    },
+    {
+      "id": "securityx-003",
+      "domain": "Security engineering",
+      "question": "A build pipeline distributes signed artifacts. What additional control protects against unauthorized build changes?",
+      "options": [
+        "Protected build identities, provenance and controlled source-to-release workflows",
+        "Allow all developers to change signing policies",
+        "Store signing keys in public source control",
+        "Sign every arbitrary artifact without verification"
+      ],
+      "answer": "Protected build identities, provenance and controlled source-to-release workflows",
+      "explanation": "Supply-chain assurance requires trusted builds and protected signing.",
+      "origin": "original draft"
+    },
+    {
+      "id": "securityx-004",
+      "domain": "Operations",
+      "question": "A security platform loses access to a major telemetry source. What should be prioritized?",
+      "options": [
+        "Identify detection coverage gaps and restore or compensate for missing visibility",
+        "Report unchanged detection coverage",
+        "Disable incident response processes",
+        "Delete historical logs"
+      ],
+      "answer": "Identify detection coverage gaps and restore or compensate for missing visibility",
+      "explanation": "Security monitoring depends on verified coverage.",
+      "origin": "original draft"
+    },
+    {
+      "id": "securityx-005",
+      "domain": "Cryptography",
+      "question": "An enterprise plans to replace obsolete cryptographic algorithms. What is a useful first action?",
+      "options": [
+        "Inventory cryptographic dependencies and plan migration based on risk",
+        "Replace every algorithm simultaneously without testing",
+        "Disable encryption until migration finishes",
+        "Choose algorithms solely by name length"
+      ],
+      "answer": "Inventory cryptographic dependencies and plan migration based on risk",
+      "explanation": "Crypto agility begins with dependency visibility and controlled migration.",
+      "origin": "original draft"
+    },
+    {
+      "id": "securityx-006",
+      "domain": "Governance",
+      "question": "A new security control will collect sensitive employee telemetry. What should the architect assess?",
+      "options": [
+        "Privacy, legal constraints, necessity, access and retention",
+        "Only storage price",
+        "Whether the tool has a dark theme",
+        "Whether the tool can collect unlimited data"
+      ],
+      "answer": "Privacy, legal constraints, necessity, access and retention",
+      "explanation": "Security architecture must respect privacy and governance requirements.",
+      "origin": "original draft"
+    }
+  ]
+};
