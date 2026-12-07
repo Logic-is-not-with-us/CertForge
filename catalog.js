@@ -426,18 +426,20 @@ window.CATALOG = [
   },
   {
     "id": "ccnp",
-    "name": "CCNP Enterprise",
+    "name": "CCNP Enterprise (350-401 ENCOR core)",
     "provider": "Cisco",
     "category": "Infrastructure",
     "count": null,
-    "minutes": null,
+    "minutes": 120,
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html",
-    "note": "Planned networking track",
+    "note": "Core exam is 120 minutes. Exact item count not confirmed; existing bank is diagnostic, not a complete CCNP certification simulator.",
     "practice": "https://u.cisco.com/exams/",
     "format": "fixed",
-    "versionNote": null,
-    "practiceKind": "Official preparation resources"
+    "versionNote": "ENCOR v1.2 core; CCNP also requires a separate concentration exam.",
+    "practiceKind": "Official preparation resources",
+    "formatVerified": "2026-12-07",
+    "formatSource": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/encor.html"
   },
   {
     "id": "oscp",
@@ -668,11 +670,22 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
+    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",
-    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing",
+    "formatVerified": "2026-12-07",
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+    "publishedDomainWeights": {
+      "Security Principles": 24,
+      "Security Governance": 17.3,
+      "Identity And Access Management (IAM) Concepts": 20,
+      "Networking and Cloud Security Concepts": 21.3,
+      "Security Operations and Incident Response": 17.3
+    },
+    "versionNote": "September 1, 2026 outline; legacy items require remapping. Published rounded percentages total 99.9."
   },
   {
     "id": "issmp",
@@ -811,13 +824,16 @@ window.CATALOG = [
     "provider": "Cisco",
     "category": "Infrastructure",
     "count": null,
-    "minutes": null,
+    "minutes": 120,
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
     "format": "mixed",
     "practice": "https://learningnetwork.cisco.com/s/article/200-301-ccna-practice",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice"
+    "note": "120-minute exam; exact item count not confirmed. Diagnostic bank only; practical item simulation and complete domain mapping pending.",
+    "practiceKind": "Free official practice",
+    "formatVerified": "2026-12-07",
+    "formatSource": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
+    "versionNote": "200-301 v1.1 current through February 2, 2027; v2.0 begins February 3, 2027."
   },
   {
     "id": "ccnpsec",
@@ -983,13 +999,31 @@ window.CATALOG = [
     "provider": "Microsoft",
     "category": "Cloud",
     "count": null,
-    "minutes": null,
+    "minutes": 45,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
     "format": "mixed",
     "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice assessments (where available)"
+    "note": "Official duration 45 minutes. Published domain ranges recorded; exact exam item count not confirmed. Diagnostic only; earlier items require review.",
+    "practiceKind": "Free official practice assessments (where available)",
+    "formatVerified": "2026-12-07",
+    "formatSource": "https://learn.microsoft.com/en-us/certifications/exams/az-900/",
+    "blueprintSource": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
+    "blueprintVerified": "2026-12-07",
+    "weightRanges": {
+      "Describe cloud concepts": [
+        25,
+        30
+      ],
+      "Describe Azure architecture and services": [
+        35,
+        40
+      ],
+      "Describe Azure management and governance": [
+        30,
+        35
+      ]
+    }
   },
   {
     "id": "az400",

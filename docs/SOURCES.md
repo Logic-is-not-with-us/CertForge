@@ -163,3 +163,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14I-B AZ-305 expansion
 
 250 practice candidates from [CertOps](https://github.com/mchittineni/certops), pinned 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Selected AZ-305 bank passing the upstream repeat and filler audits. Adapted question packs remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending; see `imports/V14I-B-MANIFEST.json`.
+
+## V14J current-version practice expansion
+
+150 original CC BY 4.0 English practice candidates from [Pathfinder](https://github.com/legiosai/pathfinder), pinned be653ec83c36ea8bd608eade7bbc7aad9579fc0b. See `imports/V14J-MANIFEST.json`. Source versions: AWS SAA-C03, ISC2 CC September 2026, Security+ SY0-801 and AZ-900 July 2026. Independent technical review pending. Official Microsoft, Cisco and ISC2 profile facts checked 2026-12-07; exact question counts not invented. Published weight ranges/rounded percentages retained separately where runtime mapping is not established.

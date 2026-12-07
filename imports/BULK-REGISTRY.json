@@ -344,6 +344,17 @@
         "questions-licensed-v14i-b-4.js",
         "questions-licensed-v14i-b-5.js"
       ]
+    },
+    {
+      "id": "V14J",
+      "manifest": "imports/V14J-MANIFEST.json",
+      "staged": 150,
+      "files": [
+        "questions-licensed-v14j-awsassoc.js",
+        "questions-licensed-v14j-cc.js",
+        "questions-licensed-v14j-secplus.js",
+        "questions-licensed-v14j-az900.js"
+      ]
     }
   ]
 }
