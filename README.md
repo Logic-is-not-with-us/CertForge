@@ -2,9 +2,9 @@
 
 Free, independent certification practice for IT management, governance, cybersecurity, cloud and infrastructure professionals.
 
-## V10 checkpoint
+## V11 checkpoint
 
-- 74 certification catalog entries, 74 internal question banks, 1,963 original draft questions (including 21 multiple-response and 11 true/false items). Every bank has at least 10 items.
+- 74 certification catalog entries, 74 internal question banks, 3,013 practice items (1,963 internal drafts; 1,050 MIT-licensed external drafts). Every bank has at least 10 items.
 - 38 certification entries link to provider-hosted preparation resources; some require purchase.
 - Sixteen full-length-by-question-count sets: all six ITIL v5 tracks, PMP, CISM, CGEIT, CISA, CRISC, COBIT 7, PRINCE2 7 Foundation, AWS SAA-C03, AWS SCS-C03 and PSM I. The other 58 tracks remain short diagnostics, including seven performance-based tracks.
 - 21 self-assessed practical exercises across OSCP, CCIE, RHCE, RHCSA, CKA, CKS and CKAD. A separate authorized lab environment is required; no automated execution or grading.
@@ -18,7 +18,7 @@ The site does not claim to reproduce proprietary exam interfaces, actual examina
 
 ## Source integrity
 
-See [source register](docs/SOURCES.md) and [contribution rules](CONTRIBUTING.md). The existing internal questions are independently authored draft items. No historical confidential examination questions have been imported. Official provider samples are linked rather than copied without permission.
+See [source register](docs/SOURCES.md) and [contribution rules](CONTRIBUTING.md). The bank combines CertForge-authored drafts with MIT-licensed third-party original practice drafts. External items retain attribution and are not independently reviewed. No historical confidential examination questions have been imported. Official provider samples are linked rather than copied without permission.
 
 ## Publish
 

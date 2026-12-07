@@ -1,0 +1,86 @@
+{
+  "version": 11,
+  "baseline": "e7cd19c9fd2e46858dc0b95bdced72eec1e4c752",
+  "source": "ThanhNguyxnOrg/awesome-cert-sherpa",
+  "revision": "80ca48c3d330bf820181d8b7e00722ba792a573e",
+  "license": "MIT",
+  "staged": 1050,
+  "tracks": [
+    {
+      "id": "az104",
+      "path": "bank/cloud/az-104.yml",
+      "found": 130,
+      "accepted": 130,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "az900",
+      "path": "bank/cloud/az-900.yml",
+      "found": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "gcpeng",
+      "path": "bank/cloud/gcp-ace.yml",
+      "found": 100,
+      "accepted": 100,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "cissp",
+      "path": "bank/security/cissp.yml",
+      "found": 100,
+      "accepted": 100,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "network",
+      "path": "bank/networking/network-plus.yml",
+      "found": 100,
+      "accepted": 100,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "ccna",
+      "path": "bank/networking/ccna.yml",
+      "found": 130,
+      "accepted": 130,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "cka",
+      "path": "bank/devops/cka.yml",
+      "found": 130,
+      "accepted": 130,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "secplus",
+      "path": "bank/security/security-plus.yml",
+      "found": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "id": "awsassoc",
+      "path": "bank/cloud/aws-saa.yml",
+      "found": 120,
+      "accepted": 120,
+      "rejected": 0,
+      "duplicates": 0
+    }
+  ],
+  "activation": "Active",
+  "accepted": 1050,
+  "exactDuplicatesAgainstBaseline": 0,
+  "totalBankCount": 3013
+}
