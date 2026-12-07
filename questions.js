@@ -11379,6 +11379,1104 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
       ]
+    },
+    {
+      "id": "cisa-019",
+      "domain": "Audit process",
+      "topic": "Planning",
+      "question": "An annual audit plan ranks systems by purchase cost. Which alternative best supports risk-based coverage?",
+      "options": [
+        "Rank auditable areas by business impact, exposure and control assurance",
+        "Rank systems by number of users only",
+        "Audit every system on an equal rotation",
+        "Rank systems by age alone"
+      ],
+      "answer": "Rank auditable areas by business impact, exposure and control assurance",
+      "explanation": "Risk-based planning prioritizes material exposure and assurance needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-020",
+      "domain": "Audit process",
+      "topic": "Planning",
+      "question": "A new payment service goes live after the audit plan is approved. What should the audit manager do?",
+      "options": [
+        "Reassess the audit universe and priorities",
+        "Wait for the next annual planning cycle",
+        "Replace all scheduled audits",
+        "Begin testing without a defined scope"
+      ],
+      "answer": "Reassess the audit universe and priorities",
+      "explanation": "The audit plan should respond to significant changes in risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-021",
+      "domain": "Audit process",
+      "topic": "Scope",
+      "question": "An audit sponsor requests testing of encryption but excludes the key management process. What is the principal concern?",
+      "options": [
+        "The exclusion may prevent assurance over the protection objective",
+        "Encryption always requires a separate financial audit",
+        "The sponsor must perform encryption testing",
+        "Key management is outside information systems audit"
+      ],
+      "answer": "The exclusion may prevent assurance over the protection objective",
+      "explanation": "Key management materially affects encryption effectiveness; scope limitations must be assessed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-022",
+      "domain": "Audit process",
+      "topic": "Independence",
+      "question": "Management asks an auditor to configure a missing access control during an engagement. What is the best response?",
+      "options": [
+        "Recommend corrective action without assuming operational ownership",
+        "Configure it and later independently certify it",
+        "Withdraw the finding if management agrees to fix it",
+        "Assign remediation to the audit committee"
+      ],
+      "answer": "Recommend corrective action without assuming operational ownership",
+      "explanation": "Audit should avoid taking responsibility for controls it subsequently assesses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-023",
+      "domain": "Audit process",
+      "topic": "Independence",
+      "question": "An audit team reports to the manager whose area is being audited. What safeguard is most important?",
+      "options": [
+        "Independent functional reporting and escalation to the appropriate oversight body",
+        "More frequent meetings with the audited manager",
+        "Additional technical training",
+        "A larger sample size"
+      ],
+      "answer": "Independent functional reporting and escalation to the appropriate oversight body",
+      "explanation": "Functional independence protects objective reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-024",
+      "domain": "Audit process",
+      "topic": "Evidence",
+      "question": "A configuration screenshot supplied by an administrator conflicts with a read-only live query. What should the auditor do?",
+      "options": [
+        "Investigate the discrepancy and establish reliable evidence for the relevant period",
+        "Prefer the screenshot because management provided it",
+        "Discard both sources and rely on interviews",
+        "Conclude intentional fraud immediately"
+      ],
+      "answer": "Investigate the discrepancy and establish reliable evidence for the relevant period",
+      "explanation": "Conflicting evidence requires reconciliation before reaching a conclusion.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-025",
+      "domain": "Audit process",
+      "topic": "Evidence",
+      "question": "A control requires monthly review for a year. The auditor examines one month only. What is the principal limitation?",
+      "options": [
+        "Evidence may not support operating effectiveness throughout the period",
+        "The control cannot be tested using documents",
+        "A monthly control must be tested daily",
+        "The sample proves design is ineffective"
+      ],
+      "answer": "Evidence may not support operating effectiveness throughout the period",
+      "explanation": "A single occurrence offers limited evidence of consistent operation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-026",
+      "domain": "Audit process",
+      "topic": "Evidence",
+      "question": "Which evidence most strongly demonstrates that a firewall rule was authorized before deployment?",
+      "options": [
+        "Dated approval linked to the exact deployed change and implementation record",
+        "The current firewall rule alone",
+        "An unsigned network diagram",
+        "A later email stating that approval was probably obtained"
+      ],
+      "answer": "Dated approval linked to the exact deployed change and implementation record",
+      "explanation": "Traceable contemporaneous evidence supports the authorization assertion.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-027",
+      "domain": "Audit process",
+      "topic": "Evidence",
+      "question": "An auditor receives exported log files with unexplained gaps. What is the first concern?",
+      "options": [
+        "Completeness and integrity of the evidence population",
+        "The file extension used by the export",
+        "The storage size of the logs",
+        "The auditor's preferred visualization format"
+      ],
+      "answer": "Completeness and integrity of the evidence population",
+      "explanation": "Missing records may undermine conclusions; assess completeness before reliance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-028",
+      "domain": "Audit process",
+      "topic": "Sampling",
+      "question": "An auditor wants to estimate the percentage of access requests lacking approval. Which sampling approach fits?",
+      "options": [
+        "Attribute sampling",
+        "Variables sampling solely for monetary value",
+        "Judgmental selection of only known exceptions",
+        "A census of unrelated access logs"
+      ],
+      "answer": "Attribute sampling",
+      "explanation": "Attribute sampling estimates the occurrence rate of a defined characteristic.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-029",
+      "domain": "Audit process",
+      "topic": "Sampling",
+      "question": "A sample contains no exceptions but was drawn only from the last week of a year-long period. What should be concluded?",
+      "options": [
+        "The results cannot automatically be generalized to the entire year",
+        "The control operated perfectly all year",
+        "No more evidence is needed because the sample was random within that week",
+        "The control design is necessarily inadequate"
+      ],
+      "answer": "The results cannot automatically be generalized to the entire year",
+      "explanation": "Population coverage matters independently of the number of exceptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-030",
+      "domain": "Audit process",
+      "topic": "Sampling",
+      "question": "Expected deviation rises while tolerable deviation and confidence remain unchanged. What usually happens to required attribute sample size?",
+      "options": [
+        "It increases",
+        "It decreases",
+        "It is always unchanged",
+        "It becomes zero"
+      ],
+      "answer": "It increases",
+      "explanation": "More expected exceptions generally require more evidence to support the same confidence and tolerance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-031",
+      "domain": "Audit process",
+      "topic": "Testing",
+      "question": "A walkthrough traces one transaction from initiation to recording. What does it primarily establish?",
+      "options": [
+        "Understanding of the process and whether controls are designed and implemented at that point",
+        "Statistical operating effectiveness over the full year",
+        "A guarantee of financial accuracy",
+        "Proof that every transaction followed the same route"
+      ],
+      "answer": "Understanding of the process and whether controls are designed and implemented at that point",
+      "explanation": "A walkthrough supports understanding and design assessment, not full-period assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-032",
+      "domain": "Audit process",
+      "topic": "Testing",
+      "question": "An auditor independently recalculates a fee charged by an application using its approved formula. What technique is this?",
+      "options": [
+        "Reperformance or recalculation",
+        "Inquiry only",
+        "Observation only",
+        "Control self-assessment"
+      ],
+      "answer": "Reperformance or recalculation",
+      "explanation": "Independent execution provides direct evidence of calculation accuracy.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-033",
+      "domain": "Audit process",
+      "topic": "Testing",
+      "question": "A control blocks duplicate invoices. Which test is most directly relevant?",
+      "options": [
+        "Submit authorized representative duplicate test records and verify rejection",
+        "Review only the policy requiring duplicate detection",
+        "Count the number of invoices paid",
+        "Interview the procurement manager about supplier satisfaction"
+      ],
+      "answer": "Submit authorized representative duplicate test records and verify rejection",
+      "explanation": "A controlled functional test validates whether the preventive logic operates.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-034",
+      "domain": "Audit process",
+      "topic": "Analytics",
+      "question": "An audit script joins transactions to an employee table but drops unmatched employee IDs. What should the auditor correct?",
+      "options": [
+        "Preserve and investigate unmatched records before relying on results",
+        "Ignore unmatched rows because the join succeeded",
+        "Increase the number of output columns",
+        "Randomize employee IDs in the results"
+      ],
+      "answer": "Preserve and investigate unmatched records before relying on results",
+      "explanation": "An inner join can silently omit exceptions and compromise population completeness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-035",
+      "domain": "Audit process",
+      "topic": "Analytics",
+      "question": "An anomaly model flags unusual purchases. What is the most defensible use of the output?",
+      "options": [
+        "Prioritize investigation and validate exceptions using independent evidence",
+        "Report each flagged item as confirmed fraud",
+        "Replace all other audit procedures",
+        "Treat unflagged records as automatically compliant"
+      ],
+      "answer": "Prioritize investigation and validate exceptions using independent evidence",
+      "explanation": "Anomaly detection produces leads, not proof.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-036",
+      "domain": "Audit process",
+      "topic": "Reporting",
+      "question": "Management disputes a finding's severity but agrees on the facts. What should the auditor do?",
+      "options": [
+        "Evaluate impact and criteria objectively, document the disagreement and report through governance",
+        "Remove the finding to achieve agreement",
+        "Increase severity automatically because management disagrees",
+        "Let management decide the audit conclusion"
+      ],
+      "answer": "Evaluate impact and criteria objectively, document the disagreement and report through governance",
+      "explanation": "Audit conclusions remain independent while management responses can be recorded.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-037",
+      "domain": "Audit process",
+      "topic": "Reporting",
+      "question": "A finding describes a missing review but provides no consequence or affected objective. What is most useful to add?",
+      "options": [
+        "Risk and business impact supported by evidence",
+        "More technical abbreviations",
+        "The names of every administrator",
+        "A list of unrelated audit findings"
+      ],
+      "answer": "Risk and business impact supported by evidence",
+      "explanation": "A finding should connect condition and criteria to consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-038",
+      "domain": "Audit process",
+      "topic": "Reporting",
+      "question": "A material control deficiency is discovered after the draft report is issued. What should happen?",
+      "options": [
+        "Evaluate the new evidence and update or supplement reporting appropriately",
+        "Exclude it because the draft is complete",
+        "Report it only in next year's audit regardless of urgency",
+        "Remove all existing findings"
+      ],
+      "answer": "Evaluate the new evidence and update or supplement reporting appropriately",
+      "explanation": "Relevant new evidence may require revision and timely escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-039",
+      "domain": "Audit process",
+      "topic": "Follow-up",
+      "question": "Management reports that a recommendation is complete because a purchase order was approved. What should the auditor verify?",
+      "options": [
+        "Implementation and effective operation of the corrective control",
+        "The purchase order value alone",
+        "Whether the original auditor attended procurement",
+        "Whether the vendor is on the approved list"
+      ],
+      "answer": "Implementation and effective operation of the corrective control",
+      "explanation": "Closure depends on effective remediation rather than purchasing intent.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-040",
+      "domain": "Audit process",
+      "topic": "Follow-up",
+      "question": "Management accepts a residual risk outside its delegated authority rather than implementing an audit recommendation. What should the auditor do?",
+      "options": [
+        "Escalate the acceptance through appropriate oversight channels",
+        "Accept management's decision without checking authority",
+        "Implement the control personally",
+        "Remove the finding because a response exists"
+      ],
+      "answer": "Escalate the acceptance through appropriate oversight channels",
+      "explanation": "Audit must report unresolved material exposure and improper risk acceptance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-041",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "An IT strategy contains technical modernization targets but no link to enterprise goals. What is the primary audit concern?",
+      "options": [
+        "Investment decisions may lack strategic alignment and outcome accountability",
+        "The roadmap may use inconsistent file formats",
+        "The strategy does not list every firewall",
+        "The IT team lacks enough certifications"
+      ],
+      "answer": "Investment decisions may lack strategic alignment and outcome accountability",
+      "explanation": "Governance should connect technology direction to enterprise objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-042",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "An auditor reviews a digital portfolio in which all projects meet budget but no benefits are measured. What should be examined?",
+      "options": [
+        "Benefits ownership, baseline and realization evidence",
+        "Only project invoice accuracy",
+        "Only procurement approval thresholds",
+        "The number of project managers"
+      ],
+      "answer": "Benefits ownership, baseline and realization evidence",
+      "explanation": "Budget compliance does not demonstrate business value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-043",
+      "domain": "Governance",
+      "topic": "Governance",
+      "question": "A steering committee authorizes investments above its documented delegation. What is the key finding?",
+      "options": [
+        "Decisions exceed approved authority and may bypass required oversight",
+        "All investments are financially unviable",
+        "The committee lacks technical competence",
+        "The accounting system is necessarily inaccurate"
+      ],
+      "answer": "Decisions exceed approved authority and may bypass required oversight",
+      "explanation": "Delegated authority must be respected regardless of project merits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-044",
+      "domain": "Governance",
+      "topic": "Governance",
+      "question": "A technology risk dashboard lists only scanner severity scores. What should an auditor recommend?",
+      "options": [
+        "Map technical findings to business exposure and approved tolerances",
+        "Replace all severity scores with asset purchase price",
+        "Send raw alerts to every board member",
+        "Report the number of scanners installed"
+      ],
+      "answer": "Map technical findings to business exposure and approved tolerances",
+      "explanation": "Governance requires business-relevant risk information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-045",
+      "domain": "Governance",
+      "topic": "Governance",
+      "question": "The same executive approves a technology investment and independently certifies its benefit realization. What is the primary concern?",
+      "options": [
+        "Insufficient independent challenge and potential self-review bias",
+        "The executive lacks authority to sponsor projects",
+        "Benefits cannot be measured by executives",
+        "All investments require external financial audit"
+      ],
+      "answer": "Insufficient independent challenge and potential self-review bias",
+      "explanation": "Independent validation improves the credibility of benefit evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-046",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "A security policy has been approved but local procedures remain inconsistent. What evidence best shows effective implementation?",
+      "options": [
+        "Representative operating controls conform to the policy and exceptions are authorized",
+        "The signed policy exists",
+        "Every employee received an email",
+        "The policy is stored in a controlled folder"
+      ],
+      "answer": "Representative operating controls conform to the policy and exceptions are authorized",
+      "explanation": "Implementation is demonstrated through operation, not publication alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-047",
+      "domain": "Governance",
+      "topic": "Policy",
+      "question": "A mandatory standard has no defined owner or review cycle. What risk arises?",
+      "options": [
+        "Requirements may become outdated or lack accountable maintenance",
+        "The standard cannot contain technical settings",
+        "Employees cannot read the standard",
+        "The document automatically becomes legally invalid"
+      ],
+      "answer": "Requirements may become outdated or lack accountable maintenance",
+      "explanation": "Ownership and review support maintained, relevant requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-048",
+      "domain": "Governance",
+      "topic": "Risk",
+      "question": "A business unit accepts a critical technology risk without an authorized owner. What should audit assess?",
+      "options": [
+        "Delegated risk acceptance authority and escalation compliance",
+        "Only the control's acquisition cost",
+        "The number of users affected by unrelated risks",
+        "Whether the auditor agrees with the technology choice"
+      ],
+      "answer": "Delegated risk acceptance authority and escalation compliance",
+      "explanation": "Risk acceptance must follow governance authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-049",
+      "domain": "Governance",
+      "topic": "Risk",
+      "question": "Two independently assessed services depend on one shared identity provider. What exposure might be understated?",
+      "options": [
+        "Correlated concentration risk",
+        "Individual license cost",
+        "Software development velocity",
+        "Physical asset depreciation"
+      ],
+      "answer": "Correlated concentration risk",
+      "explanation": "Shared dependencies can produce aggregate exposure not visible in individual assessments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-050",
+      "domain": "Governance",
+      "topic": "Risk",
+      "question": "A register lists mitigated risk ratings before controls have been implemented. What should the auditor challenge?",
+      "options": [
+        "Whether reported residual ratings reflect effective current controls rather than planned controls",
+        "The formatting of the risk register",
+        "The number of mitigation owners",
+        "Whether every risk has a technical identifier"
+      ],
+      "answer": "Whether reported residual ratings reflect effective current controls rather than planned controls",
+      "explanation": "Current residual exposure must reflect controls actually operating.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-051",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A supplier assurance report covers a different data center than the one hosting the audited workload. What is the best conclusion?",
+      "options": [
+        "The report alone does not establish assurance over the relevant service",
+        "The supplier's controls are necessarily ineffective",
+        "The entire assurance report is fraudulent",
+        "All cloud services must be audited on site"
+      ],
+      "answer": "The report alone does not establish assurance over the relevant service",
+      "explanation": "Assurance scope must match the service and control objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-052",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A regulatory obligation changed during the audit period. What should testing consider?",
+      "options": [
+        "Applicable requirements and effective dates for each period",
+        "Only requirements in effect at the audit end date",
+        "Only the original contract",
+        "The auditor's personal preferred standard"
+      ],
+      "answer": "Applicable requirements and effective dates for each period",
+      "explanation": "Compliance criteria must reflect obligations effective at the relevant time.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-053",
+      "domain": "Governance",
+      "topic": "Third party",
+      "question": "A vendor's SOC report identifies complementary user entity controls. What should audit verify?",
+      "options": [
+        "Whether applicable customer-side controls are implemented and operating",
+        "Whether the vendor has a second certificate",
+        "Whether the report contains no exceptions",
+        "Whether the vendor employs certified auditors"
+      ],
+      "answer": "Whether applicable customer-side controls are implemented and operating",
+      "explanation": "Complementary controls are necessary assumptions for achieving the stated objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-054",
+      "domain": "Governance",
+      "topic": "Third party",
+      "question": "A service contract permits subcontracting but contains no security assurance requirement for subcontractors. What is the primary concern?",
+      "options": [
+        "Unmanaged downstream control and data-processing exposure",
+        "Higher administrative workload alone",
+        "The main supplier's brand visibility",
+        "Potential differences in invoice format"
+      ],
+      "answer": "Unmanaged downstream control and data-processing exposure",
+      "explanation": "Nth-party dependencies can undermine contractual security assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-055",
+      "domain": "Governance",
+      "topic": "Third party",
+      "question": "A supplier exit plan omits data deletion and access revocation. What should audit emphasize?",
+      "options": [
+        "Continuing exposure of information and identities after termination",
+        "Failure to obtain a new price quotation",
+        "Insufficient marketing documentation",
+        "Absence of a new help desk platform"
+      ],
+      "answer": "Continuing exposure of information and identities after termination",
+      "explanation": "Exit controls must address retained information and access.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-056",
+      "domain": "Governance",
+      "topic": "Resource",
+      "question": "An enterprise software inventory shows purchased licenses but not deployed installations. Which assertion is difficult to verify?",
+      "options": [
+        "License compliance and utilization",
+        "Server uptime",
+        "Identity authentication strength",
+        "Network latency"
+      ],
+      "answer": "License compliance and utilization",
+      "explanation": "Entitlements must be reconciled against actual installations and use.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-057",
+      "domain": "Governance",
+      "topic": "Resource",
+      "question": "A critical platform depends on one administrator with no documented backup operator. What is the key risk?",
+      "options": [
+        "Operational continuity and knowledge concentration",
+        "Excessive encryption overhead",
+        "Inaccurate software depreciation alone",
+        "Insufficient network bandwidth"
+      ],
+      "answer": "Operational continuity and knowledge concentration",
+      "explanation": "Single-person dependency threatens sustainable operations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-058",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "An enterprise architecture review repeatedly grants identical exceptions without reassessment. What should audit investigate?",
+      "options": [
+        "Standard relevance, exception approval and accumulated exposure",
+        "Only whether exception forms are signed",
+        "The number of architecture diagrams produced",
+        "The architecture team's operating system preference"
+      ],
+      "answer": "Standard relevance, exception approval and accumulated exposure",
+      "explanation": "Repeated exceptions may indicate systemic risk or obsolete standards.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-059",
+      "domain": "Governance",
+      "topic": "Data governance",
+      "question": "Several systems define customer status differently. What is the principal concern for executive reporting?",
+      "options": [
+        "Inconsistent semantics can undermine accuracy and comparability",
+        "The systems must use the same database engine",
+        "The reports necessarily contain malware",
+        "All underlying records must be deleted"
+      ],
+      "answer": "Inconsistent semantics can undermine accuracy and comparability",
+      "explanation": "Data definitions and lineage are central to trustworthy reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-060",
+      "domain": "Governance",
+      "topic": "Data governance",
+      "question": "A retention policy exists but application owners cannot identify where archived personal records are stored. What is the key weakness?",
+      "options": [
+        "Incomplete inventory and inability to enforce retention obligations",
+        "Insufficient use of compression",
+        "Lack of graphical reporting",
+        "Inadequate network routing"
+      ],
+      "answer": "Incomplete inventory and inability to enforce retention obligations",
+      "explanation": "Retention controls depend on locating records across their lifecycle.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-061",
+      "domain": "Governance",
+      "topic": "Metrics",
+      "question": "IT governance reports a reduction in incident counts after changing reporting criteria. What should audit request?",
+      "options": [
+        "Comparable historical measures or transparent disclosure of the methodology change",
+        "Immediate reversal of every reporting change",
+        "More incident categories regardless of usefulness",
+        "A higher annual incident target"
+      ],
+      "answer": "Comparable historical measures or transparent disclosure of the methodology change",
+      "explanation": "Changing definitions can invalidate trend comparisons.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-062",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A procurement reviewer holds an undisclosed financial interest in a bidder. Which control is most relevant?",
+      "options": [
+        "Conflict disclosure and independent review or recusal",
+        "A larger procurement budget",
+        "More technical testing by the same reviewer",
+        "Faster contract approval"
+      ],
+      "answer": "Conflict disclosure and independent review or recusal",
+      "explanation": "Conflict management protects impartial decision-making.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-063",
+      "domain": "Governance",
+      "topic": "AI governance",
+      "question": "An AI system approves credit-related decisions but has no recorded model owner. What is the primary governance weakness?",
+      "options": [
+        "Unclear accountability for model performance, risk and change",
+        "The model lacks a public brand name",
+        "The model uses insufficient compute",
+        "The system has too few dashboard filters"
+      ],
+      "answer": "Unclear accountability for model performance, risk and change",
+      "explanation": "Accountable ownership is essential for consequential automated decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-064",
+      "domain": "Governance",
+      "topic": "AI governance",
+      "question": "An AI supplier changes its model without notifying customers. What should audit assess?",
+      "options": [
+        "Contractual change obligations and ongoing model assurance",
+        "Only the original acceptance test result",
+        "The supplier's office location",
+        "The number of parameters in the replacement model"
+      ],
+      "answer": "Contractual change obligations and ongoing model assurance",
+      "explanation": "Material model changes can invalidate previous assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-065",
+      "domain": "Systems acquisition",
+      "topic": "Business case",
+      "question": "A project business case excludes ongoing support and migration costs. What should audit challenge?",
+      "options": [
+        "Completeness of lifecycle costs and value assumptions",
+        "The choice of presentation template",
+        "The number of project milestones",
+        "The vendor's product name"
+      ],
+      "answer": "Completeness of lifecycle costs and value assumptions",
+      "explanation": "Investment appraisal must include relevant lifecycle and transition costs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-066",
+      "domain": "Systems acquisition",
+      "topic": "Requirements",
+      "question": "A system is accepted based on technical tests although business requirements lack traceability. What is the principal risk?",
+      "options": [
+        "Material requirements may be omitted from validation",
+        "The project schedule is necessarily incorrect",
+        "Every test must be repeated by external audit",
+        "Technical testing is inherently invalid"
+      ],
+      "answer": "Material requirements may be omitted from validation",
+      "explanation": "Requirements traceability supports complete acceptance evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-067",
+      "domain": "Systems acquisition",
+      "topic": "Design",
+      "question": "A design review approves a payment workflow with no independent authorization. What is the key control issue?",
+      "options": [
+        "Inadequate segregation or compensating controls for sensitive transactions",
+        "Insufficient processor capacity",
+        "The interface is not standardized",
+        "A missing product license"
+      ],
+      "answer": "Inadequate segregation or compensating controls for sensitive transactions",
+      "explanation": "Design should address authorization and fraud prevention before implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-068",
+      "domain": "Systems acquisition",
+      "topic": "Development",
+      "question": "Production deployment uses a shared credential available to every developer. What should audit prioritize?",
+      "options": [
+        "Accountability and control over privileged deployment authorization",
+        "The number of code commits per developer",
+        "The development language's popularity",
+        "Whether the credential is easy to remember"
+      ],
+      "answer": "Accountability and control over privileged deployment authorization",
+      "explanation": "Shared privileged access undermines attribution and segregation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-069",
+      "domain": "Systems acquisition",
+      "topic": "Development",
+      "question": "Source code changes can bypass mandatory peer review through a direct push to the main branch. What is the key weakness?",
+      "options": [
+        "The review requirement is not technically enforced for all change paths",
+        "The code repository has too many branches",
+        "The team uses automated builds",
+        "The software has no public website"
+      ],
+      "answer": "The review requirement is not technically enforced for all change paths",
+      "explanation": "Bypass routes can invalidate a preventive change control.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-070",
+      "domain": "Systems acquisition",
+      "topic": "Testing",
+      "question": "Testers use production personal information without equivalent safeguards. What is the principal concern?",
+      "options": [
+        "Unauthorized processing and exposure in a lower-control environment",
+        "Inadequate test execution speed",
+        "Too much test coverage",
+        "The database is too large"
+      ],
+      "answer": "Unauthorized processing and exposure in a lower-control environment",
+      "explanation": "Nonproduction use remains subject to information protection obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-071",
+      "domain": "Systems acquisition",
+      "topic": "Testing",
+      "question": "A load test is performed at half the expected production peak. What should audit conclude?",
+      "options": [
+        "The evidence does not establish performance under required peak conditions",
+        "The system is necessarily incapable of meeting peak demand",
+        "The system is fully accepted because testing occurred",
+        "Load testing should never use representative scenarios"
+      ],
+      "answer": "The evidence does not establish performance under required peak conditions",
+      "explanation": "Evidence must match the target operating conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-072",
+      "domain": "Systems acquisition",
+      "topic": "Testing",
+      "question": "A supplier's UAT signoff is signed only by developers. What is missing?",
+      "options": [
+        "Acceptance by authorized business representatives",
+        "A technical change ticket",
+        "An infrastructure vendor certificate",
+        "An external financial statement"
+      ],
+      "answer": "Acceptance by authorized business representatives",
+      "explanation": "UAT validates business requirements through appropriate user authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-073",
+      "domain": "Systems acquisition",
+      "topic": "Conversion",
+      "question": "A data migration reconciles record counts but not key financial fields. What is the primary concern?",
+      "options": [
+        "Completeness counts may conceal conversion errors in values",
+        "The migration necessarily duplicated every record",
+        "The number of records is irrelevant to audit",
+        "All migration data must be encrypted using the same key"
+      ],
+      "answer": "Completeness counts may conceal conversion errors in values",
+      "explanation": "Reconciliation should include relevant field and aggregate integrity checks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-074",
+      "domain": "Systems acquisition",
+      "topic": "Conversion",
+      "question": "A migration script uses a default value when source fields cannot be converted. What should audit verify?",
+      "options": [
+        "Exception records, approved transformation rules and reconciliation of affected records",
+        "Only the script's execution speed",
+        "The total number of source columns",
+        "Whether the default value is easy to read"
+      ],
+      "answer": "Exception records, approved transformation rules and reconciliation of affected records",
+      "explanation": "Silent defaults can corrupt meaning; exceptions and conversion rules need verification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-075",
+      "domain": "Systems acquisition",
+      "topic": "Implementation",
+      "question": "A go-live plan has no tested rollback criteria. What is the main risk?",
+      "options": [
+        "Inability to restore the prior acceptable service if the transition fails",
+        "The new system necessarily has security flaws",
+        "The project cannot be completed on budget",
+        "The supplier cannot issue invoices"
+      ],
+      "answer": "Inability to restore the prior acceptable service if the transition fails",
+      "explanation": "Rollback planning reduces transition disruption and needs defined triggers.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-076",
+      "domain": "Systems acquisition",
+      "topic": "Implementation",
+      "question": "The same team that developed a critical change approves its own production implementation. What is most relevant?",
+      "options": [
+        "Independent authorization or equivalent compensating assurance",
+        "A larger development backlog",
+        "A new user interface design",
+        "Additional storage capacity"
+      ],
+      "answer": "Independent authorization or equivalent compensating assurance",
+      "explanation": "Segregation mitigates unauthorized or inadequately reviewed release risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-077",
+      "domain": "Systems acquisition",
+      "topic": "Implementation",
+      "question": "A new service goes live without documented operational monitoring ownership. What is the primary concern?",
+      "options": [
+        "Control and service failures may not be detected or addressed promptly",
+        "The software cannot be licensed",
+        "The project charter becomes invalid",
+        "The source code is necessarily incomplete"
+      ],
+      "answer": "Control and service failures may not be detected or addressed promptly",
+      "explanation": "Operational readiness requires monitoring and accountable response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-078",
+      "domain": "Systems acquisition",
+      "topic": "Post implementation",
+      "question": "A project closes immediately after launch with no review of benefits or defects. What should audit recommend?",
+      "options": [
+        "A planned post-implementation review of outcomes, costs and issues",
+        "Repeat the original procurement process",
+        "Retain the project manager permanently",
+        "Recognize all projected benefits at launch"
+      ],
+      "answer": "A planned post-implementation review of outcomes, costs and issues",
+      "explanation": "Post-implementation reviews verify assumptions and capture lessons.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-079",
+      "domain": "Systems acquisition",
+      "topic": "Acquisition",
+      "question": "A SaaS procurement evaluates only application functionality, excluding data portability. What is the most material omitted concern?",
+      "options": [
+        "Exit feasibility, data return and vendor dependency",
+        "The supplier's advertising reach",
+        "The application's icon design",
+        "The number of users in the vendor's headquarters"
+      ],
+      "answer": "Exit feasibility, data return and vendor dependency",
+      "explanation": "Portability and exit arrangements are important acquisition and lifecycle criteria.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
     }
   ],
   "crisc": [
