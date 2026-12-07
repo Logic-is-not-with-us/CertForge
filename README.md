@@ -2,14 +2,14 @@
 
 Free, independent certification practice for IT management, governance, cybersecurity, cloud and infrastructure professionals.
 
-## V6 checkpoint
+## V7 checkpoint
 
-- 74 certification catalog entries, 25 internal question banks, 760 original draft questions (including 10 multiple-response items).
-- 36 certification entries link to provider-hosted preparation resources; some require purchase.
-- Six full-length-by-question-count sets: three ITIL tracks, CISM, CGEIT and PMP. CISM and CGEIT have 150 questions each. PMP has 192 available questions and assembles a 180-question, 240-minute form with rounded domain weights, grouped case studies and two optional timed breaks. Other banks are diagnostic only.
+- 74 certification catalog entries, 25 internal question banks, 1,093 original draft questions (including 10 multiple-response items).
+- 37 certification entries link to provider-hosted preparation resources; some require purchase.
+- Nine full-length-by-question-count sets: three ITIL tracks, CISM, CGEIT, CISA, CRISC, COBIT 7 Foundation and PMP. CISM, CGEIT, CISA and CRISC have 150 questions each. COBIT 7 has 75 questions, 120 minutes and a 65% threshold. PMP has 192 available questions and assembles a 180-question, 240-minute form with rounded domain weights, grouped case studies and two optional timed breaks. Other banks are diagnostic only.
 - Responsive desktop/mobile UI, light/dark themes, exam and study modes, multi-select support, explanations, saved sessions, domain scores, attempt review, and mistake practice.
-- Five verified published domain-weight profiles (PMP, CISM, CGEIT, CISA, CRISC); visible bank shortfalls and fallback-sampling disclosures.
-- Local question-exposure tracking and explicit warnings when there are fewer than two disjoint full-length forms.
+- Six verified published domain-weight profiles (PMP, CISM, CGEIT, CISA, CRISC, COBIT 7); visible bank shortfalls and fallback-sampling disclosures.
+- Local exposure tracking and domain-constrained form capacity. See [complete coverage register](docs/COVERAGE.md).
 - PMP practice approximation: 12 case questions followed by two sections of 84 independent items, with locked completed sections and persistent break timing. PMI does not prescribe those exact practice section sizes. All items count toward raw practice accuracy; unscored pretest items, drag-and-drop and hands-on practicums are not reproduced.
 - Static hosting: no account, backend, or API key. Progress is stored in the current browser.
 
