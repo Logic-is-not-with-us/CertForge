@@ -176,6 +176,23 @@
         "questions-licensed-v14c-secplus-4.js",
         "questions-licensed-v14c-secplus-5.js"
       ]
+    },
+    {
+      "id": "V14D-A",
+      "manifest": "imports/V14D-A-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v14d-a-01.js",
+        "questions-licensed-v14d-a-02.js",
+        "questions-licensed-v14d-a-03.js",
+        "questions-licensed-v14d-a-04.js",
+        "questions-licensed-v14d-a-05.js",
+        "questions-licensed-v14d-a-06.js",
+        "questions-licensed-v14d-a-07.js",
+        "questions-licensed-v14d-a-08.js",
+        "questions-licensed-v14d-a-09.js",
+        "questions-licensed-v14d-a-10.js"
+      ]
     }
   ]
 }
