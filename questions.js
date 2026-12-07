@@ -3777,6 +3777,606 @@ window.BANKS = {
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ],
       "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-111",
+      "domain": "Process",
+      "topic": "Value",
+      "approach": "Agile",
+      "question": "A proposed backlog item has strong executive support but uncertain customer demand. What should happen before substantial development?",
+      "options": [
+        "Test demand through a low-cost experiment with agreed criteria",
+        "Commit the full budget to meet executive expectations",
+        "Delay all user research until release",
+        "Replace the product goal with the feature"
+      ],
+      "answer": "Test demand through a low-cost experiment with agreed criteria",
+      "explanation": "Early validation informs value-based prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-112",
+      "domain": "Process",
+      "topic": "Value",
+      "approach": "Hybrid",
+      "question": "A usable component could be released ahead of a larger platform. What should determine release readiness?",
+      "options": [
+        "Incremental value, operational readiness, dependencies and risk",
+        "The original completion date alone",
+        "The number of unfinished features",
+        "Development team preference alone"
+      ],
+      "answer": "Incremental value, operational readiness, dependencies and risk",
+      "explanation": "Early delivery is useful only if the increment is usable and constraints are addressed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-113",
+      "domain": "Process",
+      "topic": "Value",
+      "approach": "Predictive",
+      "question": "A delivered system meets specifications but fails to improve processing time. What should the project manager do?",
+      "options": [
+        "Work with the benefit owner to assess the gap and corrective options",
+        "Report the expected improvement as achieved",
+        "Remove the benefit from the baseline without authorization",
+        "Add features without consulting users"
+      ],
+      "answer": "Work with the benefit owner to assess the gap and corrective options",
+      "explanation": "Conformance and realized outcomes are distinct.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-114",
+      "domain": "Process",
+      "topic": "Value",
+      "approach": "Agile",
+      "question": "Two stories require equal effort. One addresses a validated user problem, the other an untested enhancement. What should inform ordering?",
+      "options": [
+        "Value, evidence, risk and dependencies with the product owner",
+        "The number of executives requesting each story",
+        "Developer implementation preference",
+        "Random allocation of sprint capacity"
+      ],
+      "answer": "Value, evidence, risk and dependencies with the product owner",
+      "explanation": "Backlog ordering balances value and uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-115",
+      "domain": "Process",
+      "topic": "Communication",
+      "approach": "Predictive",
+      "question": "Accurate project reports arrive after the steering committee makes its decisions. What should change?",
+      "options": [
+        "Align reporting with decision deadlines",
+        "Increase report detail without changing timing",
+        "Send reports to more recipients",
+        "Replace reports with year-end summaries"
+      ],
+      "answer": "Align reporting with decision deadlines",
+      "explanation": "Information must be timely for the decisions it supports.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-116",
+      "domain": "Process",
+      "topic": "Communication",
+      "approach": "Hybrid",
+      "question": "Predictive and agile workstreams report incompatible milestone forecasts. What should be established?",
+      "options": [
+        "An integrated forecast and shared dependency definitions",
+        "A common story-point scale across teams",
+        "Independent reports without reconciliation",
+        "Fixed dates for every adaptive task"
+      ],
+      "answer": "An integrated forecast and shared dependency definitions",
+      "explanation": "Integrated reporting reconciles delivery approaches.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-117",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Hybrid",
+      "question": "An adaptive workstream consumes funding faster than forecast, with fixed contract milestones unchanged. What should happen?",
+      "options": [
+        "Review forecast, value and capacity options through governance",
+        "Increase contract value without authority",
+        "Ignore variance because scope is flexible",
+        "Stop iteration-level cost tracking"
+      ],
+      "answer": "Review forecast, value and capacity options through governance",
+      "explanation": "Adaptive scope does not remove budget accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-118",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Hybrid",
+      "question": "A fixed regulatory milestone depends on three independent agile teams. What is essential?",
+      "options": [
+        "Integrated dependencies and milestone readiness criteria",
+        "Uniform velocity across all teams",
+        "Identical sprint start dates",
+        "Separate plans without integration"
+      ],
+      "answer": "Integrated dependencies and milestone readiness criteria",
+      "explanation": "Milestone readiness depends on coordinated work and evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-119",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Predictive",
+      "question": "A control chart shows a sustained upward pattern within limits. What should the manager consider?",
+      "options": [
+        "Investigate potential nonrandom variation using applicable control rules",
+        "Assume stability because limits were not crossed",
+        "Adjust all observations to the mean",
+        "Reject every produced item automatically"
+      ],
+      "answer": "Investigate potential nonrandom variation using applicable control rules",
+      "explanation": "Nonrandom patterns can indicate special causes even within limits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-120",
+      "domain": "Process",
+      "topic": "Artifacts",
+      "approach": "Predictive",
+      "question": "A key planning assumption has been invalidated. Which records should be updated?",
+      "options": [
+        "Assumption log and affected risks, plans and decisions",
+        "Only the meeting invitation",
+        "Only the completed deliverables list",
+        "The original charter without approval"
+      ],
+      "answer": "Assumption log and affected risks, plans and decisions",
+      "explanation": "Assumption changes must flow through relevant controlled records.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-121",
+      "domain": "Process",
+      "topic": "Artifacts",
+      "approach": "Agile",
+      "question": "Evidence supports changing the product goal. What should the team maintain?",
+      "options": [
+        "Transparent current goal, updated backlog and decision rationale",
+        "A secret parallel backlog",
+        "A fixed backlog unaffected by evidence",
+        "Only individual task assignments"
+      ],
+      "answer": "Transparent current goal, updated backlog and decision rationale",
+      "explanation": "Current artifacts support shared direction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-122",
+      "domain": "Process",
+      "topic": "Artifacts",
+      "approach": "Hybrid",
+      "question": "Teams use different versions of approved acceptance criteria. What should the manager establish?",
+      "options": [
+        "An authoritative controlled source and communicated updates",
+        "Independent local versions",
+        "A rule that any new email overrides approval",
+        "An archive created only at closure"
+      ],
+      "answer": "An authoritative controlled source and communicated updates",
+      "explanation": "Configuration control establishes an authoritative baseline.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-123",
+      "domain": "Process",
+      "topic": "Method",
+      "approach": "Predictive",
+      "question": "Construction work has stable scope and legally required sequential approvals. Which approach best fits core delivery?",
+      "options": [
+        "Predictive planning with controlled changes and approval gates",
+        "Unstructured continuous deployment",
+        "Delivery without defined approval milestones",
+        "Identical agile ceremonies for all contractors"
+      ],
+      "answer": "Predictive planning with controlled changes and approval gates",
+      "explanation": "Stable scope and sequential obligations can favor predictive planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-124",
+      "domain": "Process",
+      "topic": "Governance",
+      "approach": "Predictive",
+      "question": "A change request exceeds the change board's delegated financial threshold. What should the manager do?",
+      "options": [
+        "Escalate with impact analysis to the authorized body",
+        "Split it artificially into smaller requests",
+        "Authorize it personally",
+        "Classify it as an issue to bypass governance"
+      ],
+      "answer": "Escalate with impact analysis to the authorized body",
+      "explanation": "Authority limits must be respected.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-125",
+      "domain": "Process",
+      "topic": "Governance",
+      "approach": "Hybrid",
+      "question": "A team delivers useful increments but funding requires quarterly continuation decisions. What evidence should support them?",
+      "options": [
+        "Value, remaining risks and resource requirements",
+        "Number of completed sprints alone",
+        "Automatic renewal because delivery is agile",
+        "The original unchanged business case"
+      ],
+      "answer": "Value, remaining risks and resource requirements",
+      "explanation": "Governance uses updated evidence for ongoing investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-126",
+      "domain": "Process",
+      "topic": "Governance",
+      "approach": "Agile",
+      "question": "The product owner requests release despite a mandatory privacy-control failure. What should the team do?",
+      "options": [
+        "Resolve the deficiency or obtain a properly authorized exception before release",
+        "Release because the product owner orders work",
+        "Make the requirement optional",
+        "Record the defect only after deployment"
+      ],
+      "answer": "Resolve the deficiency or obtain a properly authorized exception before release",
+      "explanation": "Product ownership does not override mandatory controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-127",
+      "domain": "Process",
+      "topic": "Issues",
+      "approach": "Predictive",
+      "question": "A confirmed supplier delay prevents a scheduled task from starting. What should happen?",
+      "options": [
+        "Record the issue, assign ownership and implement a response",
+        "Record only a future risk",
+        "Delete the dependency from the baseline",
+        "Increase contingency for every unrelated task"
+      ],
+      "answer": "Record the issue, assign ownership and implement a response",
+      "explanation": "A realized event requires issue management.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-128",
+      "domain": "Process",
+      "topic": "Issues",
+      "approach": "Hybrid",
+      "question": "A defect fix creates a new integration dependency. What should happen?",
+      "options": [
+        "Update relevant records, assess impact and validate the fix",
+        "Close the issue immediately because code changed",
+        "Ignore the dependency until release",
+        "Revert all completed work without analysis"
+      ],
+      "answer": "Update relevant records, assess impact and validate the fix",
+      "explanation": "Effective resolution includes secondary impacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-129",
+      "domain": "Process",
+      "topic": "Issues",
+      "approach": "Agile",
+      "question": "A recurring blocker remains unresolved because no owner is identified. What is needed?",
+      "options": [
+        "Accountable resolver, escalation path and follow-up",
+        "A larger story-point estimate",
+        "Another meeting without assigning ownership",
+        "Remove the blocker from reporting"
+      ],
+      "answer": "Accountable resolver, escalation path and follow-up",
+      "explanation": "Visible ownership supports resolution.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-130",
+      "domain": "Process",
+      "topic": "Change",
+      "approach": "Predictive",
+      "question": "An approved scope change is implemented while teams still use the previous schedule baseline. What should happen?",
+      "options": [
+        "Update affected controlled baselines and communicate the change",
+        "Leave records unchanged",
+        "Rewrite historical results without disclosure",
+        "Seek approval again solely because records were late"
+      ],
+      "answer": "Update affected controlled baselines and communicate the change",
+      "explanation": "Approved changes must be reflected in current controlled plans.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-131",
+      "domain": "Process",
+      "topic": "Change",
+      "approach": "Agile",
+      "question": "A stakeholder proposes a new feature during a sprint that does not invalidate the Sprint Goal. What should the team do?",
+      "options": [
+        "Discuss ordering with the product owner and negotiate any adjustment without endangering the goal",
+        "Automatically cancel the sprint",
+        "Insert the work regardless of impact",
+        "Reject the feature permanently"
+      ],
+      "answer": "Discuss ordering with the product owner and negotiate any adjustment without endangering the goal",
+      "explanation": "Preserve the Sprint Goal while allowing appropriate adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-132",
+      "domain": "Process",
+      "topic": "Change",
+      "approach": "Hybrid",
+      "question": "An emerging safety issue requires an urgent change. Which process applies?",
+      "options": [
+        "Authorized expedited change preserving necessary assessment and accountability",
+        "Unrecorded implementation because of urgency",
+        "Wait for the routine review regardless of exposure",
+        "A permanent exemption from safety requirements"
+      ],
+      "answer": "Authorized expedited change preserving necessary assessment and accountability",
+      "explanation": "Urgency supports accelerated governance, not its removal.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-133",
+      "domain": "Process",
+      "topic": "Closure",
+      "approach": "Predictive",
+      "question": "Accepted deliverables carry warranties that extend beyond closure. What should be ensured?",
+      "options": [
+        "Transfer warranty obligations, contacts and ownership to operations",
+        "Cancel warranties at closure",
+        "Retain all project members until expiry",
+        "Close supplier records without handover"
+      ],
+      "answer": "Transfer warranty obligations, contacts and ownership to operations",
+      "explanation": "Closure transfers continuing obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-134",
+      "domain": "Process",
+      "topic": "Closure",
+      "approach": "Hybrid",
+      "question": "Benefits will be measured for a year after a completed release. What should the project manager establish?",
+      "options": [
+        "Ongoing benefit ownership, baseline and review cadence",
+        "Delay closure until every benefit occurs",
+        "Report forecast benefits as achieved",
+        "Assign all business measurement to developers"
+      ],
+      "answer": "Ongoing benefit ownership, baseline and review cadence",
+      "explanation": "Benefits accountability can continue after closure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-135",
+      "domain": "Process",
+      "topic": "Closure",
+      "approach": "Agile",
+      "question": "A product initiative is stopped because experiments demonstrate insufficient demand. What should happen?",
+      "options": [
+        "Close or transition work, preserve learning and settle obligations",
+        "Continue to recover sunk costs",
+        "Delete records of failed experiments",
+        "Bypass supplier contract closure"
+      ],
+      "answer": "Close or transition work, preserve learning and settle obligations",
+      "explanation": "Responsible termination preserves learning and resolves commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-136",
+      "domain": "Process",
+      "topic": "Integration",
+      "approach": "Predictive",
+      "question": "A schedule recovery option increases cost and changes supplier commitments. What should happen?",
+      "options": [
+        "Evaluate integrated impacts and obtain necessary authorization",
+        "Update only schedule",
+        "Choose the cheapest option without time analysis",
+        "Ask the supplier to absorb all consequences"
+      ],
+      "answer": "Evaluate integrated impacts and obtain necessary authorization",
+      "explanation": "Integrated decisions consider affected constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-137",
+      "domain": "Process",
+      "topic": "Integration",
+      "approach": "Hybrid",
+      "question": "A cross-project dependency changes and threatens the release forecast. What should the manager do?",
+      "options": [
+        "Coordinate with dependency owners and revise the integrated response and forecast",
+        "Adjust only local velocity",
+        "Retain the original forecast until closure",
+        "Treat dependencies as outside project management"
+      ],
+      "answer": "Coordinate with dependency owners and revise the integrated response and forecast",
+      "explanation": "Integrated planning needs current dependency evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-138",
+      "domain": "Process",
+      "topic": "Flow",
+      "approach": "Agile",
+      "question": "Many work items are started but unfinished. What should the team assess when reducing work in progress?",
+      "options": [
+        "Cycle time, throughput and completed value",
+        "Number of items started daily",
+        "Individual utilization alone",
+        "Size of the oldest item alone"
+      ],
+      "answer": "Cycle time, throughput and completed value",
+      "explanation": "Flow measures indicate whether limits reduce queues.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-139",
+      "domain": "Process",
+      "topic": "Estimation",
+      "approach": "Hybrid",
+      "question": "A forecast is based on a single optimistic supplier estimate with no range. What should the manager request?",
+      "options": [
+        "A range of plausible durations and assumptions reflecting uncertainty",
+        "An unconditional fixed commitment based on optimism",
+        "The same estimate with more decimal places",
+        "A schedule that omits the supplier activity"
+      ],
+      "answer": "A range of plausible durations and assumptions reflecting uncertainty",
+      "explanation": "Ranges and assumptions improve risk-aware forecasts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-140",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Agile",
+      "question": "A team proposes reducing automated test coverage to meet a sprint forecast. What should the facilitator encourage?",
+      "options": [
+        "Revisit scope and capacity while maintaining the agreed quality threshold",
+        "Lower the Definition of Done without discussion",
+        "Mark untested features complete",
+        "Defer every quality discussion until release"
+      ],
+      "answer": "Revisit scope and capacity while maintaining the agreed quality threshold",
+      "explanation": "Scope flexibility should not silently compromise agreed quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
     }
   ],
   "cobit": [
