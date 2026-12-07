@@ -32,3 +32,12 @@ jobs:
       - run: npm install --no-save playwright@1.57.0
       - run: npx playwright install --with-deps chromium
       - run: node tests/ui-ux.cjs
+        env:
+          CF_SCREENSHOTS: qa-screenshots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certforge-ui-screenshots
+          path: qa-screenshots/
+          if-no-files-found: warn
+          retention-days: 14
