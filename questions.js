@@ -19288,5 +19288,1475 @@ window.BANKS = {
         "https://www.comptia.org/certifications/network"
       ]
     }
+  ],
+  "togaf": [
+    {
+      "id": "togaf-001",
+      "domain": "ADM",
+      "question": "Which ADM phase establishes the Architecture Vision?",
+      "options": [
+        "Phase A",
+        "Phase E",
+        "Phase G"
+      ],
+      "answer": "Phase A",
+      "explanation": "Phase A establishes the vision, scope and stakeholder agreement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-002",
+      "domain": "ADM",
+      "question": "Which phase develops the Business Architecture?",
+      "options": [
+        "Phase B",
+        "Phase D",
+        "Phase H"
+      ],
+      "answer": "Phase B",
+      "explanation": "Phase B describes baseline and target business architecture.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-003",
+      "domain": "Governance",
+      "question": "A project requests a deviation from approved architecture. What should happen?",
+      "options": [
+        "Assess the deviation through architecture governance",
+        "Amend the target without approval",
+        "Treat all project decisions as architecture principles"
+      ],
+      "answer": "Assess the deviation through architecture governance",
+      "explanation": "Governed exceptions preserve accountability and consistency.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-004",
+      "domain": "Migration",
+      "question": "What distinguishes a transition architecture?",
+      "options": [
+        "It describes an intermediate state on the path to the target",
+        "It is the final architecture only",
+        "It is a list of vendor prices"
+      ],
+      "answer": "It describes an intermediate state on the path to the target",
+      "explanation": "Transition architectures describe useful intermediate states.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-005",
+      "domain": "Requirements",
+      "question": "How does requirements management interact with the ADM?",
+      "options": [
+        "It operates throughout the cycle",
+        "It occurs only in Phase A",
+        "It replaces implementation governance"
+      ],
+      "answer": "It operates throughout the cycle",
+      "explanation": "Requirements are managed continuously.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    },
+    {
+      "id": "togaf-006",
+      "domain": "Repository",
+      "question": "What is the purpose of an architecture repository?",
+      "options": [
+        "Maintain reusable architecture assets and governed information",
+        "Execute every operational change",
+        "Replace enterprise financial planning"
+      ],
+      "answer": "Maintain reusable architecture assets and governed information",
+      "explanation": "Repositories organize architecture artifacts and reference information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.opengroup.org/certifications/togaf"
+      ]
+    }
+  ],
+  "prince2": [
+    {
+      "id": "prince2-001",
+      "domain": "Business case",
+      "question": "A forecast shows that expected benefits no longer justify remaining costs. What should the project manager do?",
+      "options": [
+        "Escalate the viability issue to the project board",
+        "Continue because the stage was approved",
+        "Change benefits without authorization"
+      ],
+      "answer": "Escalate the viability issue to the project board",
+      "explanation": "Continued business justification requires reassessment and board direction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-002",
+      "domain": "Stages",
+      "question": "A stage is forecast to exceed its authorized time tolerance. What should the project manager prepare?",
+      "options": [
+        "An exception report",
+        "A routine checkpoint report only",
+        "An unapproved revised project plan"
+      ],
+      "answer": "An exception report",
+      "explanation": "Management by exception requires escalation of forecast tolerance breaches.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-003",
+      "domain": "Organization",
+      "question": "A supplier team asks who represents the interests of those using the product. Which role is relevant?",
+      "options": [
+        "Senior user",
+        "Senior supplier",
+        "Project assurance"
+      ],
+      "answer": "Senior user",
+      "explanation": "The senior user represents user needs and benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-004",
+      "domain": "Quality",
+      "question": "A product description lacks measurable acceptance criteria. What should be corrected before acceptance?",
+      "options": [
+        "Define agreed quality criteria and methods",
+        "Replace criteria with a delivery date",
+        "Let the supplier approve its own work without criteria"
+      ],
+      "answer": "Define agreed quality criteria and methods",
+      "explanation": "Product quality needs defined criteria and verification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-005",
+      "domain": "Tailoring",
+      "question": "A small low-risk project needs a proportionate reporting approach. What should the project manager recommend?",
+      "options": [
+        "Tailor reporting while preserving essential governance",
+        "Remove accountability for all decisions",
+        "Use every possible document unchanged"
+      ],
+      "answer": "Tailor reporting while preserving essential governance",
+      "explanation": "Tailoring should preserve principles while fitting context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2-006",
+      "domain": "Issues",
+      "question": "A requested change affects a baselined product beyond delegated authority. What is required?",
+      "options": [
+        "Assess impact and refer it to the authorized decision maker",
+        "Implement immediately on request",
+        "Hide the change in a routine status report"
+      ],
+      "answer": "Assess impact and refer it to the authorized decision maker",
+      "explanation": "Change control protects agreed baselines and authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    }
+  ],
+  "prince2f": [
+    {
+      "id": "prince2f-001",
+      "domain": "Principles",
+      "question": "Which principle requires a valid reason to continue the project?",
+      "options": [
+        "Ensure continued business justification",
+        "Manage by stages",
+        "Focus on products"
+      ],
+      "answer": "Ensure continued business justification",
+      "explanation": "Justification is maintained throughout the project.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-002",
+      "domain": "Organization",
+      "question": "Who has ultimate accountability for the project's business justification on the project board?",
+      "options": [
+        "Executive",
+        "Team manager",
+        "Project support"
+      ],
+      "answer": "Executive",
+      "explanation": "The executive is accountable for business justification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-003",
+      "domain": "Processes",
+      "question": "Which process provides project board authorization and direction?",
+      "options": [
+        "Directing a project",
+        "Managing product delivery",
+        "Controlling a stage"
+      ],
+      "answer": "Directing a project",
+      "explanation": "Directing a project is the board-level process.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-004",
+      "domain": "Plans",
+      "question": "Which planning approach emphasizes outputs before activities?",
+      "options": [
+        "Product-based planning",
+        "Resource leveling alone",
+        "Cost-only planning"
+      ],
+      "answer": "Product-based planning",
+      "explanation": "Products and their dependencies inform planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-005",
+      "domain": "Progress",
+      "question": "Which principle uses delegated tolerances?",
+      "options": [
+        "Manage by exception",
+        "Learn from experience",
+        "Define roles, responsibilities and relationships"
+      ],
+      "answer": "Manage by exception",
+      "explanation": "Tolerances set delegated decision boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "prince2f-006",
+      "domain": "People",
+      "question": "Why consider affected stakeholders during tailoring?",
+      "options": [
+        "Their needs and relationships influence delivery and adoption",
+        "Stakeholders replace project controls",
+        "Tailoring removes communication obligations"
+      ],
+      "answer": "Their needs and relationships influence delivery and adoption",
+      "explanation": "People and context shape effective application.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    }
+  ],
+  "itilproduct": [
+    {
+      "id": "itilproduct-001",
+      "domain": "Product strategy",
+      "question": "What should guide a digital product roadmap?",
+      "options": [
+        "Customer outcomes, strategic goals and evidence",
+        "Number of planned features alone",
+        "Technology novelty alone"
+      ],
+      "answer": "Customer outcomes, strategic goals and evidence",
+      "explanation": "Product strategy connects investments to outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-002",
+      "domain": "Discovery",
+      "question": "A proposed feature rests on uncertain demand. What should a product team do?",
+      "options": [
+        "Test the value hypothesis before major commitment",
+        "Build the entire feature before feedback",
+        "Treat stakeholder enthusiasm as proof"
+      ],
+      "answer": "Test the value hypothesis before major commitment",
+      "explanation": "Discovery reduces uncertainty before investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-003",
+      "domain": "Prioritization",
+      "question": "Two enhancements compete for limited capacity. Which evidence matters most?",
+      "options": [
+        "Value, effort, risk and dependencies",
+        "Order of arrival alone",
+        "Number of developers proposing each"
+      ],
+      "answer": "Value, effort, risk and dependencies",
+      "explanation": "Prioritization balances outcomes and constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-004",
+      "domain": "Lifecycle",
+      "question": "A product has low adoption and high support cost. What should be evaluated?",
+      "options": [
+        "Improve, reposition or retire it based on lifecycle value",
+        "Maintain it indefinitely because it exists",
+        "Add features without investigating adoption"
+      ],
+      "answer": "Improve, reposition or retire it based on lifecycle value",
+      "explanation": "Lifecycle management includes decisions on continued investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-005",
+      "domain": "Metrics",
+      "question": "Which measure best shows a checkout improvement?",
+      "options": [
+        "Completion rate for comparable checkout journeys",
+        "Number of commits",
+        "Number of UI screens"
+      ],
+      "answer": "Completion rate for comparable checkout journeys",
+      "explanation": "Measure user and business outcomes rather than output.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilproduct-006",
+      "domain": "Collaboration",
+      "question": "A product team depends on service operations to release safely. What should be established?",
+      "options": [
+        "Shared outcome ownership and coordinated readiness criteria",
+        "Independent release decisions without coordination",
+        "A product roadmap excluding operational risks"
+      ],
+      "answer": "Shared outcome ownership and coordinated readiness criteria",
+      "explanation": "Product and service capabilities jointly enable reliable value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    }
+  ],
+  "itilservice": [
+    {
+      "id": "itilservice-001",
+      "domain": "Value",
+      "question": "Why is service availability alone insufficient to establish value?",
+      "options": [
+        "Users must achieve desired outcomes with acceptable costs and risks",
+        "Availability never matters",
+        "Value depends only on supplier revenue"
+      ],
+      "answer": "Users must achieve desired outcomes with acceptable costs and risks",
+      "explanation": "Value depends on outcomes and context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-002",
+      "domain": "Design",
+      "question": "A service has different recovery requirements for two customer groups. What should service design consider?",
+      "options": [
+        "Differentiated requirements, dependencies and agreed service levels",
+        "Identical targets regardless of need",
+        "A single target based on server cost"
+      ],
+      "answer": "Differentiated requirements, dependencies and agreed service levels",
+      "explanation": "Design should reflect actual customer requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-003",
+      "domain": "Delivery",
+      "question": "A new service is technically ready but support staff have no procedures. What is missing?",
+      "options": [
+        "Operational readiness",
+        "Product branding",
+        "A second project charter"
+      ],
+      "answer": "Operational readiness",
+      "explanation": "Service readiness includes support capabilities and responsibilities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-004",
+      "domain": "Improvement",
+      "question": "Incident resolution is fast but failures recur. What should be improved?",
+      "options": [
+        "Problem investigation and preventive action",
+        "Ticket closure speed only",
+        "The number of incident categories"
+      ],
+      "answer": "Problem investigation and preventive action",
+      "explanation": "Recurring failures require attention to causes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-005",
+      "domain": "Relationships",
+      "question": "A supplier meets contractual targets but users report poor outcomes. What should be reviewed?",
+      "options": [
+        "Alignment of service measures with customer experience",
+        "Supplier invoice format",
+        "Only internal technical metrics"
+      ],
+      "answer": "Alignment of service measures with customer experience",
+      "explanation": "Service performance should be connected to real outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilservice-006",
+      "domain": "Operations",
+      "question": "A service depends on an external identity platform. What should continuity planning address?",
+      "options": [
+        "The dependency and its recovery capability",
+        "Only the application's own servers",
+        "Only the provider's marketing promise"
+      ],
+      "answer": "The dependency and its recovery capability",
+      "explanation": "Service resilience is end-to-end.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    }
+  ],
+  "itilexperience": [
+    {
+      "id": "itilexperience-001",
+      "domain": "Experience",
+      "question": "A service meets availability targets but users struggle to complete tasks. What should be evaluated?",
+      "options": [
+        "End-to-end user experience and outcome completion",
+        "Availability alone",
+        "Number of installed devices"
+      ],
+      "answer": "End-to-end user experience and outcome completion",
+      "explanation": "Experience can reveal issues hidden by technical metrics.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-002",
+      "domain": "Journey",
+      "question": "What is the purpose of mapping a user journey?",
+      "options": [
+        "Identify interactions, needs and friction across the service",
+        "Replace all technical service monitoring",
+        "Measure employee attendance"
+      ],
+      "answer": "Identify interactions, needs and friction across the service",
+      "explanation": "Journey mapping makes the end-to-end experience visible.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-003",
+      "domain": "Feedback",
+      "question": "Survey response rates are low and dominated by one department. What should be done?",
+      "options": [
+        "Seek representative feedback and disclose sampling limitations",
+        "Treat responses as representative of everyone",
+        "Stop collecting feedback"
+      ],
+      "answer": "Seek representative feedback and disclose sampling limitations",
+      "explanation": "Sampling bias limits conclusions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-004",
+      "domain": "Measurement",
+      "question": "Which metric best captures ease of resolving a common support issue?",
+      "options": [
+        "User effort and successful resolution",
+        "Number of ticket fields",
+        "Length of the support policy"
+      ],
+      "answer": "User effort and successful resolution",
+      "explanation": "Effort and resolution reflect actual experience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-005",
+      "domain": "Accessibility",
+      "question": "A service workflow cannot be completed using keyboard navigation. What should the team do?",
+      "options": [
+        "Assess and remediate accessibility barriers with representative users",
+        "Assume all users use a mouse",
+        "Measure only page speed"
+      ],
+      "answer": "Assess and remediate accessibility barriers with representative users",
+      "explanation": "Accessibility is part of usable service experience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    },
+    {
+      "id": "itilexperience-006",
+      "domain": "Improvement",
+      "question": "A redesigned portal improves one step but adds friction later. How should success be evaluated?",
+      "options": [
+        "Across the complete journey",
+        "Only the redesigned step",
+        "By visual appearance alone"
+      ],
+      "answer": "Across the complete journey",
+      "explanation": "Local improvements may shift friction downstream.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/"
+      ]
+    }
+  ],
+  "acp": [
+    {
+      "id": "acp-001",
+      "domain": "Mindset",
+      "question": "A team learns that a planned feature does not meet customer needs. What should it do?",
+      "options": [
+        "Adapt priorities using feedback",
+        "Complete the feature because it was estimated",
+        "Hide the feedback until closure"
+      ],
+      "answer": "Adapt priorities using feedback",
+      "explanation": "Agility uses evidence to adapt.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-002",
+      "domain": "Leadership",
+      "question": "A self-managing team faces a cross-department blocker. What should its leader do?",
+      "options": [
+        "Facilitate resolution and remove obstacles",
+        "Assign all technical tasks personally",
+        "Wait for the team to solve matters outside its authority"
+      ],
+      "answer": "Facilitate resolution and remove obstacles",
+      "explanation": "Servant leadership supports autonomy and removes blockers.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-003",
+      "domain": "Delivery",
+      "question": "Why limit work in progress?",
+      "options": [
+        "Reduce queues and improve flow",
+        "Maximize items started",
+        "Guarantee every estimate"
+      ],
+      "answer": "Reduce queues and improve flow",
+      "explanation": "WIP limits focus on finishing work.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-004",
+      "domain": "Planning",
+      "question": "How should uncertain distant backlog items be refined?",
+      "options": [
+        "Progressively as knowledge improves",
+        "Fully specify every item immediately",
+        "Freeze all future estimates"
+      ],
+      "answer": "Progressively as knowledge improves",
+      "explanation": "Progressive refinement supports adaptation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-005",
+      "domain": "Quality",
+      "question": "A team repeatedly skips tests to meet forecasts. What is the best response?",
+      "options": [
+        "Adapt scope and capacity while preserving quality",
+        "Lower quality standards secretly",
+        "Increase commitments to offset defects"
+      ],
+      "answer": "Adapt scope and capacity while preserving quality",
+      "explanation": "Sustainable delivery preserves quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    },
+    {
+      "id": "acp-006",
+      "domain": "Learning",
+      "question": "A retrospective identifies an improvement. What should follow?",
+      "options": [
+        "Try a concrete action and evaluate its effect",
+        "Record it without ownership",
+        "Replace the team immediately"
+      ],
+      "answer": "Try a concrete action and evaluate its effect",
+      "explanation": "Experiments and feedback enable continuous improvement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/agile-acp"
+      ]
+    }
+  ],
+  "pgmp": [
+    {
+      "id": "pgmp-001",
+      "domain": "Strategy",
+      "question": "Several projects share a strategic objective but compete for one critical resource. What should the programme manager do?",
+      "options": [
+        "Coordinate priorities and dependencies to optimize programme outcomes",
+        "Let each project maximize its own schedule",
+        "Assign resources equally regardless of impact"
+      ],
+      "answer": "Coordinate priorities and dependencies to optimize programme outcomes",
+      "explanation": "Programmes coordinate interdependent work for benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-002",
+      "domain": "Benefits",
+      "question": "A component project finishes but operational changes required for benefits are incomplete. What should happen?",
+      "options": [
+        "Coordinate transition and maintain benefits ownership",
+        "Declare all benefits realized",
+        "Close every programme measure"
+      ],
+      "answer": "Coordinate transition and maintain benefits ownership",
+      "explanation": "Completion of outputs does not establish benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-003",
+      "domain": "Governance",
+      "question": "A proposed component exceeds programme authority. What should the manager do?",
+      "options": [
+        "Present impacts and options to the authorized governance body",
+        "Approve it personally",
+        "Split funding to avoid review"
+      ],
+      "answer": "Present impacts and options to the authorized governance body",
+      "explanation": "Programme governance establishes decision boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-004",
+      "domain": "Stakeholders",
+      "question": "A business unit resists a change essential to programme benefits. What is most useful?",
+      "options": [
+        "Engage its leaders to address impacts and adoption barriers",
+        "Ignore resistance because delivery is on time",
+        "Remove the unit's benefit targets without review"
+      ],
+      "answer": "Engage its leaders to address impacts and adoption barriers",
+      "explanation": "Benefits depend on stakeholder adoption.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-005",
+      "domain": "Lifecycle",
+      "question": "One component's business case becomes invalid. What should be assessed?",
+      "options": [
+        "Effects on programme benefits, dependencies and continuation options",
+        "Its sunk costs alone",
+        "Whether all other components should automatically stop"
+      ],
+      "answer": "Effects on programme benefits, dependencies and continuation options",
+      "explanation": "Programme decisions consider aggregate outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    },
+    {
+      "id": "pgmp-006",
+      "domain": "Risk",
+      "question": "Two projects rely on the same supplier. What risk should the programme manager evaluate?",
+      "options": [
+        "Correlated dependency and aggregate exposure",
+        "Only individual risk ratings",
+        "Supplier invoice frequency"
+      ],
+      "answer": "Correlated dependency and aggregate exposure",
+      "explanation": "Shared dependencies can create programme-level risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/program-management-pgmp"
+      ]
+    }
+  ],
+  "pfmp": [
+    {
+      "id": "pfmp-001",
+      "domain": "Alignment",
+      "question": "A profitable proposal conflicts with the enterprise's approved strategic direction. What should portfolio governance evaluate?",
+      "options": [
+        "Strategic contribution, trade-offs and authorized exceptions",
+        "Profitability alone",
+        "Order of submission"
+      ],
+      "answer": "Strategic contribution, trade-offs and authorized exceptions",
+      "explanation": "Portfolio selection balances strategic fit and value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-002",
+      "domain": "Capacity",
+      "question": "Proposed initiatives exceed available specialist capacity. What should the portfolio manager do?",
+      "options": [
+        "Prioritize and sequence investments within constraints",
+        "Approve every proposal",
+        "Increase utilization targets without analysis"
+      ],
+      "answer": "Prioritize and sequence investments within constraints",
+      "explanation": "Portfolio optimization includes feasible resource allocation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-003",
+      "domain": "Value",
+      "question": "An initiative has high historical expenditure but weak future prospects. What should drive continuation?",
+      "options": [
+        "Expected future value, costs, risk and exit consequences",
+        "Sunk costs alone",
+        "Sponsor seniority"
+      ],
+      "answer": "Expected future value, costs, risk and exit consequences",
+      "explanation": "Past expenditure is not sufficient justification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-004",
+      "domain": "Risk",
+      "question": "Several initiatives rely on one technology provider. What should portfolio risk management assess?",
+      "options": [
+        "Concentration and correlated exposure",
+        "Only each project's separate risk score",
+        "Provider popularity"
+      ],
+      "answer": "Concentration and correlated exposure",
+      "explanation": "Aggregate exposure matters at portfolio level.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-005",
+      "domain": "Governance",
+      "question": "An investment no longer meets selection criteria. What should happen?",
+      "options": [
+        "Review it through the authorized portfolio decision process",
+        "Automatically continue until original completion",
+        "Remove it without considering dependencies"
+      ],
+      "answer": "Review it through the authorized portfolio decision process",
+      "explanation": "Portfolio governance supports rebalancing and termination.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    },
+    {
+      "id": "pfmp-006",
+      "domain": "Performance",
+      "question": "Portfolio delivery is on schedule but strategic outcomes deteriorate. What should be evaluated?",
+      "options": [
+        "Benefits and strategic contribution of the portfolio",
+        "Milestone compliance alone",
+        "Number of status reports"
+      ],
+      "answer": "Benefits and strategic contribution of the portfolio",
+      "explanation": "Portfolio performance focuses on strategic outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ]
+    }
+  ],
+  "aaia": [
+    {
+      "id": "aaia-001",
+      "domain": "AI governance",
+      "question": "An AI application makes consequential decisions with no named owner. What should audit prioritize?",
+      "options": [
+        "Accountability, oversight and decision authority",
+        "Model size",
+        "User interface layout"
+      ],
+      "answer": "Accountability, oversight and decision authority",
+      "explanation": "Governance requires accountable ownership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-002",
+      "domain": "Data",
+      "question": "Training data excludes a material user population. What should audit examine?",
+      "options": [
+        "Representativeness and subgroup performance risks",
+        "Storage capacity alone",
+        "The number of model versions"
+      ],
+      "answer": "Representativeness and subgroup performance risks",
+      "explanation": "Data gaps can produce unequal performance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-003",
+      "domain": "Model",
+      "question": "A supplier changes a model after acceptance. What evidence is needed?",
+      "options": [
+        "Change governance and updated validation",
+        "Original test results only",
+        "Supplier brand reputation"
+      ],
+      "answer": "Change governance and updated validation",
+      "explanation": "Model changes can invalidate prior assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-004",
+      "domain": "Assurance",
+      "question": "An AI report cites sources that do not support its claims. What control is relevant?",
+      "options": [
+        "Source verification and human review of material claims",
+        "More fluent output",
+        "More frequent report generation"
+      ],
+      "answer": "Source verification and human review of material claims",
+      "explanation": "Grounding requires evidence rather than plausible text.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-005",
+      "domain": "Privacy",
+      "question": "A retrieval system exposes documents outside user permissions. What should audit test?",
+      "options": [
+        "Authorization at retrieval and output boundaries",
+        "Only model accuracy",
+        "The number of indexed files"
+      ],
+      "answer": "Authorization at retrieval and output boundaries",
+      "explanation": "AI access must respect underlying information permissions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    },
+    {
+      "id": "aaia-006",
+      "domain": "Monitoring",
+      "question": "Accuracy declines after deployment in one region. What should audit examine?",
+      "options": [
+        "Drift detection, thresholds and corrective actions",
+        "Original aggregate accuracy",
+        "Model release date"
+      ],
+      "answer": "Drift detection, thresholds and corrective actions",
+      "explanation": "Ongoing assurance addresses changed conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/aaia"
+      ]
+    }
+  ],
+  "cgrc": [
+    {
+      "id": "cgrc-001",
+      "domain": "Categorization",
+      "question": "What should guide security categorization of a system?",
+      "options": [
+        "Potential impact on confidentiality, integrity and availability",
+        "Number of installed applications",
+        "Hardware purchase price"
+      ],
+      "answer": "Potential impact on confidentiality, integrity and availability",
+      "explanation": "Categorization reflects potential consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-002",
+      "domain": "Selection",
+      "question": "A control baseline includes controls irrelevant to a system. What is the appropriate action?",
+      "options": [
+        "Tailor with documented rationale and applicable constraints",
+        "Remove controls without review",
+        "Implement everything without considering scope"
+      ],
+      "answer": "Tailor with documented rationale and applicable constraints",
+      "explanation": "Tailoring preserves justified risk-based selection.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-003",
+      "domain": "Implementation",
+      "question": "What should a system security plan describe?",
+      "options": [
+        "Implemented and planned controls and relevant responsibilities",
+        "Only supplier invoices",
+        "Only a list of employees"
+      ],
+      "answer": "Implemented and planned controls and relevant responsibilities",
+      "explanation": "The plan describes security control implementation and scope.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-004",
+      "domain": "Assessment",
+      "question": "A control is documented but no operating evidence exists. What should assessment conclude?",
+      "options": [
+        "Operating effectiveness has not been established",
+        "The control is automatically effective",
+        "Documentation proves all risk is eliminated"
+      ],
+      "answer": "Operating effectiveness has not been established",
+      "explanation": "Assessment requires evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-005",
+      "domain": "Authorization",
+      "question": "Who makes the formal risk-based authorization decision?",
+      "options": [
+        "The designated authorizing official",
+        "The control assessor",
+        "The system developer"
+      ],
+      "answer": "The designated authorizing official",
+      "explanation": "Authorization is an accountable risk decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    },
+    {
+      "id": "cgrc-006",
+      "domain": "Monitoring",
+      "question": "A major system change alters its trust boundary. What should follow?",
+      "options": [
+        "Reassess affected controls and authorization conditions",
+        "Wait for the next routine assessment regardless of risk",
+        "Keep the boundary undocumented"
+      ],
+      "answer": "Reassess affected controls and authorization conditions",
+      "explanation": "Continuous monitoring responds to material changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc"
+      ]
+    }
+  ],
+  "sscp": [
+    {
+      "id": "sscp-001",
+      "domain": "Access",
+      "question": "Which principle limits permissions to those necessary for assigned duties?",
+      "options": [
+        "Least privilege",
+        "Open access",
+        "Maximum availability"
+      ],
+      "answer": "Least privilege",
+      "explanation": "Least privilege reduces unnecessary exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-002",
+      "domain": "Operations",
+      "question": "A critical endpoint stops sending logs after maintenance. What should be verified?",
+      "options": [
+        "Restoration of telemetry and detection coverage",
+        "Only its purchase date",
+        "Only the agent's license"
+      ],
+      "answer": "Restoration of telemetry and detection coverage",
+      "explanation": "Monitoring gaps can conceal events.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-003",
+      "domain": "Incident",
+      "question": "What should be preserved before modifying evidence files?",
+      "options": [
+        "Original evidence or verified copies and custody records",
+        "Only a screenshot",
+        "Only the incident title"
+      ],
+      "answer": "Original evidence or verified copies and custody records",
+      "explanation": "Integrity and custody support investigation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-004",
+      "domain": "Crypto",
+      "question": "What does a digital signature primarily establish when properly verified?",
+      "options": [
+        "Integrity and authenticity",
+        "Confidentiality by itself",
+        "Availability"
+      ],
+      "answer": "Integrity and authenticity",
+      "explanation": "A signature supports integrity and signer authenticity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-005",
+      "domain": "Network",
+      "question": "Why segment a guest wireless network from internal systems?",
+      "options": [
+        "Limit unauthorized access and lateral exposure",
+        "Improve every device's CPU speed",
+        "Replace all authentication"
+      ],
+      "answer": "Limit unauthorized access and lateral exposure",
+      "explanation": "Segmentation constrains network reachability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    },
+    {
+      "id": "sscp-006",
+      "domain": "Systems",
+      "question": "What reduces exposure from unused services?",
+      "options": [
+        "Disable unnecessary services and verify dependencies",
+        "Open additional ports",
+        "Use one shared administrator account"
+      ],
+      "answer": "Disable unnecessary services and verify dependencies",
+      "explanation": "Reducing unnecessary services limits attack surface.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/sscp"
+      ]
+    }
+  ],
+  "csslp": [
+    {
+      "id": "csslp-001",
+      "domain": "Requirements",
+      "question": "When should security requirements be defined?",
+      "options": [
+        "During requirements and refined throughout development",
+        "Only after deployment",
+        "Only during procurement"
+      ],
+      "answer": "During requirements and refined throughout development",
+      "explanation": "Early requirements shape design and acceptance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-002",
+      "domain": "Design",
+      "question": "What does threat modeling identify?",
+      "options": [
+        "Assets, trust boundaries, threats and mitigations",
+        "Only coding style violations",
+        "Only software license costs"
+      ],
+      "answer": "Assets, trust boundaries, threats and mitigations",
+      "explanation": "Threat modeling supports risk-based design.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-003",
+      "domain": "Implementation",
+      "question": "Which control best prevents injection in database queries?",
+      "options": [
+        "Parameterized queries with appropriate input handling",
+        "String concatenation with unchecked input",
+        "Obscuring table names"
+      ],
+      "answer": "Parameterized queries with appropriate input handling",
+      "explanation": "Parameterization separates code from data.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-004",
+      "domain": "Testing",
+      "question": "What is a limitation of static analysis?",
+      "options": [
+        "It cannot alone establish all runtime behavior",
+        "It requires production exploitation",
+        "It replaces all security reviews"
+      ],
+      "answer": "It cannot alone establish all runtime behavior",
+      "explanation": "Multiple test techniques provide complementary evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-005",
+      "domain": "Deployment",
+      "question": "Why verify signed build artifacts?",
+      "options": [
+        "Establish artifact integrity and trusted provenance",
+        "Improve network throughput",
+        "Replace authorization checks"
+      ],
+      "answer": "Establish artifact integrity and trusted provenance",
+      "explanation": "Verification protects the release chain.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    },
+    {
+      "id": "csslp-006",
+      "domain": "Lifecycle",
+      "question": "A dependency reaches end of support. What should be planned?",
+      "options": [
+        "Upgrade, replacement or governed compensating treatment",
+        "Ignore until an incident",
+        "Disable vulnerability reporting"
+      ],
+      "answer": "Upgrade, replacement or governed compensating treatment",
+      "explanation": "Lifecycle management addresses unsupported components.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/csslp"
+      ]
+    }
+  ],
+  "cc": [
+    {
+      "id": "cc-001",
+      "domain": "Security principles",
+      "question": "Which property protects information from unauthorized alteration?",
+      "options": [
+        "Integrity",
+        "Availability",
+        "Confidentiality"
+      ],
+      "answer": "Integrity",
+      "explanation": "Integrity concerns accuracy and protection against unauthorized modification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-002",
+      "domain": "Continuity",
+      "question": "What does an RPO describe?",
+      "options": [
+        "Tolerable data loss expressed in time",
+        "Maximum allowed login attempts",
+        "Time to detect every incident"
+      ],
+      "answer": "Tolerable data loss expressed in time",
+      "explanation": "RPO defines a recovery point target.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-003",
+      "domain": "Access",
+      "question": "Which approach grants permissions based on job roles?",
+      "options": [
+        "Role-based access control",
+        "Unrestricted discretionary sharing",
+        "Anonymous access"
+      ],
+      "answer": "Role-based access control",
+      "explanation": "RBAC maps permissions to roles.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-004",
+      "domain": "Networks",
+      "question": "What is a firewall's core role?",
+      "options": [
+        "Enforce rules governing network traffic",
+        "Guarantee absence of malware",
+        "Replace encryption keys"
+      ],
+      "answer": "Enforce rules governing network traffic",
+      "explanation": "Firewalls control traffic according to policy.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-005",
+      "domain": "Operations",
+      "question": "What should an employee do on noticing suspected phishing?",
+      "options": [
+        "Report through the approved incident channel",
+        "Forward it to every colleague",
+        "Enter credentials to verify legitimacy"
+      ],
+      "answer": "Report through the approved incident channel",
+      "explanation": "Reporting enables safe investigation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    },
+    {
+      "id": "cc-006",
+      "domain": "Ethics",
+      "question": "How should a security practitioner handle confidential information?",
+      "options": [
+        "Use it only within authorized purposes",
+        "Publish it for convenience",
+        "Share credentials with coworkers"
+      ],
+      "answer": "Use it only within authorized purposes",
+      "explanation": "Confidential information requires authorized handling.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/cc"
+      ]
+    }
+  ],
+  "issmp": [
+    {
+      "id": "issmp-001",
+      "domain": "Leadership",
+      "question": "How should a security strategy be evaluated by executives?",
+      "options": [
+        "Against business objectives, risk appetite and outcomes",
+        "Against tool count alone",
+        "Against analyst headcount alone"
+      ],
+      "answer": "Against business objectives, risk appetite and outcomes",
+      "explanation": "Strategic security enables enterprise objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-002",
+      "domain": "Risk",
+      "question": "An exposure exceeds delegated tolerance. What is required?",
+      "options": [
+        "Escalation to authorized risk authority",
+        "Acceptance by the analyst",
+        "Removal from the register"
+      ],
+      "answer": "Escalation to authorized risk authority",
+      "explanation": "Material risk needs accountable decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-003",
+      "domain": "Programme",
+      "question": "A security tool is purchased but cannot be staffed. What should management evaluate?",
+      "options": [
+        "Operating model, skills and lifecycle feasibility",
+        "Purchase price alone",
+        "Vendor marketing"
+      ],
+      "answer": "Operating model, skills and lifecycle feasibility",
+      "explanation": "Capabilities require sustainable resources.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-004",
+      "domain": "Continuity",
+      "question": "A recovery exercise misses an approved target. What should management do?",
+      "options": [
+        "Assess options and direct corrective action or authorized acceptance",
+        "Change the target without approval",
+        "Ignore the result because an exercise occurred"
+      ],
+      "answer": "Assess options and direct corrective action or authorized acceptance",
+      "explanation": "Tested gaps require management decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-005",
+      "domain": "Compliance",
+      "question": "A new obligation applies to security operations. What should leadership establish?",
+      "options": [
+        "Applicability, accountable implementation and assurance",
+        "A new dashboard alone",
+        "Automatic reliance on vendor claims"
+      ],
+      "answer": "Applicability, accountable implementation and assurance",
+      "explanation": "Compliance requires ownership and evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    },
+    {
+      "id": "issmp-006",
+      "domain": "Ethics",
+      "question": "A manager pressures the security lead to conceal a breach. What should the lead do?",
+      "options": [
+        "Follow authorized reporting and escalation obligations",
+        "Suppress the record",
+        "Alter evidence to match the desired narrative"
+      ],
+      "answer": "Follow authorized reporting and escalation obligations",
+      "explanation": "Professional integrity requires accurate reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isc2.org/certifications/issmp"
+      ]
+    }
   ]
 };
