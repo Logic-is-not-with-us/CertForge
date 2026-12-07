@@ -1,0 +1,52 @@
+{
+  "version": "13e",
+  "baseline": "d2f53537fd0bc61b8031cae85178db62ba14bc3f",
+  "source": "Certilum/free-certification-practice-questions",
+  "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+  "license": "MIT",
+  "staged": 179,
+  "tracks": [
+    {
+      "track": "cgeit",
+      "path": "certifications/ISACA/ISACA CGEIT/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "cisa",
+      "path": "certifications/ISACA/ISACA CISA/foundation.md",
+      "found": 30,
+      "accepted": 29
+    },
+    {
+      "track": "cism",
+      "path": "certifications/ISACA/ISACA CISM/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "crisc",
+      "path": "certifications/ISACA/ISACA CRISC/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "awsassoc",
+      "path": "certifications/Amazon Web Services/AWS Certified Solutions Architect – Associate/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "gcpeng",
+      "path": "certifications/Google Cloud/Google Associate Cloud Engineer/foundation.md",
+      "found": 30,
+      "accepted": 30
+    }
+  ],
+  "files": [
+    "questions-licensed-v13e-1.js",
+    "questions-licensed-v13e-2.js"
+  ],
+  "activation": "Pending integration",
+  "notes": "Source domains explicitly unmapped to avoid implying current official blueprint verification."
+}
