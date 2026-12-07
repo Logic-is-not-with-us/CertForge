@@ -145,3 +145,19 @@ header{backdrop-filter:blur(12px)}
 #offlineStatus{flex-basis:100%;margin:4px 0 0;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
 #offlineStatus:empty{display:none}
 @media(max-width:480px){.offlinebar button{flex:1 1 140px}}
+
+
+/* Structured response workspace */
+.structured{margin:18px 0 22px}
+.orderlist{display:grid;gap:8px;padding:0;margin:12px 0;list-style:none}
+.orderlist li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px;border:1px solid var(--edge);border-radius:12px;background:var(--panel)}
+.orderposition{display:grid;place-items:center;border-radius:8px;background:var(--soft);color:var(--accent);width:32px;height:32px;font-weight:750}
+.orderactions{display:flex;gap:5px}
+.orderactions button{padding:0;width:44px;min-height:44px}
+.orderpool{display:grid;gap:8px}
+.orderpool button{text-align:left;min-height:48px;overflow-wrap:anywhere}
+.matchrows{display:grid;gap:10px}
+.matchrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;border:1px solid var(--edge);border-radius:12px;padding:12px}
+.matchrow span{overflow-wrap:anywhere;font-weight:650}
+.matchrow select{width:100%;min-width:0}
+@media(max-width:480px){.orderlist li{grid-template-columns:32px minmax(0,1fr);gap:8px}.orderactions{grid-column:2;justify-content:flex-end}.matchrow{grid-template-columns:minmax(0,1fr);gap:6px}}
