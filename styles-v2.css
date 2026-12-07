@@ -161,3 +161,18 @@ header{backdrop-filter:blur(12px)}
 .matchrow span{overflow-wrap:anywhere;font-weight:650}
 .matchrow select{width:100%;min-width:0}
 @media(max-width:480px){.orderlist li{grid-template-columns:32px minmax(0,1fr);gap:8px}.orderactions{grid-column:2;justify-content:flex-end}.matchrow{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+
+/* UX06: learning analytics and session review */
+.analyticsfilters,.certanalytics,.resultinsights{margin-bottom:20px}
+.analyticsfilters .reviewtools{border:0;padding:0;margin:0;background:transparent}
+.resultinsights{margin-top:20px}
+.resultinsights .progressmetrics{margin-bottom:16px}
+.certanalytic{display:grid;grid-template-columns:minmax(140px,1fr) minmax(180px,1.4fr) auto;gap:18px;align-items:center;padding:16px 0;border-top:1px solid var(--edge)}
+.analyticsname{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+.analyticsbar{min-width:0}
+.analyticsbar>div:not(.progress){display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.analyticsbar strong{color:var(--text);font-variant-numeric:tabular-nums}
+.analyticsbar .progress{height:6px;margin:5px 0 10px}
+@media(max-width:700px){.certanalytic{grid-template-columns:1fr;gap:8px}.certanalytic button{justify-self:start}.analyticsfilters .reviewtools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.analyticsfilters .filterfield{min-width:0}}
+@media(max-width:400px){.analyticsfilters .reviewtools{grid-template-columns:minmax(0,1fr)}}
