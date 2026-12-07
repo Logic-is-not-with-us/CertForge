@@ -53,7 +53,7 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.pmi.org/certifications/project-management-pmp",
-    "note": "Official pass threshold undisclosed; mixed item types not yet simulated",
+    "note": "July 2026 blueprint; full-length draft with linked case scenarios, multiple-response items and two optional practice breaks. Section sizes are simulator approximations; drag-and-drop, hands-on practicums and official scoring are not reproduced.",
     "practice": "https://www.pmi.org/blog/pmp-practice-questions",
     "format": "mixed",
     "versionNote": null,
@@ -67,7 +67,14 @@ window.CATALOG = [
     "breakMinutes": 10,
     "formatSource": "https://www.pmi.org/certifications/project-management-pmp",
     "blueprintVerified": "2026-12-07",
-    "blueprintSource": "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+    "blueprintSource": "https://www.pmi.org/certifications/project-management-pmp/new-exam",
+    "pretest": 10,
+    "practiceSectionSizes": [
+      12,
+      84,
+      84
+    ],
+    "practiceApproachNote": "PMI specifies approximately 40% predictive and 60% agile/hybrid. Approach tags are not yet enforced in form sampling."
   },
   {
     "id": "cobit",
