@@ -1,0 +1,66 @@
+{
+  "version": "14h-c",
+  "baseline": "728f3b9fcb5912609377707a2958ff5f3287b779",
+  "source": "jalirkan/certifications",
+  "revision": "3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d",
+  "staged": 149,
+  "files": [
+    "questions-licensed-v14h-c-1.js",
+    "questions-licensed-v14h-c-2.js",
+    "questions-licensed-v14h-c-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5-expert.json",
+      "found": 10,
+      "accepted": 10,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5a-information-asset-security-002.json",
+      "found": 12,
+      "accepted": 12,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5a-information-asset-security-003.json",
+      "found": 37,
+      "accepted": 37,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5a-information-asset-security-and-control.json",
+      "found": 37,
+      "accepted": 37,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5b-security-event-management-002.json",
+      "found": 12,
+      "accepted": 12,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5b-security-event-management-003.json",
+      "found": 23,
+      "accepted": 23,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d5b-security-event-management.json",
+      "found": 18,
+      "accepted": 18,
+      "excluded": 0
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Separately licensed content packs remain CC BY-SA 4.0. Source mapped to existing CISA domain labels; independent review pending."
+}

@@ -151,3 +151,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14H-B CISA expansion
 
 218 original audit practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. Adapted content packs in `imports/V14H-B-MANIFEST.json` remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending.
+
+## V14H-C CISA expansion
+
+149 original security audit practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. Adapted content packs in `imports/V14H-C-MANIFEST.json` remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending.
