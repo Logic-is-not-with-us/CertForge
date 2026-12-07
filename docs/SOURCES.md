@@ -143,3 +143,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14G GCP and ISC2 expansion
 
 462 original MIT practice candidates from [GCP PCA](https://github.com/sanda82/gcp-pca) and [ISC2 CC simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator). Pinned revisions and notices retained. Case-study-dependent PCA questions excluded; ISC2 items are not claimed as validated for the current adaptive blueprint. See `imports/V14G-MANIFEST.json`.
+
+## V14H-A CISA expansion
+
+134 original CISA practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. The adapted content files in `imports/V14H-A-MANIFEST.json` are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), separately from the software and other question packs. Source attribution, adaptation statement, rationales and license notice preserved. No official ISACA questions are reproduced. Independent technical review pending.
