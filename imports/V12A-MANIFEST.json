@@ -1,0 +1,96 @@
+{
+  "version": "12a",
+  "baseline": "8754fe7e9d90ae58dc3d52eccedb5ec8b0465cdd",
+  "staged": 751,
+  "tracks": [
+    {
+      "track": "cissp",
+      "source": "kickflip-labs/cissp-study-hub",
+      "revision": "1f92eb8a507380fcda577263e2213e1f8d0a4b27",
+      "found": 482,
+      "accepted": 482
+    },
+    {
+      "track": "az305",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Microsoft/Azure Solutions Architect Expert/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "az400",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Microsoft/Azure DevOps Engineer Expert/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "sc100",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Microsoft/Microsoft Certified: Cybersecurity Architect Expert/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "sc200",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Microsoft/Microsoft Certified: Security Operations Analyst Associate/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "sc300",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Microsoft/Microsoft Certified: Identity and Access Administrator Associate/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "cysa",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/CompTIA/CompTIA CySA+/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "securityx",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/CompTIA/CompTIA SecurityX/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "pentest",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/CompTIA/CompTIA PenTest+/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 29
+    },
+    {
+      "track": "ccnpsec",
+      "source": "Certilum/free-certification-practice-questions",
+      "path": "certifications/Cisco/CCNP Security/foundation.md",
+      "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+      "found": 30,
+      "accepted": 30
+    }
+  ],
+  "activation": "Pending baseline duplicate check and integration",
+  "files": [
+    "questions-licensed-v12a-1.js",
+    "questions-licensed-v12a-2.js",
+    "questions-licensed-v12a-3.js",
+    "questions-licensed-v12a-4.js",
+    "questions-licensed-v12a-5.js",
+    "questions-licensed-v12a-6.js",
+    "questions-licensed-v12a-7.js"
+  ]
+}
