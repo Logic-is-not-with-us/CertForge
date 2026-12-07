@@ -1,6 +1,13 @@
 'use strict';
 const {chromium}=require('playwright'), assert=require('node:assert/strict'), http=require('node:http'), fs=require('node:fs'), path=require('node:path');
 const root=path.resolve(__dirname,'..');
+const E=require('../engine.js');
+const order={id:'o',domain:'D',kind:'ordering',options:['A','B','C'],answer:['A','B','C']};
+const match={id:'m',domain:'D',kind:'matching',options:['1','2'],pairs:{A:'1',B:'2',C:'2'}};
+assert(E.correct(order,['A','B','C']));assert(!E.correct(order,['B','A','C']));assert(!E.complete(order,['A','B']));assert(!E.validResponse(order,['A','A','C']));
+assert(E.correct(match,{A:'1',B:'2',C:'2'}));assert(!E.correct(match,{A:'2',B:'1',C:'2'}));assert(!E.complete(match,{A:'1'}));assert(!E.validResponse(match,{A:'1',X:'2'}));
+assert.equal(E.grade([order,match],{o:['A','B'],m:{A:'1',B:'2',C:'2'}}).answered,1);
+
 const server=http.createServer((req,res)=>{
  const file=path.resolve(root,'.'+(new URL(req.url,'http://localhost').pathname==='/'?'/index.html':new URL(req.url,'http://localhost').pathname));
  if(!file.startsWith(root+path.sep))return res.writeHead(403).end();
@@ -146,6 +153,42 @@ const server=http.createServer((req,res)=>{
    await page.locator('#offlineRemove').click();
    await page.waitForFunction(()=>document.querySelector('#offlineRemove').hidden);
    assert(await page.evaluate(()=>!!localStorage.getItem('certforge.v2')));
+   // Synthetic engineering fixtures: not shipped to the public question banks.
+   await page.locator('#discard').click();
+   await page.evaluate(()=>{window.BANKS.itil=[
+    {id:'itil-test-order',domain:'QA fixture',kind:'ordering',question:'QA: Arrange three stages.',options:['Third','First','Second'],answer:['First','Second','Third'],explanation:'The expected sequence is First, Second, Third.'},
+    {id:'itil-test-match',domain:'QA fixture',kind:'matching',question:'QA: Match the labels.',options:['One','Two','Three'],pairs:{Alpha:'One',Beta:'Two',Gamma:'Two'},explanation:'Matches are checked independently.'}
+   ]});
+   await page.locator('[data-cert="itil"]').click();
+   await page.locator('input[value=study]').check();
+   await page.locator('#begin').click();
+   for(let i=0;i<2;i++){
+    const q=await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.items[s.pos]});
+    if(q.kind==='ordering'){
+     await page.locator('#orderAdd'+q.options.indexOf('Second')).click();
+     assert(await page.locator('#check').isDisabled());
+     await page.locator('#orderAdd'+q.options.indexOf('First')).click();
+     await page.locator('#orderUp1').click();
+     await page.locator('#orderAdd'+q.options.indexOf('Third')).click();
+     assert.deepEqual(await page.evaluate(q=>JSON.parse(localStorage.getItem('certforge.v2')).answers[q.id],q),q.answer);
+    }else{
+     await page.locator('#match0').selectOption(String(q.options.indexOf('One')+1));
+     assert(await page.locator('#check').isDisabled());
+     await page.locator('#match1').selectOption(String(q.options.indexOf('Two')+1));
+     await page.locator('#match2').selectOption(String(q.options.indexOf('Two')+1));
+     assert.deepEqual(await page.evaluate(q=>JSON.parse(localStorage.getItem('certforge.v2')).answers[q.id],q),q.pairs);
+    }
+    await page.locator('#check').click();
+    assert(await page.locator('.feedback.correct').isVisible());
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    if(i===0)await page.locator('#next').click();
+   }
+   await page.locator('#end').click();
+   await page.locator('#submit').click();
+   assert.equal(await page.locator('.score').innerText(),'100%');
+   await page.locator('#expandReview').click();
+   assert.equal(await page.locator('#reviews .feedback.correct').count(),2);
+   assert(!(await page.locator('#reviews').innerText()).includes('[object Object]'));
    assert.deepEqual(errors,[]);
    await page.close();
    console.log('PASS UI/UX '+viewport.width+'x'+viewport.height);
