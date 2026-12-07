@@ -323,12 +323,22 @@ window.CATALOG = [
     "minutes": 170,
     "pass": null,
     "source": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03.html",
-    "note": "SCS-C03; multiple-choice and multiple-response exam. Draft bank needs review.",
+    "note": "65-item original draft practice bank with proportional domain sampling and multiple-response items. Official scaled scoring and unscored items are not reproduced.",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
     "versionNote": null,
     "practiceKind": "Official practice sets (free and paid resources)",
-    "formatSource": "https://aws.amazon.com/certification/certified-security-specialty/"
+    "formatSource": "https://aws.amazon.com/certification/certified-security-specialty/",
+    "weights": {
+      "Detection": 16,
+      "Incident Response": 14,
+      "Infrastructure Security": 18,
+      "Identity and Access Management": 20,
+      "Data Protection": 18,
+      "Security Foundations and Governance": 14
+    },
+    "blueprintSource": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html",
+    "blueprintVerified": "2026-12-07"
   },
   {
     "id": "secplus",
@@ -876,17 +886,26 @@ window.CATALOG = [
   },
   {
     "id": "awsassoc",
-    "name": "AWS Solutions Architect Associate",
+    "name": "AWS Solutions Architect Associate (SAA-C03)",
     "provider": "AWS",
     "category": "Cloud",
-    "count": null,
-    "minutes": null,
+    "count": 65,
+    "minutes": 130,
     "pass": null,
     "source": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
     "format": "mixed",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Official practice sets (free and paid resources)"
+    "note": "65-item original draft practice bank with proportional domain sampling and multiple-response items. Official scaled scoring and unscored items are not reproduced.",
+    "practiceKind": "Official practice sets (free and paid resources)",
+    "weights": {
+      "Design Secure Architectures": 30,
+      "Design Resilient Architectures": 26,
+      "Design High-Performing Architectures": 24,
+      "Design Cost-Optimized Architectures": 20
+    },
+    "blueprintSource": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/",
+    "blueprintVerified": "2026-12-07",
+    "formatSource": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
   },
   {
     "id": "awsdevops",

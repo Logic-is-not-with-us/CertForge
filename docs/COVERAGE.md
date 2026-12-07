@@ -1,6 +1,6 @@
-# CertForge coverage register — V8
+# CertForge coverage register — V9
 
-1783 original draft questions across all 74 certification tracks; minimum bank size 10. 13 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
+1893 original draft questions across all 74 certification tracks; minimum bank size 10. 15 banks can assemble a full-length-by-count form. 21 self-assessed tasks across 7 performance-based tracks.
 
 A full-length label reflects published count and, where available, domain quotas. It does not establish calibrated difficulty, authentic exam items, or independently reviewed objective coverage. Practical tasks require a separate authorized environment; they are not hosted or automatically graded. Unknown or adaptive exam lengths are not treated as fixed forms. The five-form target is a minimum volume planning aid, not an exam-readiness guarantee. PMP capacity is capped at one because the case section repeats.
 
@@ -24,8 +24,8 @@ A full-length label reflects published count and, where available, domain quotas
 | ISO 27001 Lead Implementer | 12 | — | — | 0 | — |
 | AAIA | 10 | 90 | 0 | 0 | 440 |
 | AWS DevOps Engineer Professional | 10 | — | — | 0 | — |
-| AWS Security Specialty (SCS-C03) | 10 | 65 | 0 | 0 | 315 |
-| AWS Solutions Architect Associate | 10 | — | — | 0 | — |
+| AWS Security Specialty (SCS-C03) | 65 | 65 | 1 | 0 | 260 |
+| AWS Solutions Architect Associate (SAA-C03) | 65 | 65 | 1 | 0 | 260 |
 | AWS Solutions Architect Professional (SAP-C03) | 10 | 75 | 0 | 0 | 365 |
 | AZ-104 Azure Administrator | 10 | — | — | 0 | — |
 | AZ-305 Azure Architect | 10 | — | — | 0 | — |

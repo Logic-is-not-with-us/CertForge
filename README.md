@@ -4,7 +4,7 @@ Free, independent certification practice for IT management, governance, cybersec
 
 ## V8 checkpoint
 
-- 74 certification catalog entries, 74 internal question banks, 1,783 original draft questions (including 10 multiple-response items). Every bank has at least 10 items.
+- 74 certification catalog entries, 74 internal question banks, 1,893 original draft questions (including 10 multiple-response items). Every bank has at least 10 items.
 - 38 certification entries link to provider-hosted preparation resources; some require purchase.
 - Thirteen full-length-by-question-count sets: all six ITIL v5 tracks, PMP, CISM, CGEIT, CISA, CRISC, COBIT 7 and PRINCE2 7 Foundation. The other 61 tracks remain short diagnostics, including seven performance-based tracks.
 - 21 self-assessed practical exercises across OSCP, CCIE, RHCE, RHCSA, CKA, CKS and CKAD. A separate authorized lab environment is required; no automated execution or grading.
