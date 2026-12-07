@@ -25,16 +25,21 @@ const server=http.createServer((req,res)=>{
    page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:'+server.address().port);
    await page.locator('[data-cert="itil"]').waitFor();
+   assert(await page.locator('#search').isVisible());
+   assert((await page.locator('#cards article').first().boundingBox()).y<viewport.height-100);
+   assert(await page.locator('#extraFilters').isHidden());
    await capture(page,'library-light',viewport);
    await page.locator('#theme').click();
    await capture(page,'library-dark',viewport);
    await page.locator('#theme').click();
    await page.locator('[data-favorite="itil"]').click();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
+   await page.locator('#toggleFilters').click();
    await page.locator('#coverageFilter').selectOption('favorites');
    assert.equal(await page.locator('[data-cert]').count(),1);
    await page.reload();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
+   await page.locator('#toggleFilters').click();
    await page.locator('#coverageFilter').selectOption('full');
    assert.equal(await page.locator('.certcard .tag:not(.length-ready)').count(),0);
    await page.locator('#resetFilters').click();
@@ -45,6 +50,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#studyDomain').selectOption(domain);
    await page.locator('#unseenOnly').check();
    await page.locator('#begin').click();
+   if(viewport.width<=780){assert(await page.locator('#quickExit').isVisible());assert(await page.locator('#jumpNav').isVisible());const next=await page.locator('#next').boundingBox();assert(next&&next.y+next.height<=viewport.height);}
    await capture(page,'study-question',viewport);
    const state=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')));
    assert(state.items.length>0&&state.items.every(q=>q.domain===domain));

@@ -1,7 +1,7 @@
 name: UI UX regression
 on:
   push:
-    branches: [main, feature/ui-ux-finalisation]
+    branches: [main, feature/ui-ux-finalisation, feature/mobile-first-ui]
   pull_request:
     paths:
       - 'app-v2.js'
