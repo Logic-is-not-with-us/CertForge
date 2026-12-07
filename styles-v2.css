@@ -176,3 +176,22 @@ header{backdrop-filter:blur(12px)}
 .analyticsbar .progress{height:6px;margin:5px 0 10px}
 @media(max-width:700px){.certanalytic{grid-template-columns:1fr;gap:8px}.certanalytic button{justify-self:start}.analyticsfilters .reviewtools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.analyticsfilters .filterfield{min-width:0}}
 @media(max-width:400px){.analyticsfilters .reviewtools{grid-template-columns:minmax(0,1fr)}}
+
+
+/* UX07: study goals and consistent focus states */
+.planpanel{margin-bottom:20px}
+.planform{display:grid;grid-template-columns:minmax(180px,2fr) minmax(110px,1fr) auto auto;gap:12px;align-items:end}
+.planform .filterfield{min-width:0}
+.planform select{width:100%}
+.plantoday{margin-top:20px;padding:16px;border:1px solid var(--edge);background:var(--soft);border-radius:14px}
+.planheadline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.planheadline strong{font-size:19px}
+.planheadline span,.planmetrics{color:var(--muted);font-size:13px}
+.planmetrics{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 16px}
+.planmetrics span{background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:6px 10px}
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
+:where(button,input,select,a,summary):focus-visible{scroll-margin:90px 0 24px}
+@media(max-width:760px){.planform{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.planform .filterfield:first-child{grid-column:1/-1}.planform button{min-width:0}}
+@media(max-width:400px){.planform{grid-template-columns:minmax(0,1fr)}.plantoday{padding:12px}.plantoday button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media(forced-colors:active){.choice.selected,.palette .current,.categorytabs button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:2px}.progress>div{background:Highlight}}
