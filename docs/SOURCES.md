@@ -48,7 +48,7 @@ No live exam questions, recalled exam items, leaked archives, paid question bank
 5. Preserve source attribution, license, reference URLs and review status in the normalized records.
 6. Validate the bank, check duplicates, and submit for independent review. Never inflate coverage using generated variants of the same item.
 
-At this checkpoint: 598 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
+At this checkpoint: 760 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
 
 ## V3 blueprint verification
 
@@ -61,3 +61,7 @@ Verified 7 December 2026: [PMP July 2026](https://www.pmi.org/certifications/pro
 ## V5 CGEIT practice expansion
 
 126 independently authored practice items added against the [official CGEIT outline](https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline), rechecked 7 December 2026. Bank: 150 items (60 governance, 23 resources, 39 benefits, 28 risk), using largest-remainder rounding with the resources domain receiving the tied remainder. New items carry topic tags, rationales and outline references. These are draft scenarios, not official examination items or independently calibrated substitutes. [ISACA's free CGEIT practice quiz](https://www.isaca.org/credentialing/cgeit/practice-quiz) remains linked for official practice.
+
+## V6 PMP practice expansion
+
+162 original draft items added against the [July 2026 PMP outline](https://www.pmi.org/certifications/project-management-pmp/new-exam). 192 available items; each 180-question form uses rounded domain quotas of 59 People, 74 Process and 47 Business Environment. Three original linked cases provide 12 questions in the first section. The remaining 168 items are split evenly for practice; the official case-section length is not asserted. The timer uses 240 active minutes and two optional breaks of up to 10 minutes with locked prior sections. Official pretest scoring, precise predictive/agile/hybrid proportions, drag-and-drop and hands-on practicums remain gaps. All additional questions are draft, not PMI-authored or independently calibrated.
