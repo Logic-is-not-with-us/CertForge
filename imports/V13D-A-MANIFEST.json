@@ -1,0 +1,139 @@
+{
+  "version": "13d-a",
+  "baseline": "603e934ff740dd30582250caa89e72502d55668e",
+  "source": "Jamonygr/az104-azure-administrator-labs",
+  "revision": "d53857e01631ab7d19d2d6c6c4509051c9798e30",
+  "license": "MIT",
+  "staged": 650,
+  "tracks": [
+    {
+      "track": "az104",
+      "path": "labs/01-entra-users-groups/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/02-entra-licenses-guests-sspr/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/03-azure-rbac-scopes/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/04-resource-hierarchy-tags-locks/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/05-policy-costs-advisor/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/06-storage-accounts-security/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/07-storage-network-sas/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/08-blob-lifecycle-replication/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/09-azure-files-identity/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/10-arm-bicep-lifecycle/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/11-vm-lifecycle-disks-encryption/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/12-vm-resilience-scale-mobility/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/13-acr-aci/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    }
+  ],
+  "files": [
+    "questions-licensed-v13d-a-1.js",
+    "questions-licensed-v13d-a-2.js",
+    "questions-licensed-v13d-a-3.js",
+    "questions-licensed-v13d-a-4.js",
+    "questions-licensed-v13d-a-5.js",
+    "questions-licensed-v13d-a-6.js",
+    "questions-licensed-v13d-a-7.js",
+    "questions-licensed-v13d-a-8.js",
+    "questions-licensed-v13d-a-9.js"
+  ],
+  "activation": "Integrated; acceptance reconciled in CI"
+}

@@ -89,4 +89,4 @@ V12 added 1,111 accepted items (CI 47854185012 passed; zero exact duplicates). T
 
 ## V13 acquisition
 
-944 staged items from licensed sources. Final accepted counts are reconciled in CI. The live coverage report remains authoritative; no fixed-length fidelity claims are added.
+4,694 staged items from licensed sources, including 2,500 PCSE and 1,250 AZ-104 questions. Final accepted counts are reconciled in CI. The live coverage report remains authoritative; no fixed-length fidelity claims are added.
