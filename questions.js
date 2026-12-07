@@ -3177,6 +3177,606 @@ window.BANKS = {
         "https://www.pmi.org/certifications/project-management-pmp/new-exam"
       ],
       "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-081",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Predictive",
+      "question": "BAC is 500,000, EV is 200,000 and AC is 250,000. If current cost efficiency continues, what is EAC using BAC/CPI?",
+      "options": [
+        "625,000",
+        "550,000",
+        "400,000",
+        "750,000"
+      ],
+      "answer": "625,000",
+      "explanation": "CPI is 0.8; BAC divided by CPI gives 625,000.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-082",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Predictive",
+      "question": "EV is 160,000 and AC is 190,000. What is the cost variance?",
+      "options": [
+        "−30,000",
+        "30,000",
+        "350,000",
+        "−0.84"
+      ],
+      "answer": "−30,000",
+      "explanation": "CV equals EV minus AC.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-083",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Predictive",
+      "question": "BAC is 600,000, EV is 300,000 and AC is 350,000. What TCPI is needed to meet BAC?",
+      "options": [
+        "1.20",
+        "0.86",
+        "1.00",
+        "1.71"
+      ],
+      "answer": "1.20",
+      "explanation": "TCPI equals (BAC−EV)/(BAC−AC).",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-084",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Predictive",
+      "question": "The cost baseline is 900,000 including contingency. Management reserve is 100,000. What is the project budget?",
+      "options": [
+        "1,000,000",
+        "900,000",
+        "800,000",
+        "100,000"
+      ],
+      "answer": "1,000,000",
+      "explanation": "Project budget includes the cost baseline and management reserve.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-085",
+      "domain": "Process",
+      "topic": "Budget",
+      "approach": "Predictive",
+      "question": "A one-time overrun is not expected to recur. AC is 240,000, BAC 500,000 and EV 200,000. What is EAC?",
+      "options": [
+        "540,000",
+        "600,000",
+        "460,000",
+        "500,000"
+      ],
+      "answer": "540,000",
+      "explanation": "For an atypical variance, EAC = AC + BAC − EV.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-086",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Predictive",
+      "question": "A takes 4 days; B takes 6 after A; C takes 3 after A; D takes 2 after both B and C. Earliest completion?",
+      "options": [
+        "12 days",
+        "9 days",
+        "15 days",
+        "10 days"
+      ],
+      "answer": "12 days",
+      "explanation": "The critical path A-B-D totals 12 days.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-087",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Predictive",
+      "question": "An activity has early start day 5 and late start day 8. What is total float?",
+      "options": [
+        "3 days",
+        "13 days",
+        "5 days",
+        "8 days"
+      ],
+      "answer": "3 days",
+      "explanation": "Total float is late start minus early start.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-088",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Predictive",
+      "question": "Which action represents crashing a schedule?",
+      "options": [
+        "Add resources to a critical activity that can be shortened",
+        "Overlap sequential activities without added resources",
+        "Delay a noncritical activity within float",
+        "Remove an acceptance test"
+      ],
+      "answer": "Add resources to a critical activity that can be shortened",
+      "explanation": "Crashing adds resources or cost to shorten critical work.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-089",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Predictive",
+      "question": "Which situation represents fast tracking?",
+      "options": [
+        "Overlap originally sequential activities after assessing added risk",
+        "Assign more resources to one activity",
+        "Move a completed activity to a later date",
+        "Reduce approved scope"
+      ],
+      "answer": "Overlap originally sequential activities after assessing added risk",
+      "explanation": "Fast tracking overlaps work and may increase rework risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-090",
+      "domain": "Process",
+      "topic": "Schedule",
+      "approach": "Agile",
+      "question": "A team completed 18, 22 and 20 points in comparable sprints. What is a reasonable initial forecast?",
+      "options": [
+        "About 20 points with uncertainty",
+        "60 points guaranteed",
+        "22 points as a mandatory minimum",
+        "18 points per developer"
+      ],
+      "answer": "About 20 points with uncertainty",
+      "explanation": "Average historical throughput informs a forecast, not a guarantee.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-091",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Predictive",
+      "question": "A risk has a 30% probability of causing a 200,000 cost increase. Expected monetary loss?",
+      "options": [
+        "60,000",
+        "140,000",
+        "200,000",
+        "666,667"
+      ],
+      "answer": "60,000",
+      "explanation": "Probability multiplied by impact gives 60,000.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-092",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Predictive",
+      "question": "A response costs 18,000 and reduces expected loss from 50,000 to 20,000. Estimated net benefit?",
+      "options": [
+        "12,000",
+        "30,000",
+        "32,000",
+        "48,000"
+      ],
+      "answer": "12,000",
+      "explanation": "Expected loss reduction is 30,000 less the response cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-093",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Agile",
+      "question": "A team is uncertain whether a supplier API meets throughput requirements. What should it do early?",
+      "options": [
+        "Run a time-boxed spike with representative load",
+        "Implement all dependent features before testing",
+        "Transfer the risk without assessment",
+        "Increase every estimate equally"
+      ],
+      "answer": "Run a time-boxed spike with representative load",
+      "explanation": "A bounded experiment can resolve technical uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-094",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Hybrid",
+      "question": "An accepted risk depends on a supplier certificate that expires before delivery. What should happen?",
+      "options": [
+        "Reassess the risk and acceptance with its owner",
+        "Wait for the annual risk workshop",
+        "Close the risk because certification existed at approval",
+        "Automatically terminate the contract"
+      ],
+      "answer": "Reassess the risk and acceptance with its owner",
+      "explanation": "Changes to underlying assumptions trigger reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-095",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Predictive",
+      "question": "A performance bond reduces financial consequences of supplier default. Which response is represented?",
+      "options": [
+        "Transfer or sharing of specified exposure",
+        "Avoidance of the supplier relationship",
+        "Elimination of all delivery risk",
+        "Acceptance without response"
+      ],
+      "answer": "Transfer or sharing of specified exposure",
+      "explanation": "A bond transfers specified consequences, not all underlying risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-096",
+      "domain": "Process",
+      "topic": "Risk",
+      "approach": "Agile",
+      "question": "An existing component may shorten delivery if reused. How should the team respond?",
+      "options": [
+        "Validate feasibility and pursue the opportunity if justified",
+        "Record only negative risks",
+        "Remove all testing automatically",
+        "Recognize savings immediately"
+      ],
+      "answer": "Validate feasibility and pursue the opportunity if justified",
+      "explanation": "Opportunities require evaluation and evidence before realizing value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-097",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Predictive",
+      "question": "Recurring defects lead a team to propose inspecting every final deliverable. What else matters most?",
+      "options": [
+        "Analyze and improve the defect-producing process",
+        "Increase inspection indefinitely",
+        "Reduce defect documentation",
+        "Transfer quality responsibility to the customer"
+      ],
+      "answer": "Analyze and improve the defect-producing process",
+      "explanation": "Prevention and process improvement complement inspection.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-098",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Agile",
+      "question": "A feature meets individual acceptance criteria but fails the Definition of Done. What happens?",
+      "options": [
+        "It is not counted as a completed increment",
+        "Accept it because its individual criteria passed",
+        "Revise the definition retroactively",
+        "Record it complete with a hidden defect"
+      ],
+      "answer": "It is not counted as a completed increment",
+      "explanation": "The Definition of Done establishes the increment's quality threshold.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-099",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Hybrid",
+      "question": "A supplier reports all tests passed but no test covers critical failover. What should the manager request?",
+      "options": [
+        "Evidence covering failover before acceptance or an authorized exception",
+        "Acceptance based on the overall pass rate",
+        "A presentation instead of testing",
+        "Removal of failover from the baseline"
+      ],
+      "answer": "Evidence covering failover before acceptance or an authorized exception",
+      "explanation": "Test evidence must cover material requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-100",
+      "domain": "Process",
+      "topic": "Quality",
+      "approach": "Predictive",
+      "question": "A Pareto chart shows two defect categories cause 78% of rework. What is its best use?",
+      "options": [
+        "Prioritize investigating those categories and validate causes",
+        "Treat the categories as proven root causes",
+        "Ignore every other defect",
+        "Set equal priority for all categories"
+      ],
+      "answer": "Prioritize investigating those categories and validate causes",
+      "explanation": "Pareto analysis highlights major contributors, not necessarily root causes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-101",
+      "domain": "Process",
+      "topic": "Scope",
+      "approach": "Predictive",
+      "question": "A required interface is absent from the approved WBS. What should the manager do?",
+      "options": [
+        "Verify the requirement and assess baseline impact through change control",
+        "Implement without documentation",
+        "Reject automatically because the WBS is approved",
+        "Remove the requirement from the contract"
+      ],
+      "answer": "Verify the requirement and assess baseline impact through change control",
+      "explanation": "Resolve discrepancies using traceability and authorized change decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-102",
+      "domain": "Process",
+      "topic": "Scope",
+      "approach": "Predictive",
+      "question": "What does a requirements traceability matrix primarily provide?",
+      "options": [
+        "Links from requirements to origins, deliverables and verification",
+        "An alternative to the cost baseline",
+        "Individual performance ratings",
+        "A complete communications history"
+      ],
+      "answer": "Links from requirements to origins, deliverables and verification",
+      "explanation": "Traceability supports scope completeness and verification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-103",
+      "domain": "Process",
+      "topic": "Scope",
+      "approach": "Agile",
+      "question": "A backlog has hundreds of detailed items beyond the next few releases. What should the team consider?",
+      "options": [
+        "Refine near-term work while retaining uncertainty for distant items",
+        "Fully specify every item now",
+        "Freeze the backlog",
+        "Remove all long-term goals"
+      ],
+      "answer": "Refine near-term work while retaining uncertainty for distant items",
+      "explanation": "Progressive refinement avoids premature detail.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-104",
+      "domain": "Process",
+      "topic": "Scope",
+      "approach": "Hybrid",
+      "question": "Mandatory regulatory criteria are fixed but interface needs evolve. Which scope approach fits?",
+      "options": [
+        "Baseline mandatory criteria and adapt flexible items within constraints",
+        "Treat every requirement as flexible",
+        "Freeze every interface detail",
+        "Replace regulatory criteria with a vision"
+      ],
+      "answer": "Baseline mandatory criteria and adapt flexible items within constraints",
+      "explanation": "Hybrid delivery distinguishes fixed requirements from adaptable solutions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-105",
+      "domain": "Process",
+      "topic": "Procurement",
+      "approach": "Predictive",
+      "question": "Well-defined deliverables are required and the buyer wants to limit exposure to seller overruns. Which contract generally fits?",
+      "options": [
+        "Firm fixed price",
+        "Cost plus percentage of cost",
+        "Uncapped time and materials",
+        "Cost reimbursement without incentives"
+      ],
+      "answer": "Firm fixed price",
+      "explanation": "Fixed price transfers more cost-performance risk to the seller.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-106",
+      "domain": "Process",
+      "topic": "Procurement",
+      "approach": "Predictive",
+      "question": "Research scope and costs cannot be reliably estimated. Which approach may fit with suitable oversight?",
+      "options": [
+        "Cost reimbursement with defined allowable costs",
+        "Fixed price with undefined scope and no change terms",
+        "Unconditional payment of forecast cost",
+        "A contract without cost records"
+      ],
+      "answer": "Cost reimbursement with defined allowable costs",
+      "explanation": "Cost reimbursement accommodates uncertainty but needs cost controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-107",
+      "domain": "Process",
+      "topic": "Procurement",
+      "approach": "Hybrid",
+      "question": "A supplier invoices unauthorized additional work. What should the manager do?",
+      "options": [
+        "Review contract terms and evidence through the authorized process",
+        "Pay automatically because work occurred",
+        "Refuse all future invoices",
+        "Approve retrospectively without authority"
+      ],
+      "answer": "Review contract terms and evidence through the authorized process",
+      "explanation": "Contract changes and payment require appropriate authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-108",
+      "domain": "Process",
+      "topic": "Procurement",
+      "approach": "Predictive",
+      "question": "A delivered system requires a contractual acceptance test. When should acceptance occur?",
+      "options": [
+        "After evidence meets criteria or an exception is authorized",
+        "At physical delivery",
+        "On invoice receipt",
+        "On verbal supplier assurance"
+      ],
+      "answer": "After evidence meets criteria or an exception is authorized",
+      "explanation": "Acceptance is tied to agreed criteria and authorized decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-109",
+      "domain": "Process",
+      "topic": "Method",
+      "approach": "Agile",
+      "question": "A new service has uncertain requirements and ready access to user feedback. Which delivery approach fits?",
+      "options": [
+        "Iterative delivery with frequent validation",
+        "Specify every feature before seeking feedback",
+        "Fix the design before testing assumptions",
+        "Delay releases until all potential features exist"
+      ],
+      "answer": "Iterative delivery with frequent validation",
+      "explanation": "Adaptive methods support learning under uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
+    },
+    {
+      "id": "pmp-110",
+      "domain": "Process",
+      "topic": "Method",
+      "approach": "Hybrid",
+      "question": "A product has mandatory safety gates and evolving interface needs. Which approach fits?",
+      "options": [
+        "Planned safety gates with iterative interface work and coordinated dependencies",
+        "Remove safety gates to enable agile",
+        "Use only predictive work because one requirement is fixed",
+        "Operate unrelated projects without integration"
+      ],
+      "answer": "Planned safety gates with iterative interface work and coordinated dependencies",
+      "explanation": "Tailoring combines approaches while maintaining assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ],
+      "examVersion": "2026-07"
     }
   ],
   "cobit": [
