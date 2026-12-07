@@ -5437,6 +5437,1336 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
       ]
+    },
+    {
+      "id": "cgeit-025",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "A group is designing its first enterprise IT governance framework. What should be established FIRST?",
+      "options": [
+        "Stakeholder needs, enterprise goals and existing decision structures",
+        "A target process maturity for every IT function",
+        "A standard technology procurement workflow",
+        "A comparative ranking of governance frameworks"
+      ],
+      "answer": "Stakeholder needs, enterprise goals and existing decision structures",
+      "explanation": "The framework should respond to enterprise context and outcomes; maturity targets and processes follow that design.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-026",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "Two committees repeatedly issue conflicting technology decisions. What should governance review first?",
+      "options": [
+        "Their decision mandates, interfaces and escalation paths",
+        "Their meeting frequency",
+        "Their individual performance dashboards",
+        "Their annual administrative budgets"
+      ],
+      "answer": "Their decision mandates, interfaces and escalation paths",
+      "explanation": "Conflicting decisions indicate unclear decision rights rather than insufficient reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-027",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "A governance model designed for a regulated subsidiary is expensive for a small unregulated division. What should the board direct?",
+      "options": [
+        "Tailor local practices within common enterprise governance requirements",
+        "Implement the regulated subsidiary's full model throughout the group",
+        "Permit each division to set enterprise risk appetite independently",
+        "Apply the model only to investments exceeding the subsidiary's budget"
+      ],
+      "answer": "Tailor local practices within common enterprise governance requirements",
+      "explanation": "Proportionate practices can vary while enterprise-level accountability and requirements remain consistent.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-028",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "The CIO proposes service-level compliance as the sole measure of governance effectiveness. What is the most important limitation?",
+      "options": [
+        "It does not establish strategic alignment, benefits or appropriate risk oversight",
+        "It cannot measure the efficiency of contracted services",
+        "It requires operational data rather than financial data",
+        "It cannot be used for enterprise reporting"
+      ],
+      "answer": "It does not establish strategic alignment, benefits or appropriate risk oversight",
+      "explanation": "Operational performance alone cannot demonstrate enterprise governance outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-029",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "An organization uses COBIT and ITIL. Which approach is appropriate?",
+      "options": [
+        "Use governance objectives for oversight and service management practices to implement relevant capabilities",
+        "Use ITIL as the sole basis for board investment decisions",
+        "Create separate independent boards for each framework",
+        "Adopt whichever framework offers the highest process maturity score"
+      ],
+      "answer": "Use governance objectives for oversight and service management practices to implement relevant capabilities",
+      "explanation": "Complementary frameworks can distinguish enterprise oversight from operational execution.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-030",
+      "domain": "Governance",
+      "topic": "Framework",
+      "question": "A new governance framework is approved but business units continue using obsolete approval routes. What should be evaluated FIRST?",
+      "options": [
+        "Integration of new decision rights into funding, workflows and accountability",
+        "Frequency of governance maturity assessments",
+        "Completeness of the framework glossary",
+        "Number of employees trained in governance terminology"
+      ],
+      "answer": "Integration of new decision rights into funding, workflows and accountability",
+      "explanation": "Effective governance depends on operating decisions, not merely framework publication.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-031",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "The board delegates development of technology strategy to the CIO. What responsibility remains with the board?",
+      "options": [
+        "Evaluate and approve strategic direction and monitor outcomes",
+        "Develop detailed architecture designs",
+        "Approve routine production release schedules",
+        "Negotiate operational service targets"
+      ],
+      "answer": "Evaluate and approve strategic direction and monitor outcomes",
+      "explanation": "Delegating management does not transfer the governing body's accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-032",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "A CIO and business sponsor dispute responsibility for a digital product's adoption. What should governance establish?",
+      "options": [
+        "An accountable business outcome owner and clear supporting roles",
+        "Joint accountability without specifying decision authority",
+        "Separate business and IT targets with no common outcome",
+        "Internal audit ownership of adoption improvement"
+      ],
+      "answer": "An accountable business outcome owner and clear supporting roles",
+      "explanation": "Business benefits need a clearly accountable owner; IT delivery and audit support that owner.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-033",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "An architecture board can approve design exceptions but not risks above tolerance. A proposed exception exceeds tolerance. What is required?",
+      "options": [
+        "Approval from the authorized risk acceptance body",
+        "Approval from the architecture board alone",
+        "Acceptance by the solution architect",
+        "Approval by the external assurance provider"
+      ],
+      "answer": "Approval from the authorized risk acceptance body",
+      "explanation": "Design authority does not confer authority to accept material residual risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-034",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "Investment decisions rely solely on projections prepared by the executive requesting funding. Which safeguard is most important?",
+      "options": [
+        "Proportionate independent challenge of assumptions and evidence",
+        "More frequent presentations by the requesting executive",
+        "A standard template for every proposal",
+        "A separate technical feasibility report without financial challenge"
+      ],
+      "answer": "Proportionate independent challenge of assumptions and evidence",
+      "explanation": "Independent challenge mitigates conflicts and optimism bias.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-035",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "A group CIO wants to approve every local software acquisition. What is a more scalable governance arrangement?",
+      "options": [
+        "Delegated thresholds, common standards and escalation for significant exceptions",
+        "Central approval of all local spending by the board",
+        "Independent local approval without enterprise standards",
+        "Annual retrospective approval of all local purchases"
+      ],
+      "answer": "Delegated thresholds, common standards and escalation for significant exceptions",
+      "explanation": "Delegation with explicit boundaries preserves accountability without unnecessary central bottlenecks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-036",
+      "domain": "Governance",
+      "topic": "Structures",
+      "question": "How should a board distinguish internal audit findings from management self-assessments?",
+      "options": [
+        "Audit provides independent assurance; management owns controls and corrective actions",
+        "Both provide identical independent assurance",
+        "Audit assumes ownership of any deficient control",
+        "Management delegates remediation decisions to the auditor"
+      ],
+      "answer": "Audit provides independent assurance; management owns controls and corrective actions",
+      "explanation": "The assurance role must remain distinct from management's operational responsibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-037",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A retailer plans to compete through same-day delivery. What should precede the IT strategy?",
+      "options": [
+        "Identify required business capabilities, constraints and information needs",
+        "Select a logistics platform",
+        "Allocate technology funding from historical budgets",
+        "Benchmark infrastructure unit costs"
+      ],
+      "answer": "Identify required business capabilities, constraints and information needs",
+      "explanation": "Business direction establishes the capabilities technology strategy must enable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-038",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A digital strategy depends on uncertain demand in several new markets. Which investment approach is best?",
+      "options": [
+        "Stage commitments to test assumptions and preserve strategic options",
+        "Fund all market implementations together",
+        "Wait until all market uncertainty disappears",
+        "Choose a fixed architecture before conducting market tests"
+      ],
+      "answer": "Stage commitments to test assumptions and preserve strategic options",
+      "explanation": "Staged commitments permit learning and limit unnecessary irreversible investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-039",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "The enterprise emphasizes operational efficiency but its IT roadmap mainly adds customer features. What should the CIO present?",
+      "options": [
+        "Evidence of roadmap alignment, gaps and trade-offs against strategic goals",
+        "Feature counts and development estimates",
+        "A general argument that innovation always takes priority",
+        "An infrastructure maturity rating"
+      ],
+      "answer": "Evidence of roadmap alignment, gaps and trade-offs against strategic goals",
+      "explanation": "Governance needs traceability from investments to business priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-040",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "An IT strategy proposes replacing every legacy application within three years. What should the board challenge first?",
+      "options": [
+        "Business value assumptions, dependencies, feasibility and transition risk",
+        "The project planning tool selected",
+        "The target development language",
+        "The number of architects allocated"
+      ],
+      "answer": "Business value assumptions, dependencies, feasibility and transition risk",
+      "explanation": "A replacement target requires a defensible rationale and feasible transition.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-041",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "Cost reduction and rapid market entry compete for the same technology resources. What should governance establish?",
+      "options": [
+        "Explicit strategic priorities and criteria for resolving investment trade-offs",
+        "Equal allocations to both objectives",
+        "Separate uncoordinated portfolios",
+        "A universal requirement that every project reduce unit cost"
+      ],
+      "answer": "Explicit strategic priorities and criteria for resolving investment trade-offs",
+      "explanation": "Strategic decision criteria support consistent choices under constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-042",
+      "domain": "Governance",
+      "topic": "Strategy",
+      "question": "A strategic technology roadmap relies on an external assumption that has become invalid. The business objective remains valid. What should happen?",
+      "options": [
+        "Reassess the chosen approach and commitments against the objective",
+        "Revise the business objective to fit the existing roadmap",
+        "Continue all funded work until completion",
+        "Terminate every initiative with external dependencies"
+      ],
+      "answer": "Reassess the chosen approach and commitments against the objective",
+      "explanation": "Strategy should adapt its means when material assumptions change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-043",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "Subsidiaries operate under different cybersecurity obligations. What should enterprise governance establish?",
+      "options": [
+        "Common oversight with jurisdiction-specific requirements and accountable owners",
+        "Headquarters rules as the sole standard regardless of local law",
+        "Only requirements shared by all subsidiaries",
+        "Independent legal interpretations by technology vendors"
+      ],
+      "answer": "Common oversight with jurisdiction-specific requirements and accountable owners",
+      "explanation": "Common oversight can coexist with distinct binding obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-044",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A regulator introduces mandatory reporting of critical IT outages. What should the board require first?",
+      "options": [
+        "An applicability assessment, accountable ownership and implementation gap analysis",
+        "Immediate procurement of monitoring software",
+        "Reports of every outage without examining regulatory scope",
+        "A comprehensive revision of enterprise strategy"
+      ],
+      "answer": "An applicability assessment, accountable ownership and implementation gap analysis",
+      "explanation": "Determine what applies and who is accountable before choosing controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-045",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A supplier claims its security certificate satisfies all contractual information protection obligations. What should governance verify?",
+      "options": [
+        "Certificate scope, covered controls and remaining enterprise responsibilities",
+        "The supplier's certification renewal budget",
+        "Whether all competing suppliers have the same certificate",
+        "The duration of the contract alone"
+      ],
+      "answer": "Certificate scope, covered controls and remaining enterprise responsibilities",
+      "explanation": "Assurance covers a defined scope and does not automatically discharge every obligation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-046",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A business proposes indefinite retention of customer records for possible future analytics. What should govern the decision?",
+      "options": [
+        "Lawful purpose, retention constraints, expected value and exposure",
+        "Storage costs and processing speed alone",
+        "The analytics platform's maximum storage capacity",
+        "The amount of data already collected"
+      ],
+      "answer": "Lawful purpose, retention constraints, expected value and exposure",
+      "explanation": "Information retention must be justified against obligations, value and risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-047",
+      "domain": "Governance",
+      "topic": "Compliance",
+      "question": "A corporate technology policy conflicts with a newly applicable legal requirement. What is the governing body's role?",
+      "options": [
+        "Ensure authoritative interpretation, policy correction and accountable implementation",
+        "Apply the lower-cost requirement",
+        "Wait for the next annual policy review",
+        "Delegate interpretation to the system operator"
+      ],
+      "answer": "Ensure authoritative interpretation, policy correction and accountable implementation",
+      "explanation": "Governance must ensure binding obligations are addressed and conflicting policy corrected.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-048",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "Performance incentives reward release dates but discourage disclosure of emerging technology risks. Which intervention is most effective?",
+      "options": [
+        "Align incentives with transparent risk reporting and sustainable outcomes",
+        "Require more frequent status meetings",
+        "Add a separate risk register to every project",
+        "Increase project manager certification requirements"
+      ],
+      "answer": "Align incentives with transparent risk reporting and sustainable outcomes",
+      "explanation": "Incentives influence behavior; reporting tools cannot by themselves correct concealment pressures.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-049",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "Business leaders regard IT governance as an unnecessary approval layer. What should the governance lead do?",
+      "options": [
+        "Demonstrate decision value and simplify unnecessary friction with stakeholders",
+        "Require all managers to obtain a governance certificate",
+        "Centralize every technology approval",
+        "Expand compliance reporting without changing decisions"
+      ],
+      "answer": "Demonstrate decision value and simplify unnecessary friction with stakeholders",
+      "explanation": "Adoption depends on useful decisions and proportionate processes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-050",
+      "domain": "Governance",
+      "topic": "Culture",
+      "question": "Employees are expected to challenge questionable AI outputs but are penalized for review delays. What should governance change?",
+      "options": [
+        "Leadership expectations and performance incentives",
+        "The AI interface design",
+        "Model retraining frequency alone",
+        "The number of published AI policies"
+      ],
+      "answer": "Leadership expectations and performance incentives",
+      "explanation": "Oversight requires incentives and leadership behavior that support responsible challenge.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-051",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A CIO evaluating suppliers owns shares in one bidder. What should happen?",
+      "options": [
+        "Disclose the conflict and apply independent decision and recusal requirements",
+        "Allow unrestricted participation if the CIO believes the bid is best",
+        "Ask the bidder to offer a larger discount",
+        "Disclose the relationship only after award"
+      ],
+      "answer": "Disclose the conflict and apply independent decision and recusal requirements",
+      "explanation": "Conflict disclosure and appropriate safeguards protect procurement integrity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-052",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A legally permissible workforce analytics proposal raises concerns about fairness and employee trust. What should governance require?",
+      "options": [
+        "Evaluate ethical impacts, stakeholder interests and proportionate safeguards",
+        "Approve solely because no law prohibits it",
+        "Reject all analytics regardless of design",
+        "Delegate ethical decisions to the supplier"
+      ],
+      "answer": "Evaluate ethical impacts, stakeholder interests and proportionate safeguards",
+      "explanation": "Legal compliance does not exhaust governance's ethical responsibilities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-053",
+      "domain": "Governance",
+      "topic": "Ethics",
+      "question": "A sponsor asks that negative performance figures be omitted from a board report to protect funding. What should the governance lead do?",
+      "options": [
+        "Report accurately with context and escalate pressure to misrepresent results",
+        "Replace actual results with revised forecasts",
+        "Delay the report until performance improves",
+        "Report only the favorable measures to the board"
+      ],
+      "answer": "Report accurately with context and escalate pressure to misrepresent results",
+      "explanation": "Governance depends on transparent evidence, including adverse outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-054",
+      "domain": "Governance",
+      "topic": "Alignment",
+      "question": "An engineering tool improves local productivity but duplicates an existing enterprise platform. What should drive approval?",
+      "options": [
+        "Incremental enterprise value, reuse, architecture fit and transition impact",
+        "The engineering team's preference alone",
+        "The initial license price",
+        "The number of additional features"
+      ],
+      "answer": "Incremental enterprise value, reuse, architecture fit and transition impact",
+      "explanation": "Local efficiency must be evaluated against enterprise-wide duplication and cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-055",
+      "domain": "Governance",
+      "topic": "Alignment",
+      "question": "A capability map predates a major enterprise reorganization. Why refresh it before investment prioritization?",
+      "options": [
+        "To trace proposed technology investments to current business needs and dependencies",
+        "To establish project completion dates",
+        "To replace financial appraisal",
+        "To automatically determine asset value"
+      ],
+      "answer": "To trace proposed technology investments to current business needs and dependencies",
+      "explanation": "Current capability mapping supports strategic alignment without replacing investment evaluation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-056",
+      "domain": "Governance",
+      "topic": "Alignment",
+      "question": "A proposed investment supports local goals but conflicts with enterprise integration. What should governance do?",
+      "options": [
+        "Evaluate the competing outcomes and resolve the trade-off through authorized decision rights",
+        "Approve automatically because local benefits are quantified",
+        "Reject all exceptions to the enterprise platform",
+        "Allow IT delivery staff to decide without business input"
+      ],
+      "answer": "Evaluate the competing outcomes and resolve the trade-off through authorized decision rights",
+      "explanation": "Governance resolves competing stakeholder interests at the appropriate level.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-057",
+      "domain": "Governance",
+      "topic": "Planning",
+      "question": "Annual technology budgets are inflexible despite rapidly changing priorities. What should governance establish?",
+      "options": [
+        "Periodic portfolio reassessment and controlled investment reallocation",
+        "Automatic budget increases for every new priority",
+        "Abolition of financial controls for agile teams",
+        "A prohibition on reviewing approved investments"
+      ],
+      "answer": "Periodic portfolio reassessment and controlled investment reallocation",
+      "explanation": "Adaptive planning can retain financial accountability while reallocating resources.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-058",
+      "domain": "Governance",
+      "topic": "Planning",
+      "question": "An ERP replacement and analytics initiatives depend on shared data capabilities. What is most important in strategic planning?",
+      "options": [
+        "Integrated dependencies, sequencing, capacity and transition risks",
+        "Simultaneous approval of every initiative",
+        "Independent business cases without shared dependency analysis",
+        "Selection of all suppliers before dependency mapping"
+      ],
+      "answer": "Integrated dependencies, sequencing, capacity and transition risks",
+      "explanation": "Coordinated planning identifies shared constraints and avoids premature commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-059",
+      "domain": "Governance",
+      "topic": "Planning",
+      "question": "Several proposed products depend on an unproven enterprise platform. What is the best funding approach?",
+      "options": [
+        "Validate platform feasibility and stage dependent commitments",
+        "Fully fund every product because the platform is sponsored centrally",
+        "Require each product to build its own platform",
+        "Evaluate only platform acquisition price"
+      ],
+      "answer": "Validate platform feasibility and stage dependent commitments",
+      "explanation": "Enabling capability uncertainty should be reflected in investment decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-060",
+      "domain": "Governance",
+      "topic": "Stakeholders",
+      "question": "A major digital change affects frontline employees but consultation involves only executives. What is the primary concern?",
+      "options": [
+        "Operational consequences and relevant stakeholder needs may be missing from decisions",
+        "Every employee must personally approve the architecture",
+        "The training budget is necessarily inadequate",
+        "Executive meetings are necessarily too infrequent"
+      ],
+      "answer": "Operational consequences and relevant stakeholder needs may be missing from decisions",
+      "explanation": "Relevant stakeholder participation provides evidence on impacts and adoption.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-061",
+      "domain": "Governance",
+      "topic": "Stakeholders",
+      "question": "Customers demand stronger privacy while sales teams seek wider data access. What should governance facilitate?",
+      "options": [
+        "Balance interests, lawful use, value and acceptable risk",
+        "Automatic priority for sales objectives",
+        "Unrestricted access until customers object",
+        "A technical feasibility decision by database administrators"
+      ],
+      "answer": "Balance interests, lawful use, value and acceptable risk",
+      "explanation": "Governance evaluates stakeholder trade-offs within obligations and risk boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-062",
+      "domain": "Governance",
+      "topic": "Stakeholders",
+      "question": "A platform investment depends on external partners excluded from planning. What should be assessed?",
+      "options": [
+        "Partner incentives, dependencies and ability to enable the intended outcomes",
+        "The partners' preferred coding languages",
+        "Their annual revenue as the sole criterion",
+        "Their meeting attendance alone"
+      ],
+      "answer": "Partner incentives, dependencies and ability to enable the intended outcomes",
+      "explanation": "Ecosystem benefits may depend on partner participation and coordinated incentives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-063",
+      "domain": "Governance",
+      "topic": "Communication",
+      "question": "Board reports contain extensive technical detail but no clear requests for decisions. What should be improved?",
+      "options": [
+        "Outcome, material risk, option and decision-focused executive reporting",
+        "Technical granularity of infrastructure reports",
+        "The number of independent dashboards",
+        "Reporting frequency alone"
+      ],
+      "answer": "Outcome, material risk, option and decision-focused executive reporting",
+      "explanation": "Governance reporting must support informed decisions at the appropriate level.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-064",
+      "domain": "Governance",
+      "topic": "Communication",
+      "question": "Local managers are unaware of revised investment approval limits. What is the most effective correction?",
+      "options": [
+        "Communicate role-specific changes and embed thresholds in approval workflows",
+        "Republish the policy without process changes",
+        "Require annual acknowledgment of the old procedure",
+        "Suspend every local decision indefinitely"
+      ],
+      "answer": "Communicate role-specific changes and embed thresholds in approval workflows",
+      "explanation": "Practical integration and targeted communication enable implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-065",
+      "domain": "Governance",
+      "topic": "Communication",
+      "question": "A strategic announcement describes benefits but conceals major trade-offs. What should leadership communicate?",
+      "options": [
+        "Rationale, assumptions, constraints and decision boundaries",
+        "Only expected benefits until the strategy succeeds",
+        "Every raw technical risk record without context",
+        "Only implementation milestones"
+      ],
+      "answer": "Rationale, assumptions, constraints and decision boundaries",
+      "explanation": "Transparent strategic communication enables informed participation and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-066",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "A merger creates incompatible customer identity platforms. What should drive the target architecture?",
+      "options": [
+        "Business integration needs, transition feasibility, information governance and risk",
+        "The platform with the largest user count",
+        "The acquirer's platform automatically",
+        "Initial migration cost alone"
+      ],
+      "answer": "Business integration needs, transition feasibility, information governance and risk",
+      "explanation": "Architecture should support target capabilities while accounting for transition consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-067",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "Architecture standards are repeatedly waived for the same new delivery pattern. What should the governing body request?",
+      "options": [
+        "Assess standard relevance and accumulated risk from the exceptions",
+        "Authorize all future exceptions automatically",
+        "Ban the new delivery pattern without evaluation",
+        "Eliminate architecture governance"
+      ],
+      "answer": "Assess standard relevance and accumulated risk from the exceptions",
+      "explanation": "Repeated exceptions may indicate outdated standards or growing risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-068",
+      "domain": "Governance",
+      "topic": "Architecture",
+      "question": "A business plans direct integrations with many partners. What architecture concern is most important?",
+      "options": [
+        "Shared interoperability requirements, interface ownership and lifecycle controls",
+        "A single development language across all partners",
+        "The number of direct network links",
+        "The age of the partner's technology stack"
+      ],
+      "answer": "Shared interoperability requirements, interface ownership and lifecycle controls",
+      "explanation": "Sustainable integration requires interface governance and managed dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-069",
+      "domain": "Governance",
+      "topic": "Standards",
+      "question": "A policy requires appropriate protection of sensitive records, but teams interpret it differently. What should governance ensure?",
+      "options": [
+        "Supporting standards translate policy intent into enforceable requirements",
+        "Each team defines its own enterprise risk appetite",
+        "The board configures every system's security settings",
+        "Vendor manuals replace all enterprise policy"
+      ],
+      "answer": "Supporting standards translate policy intent into enforceable requirements",
+      "explanation": "Standards operationalize policy intent while retaining delegated implementation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-070",
+      "domain": "Governance",
+      "topic": "Standards",
+      "question": "A legitimate technology standards exception is requested. What should its record contain?",
+      "options": [
+        "Justification, impact, decision authority, accountable owner and expiry or review conditions",
+        "Only the requester's name and preferred solution",
+        "A permanent exemption from related policies",
+        "The proposed supplier's list price"
+      ],
+      "answer": "Justification, impact, decision authority, accountable owner and expiry or review conditions",
+      "explanation": "Controlled exceptions preserve accountability and enable reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-071",
+      "domain": "Governance",
+      "topic": "Information architecture",
+      "question": "Applications use inconsistent customer identifiers, creating inaccurate reports. What should governance prioritize?",
+      "options": [
+        "Common information definitions, authoritative sources and stewardship",
+        "A dashboard that combines data without reconciliation",
+        "Increasing database capacity",
+        "Independent reporting definitions for each department"
+      ],
+      "answer": "Common information definitions, authoritative sources and stewardship",
+      "explanation": "Consistent semantics and accountable stewardship support trusted enterprise information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-072",
+      "domain": "Governance",
+      "topic": "Information architecture",
+      "question": "An analytical platform integrates datasets with incompatible definitions. What is needed before relying on outputs?",
+      "options": [
+        "Validated semantic mappings, data quality and lineage",
+        "More source systems connected",
+        "Higher query throughput",
+        "A longer supplier support contract"
+      ],
+      "answer": "Validated semantic mappings, data quality and lineage",
+      "explanation": "Data integration alone does not establish information accuracy or meaning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-073",
+      "domain": "Governance",
+      "topic": "Information lifecycle",
+      "question": "An application is retired but its backups contain records under legal retention. What should governance ensure?",
+      "options": [
+        "Approved retention or disposal based on obligations, with verified controls",
+        "Immediate destruction of every backup",
+        "Permanent retention of every backup",
+        "Unapproved transfer to the previous supplier"
+      ],
+      "answer": "Approved retention or disposal based on obligations, with verified controls",
+      "explanation": "Retirement must preserve required records and avoid unnecessary retention.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-074",
+      "domain": "Governance",
+      "topic": "Information ownership",
+      "question": "A data steward is asked to authorize a new commercial use of regulated records. What determines whether approval is appropriate?",
+      "options": [
+        "Delegated authority, information owner responsibility and applicable obligations",
+        "The steward's technical familiarity with the dataset",
+        "The sales team's expected revenue alone",
+        "The number of data quality issues already corrected"
+      ],
+      "answer": "Delegated authority, information owner responsibility and applicable obligations",
+      "explanation": "Operational stewardship does not automatically authorize new information uses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-075",
+      "domain": "Governance",
+      "topic": "Information classification",
+      "question": "A data lake contains records with different sensitivity levels. What should governance require?",
+      "options": [
+        "Accountable classification, enforceable handling rules and validated segregation",
+        "Classification by the least sensitive dataset",
+        "Classification by each consumer after access",
+        "Classification based on storage cost"
+      ],
+      "answer": "Accountable classification, enforceable handling rules and validated segregation",
+      "explanation": "Information protection must reflect sensitivity and actual access boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-076",
+      "domain": "Governance",
+      "topic": "Information lifecycle",
+      "question": "A business requests a copy of an archived dataset for a purpose different from its original collection. What should governance require before release?",
+      "options": [
+        "Verify authorized purpose, applicable constraints and appropriate access and retention controls",
+        "Restore the archive first and assess authorization later",
+        "Treat archived data as exempt from current policy",
+        "Approve use solely because storage costs have already been incurred"
+      ],
+      "answer": "Verify authorized purpose, applicable constraints and appropriate access and retention controls",
+      "explanation": "Archived information remains subject to governance throughout its lifecycle.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-077",
+      "domain": "Resources",
+      "topic": "Sourcing",
+      "question": "A company considers outsourcing a capability central to competitive advantage. What should be evaluated before selecting a provider?",
+      "options": [
+        "Strategic importance, retained capability, dependency risk and lifecycle value",
+        "The provider's implementation speed alone",
+        "Average contract length in the industry",
+        "Supplier hourly rates versus internal wages alone"
+      ],
+      "answer": "Strategic importance, retained capability, dependency risk and lifecycle value",
+      "explanation": "Sourcing affects strategic control and sustainability as well as cost.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-078",
+      "domain": "Resources",
+      "topic": "Sourcing",
+      "question": "Two cloud proposals have similar projected cost but differ in portability. Which factor should govern comparison?",
+      "options": [
+        "Exit feasibility, switching cost and strategic flexibility",
+        "The number of available billing reports",
+        "The sales team's qualifications",
+        "The provider's current customer count alone"
+      ],
+      "answer": "Exit feasibility, switching cost and strategic flexibility",
+      "explanation": "Portability influences future options and dependency exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-079",
+      "domain": "Resources",
+      "topic": "Sourcing",
+      "question": "An underperforming internal service is proposed for outsourcing. What should precede approval?",
+      "options": [
+        "Establish causes, required outcomes and whether outsourcing addresses them",
+        "Set a headcount reduction target irrespective of service quality",
+        "Choose the supplier with the shortest implementation lead time",
+        "Require the provider to inherit every existing procedure"
+      ],
+      "answer": "Establish causes, required outcomes and whether outsourcing addresses them",
+      "explanation": "Outsourcing may inherit existing weaknesses if causes and requirements are not understood.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-080",
+      "domain": "Resources",
+      "topic": "Capacity",
+      "question": "Committed projects exceed scarce security architecture capacity. What should portfolio governance do?",
+      "options": [
+        "Reconcile commitments with capacity and prioritize or resequence work",
+        "Approve all projects and delegate conflicts to project managers",
+        "Assign equal staffing to every project",
+        "Increase architect utilization targets alone"
+      ],
+      "answer": "Reconcile commitments with capacity and prioritize or resequence work",
+      "explanation": "Portfolio-level resource conflicts require explicit priority decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-081",
+      "domain": "Resources",
+      "topic": "Capacity",
+      "question": "Demand is forecast to grow sharply, but infrastructure planning uses only last year's average. What is needed?",
+      "options": [
+        "Demand scenarios, peak requirements and capacity constraints linked to business plans",
+        "A fixed increase derived from historical averages",
+        "A requirement for continuous full utilization",
+        "Procurement of the largest available configuration"
+      ],
+      "answer": "Demand scenarios, peak requirements and capacity constraints linked to business plans",
+      "explanation": "Planning should consider future demand and variability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-082",
+      "domain": "Resources",
+      "topic": "Capacity",
+      "question": "Staff utilization approaches 100% while delivery lead times rise. What should governance investigate?",
+      "options": [
+        "Whether queues, workload and insufficient reserve capacity impair overall throughput",
+        "Whether utilization can be increased further",
+        "Whether every team uses the same time recording system",
+        "Whether reporting deadlines are consistent"
+      ],
+      "answer": "Whether queues, workload and insufficient reserve capacity impair overall throughput",
+      "explanation": "High local utilization can create queues and reduce end-to-end performance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-083",
+      "domain": "Resources",
+      "topic": "Acquisition",
+      "question": "Two proposals meet functional requirements but differ in support and migration arrangements. Which comparison is best?",
+      "options": [
+        "Lifecycle cost, service commitments, transition risk and exit requirements",
+        "Acquisition price alone",
+        "Number of optional features",
+        "Payment schedule similarity"
+      ],
+      "answer": "Lifecycle cost, service commitments, transition risk and exit requirements",
+      "explanation": "Acquisition decisions should account for all relevant costs and risks.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-084",
+      "domain": "Resources",
+      "topic": "Acquisition",
+      "question": "A business requests a new tool despite an existing enterprise license. What should be verified first?",
+      "options": [
+        "Whether the existing capability and entitlement meet the business need",
+        "Whether the new supplier can deliver immediately",
+        "Whether the local budget remains available",
+        "Whether the new interface is preferred"
+      ],
+      "answer": "Whether the existing capability and entitlement meet the business need",
+      "explanation": "Existing resources should be considered before duplicating expenditure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-085",
+      "domain": "Resources",
+      "topic": "Acquisition",
+      "question": "A vendor's savings estimate excludes internal migration work. What should be corrected?",
+      "options": [
+        "Include internal effort, transition costs, support costs and realistic assumptions",
+        "Apply a fixed discount to purchase cost",
+        "Exclude all supplier estimates from assessment",
+        "Use only the existing annual license cost"
+      ],
+      "answer": "Include internal effort, transition costs, support costs and realistic assumptions",
+      "explanation": "A complete appraisal accounts for relevant incremental and lifecycle costs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-086",
+      "domain": "Resources",
+      "topic": "Lifecycle",
+      "question": "An asset inventory records licenses purchased but not actual use or renewal obligations. What is the primary optimization opportunity?",
+      "options": [
+        "Reconcile entitlements, consumption and terms to identify waste and compliance exposure",
+        "Renew all entitlements before measuring consumption",
+        "Track approved vendors instead of deployments",
+        "Measure annual purchase volumes alone"
+      ],
+      "answer": "Reconcile entitlements, consumption and terms to identify waste and compliance exposure",
+      "explanation": "Optimization requires visibility into rights, usage and commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-087",
+      "domain": "Resources",
+      "topic": "Lifecycle",
+      "question": "A critical component reaches end of support in nine months. What should resource planning do?",
+      "options": [
+        "Evaluate replacement, extended support or compensating arrangements against continuity and risk",
+        "Wait until vendor support ends",
+        "Retire immediately without dependency analysis",
+        "Renew all unrelated service contracts"
+      ],
+      "answer": "Evaluate replacement, extended support or compensating arrangements against continuity and risk",
+      "explanation": "Early lifecycle planning enables controlled transition.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-088",
+      "domain": "Resources",
+      "topic": "Lifecycle",
+      "question": "A rarely used legacy application supports annual regulatory reporting. What must be verified before retirement?",
+      "options": [
+        "Reporting dependencies, retention obligations and a validated alternative",
+        "Interactive logins during the previous month alone",
+        "The preferred retirement date of the technical owner",
+        "The age of the programming language"
+      ],
+      "answer": "Reporting dependencies, retention obligations and a validated alternative",
+      "explanation": "Low usage does not establish that business capability is redundant.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-089",
+      "domain": "Resources",
+      "topic": "Competency",
+      "question": "The target operating model is cloud-native, but training focuses entirely on legacy tools. What should governance request?",
+      "options": [
+        "Capability gap assessment and development or sourcing plan aligned with the target model",
+        "More legacy certifications",
+        "Immediate replacement of existing personnel",
+        "Equal training allocations regardless of need"
+      ],
+      "answer": "Capability gap assessment and development or sourcing plan aligned with the target model",
+      "explanation": "Workforce plans should reflect future capability requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-090",
+      "domain": "Resources",
+      "topic": "Competency",
+      "question": "Most engineers hold new certifications but delivery failures persist. What should be assessed?",
+      "options": [
+        "Demonstrated applied competencies and organizational barriers to effective delivery",
+        "Certificate renewal counts",
+        "Average examination fees",
+        "The number of further certifications offered by the same provider"
+      ],
+      "answer": "Demonstrated applied competencies and organizational barriers to effective delivery",
+      "explanation": "Credentials do not by themselves demonstrate applied performance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-091",
+      "domain": "Resources",
+      "topic": "Competency",
+      "question": "A supplier holds almost all knowledge needed to operate a critical platform. What should governance address?",
+      "options": [
+        "Knowledge transfer, retained expertise and tested transition arrangements",
+        "The supplier's staff promotion rules",
+        "The volume of tickets handled by the supplier",
+        "Indefinite contract extension"
+      ],
+      "answer": "Knowledge transfer, retained expertise and tested transition arrangements",
+      "explanation": "Knowledge concentration creates dependency that needs exit and continuity planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-092",
+      "domain": "Resources",
+      "topic": "Contracts",
+      "question": "A supplier meets contractual response targets while users experience repeated disruptions. What should governance request?",
+      "options": [
+        "Review service measures against business outcomes and address gaps",
+        "Renew automatically because targets are met",
+        "Penalize the supplier without checking the contract",
+        "Measure only infrastructure uptime"
+      ],
+      "answer": "Review service measures against business outcomes and address gaps",
+      "explanation": "Narrow contractual measures may fail to reflect intended service value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-093",
+      "domain": "Resources",
+      "topic": "Contracts",
+      "question": "A cloud contract offers discounts for an inflexible multiyear commitment. What should be assessed?",
+      "options": [
+        "Demand uncertainty, unused commitment risk, flexibility and net savings",
+        "Headline discount alone",
+        "Provider annual revenue",
+        "The previous contract's discount alone"
+      ],
+      "answer": "Demand uncertainty, unused commitment risk, flexibility and net savings",
+      "explanation": "Savings depend on actual consumption and future flexibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
+    },
+    {
+      "id": "cgeit-094",
+      "domain": "Resources",
+      "topic": "Contracts",
+      "question": "A provider plans to subcontract a critical operational function. What should governance verify?",
+      "options": [
+        "Contractual authorization, capability, assurance and service continuity",
+        "The subcontractor's location alone",
+        "Changes to the provider's invoice format",
+        "Brand consistency between suppliers"
+      ],
+      "answer": "Contractual authorization, capability, assurance and service continuity",
+      "explanation": "Subcontracting changes dependency and assurance arrangements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ],
+      "blueprintVerified": "2026-12-07"
     }
   ],
   "cisa": [
