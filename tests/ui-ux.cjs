@@ -118,6 +118,26 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('.feedback').count(),0);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);
+   await page.locator('#exit').click();
+   await page.locator('#offlinePrepare').waitFor({state:'visible',timeout:30000});
+   await page.locator('#offlinePrepare').click();
+   await page.waitForFunction(()=>document.querySelector('#offlineStatus').textContent.includes('Offline copy saved'),{},{timeout:120000});
+   assert(await page.locator('#offlineRemove').isVisible());
+   const snapshot=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return new Promise(resolve=>{const c=new MessageChannel();c.port1.onmessage=e=>resolve(e.data);r.active.postMessage({action:'status'},[c.port2])})});
+   assert(snapshot.ok&&snapshot.data.assets>=20);
+   await page.context().setOffline(true);
+   await page.reload({waitUntil:'load'});
+   await page.locator('#resume').waitFor();
+   assert(await page.locator('#offlinePrepare').isDisabled());
+   await page.locator('#resume').click();
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')).pos),1);
+   assert(await page.locator('[data-answer="0"]').isVisible());
+   await page.locator('#exit').click();
+   await page.context().setOffline(false);
+   await page.locator('#offlineRemove').click();
+   await page.waitForFunction(()=>document.querySelector('#offlineRemove').hidden);
+   assert(await page.evaluate(()=>!!localStorage.getItem('certforge.v2')));
+   assert.deepEqual(errors,[]);
    await page.close();
    console.log('PASS UI/UX '+viewport.width+'x'+viewport.height);
   }
