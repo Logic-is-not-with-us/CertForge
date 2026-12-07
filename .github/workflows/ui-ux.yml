@@ -7,6 +7,13 @@ on:
       - 'app-v2.js'
       - 'styles-v2.css'
       - 'index.html'
+      - 'pwa.js'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'icons/**'
+      - 'questions*.js'
+      - 'catalog.js'
+      - 'engine.js'
       - 'tests/ui-ux.cjs'
       - '.github/workflows/ui-ux.yml'
 jobs:
@@ -19,6 +26,8 @@ jobs:
         with:
           node-version: '22'
       - run: node --check app-v2.js
+      - run: node --check pwa.js && node --check sw.js
+      - run: node -e "JSON.parse(require('fs').readFileSync('manifest.webmanifest','utf8'))"
       - run: node --check tests/ui-ux.cjs
       - run: npm install --no-save playwright@1.57.0
       - run: npx playwright install --with-deps chromium
