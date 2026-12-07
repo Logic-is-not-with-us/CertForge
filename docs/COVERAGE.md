@@ -94,3 +94,11 @@ V12 added 1,111 accepted items (CI 47854185012 passed; zero exact duplicates). T
 ## V13 recovery checkpoint
 
 The integrated UI release at `d2f53537fd0bc61b8031cae85178db62ba14bc3f` passed structural and browser CI (run 47869232578): 4,693 accepted additions, one exact duplicate, 8,817 active questions. Two recovery batches add 321 normalized candidates, bringing V13 staged volume to 5,015. The final accepted count is determined by the bulk registry reconciliation; use `node tests/coverage-report.cjs` for live per-track counts. Current exam-blueprint alignment and technical accuracy are not independently established.
+
+## V13 final recovery reconciliation
+
+Verified CI run 47881071846 at `3087381db685b5491364aedfcf0b4b9bf3e7433e`: 5,015 V13 candidates, 5,014 accepted, one exact duplicate rejected, 9,138 active items. Structural and desktop/mobile browser checks passed. Independent technical and semantic duplicate review remains outstanding.
+
+## V14A management acquisition
+
+28 staged CAPM and PgMP practice candidates from the pinned MIT Certilum source. Unsupported exhibits, obvious repeated concepts and the known answer-count mismatch excluded. PRINCE2 source deferred because of version terminology and duplicate concerns. See `imports/V14A-MANIFEST.json`. Final counts pending structural CI.

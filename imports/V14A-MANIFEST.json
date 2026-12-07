@@ -1,0 +1,61 @@
+{
+  "version": "14a",
+  "baseline": "3087381db685b5491364aedfcf0b4b9bf3e7433e",
+  "source": "Certilum/free-certification-practice-questions",
+  "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+  "license": "MIT",
+  "staged": 28,
+  "tracks": [
+    {
+      "track": "capm",
+      "path": "certifications/Project Management Institute/Certified Associate in Project Management/foundation.md",
+      "found": 30,
+      "accepted": 14,
+      "excluded": 16,
+      "sourceIds": [
+        "2",
+        "4",
+        "5",
+        "11",
+        "13",
+        "16",
+        "17",
+        "19",
+        "22",
+        "23",
+        "25",
+        "26",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "track": "pgmp",
+      "path": "certifications/Project Management Institute/Program Management Professional/foundation.md",
+      "found": 30,
+      "accepted": 14,
+      "excluded": 16,
+      "sourceIds": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "13",
+        "14",
+        "16",
+        "17",
+        "19",
+        "21",
+        "23",
+        "25",
+        "26",
+        "29"
+      ]
+    }
+  ],
+  "files": [
+    "questions-licensed-v14a-1.js"
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Selected text-only items; excluded exhibit-dependent items, obvious concept repeats, and CAPM answer-count mismatch. Unmapped domains; independent technical review pending."
+}
