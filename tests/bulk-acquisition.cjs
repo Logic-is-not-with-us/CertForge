@@ -4,8 +4,8 @@ const root=path.join(__dirname,'..'),get=p=>fs.readFileSync(path.join(root,p),'u
 const norm=s=>s.trim().toLowerCase().replace(/\s+/g,' ');
 const licenses=new Set(['MIT','CC-BY-4.0','CC-BY-SA-4.0']);
 function validateSource(q,id){assert(q.id.startsWith(id+'-')&&q.domain&&q.question&&q.explanation&&q.sourceAuthor&&q.sourceId&&q.sourceRevision&&licenses.has(q.sourceLicense)&&q.reviewStatus==='external-unreviewed'&&q.origin==='licensed practice draft','invalid provenance '+q.id);
-assert(Array.isArray(q.options)&&q.options.length>=3&&q.options.length<=8&&new Set(q.options).size===q.options.length&&q.options.every(x=>typeof x==='string'&&x.trim()),'invalid options '+q.id);
-const answers=Array.isArray(q.answer)?q.answer:[q.answer];assert(answers.length>0&&answers.length<q.options.length&&new Set(answers).size===answers.length&&answers.every(x=>q.options.includes(x)),'invalid answer '+q.id);
+const E=require('../engine.js');if(E.structured(q)){assert(E.validStructuredQuestion(q),'invalid structured source item '+q.id);assert(E.correct(q,q.kind==='matching'?q.pairs:q.answer),'invalid structured source key '+q.id);if(q.kind==='ordering')assert.equal(q.answer.length,q.options.length,'incomplete source ordering '+q.id);}else{assert(Array.isArray(q.options)&&q.options.length>=3&&q.options.length<=8&&new Set(q.options).size===q.options.length&&q.options.every(x=>typeof x==='string'&&x.trim()),'invalid options '+q.id);
+const answers=Array.isArray(q.answer)?q.answer:[q.answer];assert(answers.length>0&&answers.length<q.options.length&&new Set(answers).size===answers.length&&answers.every(x=>q.options.includes(x)),'invalid answer '+q.id);}
 assert(/^https:\/\/github\.com\//.test(q.sourceURL)&&/^https:\/\/github\.com\//.test(q.sourceLicenseURL),'invalid source URL '+q.id);
 const licenseFile=q.sourceLicenseURL.split('/blob/main/')[1];assert(licenseFile&&/^docs\/licenses\/[\w.-]+\.txt$/.test(licenseFile)&&fs.existsSync(path.join(root,licenseFile)),'missing license notice '+q.id);
 if(['CC-BY-4.0','CC-BY-SA-4.0'].includes(q.sourceLicense))assert(q.sourceChanges,'missing adaptation statement '+q.id);}
