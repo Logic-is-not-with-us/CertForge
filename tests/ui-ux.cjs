@@ -70,6 +70,14 @@ const server=http.createServer((req,res)=>{
    await page.locator('#end').click();
    await page.locator('#submit').click();
    assert(await page.locator('.resultmetrics').isVisible());
+   assert(await page.locator('.resultinsights').isVisible());
+   assert((await page.locator('.resultinsights').innerText()).includes('Confidence and accuracy'));
+   await page.locator('#reviewStatus').selectOption('incomplete');
+   assert.equal(await page.locator('#reviews details').count(),state.items.length-1);
+   await page.locator('#reviewStatus').selectOption('all');
+   const savedReview=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.history'))[0].review);
+   assert(savedReview.every(v=>Number.isInteger(v.seconds)&&v.seconds>=0&&typeof v.flagged==='boolean'));
+
    await page.locator('#expandReview').click();
    assert.equal(await page.locator('#reviews details[open]').count(),state.items.length);
    await page.locator('#collapseReview').click();
@@ -91,6 +99,17 @@ const server=http.createServer((req,res)=>{
    await page.locator('#discard').click({trial:true});
    await page.locator('#history').click();
    assert(await page.locator('.progressmetrics').isVisible());
+   assert(await page.locator('.certanalytics').isVisible());
+   await page.locator('#progressMode').selectOption('exam');
+   assert.equal(await page.locator('[data-result]').count(),0);
+   await page.locator('#resetAnalytics').click();
+   assert.equal(await page.locator('[data-result]').count(),1);
+   await page.locator('#progressCert').selectOption('itil');
+   assert.equal(await page.locator('[data-result]').count(),1);
+   await page.locator('#progressPeriod').selectOption('7');
+   assert.equal(await page.locator('[data-result]').count(),1);
+   await page.locator('#resetAnalytics').click();
+
    const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#backupLearning').click()]);
    const backup=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
    assert.equal(backup.format,'certforge-learning');
