@@ -8,7 +8,10 @@ window.CATALOG = [
     "minutes": 60,
     "pass": 65,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
-    "note": "Foundation concepts; original practice"
+    "note": "Foundation concepts; original practice",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "strategy",
@@ -19,7 +22,10 @@ window.CATALOG = [
     "minutes": 90,
     "pass": 70,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175",
-    "note": "Open-book official exam"
+    "note": "Open-book official exam",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "transform",
@@ -30,7 +36,10 @@ window.CATALOG = [
     "minutes": 90,
     "pass": 70,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173",
-    "note": "Open-book official exam"
+    "note": "Open-book official exam",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "pmp",
@@ -41,7 +50,15 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.pmi.org/certifications/project-management-pmp",
-    "note": "Official pass threshold undisclosed; mixed item types not yet simulated"
+    "note": "Official pass threshold undisclosed; mixed item types not yet simulated",
+    "practice": null,
+    "format": "mixed",
+    "versionNote": null,
+    "weights": {
+      "People": 33,
+      "Process": 41,
+      "Business environment": 26
+    }
   },
   {
     "id": "cobit",
@@ -52,7 +69,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.isaca.org/store2/product/COBIT7-EXAM",
-    "note": "New version; exam format pending verification"
+    "note": "New version; exam format pending verification",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "cism",
@@ -63,7 +83,10 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.isaca.org/credentialing/cism/cism-exam-content-outline",
-    "note": "November 2026 outline; official scaled scoring not reproduced"
+    "note": "November 2026 outline; official scaled scoring not reproduced",
+    "practice": "https://www.isaca.org/credentialing/cism/cism-practice-quiz",
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "cgeit",
@@ -74,7 +97,10 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline",
-    "note": "Official scaled scoring not reproduced"
+    "note": "Official scaled scoring not reproduced",
+    "practice": "https://www.isaca.org/credentialing/cgeit/practice-quiz",
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "cisa",
@@ -85,7 +111,10 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline",
-    "note": "Official scaled scoring not reproduced"
+    "note": "Official scaled scoring not reproduced",
+    "practice": "https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz",
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "crisc",
@@ -96,7 +125,10 @@ window.CATALOG = [
     "minutes": 240,
     "pass": null,
     "source": "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline",
-    "note": "Official scaled scoring not reproduced"
+    "note": "Official scaled scoring not reproduced",
+    "practice": "https://www.isaca.org/credentialing/crisc/crisc-practice-quiz",
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "cissp",
@@ -107,7 +139,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.isc2.org/certifications/CISSP",
-    "note": "Adaptive official exam; static practice only"
+    "note": "Adaptive official exam; static practice only",
+    "practice": null,
+    "format": "adaptive",
+    "versionNote": "New outline effective 15 April 2027; current bank is not version-reviewed."
   },
   {
     "id": "ccsp",
@@ -118,7 +153,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
-    "note": "Adaptive official exam; static practice only"
+    "note": "Adaptive official exam; static practice only",
+    "practice": null,
+    "format": "adaptive",
+    "versionNote": null
   },
   {
     "id": "iso27001",
@@ -129,7 +167,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer",
-    "note": "Scenario practice; provider format varies"
+    "note": "Scenario practice; provider format varies",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "az104",
@@ -140,7 +181,10 @@ window.CATALOG = [
     "minutes": 100,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-104/",
-    "note": "Static practice; labs and scaled scores not simulated"
+    "note": "Static practice; labs and scaled scores not simulated",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "az305",
@@ -151,7 +195,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-305/",
-    "note": "Static practice"
+    "note": "Static practice",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "sc100",
@@ -162,7 +209,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-100/",
-    "note": "Static practice"
+    "note": "Static practice",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "awspro",
@@ -173,7 +223,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
-    "note": "Verify current exam code before studying"
+    "note": "Verify current exam code before studying",
+    "practice": "https://aws.amazon.com/certification/certification-prep/",
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "awssec",
@@ -184,7 +237,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://aws.amazon.com/certification/certified-security-specialty/",
-    "note": "Verify current exam code before studying"
+    "note": "Verify current exam code before studying",
+    "practice": "https://aws.amazon.com/certification/certification-prep/",
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "secplus",
@@ -195,7 +251,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.comptia.org/certifications/security",
-    "note": "Performance tasks not yet simulated"
+    "note": "Performance tasks not yet simulated",
+    "practice": null,
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "cysa",
@@ -206,7 +265,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.comptia.org/certifications/cybersecurity-analyst",
-    "note": "Performance tasks not yet simulated"
+    "note": "Performance tasks not yet simulated",
+    "practice": null,
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "securityx",
@@ -217,7 +279,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.comptia.org/certifications/securityx",
-    "note": "Performance tasks not yet simulated"
+    "note": "Performance tasks not yet simulated",
+    "practice": null,
+    "format": "mixed",
+    "versionNote": null
   },
   {
     "id": "togaf",
@@ -228,7 +293,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.opengroup.org/certifications/togaf",
-    "note": "Planned architecture track"
+    "note": "Planned architecture track",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "prince2",
@@ -239,7 +307,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.peoplecert.org/",
-    "note": "Planned project management track"
+    "note": "Planned project management track",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "ccnp",
@@ -250,7 +321,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html",
-    "note": "Planned networking track"
+    "note": "Planned networking track",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
   },
   {
     "id": "oscp",
@@ -261,7 +335,10 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.offsec.com/courses/pen-200/",
-    "note": "Planned lab track; multiple choice cannot reproduce practical exam"
+    "note": "Planned lab track; multiple choice cannot reproduce practical exam",
+    "practice": null,
+    "format": "lab",
+    "versionNote": null
   },
   {
     "id": "iso22301",
@@ -272,6 +349,594 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://pecb.com/",
-    "note": "Planned continuity track"
+    "note": "Planned continuity track",
+    "practice": null,
+    "format": "fixed",
+    "versionNote": null
+  },
+  {
+    "id": "itilproduct",
+    "name": "ITIL Product v5",
+    "provider": "PeopleCert",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.peoplecert.org/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "itilservice",
+    "name": "ITIL Service v5",
+    "provider": "PeopleCert",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.peoplecert.org/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "itilexperience",
+    "name": "ITIL Experience v5",
+    "provider": "PeopleCert",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.peoplecert.org/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "capm",
+    "name": "CAPM",
+    "provider": "PMI",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.pmi.org/certifications/certified-associate-capm",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "acp",
+    "name": "PMI-ACP",
+    "provider": "PMI",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.pmi.org/certifications/agile-acp",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "pgmp",
+    "name": "PgMP",
+    "provider": "PMI",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.pmi.org/certifications/program-management-pgmp",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "pfmp",
+    "name": "PfMP",
+    "provider": "PMI",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "scrum",
+    "name": "Professional Scrum Master I",
+    "provider": "Scrum.org",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+    "format": "mixed",
+    "practice": "https://www.scrum.org/open-assessments",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "prince2f",
+    "name": "PRINCE2 Foundation",
+    "provider": "PeopleCert",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.peoplecert.org/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "aaia",
+    "name": "AAIA",
+    "provider": "ISACA",
+    "category": "Governance",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isaca.org/credentialing/aaia",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "cgrc",
+    "name": "CGRC",
+    "provider": "ISC2",
+    "category": "Governance",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isc2.org/certifications/cgrc",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "sscp",
+    "name": "SSCP",
+    "provider": "ISC2",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isc2.org/certifications/sscp",
+    "format": "adaptive",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "csslp",
+    "name": "CSSLP",
+    "provider": "ISC2",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isc2.org/certifications/csslp",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "cc",
+    "name": "Certified in Cybersecurity (CC)",
+    "provider": "ISC2",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isc2.org/certifications/cc",
+    "format": "adaptive",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "issmp",
+    "name": "ISSMP",
+    "provider": "ISC2",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isc2.org/certifications/issmp",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gsec",
+    "name": "GSEC",
+    "provider": "GIAC",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.giac.org/certifications/security-essentials-gsec/",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcih",
+    "name": "GCIH",
+    "provider": "GIAC",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcfa",
+    "name": "GCFA",
+    "provider": "GIAC",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcia",
+    "name": "GCIA",
+    "provider": "GIAC",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "ceh",
+    "name": "CEH",
+    "provider": "EC-Council",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "pentest",
+    "name": "PenTest+",
+    "provider": "CompTIA",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.comptia.org/certifications/pentest",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "network",
+    "name": "Network+",
+    "provider": "CompTIA",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.comptia.org/certifications/network",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "linuxplus",
+    "name": "Linux+",
+    "provider": "CompTIA",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.comptia.org/certifications/linux",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "ccna",
+    "name": "CCNA",
+    "provider": "Cisco",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "ccnpsec",
+    "name": "CCNP Security",
+    "provider": "Cisco",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "ccie",
+    "name": "CCIE Enterprise Infrastructure",
+    "provider": "Cisco",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "rhce",
+    "name": "RHCE",
+    "provider": "Red Hat",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.redhat.com/en/services/certification/rhce",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "rhcsa",
+    "name": "RHCSA",
+    "provider": "Red Hat",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.redhat.com/en/services/certification/rhcsa",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "cka",
+    "name": "Certified Kubernetes Administrator",
+    "provider": "CNCF",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cncf.io/training/certification/cka/",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "cks",
+    "name": "Certified Kubernetes Security Specialist",
+    "provider": "CNCF",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cncf.io/training/certification/cks/",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "ckad",
+    "name": "Certified Kubernetes Application Developer",
+    "provider": "CNCF",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.cncf.io/training/certification/ckad/",
+    "format": "lab",
+    "practice": null,
+    "note": "Practical track; requires a separate lab environment."
+  },
+  {
+    "id": "awsassoc",
+    "name": "AWS Solutions Architect Associate",
+    "provider": "AWS",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "format": "mixed",
+    "practice": "https://aws.amazon.com/certification/certification-prep/",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "awsdevops",
+    "name": "AWS DevOps Engineer Professional",
+    "provider": "AWS",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+    "format": "mixed",
+    "practice": "https://aws.amazon.com/certification/certification-prep/",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcpca",
+    "name": "Google Professional Cloud Architect",
+    "provider": "Google Cloud",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/cloud-architect",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "gcpsec",
+    "name": "Google Professional Cloud Security Engineer",
+    "provider": "Google Cloud",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+    "format": "mixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "az900",
+    "name": "AZ-900 Azure Fundamentals",
+    "provider": "Microsoft",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "az400",
+    "name": "AZ-400 DevOps Engineer",
+    "provider": "Microsoft",
+    "category": "Cloud",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/az-400/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "sc200",
+    "name": "SC-200 Security Operations Analyst",
+    "provider": "Microsoft",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-200/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "sc300",
+    "name": "SC-300 Identity and Access Administrator",
+    "provider": "Microsoft",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-300/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "md102",
+    "name": "MD-102 Endpoint Administrator",
+    "provider": "Microsoft",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "ms102",
+    "name": "MS-102 Microsoft 365 Administrator",
+    "provider": "Microsoft",
+    "category": "Infrastructure",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://learn.microsoft.com/en-us/credentials/exams/ms-102/",
+    "format": "mixed",
+    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "iso27001la",
+    "name": "ISO 27001 Lead Auditor",
+    "provider": "PECB",
+    "category": "Governance",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://pecb.com/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "iso27005",
+    "name": "ISO 27005 Risk Manager",
+    "provider": "PECB",
+    "category": "Governance",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://pecb.com/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "iso20000",
+    "name": "ISO 20000 Lead Implementer",
+    "provider": "PECB",
+    "category": "Management",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://pecb.com/",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
+  },
+  {
+    "id": "isa62443",
+    "name": "ISA/IEC 62443 Cybersecurity",
+    "provider": "ISA",
+    "category": "Security",
+    "count": null,
+    "minutes": null,
+    "pass": null,
+    "source": "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program",
+    "format": "fixed",
+    "practice": null,
+    "note": "Catalog entry; format and bank require review."
   }
 ];
