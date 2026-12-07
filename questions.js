@@ -1825,6 +1825,295 @@ window.BANKS = {
       "answer": "Return them to the product backlog for reassessment and prioritization",
       "explanation": "Incomplete items are not done and should be reconsidered in backlog planning.",
       "origin": "original draft"
+    },
+    {
+      "id": "pmp-011",
+      "domain": "People",
+      "question": "A sponsor frequently gives work directly to individual agile developers, causing the sprint goal to change. What should the project manager do first?",
+      "options": [
+        "Discuss the effect with the sponsor and product owner, then reinforce the agreed intake process",
+        "Tell developers to ignore all sponsor requests",
+        "Add every request to the current sprint immediately",
+        "Escalate the sponsor to the executive committee"
+      ],
+      "answer": "Discuss the effect with the sponsor and product owner, then reinforce the agreed intake process",
+      "explanation": "Address the underlying communication and decision process collaboratively before escalating.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-012",
+      "domain": "People",
+      "question": "An experienced team member leaves unexpectedly during delivery. The remaining team is concerned about unrealistic expectations. What should the project manager do?",
+      "options": [
+        "Facilitate a capacity and skills assessment and agree realistic commitments with stakeholders",
+        "Maintain commitments and demand overtime",
+        "Reassign all work to the most senior remaining member",
+        "Remove the affected deliverables without consulting stakeholders"
+      ],
+      "answer": "Facilitate a capacity and skills assessment and agree realistic commitments with stakeholders",
+      "explanation": "Assess actual capacity and collaboratively renegotiate commitments instead of assuming the team can absorb the loss.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-013",
+      "domain": "People",
+      "question": "A stakeholder in a different region rarely participates because project meetings occur outside local working hours. Which action is most effective?",
+      "options": [
+        "Adapt engagement methods and meeting arrangements to enable meaningful participation",
+        "Remove the stakeholder from the engagement plan",
+        "Send only final decision summaries",
+        "Require the stakeholder to attend every existing meeting"
+      ],
+      "answer": "Adapt engagement methods and meeting arrangements to enable meaningful participation",
+      "explanation": "Engagement plans should reflect stakeholder needs and practical constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-014",
+      "domain": "People",
+      "question": "A team member raises a concern that a proposed AI feature may disadvantage a user group. What should the project manager do?",
+      "options": [
+        "Ensure the concern is assessed with relevant stakeholders and reflected in risk and acceptance decisions",
+        "Defer the concern until after launch",
+        "Remove the team member from the design discussions",
+        "Ask the vendor to make the decision independently"
+      ],
+      "answer": "Ensure the concern is assessed with relevant stakeholders and reflected in risk and acceptance decisions",
+      "explanation": "Ethical concerns should be assessed transparently and incorporated into appropriate governance and delivery decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-015",
+      "domain": "People",
+      "question": "A team consistently waits for the project manager to make minor implementation decisions. What is the best way to improve autonomy?",
+      "options": [
+        "Clarify delegated decision boundaries and coach the team to make decisions within them",
+        "Approve decisions more frequently",
+        "Remove all governance requirements",
+        "Transfer all technical decisions to the sponsor"
+      ],
+      "answer": "Clarify delegated decision boundaries and coach the team to make decisions within them",
+      "explanation": "Empowerment requires clear boundaries and capability, not absence of accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-016",
+      "domain": "Process",
+      "question": "A project has planned value of 120,000 and earned value of 90,000. What is its schedule performance index?",
+      "options": [
+        "0.75",
+        "1.33",
+        "0.25",
+        "30,000"
+      ],
+      "answer": "0.75",
+      "explanation": "SPI is earned value divided by planned value. A result below one indicates less value earned than planned.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-017",
+      "domain": "Process",
+      "question": "A predictive project has two activities on its critical path. One is delayed by three days and has zero float. What should the manager assess first?",
+      "options": [
+        "Impact on the project finish and feasible schedule recovery options",
+        "Whether unrelated activities can start early",
+        "Whether the delay can be removed from the schedule report",
+        "Whether the cost baseline can be increased automatically"
+      ],
+      "answer": "Impact on the project finish and feasible schedule recovery options",
+      "explanation": "A delay on the critical path may delay the project finish unless a feasible response changes the schedule.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-018",
+      "domain": "Process",
+      "question": "A team is estimating a task using optimistic 4 days, most likely 7 days and pessimistic 16 days. What is the PERT weighted estimate?",
+      "options": [
+        "8 days",
+        "9 days",
+        "7 days",
+        "10 days"
+      ],
+      "answer": "8 days",
+      "explanation": "The PERT estimate is (4 + 4×7 + 16)/6 = 8 days.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-019",
+      "domain": "Process",
+      "question": "A hybrid project uses fixed regulatory milestones and iterative product delivery. How should progress be managed?",
+      "options": [
+        "Integrate milestone dependencies with incremental delivery and regular outcome review",
+        "Replace every milestone with a sprint task",
+        "Freeze all product requirements until final acceptance",
+        "Track regulatory and product work separately without dependencies"
+      ],
+      "answer": "Integrate milestone dependencies with incremental delivery and regular outcome review",
+      "explanation": "Hybrid delivery must coordinate fixed constraints and adaptive work rather than treating them as independent projects.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-020",
+      "domain": "Process",
+      "question": "A customer rejects an increment because acceptance criteria were interpreted differently by the team. What should happen next?",
+      "options": [
+        "Clarify acceptance criteria collaboratively and use the feedback to adjust the work",
+        "Dispute the customer's interpretation without discussion",
+        "Mark the increment accepted because development finished",
+        "Change the contract retrospectively to match the delivered feature"
+      ],
+      "answer": "Clarify acceptance criteria collaboratively and use the feedback to adjust the work",
+      "explanation": "Shared understanding of acceptance criteria is necessary for validation; feedback supports correction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-021",
+      "domain": "Process",
+      "question": "An approved procurement contract specifies a delivery date. The supplier proposes a different solution with an earlier date but changed maintenance costs. What should the manager do?",
+      "options": [
+        "Evaluate scope, lifecycle cost, risk and contractual impact through the appropriate decision process",
+        "Accept immediately because the date improves",
+        "Reject without examining the alternative",
+        "Authorize changed costs outside contract governance"
+      ],
+      "answer": "Evaluate scope, lifecycle cost, risk and contractual impact through the appropriate decision process",
+      "explanation": "Procurement changes should be assessed against the full project and contractual impact.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-022",
+      "domain": "Process",
+      "question": "A project has a known risk with an agreed contingency reserve. The risk occurs. How should the manager proceed?",
+      "options": [
+        "Execute the approved response and use reserve according to delegated authority",
+        "Treat contingency as an unauthorized budget overrun",
+        "Use management reserve without checking authority",
+        "Remove the risk from all records before acting"
+      ],
+      "answer": "Execute the approved response and use reserve according to delegated authority",
+      "explanation": "Contingency reserves and response plans exist for identified risks; usage should be recorded and governed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-023",
+      "domain": "Process",
+      "question": "A project team discovers that its performance metrics reward completing low-value tasks first. What should the project manager do?",
+      "options": [
+        "Align measures and prioritization with delivery outcomes and value",
+        "Increase the target number of tasks completed",
+        "Retain the measures because historical comparisons are convenient",
+        "Require all tasks to have equal priority"
+      ],
+      "answer": "Align measures and prioritization with delivery outcomes and value",
+      "explanation": "Measures influence behavior and should reinforce intended outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-024",
+      "domain": "Business environment",
+      "question": "A change in trade restrictions could affect delivery of a project component. What should the project manager do?",
+      "options": [
+        "Assess the external change, update risk responses and communicate implications to governance",
+        "Ignore it until the supplier misses delivery",
+        "Switch suppliers without reviewing contracts",
+        "Increase the budget by the maximum possible amount"
+      ],
+      "answer": "Assess the external change, update risk responses and communicate implications to governance",
+      "explanation": "External changes should be assessed proactively and addressed through appropriate decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-025",
+      "domain": "Business environment",
+      "question": "A sustainability requirement is introduced after the original business case was approved. How should the manager respond?",
+      "options": [
+        "Assess compliance and value implications and incorporate changes through governance",
+        "Treat sustainability as outside the project regardless of requirements",
+        "Remove existing acceptance criteria",
+        "Ask the team to absorb all changes without recording impact"
+      ],
+      "answer": "Assess compliance and value implications and incorporate changes through governance",
+      "explanation": "New requirements may affect business viability, scope and acceptance; they need controlled evaluation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-026",
+      "domain": "Business environment",
+      "question": "A new product launch is delayed, but a smaller release could deliver early customer value within regulatory limits. What should the manager recommend?",
+      "options": [
+        "Evaluate incremental release options with stakeholders and obtain appropriate authorization",
+        "Launch the full product before compliance validation",
+        "Cancel the project because the original launch date was missed",
+        "Wait for every feature regardless of possible interim value"
+      ],
+      "answer": "Evaluate incremental release options with stakeholders and obtain appropriate authorization",
+      "explanation": "Value delivery may be improved through compliant incremental release and informed trade-offs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
+    },
+    {
+      "id": "pmp-027",
+      "domain": "Business environment",
+      "question": "A project sponsor wants to report benefits before operational ownership and measurement arrangements exist. What should the project manager do?",
+      "options": [
+        "Agree benefit ownership, baseline and measurement arrangements before claiming realization",
+        "Report planned benefits as realized",
+        "Ask the development team to own every business outcome indefinitely",
+        "Treat project closure as proof of all benefits"
+      ],
+      "answer": "Agree benefit ownership, baseline and measurement arrangements before claiming realization",
+      "explanation": "Benefits need accountable owners and evidence beyond delivery completion.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/project-management-pmp/new-exam"
+      ]
     }
   ],
   "cobit": [
@@ -2053,6 +2342,448 @@ window.BANKS = {
       "answer": "A lessons-learned review and tracked corrective actions",
       "explanation": "Post-incident learning strengthens response and prevention.",
       "origin": "original draft"
+    },
+    {
+      "id": "cism-009",
+      "domain": "Governance",
+      "question": "A security steering committee receives quarterly control metrics but has no documented decision rights. What is the most useful improvement?",
+      "options": [
+        "Define its mandate, delegated authority and escalation criteria",
+        "Require more frequent control testing",
+        "Assign all decisions to the security operations manager",
+        "Add a detailed incident severity matrix"
+      ],
+      "answer": "Define its mandate, delegated authority and escalation criteria",
+      "explanation": "Governance requires clear authority and accountability. More operational evidence does not resolve uncertainty about who may make decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-010",
+      "domain": "Governance",
+      "question": "A merger introduces a subsidiary subject to stricter data protection requirements. What should the security manager recommend first?",
+      "options": [
+        "Assess the differences in obligations and enterprise security governance before defining integration controls",
+        "Apply the parent company's controls without exception",
+        "Retain all subsidiary systems indefinitely",
+        "Adopt the subsidiary's policies enterprise-wide immediately"
+      ],
+      "answer": "Assess the differences in obligations and enterprise security governance before defining integration controls",
+      "explanation": "The integration strategy must account for applicable obligations and existing governance before choosing a uniform or differentiated control model.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-011",
+      "domain": "Governance",
+      "question": "The business intends to outsource payment processing. Which document is most important for defining retained security responsibilities?",
+      "options": [
+        "A contract and responsibility matrix aligned with enterprise security requirements",
+        "The provider's product roadmap",
+        "The internal incident ticketing guide",
+        "The provider's network topology diagram"
+      ],
+      "answer": "A contract and responsibility matrix aligned with enterprise security requirements",
+      "explanation": "Outsourcing execution does not transfer all accountability; contractual and operational responsibilities must be explicit.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-012",
+      "domain": "Governance",
+      "question": "A proposed security architecture conflicts with enterprise architecture standards. What should the security manager do?",
+      "options": [
+        "Assess business and security implications with architecture governance and resolve the exception through authorized decisions",
+        "Require immediate replacement of the enterprise standard",
+        "Approve the exception independently",
+        "Delay every project using the standard"
+      ],
+      "answer": "Assess business and security implications with architecture governance and resolve the exception through authorized decisions",
+      "explanation": "Security architecture must be aligned with enterprise architecture; exceptions require coordinated and authorized decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-013",
+      "domain": "Governance",
+      "question": "The board asks for a single measure of security programme success. Which is most meaningful?",
+      "options": [
+        "Trend of material risk exposure relative to approved tolerance and business outcomes",
+        "Percentage of security budget spent",
+        "Total count of blocked network connections",
+        "Number of security policies published"
+      ],
+      "answer": "Trend of material risk exposure relative to approved tolerance and business outcomes",
+      "explanation": "Executive measures should communicate risk and outcomes; spending and activity alone do not establish effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-014",
+      "domain": "Risk",
+      "question": "A critical application has a high-severity vulnerability but is isolated and protected by monitored access controls. What should determine remediation priority?",
+      "options": [
+        "Residual risk, including control effectiveness and business impact",
+        "Published severity score alone",
+        "The original installation date",
+        "The vendor's standard patch schedule"
+      ],
+      "answer": "Residual risk, including control effectiveness and business impact",
+      "explanation": "Severity describes technical characteristics; residual exposure in context determines business risk and treatment priority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-015",
+      "domain": "Risk",
+      "question": "A risk assessment uses estimated loss ranges with substantial uncertainty. How should results be communicated to decision makers?",
+      "options": [
+        "Present ranges, assumptions and uncertainty alongside response options",
+        "Report the midpoint as an exact loss prediction",
+        "Exclude uncertain risks from the register",
+        "Replace financial estimates with control counts"
+      ],
+      "answer": "Present ranges, assumptions and uncertainty alongside response options",
+      "explanation": "Transparent uncertainty supports informed risk decisions and avoids false precision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-016",
+      "domain": "Risk",
+      "question": "A vendor reports that a vulnerability cannot be remediated for six months. What is the best next action?",
+      "options": [
+        "Evaluate compensating controls, residual risk and authorized time-bound exceptions",
+        "Accept the risk because remediation is unavailable",
+        "Suspend every service supplied by the vendor",
+        "Remove the vulnerability from monitoring until the fix is released"
+      ],
+      "answer": "Evaluate compensating controls, residual risk and authorized time-bound exceptions",
+      "explanation": "Temporary compensating measures and exceptions need a risk decision, ownership and monitoring.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-017",
+      "domain": "Risk",
+      "question": "A security team identifies an attack scenario affecting two business units with different risk tolerances. What should the manager do?",
+      "options": [
+        "Assess aggregate enterprise exposure and resolve treatment through appropriate governance",
+        "Use the more permissive tolerance automatically",
+        "Use the stricter tolerance without consulting owners",
+        "Split the scenario into unrelated entries"
+      ],
+      "answer": "Assess aggregate enterprise exposure and resolve treatment through appropriate governance",
+      "explanation": "Shared dependencies can create aggregate exposure that requires enterprise-level consideration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-018",
+      "domain": "Risk",
+      "question": "A new analytics platform processes data for a purpose not covered by the initial assessment. What is most important?",
+      "options": [
+        "Reassess security and privacy risks for the changed purpose and data flows",
+        "Reuse the original assessment unchanged",
+        "Ask the supplier to certify the original architecture again",
+        "Increase the amount of logging without evaluating the new purpose"
+      ],
+      "answer": "Reassess security and privacy risks for the changed purpose and data flows",
+      "explanation": "A material change in processing invalidates assumptions in the previous assessment and may change obligations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-019",
+      "domain": "Risk",
+      "question": "A business owner has accepted a documented risk for one year. A new exploitation technique substantially increases likelihood. What should the security manager do?",
+      "options": [
+        "Trigger reassessment and review acceptance with the authorized owner",
+        "Wait until the acceptance expires",
+        "Revoke the owner's authority permanently",
+        "Change the risk score without notifying stakeholders"
+      ],
+      "answer": "Trigger reassessment and review acceptance with the authorized owner",
+      "explanation": "Risk acceptance depends on current assumptions; significant changes require timely reassessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-020",
+      "domain": "Programme",
+      "question": "A security programme is asked to reduce costs by 15%. What should guide reprioritization?",
+      "options": [
+        "Evaluate control contribution to risk reduction, mandatory obligations and business objectives",
+        "Reduce every security control budget equally",
+        "Remove the newest controls first",
+        "Cut monitoring because it produces recurring costs"
+      ],
+      "answer": "Evaluate control contribution to risk reduction, mandatory obligations and business objectives",
+      "explanation": "Risk-based prioritization protects critical outcomes and required controls rather than applying arbitrary reductions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-021",
+      "domain": "Programme",
+      "question": "A company deploys endpoint protection but excludes remote contractors from its coverage. What should the manager establish first?",
+      "options": [
+        "Whether the coverage gap creates unacceptable exposure given access and business requirements",
+        "Whether contractors prefer a different agent",
+        "Whether the endpoint console can display more alerts",
+        "Whether internal employees have completed training"
+      ],
+      "answer": "Whether the coverage gap creates unacceptable exposure given access and business requirements",
+      "explanation": "Coverage decisions should follow risk, access patterns and business requirements, not deployment convenience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-022",
+      "domain": "Programme",
+      "question": "An external assessment finds inconsistent encryption across data stores. Which response best supports a sustainable programme?",
+      "options": [
+        "Establish data protection requirements, ownership, architecture standards and measured remediation",
+        "Encrypt every store with the same key immediately",
+        "Purchase an additional scanner before defining requirements",
+        "Assign the issue exclusively to application developers"
+      ],
+      "answer": "Establish data protection requirements, ownership, architecture standards and measured remediation",
+      "explanation": "Sustainable correction combines risk-based standards, accountable owners and assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-023",
+      "domain": "Programme",
+      "question": "A proposed zero trust initiative contains many products but no target architecture. What should management require?",
+      "options": [
+        "A target security architecture tied to identity, resources, trust boundaries and intended outcomes",
+        "A single purchase order for all products",
+        "A larger implementation team before architecture review",
+        "An inventory of product marketing claims"
+      ],
+      "answer": "A target security architecture tied to identity, resources, trust boundaries and intended outcomes",
+      "explanation": "An architecture integrates capabilities around defined security objectives; products alone do not constitute a programme.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-024",
+      "domain": "Programme",
+      "question": "A security team has implemented a data loss prevention system that blocks legitimate customer transactions. What is the best response?",
+      "options": [
+        "Evaluate control performance and refine rules with business and data owners while preserving the objective",
+        "Disable the system permanently",
+        "Leave rules unchanged until the next audit",
+        "Treat each blocked transaction as confirmed malicious activity"
+      ],
+      "answer": "Evaluate control performance and refine rules with business and data owners while preserving the objective",
+      "explanation": "Control optimization balances protection with legitimate business operation and requires evidence-based tuning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-025",
+      "domain": "Programme",
+      "question": "A cloud provider supplies a SOC report covering infrastructure, but the customer uses a managed application. What should the manager verify?",
+      "options": [
+        "Report scope, complementary customer controls and relevance to the actual service",
+        "Only the auditor's professional title",
+        "The number of pages in the report",
+        "Whether the provider has another certification"
+      ],
+      "answer": "Report scope, complementary customer controls and relevance to the actual service",
+      "explanation": "Assurance is useful only for the scope and controls it actually covers; customer obligations remain.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-026",
+      "domain": "Programme",
+      "question": "A security awareness programme has a very high completion rate, but reporting of suspected phishing remains slow. What change is most appropriate?",
+      "options": [
+        "Measure and improve reporting behavior through targeted exercises and feedback",
+        "Increase the number of mandatory course modules",
+        "Set the completion target to 100%",
+        "Replace all phishing controls with email filtering"
+      ],
+      "answer": "Measure and improve reporting behavior through targeted exercises and feedback",
+      "explanation": "Completion measures participation rather than effective behavior. Target the demonstrated weakness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-027",
+      "domain": "Programme",
+      "question": "A new application handles information classified as restricted. The design team requests a security exception late in development. What should the manager do?",
+      "options": [
+        "Evaluate the exception against classification requirements, residual risk and authorized acceptance",
+        "Approve because the release deadline is close",
+        "Demand cancellation of the entire application",
+        "Require reclassification of the information to fit the design"
+      ],
+      "answer": "Evaluate the exception against classification requirements, residual risk and authorized acceptance",
+      "explanation": "An exception is a governed risk decision, not a way to evade classification requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-028",
+      "domain": "Programme",
+      "question": "A third-party penetration test identifies a vulnerability but the supplier disputes its severity. Which is the best programme response?",
+      "options": [
+        "Validate the finding and assess business exposure jointly before prioritizing remediation",
+        "Require the supplier to accept the tester's rating without review",
+        "Close the finding because the supplier disagrees",
+        "Immediately terminate the testing contract"
+      ],
+      "answer": "Validate the finding and assess business exposure jointly before prioritizing remediation",
+      "explanation": "A validated finding and contextual risk assessment are needed for an informed remediation decision.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-029",
+      "domain": "Incident",
+      "question": "An employee reports that confidential documents were sent to an unintended recipient. Which action should precede external notification decisions?",
+      "options": [
+        "Establish verified facts, affected data and applicable incident escalation requirements",
+        "Notify every customer immediately",
+        "Wait for the recipient to confirm deletion before recording the incident",
+        "Treat all misdirected messages as harmless"
+      ],
+      "answer": "Establish verified facts, affected data and applicable incident escalation requirements",
+      "explanation": "Notification decisions depend on verified scope, obligations and authorized coordination; incident handling should begin promptly.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-030",
+      "domain": "Incident",
+      "question": "A recovery team restores a compromised service from an unverified backup. Which concern should the incident manager address?",
+      "options": [
+        "Validate the restored system's integrity and confirm that compromise has been removed before normal operation",
+        "Increase the backup retention period immediately",
+        "Close the incident because service is available",
+        "Replace the entire recovery team"
+      ],
+      "answer": "Validate the restored system's integrity and confirm that compromise has been removed before normal operation",
+      "explanation": "Availability is not sufficient if compromise persists; recovery must include integrity and security validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-031",
+      "domain": "Incident",
+      "question": "Several departments maintain incompatible incident severity definitions. What is the best corrective action?",
+      "options": [
+        "Agree enterprise classification and escalation criteria linked to business impact",
+        "Require every department to use identical technical alerts",
+        "Assign all low-severity cases to one supplier",
+        "Eliminate severity classification altogether"
+      ],
+      "answer": "Agree enterprise classification and escalation criteria linked to business impact",
+      "explanation": "Consistent impact-based classification enables coordinated prioritization and escalation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-032",
+      "domain": "Incident",
+      "question": "An incident response exercise shows that legal and communications staff cannot be reached outside business hours. What is the best improvement?",
+      "options": [
+        "Define alternate contact paths and test out-of-hours escalation arrangements",
+        "Require the security team to make all legal decisions",
+        "Schedule future exercises only during office hours",
+        "Increase the frequency of endpoint vulnerability scans"
+      ],
+      "answer": "Define alternate contact paths and test out-of-hours escalation arrangements",
+      "explanation": "The exercise exposed an availability dependency in incident governance; tested alternatives are needed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-033",
+      "domain": "Incident",
+      "question": "A suspected compromise affects a third-party managed system. The contract is unclear about evidence access. What should the incident manager do?",
+      "options": [
+        "Invoke agreed escalation channels, preserve available evidence and coordinate authorized access with relevant stakeholders",
+        "Directly access supplier systems without authorization",
+        "Wait for the supplier to finish its own investigation before acting",
+        "Publish an attribution statement immediately"
+      ],
+      "answer": "Invoke agreed escalation channels, preserve available evidence and coordinate authorized access with relevant stakeholders",
+      "explanation": "Incident response must coordinate evidence preservation and legal access without assuming authority over third-party systems.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cism-034",
+      "domain": "Incident",
+      "question": "A serious incident is contained, but an investigation reveals that detection was delayed by missing telemetry. Which corrective action is most useful?",
+      "options": [
+        "Assign ownership for restoring coverage and validate detection with a controlled exercise",
+        "Add the incident to annual statistics only",
+        "Increase retention of the existing incomplete logs",
+        "Close the finding because containment succeeded"
+      ],
+      "answer": "Assign ownership for restoring coverage and validate detection with a controlled exercise",
+      "explanation": "Corrective action should address the detection gap and verify that the improvement actually works.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+      ]
     }
   ],
   "cgeit": [
@@ -2167,6 +2898,278 @@ window.BANKS = {
       "answer": "Lifecycle cost, business criticality, transition risk and strategic fit",
       "explanation": "Resource optimization evaluates trade-offs across lifecycle value and risk.",
       "origin": "original draft"
+    },
+    {
+      "id": "cgeit-009",
+      "domain": "Governance",
+      "question": "A board approves digital investments individually, but has no view of their combined dependencies. What is the most important governance improvement?",
+      "options": [
+        "Establish portfolio-level visibility of value, dependencies, risk and capacity",
+        "Require a more detailed technical design for each investment",
+        "Move every project decision to the infrastructure team",
+        "Review only the largest investment every quarter"
+      ],
+      "answer": "Establish portfolio-level visibility of value, dependencies, risk and capacity",
+      "explanation": "Portfolio oversight enables informed trade-offs and identifies systemic dependencies that individual business cases miss.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-010",
+      "domain": "Governance",
+      "question": "A multinational enterprise delegates technology decisions to subsidiaries. Which governance mechanism best preserves accountability?",
+      "options": [
+        "Define enterprise decision boundaries, minimum requirements and escalation for material exceptions",
+        "Require the parent CIO to approve every local purchase",
+        "Let subsidiaries independently establish enterprise risk appetite",
+        "Use identical technology stacks without regard to local requirements"
+      ],
+      "answer": "Define enterprise decision boundaries, minimum requirements and escalation for material exceptions",
+      "explanation": "Federated governance can preserve local autonomy while establishing enterprise-level boundaries and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-011",
+      "domain": "Governance",
+      "question": "A corporate strategy has changed after a merger, but IT continues to follow its previous roadmap. What should the governing body require?",
+      "options": [
+        "Reassess technology objectives and investment priorities against the revised enterprise strategy",
+        "Accelerate the original roadmap to reduce uncertainty",
+        "Maintain all existing objectives until projects close",
+        "Ask the supplier to determine new priorities"
+      ],
+      "answer": "Reassess technology objectives and investment priorities against the revised enterprise strategy",
+      "explanation": "Governance should ensure technology direction remains aligned with changing enterprise objectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-012",
+      "domain": "Governance",
+      "question": "An internal audit reports that governance committee decisions are rarely followed by accountable actions. What should be addressed first?",
+      "options": [
+        "Decision ownership, tracking and escalation arrangements",
+        "Frequency of presentation updates",
+        "Number of committee members",
+        "Format of the meeting agenda"
+      ],
+      "answer": "Decision ownership, tracking and escalation arrangements",
+      "explanation": "Effective governance depends on accountable implementation and oversight, not merely decisions being recorded.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-013",
+      "domain": "Governance",
+      "question": "A technology steering committee includes only IT managers. What is the greatest concern?",
+      "options": [
+        "Business stakeholder interests and accountability for outcomes may be inadequately represented",
+        "The committee may have too much technical knowledge",
+        "Meeting frequency may be lower than expected",
+        "The committee cannot maintain asset records"
+      ],
+      "answer": "Business stakeholder interests and accountability for outcomes may be inadequately represented",
+      "explanation": "Enterprise technology governance requires stakeholder participation and business ownership, not exclusively technical perspectives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-014",
+      "domain": "Governance",
+      "question": "An enterprise policy requires independent review of major IT investments. A sponsor wants to bypass it for an urgent opportunity. What is the best governance response?",
+      "options": [
+        "Apply an authorized expedited decision process that preserves essential oversight",
+        "Approve the investment informally and document it afterward",
+        "Reject the opportunity solely because the standard process is lengthy",
+        "Delegate the decision to the solution vendor"
+      ],
+      "answer": "Apply an authorized expedited decision process that preserves essential oversight",
+      "explanation": "Governance can adapt process timing while retaining authority, evidence and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-015",
+      "domain": "Resources",
+      "question": "An enterprise has hundreds of applications, many with overlapping functions. What should guide application portfolio rationalization?",
+      "options": [
+        "Business capability contribution, lifecycle cost, dependencies, risk and transition feasibility",
+        "Application age as the sole criterion",
+        "Number of users without considering business criticality",
+        "Preference of the largest software vendor"
+      ],
+      "answer": "Business capability contribution, lifecycle cost, dependencies, risk and transition feasibility",
+      "explanation": "Rationalization should consider strategic fit, total value and migration consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-016",
+      "domain": "Resources",
+      "question": "A cloud migration has reduced capital expenditure but created higher unpredictable operating costs. What should governance request?",
+      "options": [
+        "A lifecycle cost and value assessment with consumption accountability and corrective options",
+        "A return to the previous infrastructure model regardless of benefit",
+        "A report limited to initial migration expenditure",
+        "An equal cloud budget for each department"
+      ],
+      "answer": "A lifecycle cost and value assessment with consumption accountability and corrective options",
+      "explanation": "Resource optimization considers total cost, consumption, accountability and realized value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-017",
+      "domain": "Resources",
+      "question": "A key technology capability is dependent on a single specialist nearing retirement. What should governance prioritize?",
+      "options": [
+        "Succession, knowledge transfer and sustainable capability planning",
+        "A higher individual utilization target",
+        "A temporary increase in the specialist's workload",
+        "Purchase of unrelated automation software"
+      ],
+      "answer": "Succession, knowledge transfer and sustainable capability planning",
+      "explanation": "Human capability is an enterprise resource; concentration risk requires planned continuity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-018",
+      "domain": "Benefits",
+      "question": "A proposed investment promises savings through reduced manual work, but the business plans to retain all staff and increase output. What should governance require?",
+      "options": [
+        "A revised benefit definition and measurable capacity or output outcomes",
+        "Automatic recognition of the original cash savings",
+        "Removal of operational benefits from the business case",
+        "A commitment to reduce headcount regardless of business needs"
+      ],
+      "answer": "A revised benefit definition and measurable capacity or output outcomes",
+      "explanation": "Benefits must reflect the actual mechanism of realization; released capacity is not automatically a cash saving.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-019",
+      "domain": "Benefits",
+      "question": "A digital initiative has already recovered its initial investment. Additional funding is requested for features with uncertain demand. What should guide the decision?",
+      "options": [
+        "Incremental future value, evidence of demand and associated risk",
+        "Past investment return as sufficient justification",
+        "Total historical expenditure on the product",
+        "The original project's completion date"
+      ],
+      "answer": "Incremental future value, evidence of demand and associated risk",
+      "explanation": "Further funding is a new marginal decision and should be justified by expected future benefits.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-020",
+      "domain": "Benefits",
+      "question": "A new platform improves customer satisfaction but increases workload in a downstream support team. What is the most appropriate assessment?",
+      "options": [
+        "Evaluate net enterprise outcomes and unintended impacts across the value stream",
+        "Recognize the customer benefit without considering support costs",
+        "Reject the platform because one team's workload increased",
+        "Count the platform's technical features as a separate benefit"
+      ],
+      "answer": "Evaluate net enterprise outcomes and unintended impacts across the value stream",
+      "explanation": "Benefits realization must account for trade-offs across organizational boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-021",
+      "domain": "Benefits",
+      "question": "A business unit reports that an initiative achieved its target, but the baseline changed halfway through without approval. What should governance request?",
+      "options": [
+        "Reconcile the original and revised baselines, validate the rationale and review benefit evidence",
+        "Accept the latest report because the target was achieved",
+        "Discard all measures and use only qualitative judgment",
+        "Require the original target to remain unchanged forever"
+      ],
+      "answer": "Reconcile the original and revised baselines, validate the rationale and review benefit evidence",
+      "explanation": "Changes to benefit baselines need transparent rationale and evidence to preserve comparability and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-022",
+      "domain": "Risk",
+      "question": "A new digital service depends on an external identity provider used by several other critical services. Which governance issue is most significant?",
+      "options": [
+        "Aggregate concentration risk and impact on enterprise resilience",
+        "Whether each service has a separate internal project manager",
+        "The total number of identity-related licenses",
+        "Whether the provider uses the same programming language"
+      ],
+      "answer": "Aggregate concentration risk and impact on enterprise resilience",
+      "explanation": "Shared dependencies can produce correlated failures, so enterprise risk cannot be assessed service by service alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-023",
+      "domain": "Risk",
+      "question": "An enterprise has adopted a risk framework, but business owners rarely participate in technology risk assessments. What should governance address?",
+      "options": [
+        "Clarify risk ownership and embed business participation in assessment and treatment decisions",
+        "Transfer all technology risks to the security department",
+        "Require auditors to accept residual risks",
+        "Increase the number of technical risk reports without changing ownership"
+      ],
+      "answer": "Clarify risk ownership and embed business participation in assessment and treatment decisions",
+      "explanation": "Technology risks affect business objectives and require participation by accountable business owners.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cgeit-024",
+      "domain": "Risk",
+      "question": "A proposed technology investment is within financial authority but would create exposure above enterprise risk tolerance. Who should decide?",
+      "options": [
+        "The authorized governance or risk acceptance body responsible for that exposure",
+        "The project manager because funding is approved",
+        "The procurement officer because the contract is within budget",
+        "The implementing engineer because the risk is technical"
+      ],
+      "answer": "The authorized governance or risk acceptance body responsible for that exposure",
+      "explanation": "Financial approval does not automatically authorize acceptance of material risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+      ]
     }
   ],
   "cisa": [
@@ -2281,6 +3284,176 @@ window.BANKS = {
       "answer": "The authorization and traceability control may have failed",
       "explanation": "The evidence indicates a change-control exception that requires investigation.",
       "origin": "original draft"
+    },
+    {
+      "id": "cisa-009",
+      "domain": "Audit process",
+      "question": "An audit team plans to rely on an automated report supplied by the application owner. What should be verified before use?",
+      "options": [
+        "Completeness and accuracy of report data and extraction logic",
+        "The report's graphical design",
+        "The application owner's seniority",
+        "Whether the report is produced monthly"
+      ],
+      "answer": "Completeness and accuracy of report data and extraction logic",
+      "explanation": "Reliance on information produced by the entity requires evidence of its reliability for the audit purpose.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-010",
+      "domain": "Audit process",
+      "question": "An auditor previously designed a control that is now in scope for an assurance engagement. What is the appropriate response?",
+      "options": [
+        "Disclose the independence concern and arrange suitable safeguards or reassignment",
+        "Audit the control without disclosure because the auditor knows it well",
+        "Exclude all related processes from every audit",
+        "Ask management to approve the audit opinion"
+      ],
+      "answer": "Disclose the independence concern and arrange suitable safeguards or reassignment",
+      "explanation": "Self-review can impair objectivity; disclosure and appropriate safeguards preserve assurance independence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-011",
+      "domain": "Governance",
+      "question": "A vendor service is critical, but the contract provides no audit rights or assurance reporting. What should the auditor emphasize?",
+      "options": [
+        "The organization's inability to obtain sufficient assurance over outsourced controls",
+        "The supplier's low service price",
+        "The lack of an internal network diagram",
+        "The frequency of vendor account meetings"
+      ],
+      "answer": "The organization's inability to obtain sufficient assurance over outsourced controls",
+      "explanation": "Outsourcing does not eliminate accountability; assurance and contractual access are material governance concerns.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-012",
+      "domain": "Governance",
+      "question": "A technology investment portfolio has no documented criteria for approval. What is the most significant concern?",
+      "options": [
+        "Investments may not be consistently aligned with strategy, value and risk appetite",
+        "Project teams may use different coding styles",
+        "The asset register may include older systems",
+        "There may be too many project status reports"
+      ],
+      "answer": "Investments may not be consistently aligned with strategy, value and risk appetite",
+      "explanation": "Defined investment criteria support transparent, consistent governance decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-013",
+      "domain": "Systems acquisition",
+      "question": "During migration testing, totals match but a sample shows transaction dates changed. What is the best audit response?",
+      "options": [
+        "Assess data conversion integrity, reconciliation design and impact of the date discrepancies",
+        "Conclude migration succeeded because aggregate totals match",
+        "Require all transaction records to be deleted and reloaded immediately",
+        "Review only the source application's performance"
+      ],
+      "answer": "Assess data conversion integrity, reconciliation design and impact of the date discrepancies",
+      "explanation": "Aggregate reconciliation can miss field-level corruption; targeted integrity testing is necessary.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-014",
+      "domain": "Systems acquisition",
+      "question": "A development team can approve its own deployment into production. Which control is most relevant to reduce the risk?",
+      "options": [
+        "Independent authorization or an effective compensating control in the release process",
+        "More frequent developer stand-up meetings",
+        "Additional development storage capacity",
+        "A separate issue tracker for each developer"
+      ],
+      "answer": "Independent authorization or an effective compensating control in the release process",
+      "explanation": "Independent release authorization reduces unauthorized change risk; automation can implement effective segregation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-015",
+      "domain": "Operations",
+      "question": "A backup policy specifies daily backups, and logs show all jobs succeeded. What additional evidence best demonstrates recoverability?",
+      "options": [
+        "Successful representative restoration tests meeting recovery objectives",
+        "A copy of the backup software license",
+        "An inventory of backup storage media",
+        "A monthly report of backup job duration"
+      ],
+      "answer": "Successful representative restoration tests meeting recovery objectives",
+      "explanation": "Successful backups do not establish restorability; testing demonstrates recovery capability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-016",
+      "domain": "Operations",
+      "question": "A critical batch interface reports success despite rejected individual transactions. What should the auditor assess?",
+      "options": [
+        "Exception handling and end-to-end reconciliation of processed records",
+        "Whether the batch started at its scheduled time",
+        "The number of CPU cores used",
+        "The application's screen layout"
+      ],
+      "answer": "Exception handling and end-to-end reconciliation of processed records",
+      "explanation": "A job-level success status can conceal incomplete processing; reconciliation and exceptions are essential.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-017",
+      "domain": "Protection",
+      "question": "An organization uses multifactor authentication for employees but not privileged service administrators. What should the auditor evaluate?",
+      "options": [
+        "Privileged access risk, available authentication controls and compensating safeguards",
+        "Whether employees prefer biometric authentication",
+        "The age of the authentication application",
+        "The number of ordinary user accounts"
+      ],
+      "answer": "Privileged access risk, available authentication controls and compensating safeguards",
+      "explanation": "Higher-impact privileged access requires proportionate authentication and assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-018",
+      "domain": "Protection",
+      "question": "Sensitive production data are copied to a test environment with broader access. What is the most significant concern?",
+      "options": [
+        "Exposure beyond authorized purposes and insufficient data protection in the test environment",
+        "Test scripts may run slower",
+        "The production database may have too many indexes",
+        "Test teams may use a different development methodology"
+      ],
+      "answer": "Exposure beyond authorized purposes and insufficient data protection in the test environment",
+      "explanation": "Data protection follows the information throughout its lifecycle, including nonproduction copies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
     }
   ],
   "crisc": [
@@ -2328,7 +3501,7 @@ window.BANKS = {
     },
     {
       "id": "crisc-004",
-      "domain": "Reporting",
+      "domain": "Response",
       "question": "A key risk indicator crosses a defined threshold. What should happen?",
       "options": [
         "Escalate and evaluate the exposure according to the response plan",
@@ -2384,7 +3557,7 @@ window.BANKS = {
     },
     {
       "id": "crisc-008",
-      "domain": "Reporting",
+      "domain": "Response",
       "question": "Which metric most directly signals increasing risk from unpatched critical systems?",
       "options": [
         "Percentage of critical assets exceeding the approved remediation window",
@@ -2395,6 +3568,142 @@ window.BANKS = {
       "answer": "Percentage of critical assets exceeding the approved remediation window",
       "explanation": "A risk indicator should track exposure relative to an established limit.",
       "origin": "original draft"
+    },
+    {
+      "id": "crisc-009",
+      "domain": "Governance",
+      "question": "A business process owner and IT control owner disagree about who can accept residual risk. What should resolve the disagreement?",
+      "options": [
+        "Documented risk decision authority and escalation rules",
+        "The seniority of the IT control owner",
+        "The control implementation budget",
+        "The preference of the internal auditor"
+      ],
+      "answer": "Documented risk decision authority and escalation rules",
+      "explanation": "Risk acceptance is determined by authorized governance, not control ownership alone.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-010",
+      "domain": "Governance",
+      "question": "A risk appetite statement uses qualitative language but provides no boundaries for operational decisions. What should the risk practitioner recommend?",
+      "options": [
+        "Define actionable tolerances and escalation triggers tied to the appetite",
+        "Replace appetite with a list of every vulnerability",
+        "Ask each control operator to define enterprise tolerance",
+        "Remove qualitative language without defining thresholds"
+      ],
+      "answer": "Define actionable tolerances and escalation triggers tied to the appetite",
+      "explanation": "Operational tolerances translate enterprise appetite into usable decision criteria.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-011",
+      "domain": "Assessment",
+      "question": "An annual loss expectancy estimate assumes a 20% annual chance of a 500,000 loss. What is the estimated annual loss expectancy?",
+      "options": [
+        "100,000",
+        "2,500,000",
+        "400,000",
+        "500,000"
+      ],
+      "answer": "100,000",
+      "explanation": "Expected annual loss is probability multiplied by loss magnitude, subject to the assumptions of the estimate.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-012",
+      "domain": "Assessment",
+      "question": "Two risk scenarios rely on the same critical network service. What should be considered when assessing aggregate exposure?",
+      "options": [
+        "Correlation and common-cause failure, rather than treating risks as independent",
+        "Only the higher individual risk score",
+        "The sum of the control implementation costs",
+        "The age of the network equipment alone"
+      ],
+      "answer": "Correlation and common-cause failure, rather than treating risks as independent",
+      "explanation": "Shared dependencies can increase aggregate exposure through correlated events.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-013",
+      "domain": "Response",
+      "question": "A control was tested successfully once at implementation but has no ongoing monitoring. What is the most appropriate recommendation?",
+      "options": [
+        "Establish risk-based periodic or continuous evidence of operating effectiveness",
+        "Treat initial testing as permanent assurance",
+        "Replace the control solely because monitoring is absent",
+        "Remove the risk from the register"
+      ],
+      "answer": "Establish risk-based periodic or continuous evidence of operating effectiveness",
+      "explanation": "Control operation can degrade; ongoing assurance should be proportionate to the exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-014",
+      "domain": "Response",
+      "question": "A risk dashboard combines measures from units using different severity scales. What should the risk practitioner do first?",
+      "options": [
+        "Normalize definitions and validate comparability before aggregation",
+        "Average all scores as reported",
+        "Use the highest score as the enterprise score",
+        "Remove all units with different scales from reporting"
+      ],
+      "answer": "Normalize definitions and validate comparability before aggregation",
+      "explanation": "Aggregating incompatible scales can create misleading risk conclusions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-015",
+      "domain": "Technology",
+      "question": "A cloud workload uses automatic deployment from a shared repository. What should be assessed as part of technology risk?",
+      "options": [
+        "Source control integrity, deployment authority, secrets and rollback capability",
+        "Only the repository storage consumption",
+        "The programming language's popularity",
+        "The number of deployment notifications"
+      ],
+      "answer": "Source control integrity, deployment authority, secrets and rollback capability",
+      "explanation": "Automated delivery creates a trusted path to production and requires controls over integrity and authorization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
+    },
+    {
+      "id": "crisc-016",
+      "domain": "Technology",
+      "question": "A critical process depends on a machine learning model whose performance degrades over time. Which control is most relevant?",
+      "options": [
+        "Monitoring for drift and performance degradation with defined escalation and retraining criteria",
+        "A one-time review of model accuracy at installation",
+        "Increasing model size regardless of performance",
+        "Disabling all human oversight once deployed"
+      ],
+      "answer": "Monitoring for drift and performance degradation with defined escalation and retraining criteria",
+      "explanation": "Model behavior can change with data and context; ongoing monitoring and governed response are necessary.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
+      ]
     }
   ],
   "cissp": [
@@ -3453,6 +4762,441 @@ window.BANKS = {
       "answer": "Privacy, legal constraints, necessity, access and retention",
       "explanation": "Security architecture must respect privacy and governance requirements.",
       "origin": "original draft"
+    }
+  ],
+  "iso22301": [
+    {
+      "id": "iso22301-001",
+      "domain": "Business impact",
+      "question": "A continuity team must prioritize restoration of business activities. Which analysis provides the primary basis?",
+      "options": [
+        "Business impact analysis of disruption over time and resource dependencies",
+        "Annual IT procurement review",
+        "Network vulnerability scanning",
+        "Employee satisfaction survey"
+      ],
+      "answer": "Business impact analysis of disruption over time and resource dependencies",
+      "explanation": "BIA evaluates the consequences of disruption and informs recovery priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.iso.org/standard/75106.html"
+      ]
+    },
+    {
+      "id": "iso22301-002",
+      "domain": "Strategy",
+      "question": "A critical process needs staff, facilities and an external supplier to operate. What should continuity strategy address?",
+      "options": [
+        "Recovery arrangements for all required dependencies and resources",
+        "Only restoration of the primary application",
+        "Only replacement of office equipment",
+        "Only insurance coverage"
+      ],
+      "answer": "Recovery arrangements for all required dependencies and resources",
+      "explanation": "Continuity requires the capability to resume the activity, not merely its technology.",
+      "origin": "original draft",
+      "references": [
+        "https://www.iso.org/standard/75106.html"
+      ]
+    },
+    {
+      "id": "iso22301-003",
+      "domain": "Exercise",
+      "question": "A tabletop exercise reveals that the designated alternate site cannot accommodate the recovery team. What should the organization do?",
+      "options": [
+        "Record the gap, assign corrective ownership and validate revised arrangements",
+        "Close the exercise as successful because participants attended",
+        "Remove the alternate site from documentation without replacement",
+        "Wait until a real disruption to verify capacity"
+      ],
+      "answer": "Record the gap, assign corrective ownership and validate revised arrangements",
+      "explanation": "Exercises should expose gaps and lead to tracked corrective action.",
+      "origin": "original draft",
+      "references": [
+        "https://www.iso.org/standard/75106.html"
+      ]
+    },
+    {
+      "id": "iso22301-004",
+      "domain": "Recovery",
+      "question": "A business function has an approved recovery time objective of four hours. A recovery exercise takes six hours. What is the appropriate conclusion?",
+      "options": [
+        "The demonstrated recovery capability does not meet the objective",
+        "The objective should automatically become six hours",
+        "The exercise passed because recovery eventually occurred",
+        "The plan should be discarded without investigating causes"
+      ],
+      "answer": "The demonstrated recovery capability does not meet the objective",
+      "explanation": "Recovery capability must be evaluated against approved objectives and improved or formally reconsidered.",
+      "origin": "original draft",
+      "references": [
+        "https://www.iso.org/standard/75106.html"
+      ]
+    },
+    {
+      "id": "iso22301-005",
+      "domain": "Governance",
+      "question": "Who should ensure that the business continuity management system supports organizational objectives?",
+      "options": [
+        "Top management",
+        "Only the disaster recovery technician",
+        "The insurance broker",
+        "The external certification auditor"
+      ],
+      "answer": "Top management",
+      "explanation": "Top management is accountable for leadership and alignment of the management system.",
+      "origin": "original draft",
+      "references": [
+        "https://www.iso.org/standard/75106.html"
+      ]
+    }
+  ],
+  "scrum": [
+    {
+      "id": "scrum-001",
+      "domain": "Scrum accountabilities",
+      "question": "Who is accountable for effective Product Backlog management?",
+      "options": [
+        "Product Owner",
+        "Scrum Master",
+        "Project sponsor",
+        "Developers collectively"
+      ],
+      "answer": "Product Owner",
+      "explanation": "The Product Owner is accountable for Product Backlog management even when delegating work.",
+      "origin": "original draft",
+      "references": [
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    },
+    {
+      "id": "scrum-002",
+      "domain": "Events",
+      "question": "What is the primary purpose of the Sprint Retrospective?",
+      "options": [
+        "Plan ways to increase quality and effectiveness",
+        "Obtain formal acceptance from the sponsor",
+        "Estimate the entire Product Backlog",
+        "Assign tasks for the next Sprint"
+      ],
+      "answer": "Plan ways to increase quality and effectiveness",
+      "explanation": "The retrospective inspects how the team worked and plans improvements.",
+      "origin": "original draft",
+      "references": [
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    },
+    {
+      "id": "scrum-003",
+      "domain": "Artifacts",
+      "question": "An item does not meet the Definition of Done at Sprint end. What happens?",
+      "options": [
+        "It returns to the Product Backlog for future consideration",
+        "It is included in the Increment if most work is complete",
+        "The Sprint must be extended until it is done",
+        "The Product Owner must accept it as completed"
+      ],
+      "answer": "It returns to the Product Backlog for future consideration",
+      "explanation": "Work that fails the Definition of Done is not part of the Increment.",
+      "origin": "original draft",
+      "references": [
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    },
+    {
+      "id": "scrum-004",
+      "domain": "Sprint",
+      "question": "Who can cancel a Sprint if its Sprint Goal becomes obsolete?",
+      "options": [
+        "Product Owner",
+        "Scrum Master",
+        "Any individual developer",
+        "A stakeholder who requested the work"
+      ],
+      "answer": "Product Owner",
+      "explanation": "Only the Product Owner has authority to cancel the Sprint.",
+      "origin": "original draft",
+      "references": [
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    },
+    {
+      "id": "scrum-005",
+      "domain": "Empiricism",
+      "question": "A team discovers at the Daily Scrum that progress toward the Sprint Goal is threatened. What should Developers do?",
+      "options": [
+        "Adapt their plan for the remaining Sprint work",
+        "Wait until the Sprint Review to make changes",
+        "Ask the Scrum Master to assign each task",
+        "Cancel the Sprint automatically"
+      ],
+      "answer": "Adapt their plan for the remaining Sprint work",
+      "explanation": "The Daily Scrum enables Developers to inspect progress and adapt their plan.",
+      "origin": "original draft",
+      "references": [
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    }
+  ],
+  "capm": [
+    {
+      "id": "capm-001",
+      "domain": "Fundamentals",
+      "question": "Which document formally authorizes a project and gives the project manager authority to apply resources?",
+      "options": [
+        "Project charter",
+        "Risk register",
+        "Work breakdown structure",
+        "Issue log"
+      ],
+      "answer": "Project charter",
+      "explanation": "The charter formally authorizes the project and establishes project manager authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-002",
+      "domain": "Predictive",
+      "question": "What is the primary purpose of a work breakdown structure?",
+      "options": [
+        "Decompose project scope into manageable components",
+        "Assign a cost rate to every employee",
+        "Record every stakeholder concern",
+        "Schedule daily meetings"
+      ],
+      "answer": "Decompose project scope into manageable components",
+      "explanation": "A WBS organizes deliverable-oriented project scope hierarchically.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-003",
+      "domain": "Agile",
+      "question": "In an adaptive project, what is the purpose of a prioritized product backlog?",
+      "options": [
+        "Maintain an evolving ordered list of work needed for product improvement",
+        "Freeze requirements for the entire project",
+        "Record completed work only",
+        "Replace all acceptance criteria"
+      ],
+      "answer": "Maintain an evolving ordered list of work needed for product improvement",
+      "explanation": "A backlog supports evolving prioritization and value delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-004",
+      "domain": "Business analysis",
+      "question": "A stakeholder's stated request describes a specific solution rather than the underlying need. What should the analyst do?",
+      "options": [
+        "Investigate the underlying business problem and desired outcomes",
+        "Immediately document the proposed solution as mandatory",
+        "Reject the request because it is solution-oriented",
+        "Select the lowest-cost implementation"
+      ],
+      "answer": "Investigate the underlying business problem and desired outcomes",
+      "explanation": "Understanding needs before committing to a solution improves requirement quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    },
+    {
+      "id": "capm-005",
+      "domain": "Fundamentals",
+      "question": "What distinguishes an issue from a risk in project management?",
+      "options": [
+        "An issue has occurred; a risk is an uncertain future event or condition",
+        "A risk always has a positive outcome; an issue never does",
+        "An issue belongs only to the sponsor",
+        "A risk can never affect schedule"
+      ],
+      "answer": "An issue has occurred; a risk is an uncertain future event or condition",
+      "explanation": "Issues require management of current conditions; risks concern uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.pmi.org/certifications/certified-associate-capm"
+      ]
+    }
+  ],
+  "az900": [
+    {
+      "id": "az900-001",
+      "domain": "Cloud concepts",
+      "question": "Which cloud model provides virtual machines while leaving guest operating system management to the customer?",
+      "options": [
+        "Infrastructure as a service",
+        "Software as a service",
+        "Function as a service in every configuration",
+        "Desktop support as a service"
+      ],
+      "answer": "Infrastructure as a service",
+      "explanation": "IaaS provides infrastructure resources; customers typically manage the guest OS and applications.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-900/"
+      ]
+    },
+    {
+      "id": "az900-002",
+      "domain": "Azure architecture",
+      "question": "Which Azure construct groups related resources for management and lifecycle purposes?",
+      "options": [
+        "Resource group",
+        "Availability zone",
+        "Microsoft Entra user account",
+        "DNS record"
+      ],
+      "answer": "Resource group",
+      "explanation": "A resource group is a logical container for Azure resources.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-900/"
+      ]
+    },
+    {
+      "id": "az900-003",
+      "domain": "Governance",
+      "question": "Which Azure service evaluates whether resources comply with organizational configuration rules?",
+      "options": [
+        "Azure Policy",
+        "Azure Bastion",
+        "Azure DNS",
+        "Azure Files"
+      ],
+      "answer": "Azure Policy",
+      "explanation": "Azure Policy evaluates resource properties against assigned policy definitions.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-900/"
+      ]
+    },
+    {
+      "id": "az900-004",
+      "domain": "Cost",
+      "question": "What is a key benefit of Azure Cost Management?",
+      "options": [
+        "Analyze and monitor cloud spending and budgets",
+        "Automatically guarantee zero cloud expenditure",
+        "Replace all subscription access controls",
+        "Encrypt virtual machine disks"
+      ],
+      "answer": "Analyze and monitor cloud spending and budgets",
+      "explanation": "Cost Management supports visibility and budget monitoring, not automatic elimination of costs.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-900/"
+      ]
+    },
+    {
+      "id": "az900-005",
+      "domain": "Identity",
+      "question": "Which service provides cloud identity and access management for Microsoft services?",
+      "options": [
+        "Microsoft Entra ID",
+        "Azure Storage Explorer",
+        "Azure Virtual Network",
+        "Azure Load Balancer"
+      ],
+      "answer": "Microsoft Entra ID",
+      "explanation": "Microsoft Entra ID manages identities and authentication for cloud resources and applications.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-900/"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "id": "network-001",
+      "domain": "Networking concepts",
+      "question": "A host with address 192.0.2.50/24 needs to communicate with 198.51.100.20. What does it normally use?",
+      "options": [
+        "A default gateway or matching route",
+        "An ARP request for the remote host's MAC across the internet",
+        "A DHCP lease renewal as the sole mechanism",
+        "A local broadcast containing all application traffic"
+      ],
+      "answer": "A default gateway or matching route",
+      "explanation": "Traffic destined outside the local subnet is forwarded according to the routing table.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/network"
+      ]
+    },
+    {
+      "id": "network-002",
+      "domain": "Troubleshooting",
+      "question": "Users can reach a server by IP address but not by its hostname. Which service should be investigated first?",
+      "options": [
+        "DNS",
+        "NTP",
+        "SNMP",
+        "SSH"
+      ],
+      "answer": "DNS",
+      "explanation": "Successful IP connectivity with failed name resolution points first to DNS.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/network"
+      ]
+    },
+    {
+      "id": "network-003",
+      "domain": "Network operations",
+      "question": "Which protocol provides synchronized time for network devices?",
+      "options": [
+        "NTP",
+        "SMTP",
+        "SFTP",
+        "ICMP"
+      ],
+      "answer": "NTP",
+      "explanation": "Consistent time supports troubleshooting, logging and security investigations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/network"
+      ]
+    },
+    {
+      "id": "network-004",
+      "domain": "Security",
+      "question": "Which network configuration separates broadcast domains on a managed switch?",
+      "options": [
+        "VLANs",
+        "Port mirroring",
+        "An additional unmanaged switch",
+        "A longer Ethernet cable"
+      ],
+      "answer": "VLANs",
+      "explanation": "VLANs logically separate Layer 2 broadcast domains.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/network"
+      ]
+    },
+    {
+      "id": "network-005",
+      "domain": "Implementation",
+      "question": "Which protocol automatically assigns IP configuration to clients?",
+      "options": [
+        "DHCP",
+        "DNS",
+        "TLS",
+        "BGP"
+      ],
+      "answer": "DHCP",
+      "explanation": "DHCP leases IP addresses and can provide subnet mask, gateway and DNS options.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/network"
+      ]
     }
   ]
 };
