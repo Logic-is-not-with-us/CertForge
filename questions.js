@@ -673,6 +673,454 @@ window.BANKS = {
       "answer": "Long-term dependency, retained capabilities and contribution to business differentiation",
       "explanation": "Sourcing choices affect strategic control, resilience and differentiation.",
       "origin": "original draft"
+    },
+    {
+      "id": "strategy-009",
+      "domain": "Strategic context",
+      "question": "A bank wants to reduce branch transaction costs by 25% while preserving access for vulnerable customers. Which target best expresses strategic intent?",
+      "options": [
+        "Lower cost per successful transaction while maintaining agreed access and satisfaction levels by customer segment",
+        "Reduce branch headcount by 25% without measuring customer outcomes",
+        "Move all transactions to digital channels by the end of the year",
+        "Increase the number of automated workflows by 25%"
+      ],
+      "answer": "Lower cost per successful transaction while maintaining agreed access and satisfaction levels by customer segment",
+      "explanation": "Strategic objectives should express the intended outcomes and constraints, not commit prematurely to a particular solution.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-010",
+      "domain": "Strategic context",
+      "question": "A hospital is considering replacing its patient scheduling platform. Which activity should precede comparison of vendor proposals?",
+      "options": [
+        "Identify strategic outcomes, regulatory constraints, current capabilities and stakeholder needs",
+        "Select the most scalable technology and then define the objectives",
+        "Estimate implementation costs using the cheapest bidder as a baseline",
+        "Develop a procurement schedule before identifying service constraints"
+      ],
+      "answer": "Identify strategic outcomes, regulatory constraints, current capabilities and stakeholder needs",
+      "explanation": "Understanding context and desired outcomes provides a basis for evaluating solution options.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-011",
+      "domain": "Strategic context",
+      "question": "A competitor launches a low-cost digital offering. The firm's strategy emphasizes premium support. How should leadership respond?",
+      "options": [
+        "Evaluate whether the market shift changes the value proposition and test alternatives before committing",
+        "Match the competitor's price across the portfolio immediately",
+        "Maintain the original offer without examining customer behavior",
+        "Replace all existing support channels with self-service"
+      ],
+      "answer": "Evaluate whether the market shift changes the value proposition and test alternatives before committing",
+      "explanation": "A competitor's action is a signal to examine strategic assumptions, not automatically imitate its choices.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-012",
+      "domain": "Strategic context",
+      "question": "An organization defines digital leadership as a strategic ambition but each department interprets it differently. What would most improve alignment?",
+      "options": [
+        "Translate the ambition into agreed outcomes, decision principles and measurable priorities",
+        "Ask each department to submit its own independent technology roadmap",
+        "Publish the ambition more frequently in corporate communications",
+        "Centralize all implementation decisions with the chief information officer"
+      ],
+      "answer": "Translate the ambition into agreed outcomes, decision principles and measurable priorities",
+      "explanation": "Clear strategic intent links ambition to coordinated decisions and meaningful outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-013",
+      "domain": "Strategy development",
+      "question": "Three prospective initiatives are scored equally on expected financial return. One is reversible, one has substantial regulatory uncertainty, and one depends on a scarce specialist. What is the best next step?",
+      "options": [
+        "Compare risk-adjusted value, dependencies, option flexibility and resource demands",
+        "Approve the first proposal received because returns are equal",
+        "Fund all three at the same level without evaluating capacity",
+        "Select the one with the shortest implementation schedule only"
+      ],
+      "answer": "Compare risk-adjusted value, dependencies, option flexibility and resource demands",
+      "explanation": "Investment decisions require evaluation of uncertainty and feasibility as well as expected value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-014",
+      "domain": "Strategy development",
+      "question": "A strategy workshop reveals conflicting objectives: faster releases and lower production failure rates. Which approach is most useful?",
+      "options": [
+        "Define shared outcome targets and identify capabilities that improve speed and reliability together",
+        "Require the operations team to approve every line of code",
+        "Give product teams unrestricted production access to maximize speed",
+        "Alternate the dominant objective every quarter without joint measures"
+      ],
+      "answer": "Define shared outcome targets and identify capabilities that improve speed and reliability together",
+      "explanation": "Strategic trade-offs can be addressed through capabilities such as reliable automated delivery and shared accountability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-015",
+      "domain": "Strategy development",
+      "question": "A company has chosen a strategic direction but implementation costs remain uncertain. What is the best use of a small experimental investment?",
+      "options": [
+        "Test the assumptions most likely to change the decision before larger commitments",
+        "Build a complete substitute platform to demonstrate commitment",
+        "Use the investment primarily to generate positive publicity",
+        "Spend it on a detailed long-term plan without testing assumptions"
+      ],
+      "answer": "Test the assumptions most likely to change the decision before larger commitments",
+      "explanation": "Experiments can reduce material uncertainty and preserve options.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-016",
+      "domain": "Strategy development",
+      "question": "A new service strategy requires a capability the enterprise has never possessed. What should be considered before committing to an internal build?",
+      "options": [
+        "Compare building, sourcing and partnering against strategic importance, time, risk and sustainability",
+        "Assume internal delivery is always cheaper over the service lifecycle",
+        "Outsource by default because external specialists exist",
+        "Delay the strategy until all internal capability gaps have closed"
+      ],
+      "answer": "Compare building, sourcing and partnering against strategic importance, time, risk and sustainability",
+      "explanation": "Build, buy and partner decisions should consider strategic differentiation and capability constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-017",
+      "domain": "Operating model",
+      "question": "A product team receives responsibility for outcomes but procurement, funding and release approval remain disconnected. Which change is most likely to improve execution?",
+      "options": [
+        "Redesign cross-functional decision rights and supporting processes around product outcomes",
+        "Rename the product team a transformation office",
+        "Give the team an annual output quota without revising approvals",
+        "Increase the frequency of status reporting to existing departments"
+      ],
+      "answer": "Redesign cross-functional decision rights and supporting processes around product outcomes",
+      "explanation": "Product accountability requires enabling authority, resources and coordinated dependencies.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-018",
+      "domain": "Operating model",
+      "question": "An enterprise uses both commodity infrastructure services and customer-facing digital products. Which governance model is most appropriate?",
+      "options": [
+        "Adapt autonomy and controls to the nature, risk and strategic role of each service",
+        "Apply an identical governance process to every decision regardless of impact",
+        "Delegate all product and infrastructure decisions to external suppliers",
+        "Manage all services solely through project closure criteria"
+      ],
+      "answer": "Adapt autonomy and controls to the nature, risk and strategic role of each service",
+      "explanation": "Different operating contexts benefit from proportionate governance rather than uniformity.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-019",
+      "domain": "Operating model",
+      "question": "A shared platform team is measured on utilization; its product-team customers need rapid self-service. What should leaders change first?",
+      "options": [
+        "Agree shared measures for platform value, responsiveness and sustainable capacity",
+        "Maximize platform utilization even if customer delivery slows",
+        "Transfer platform engineers to each product team without analysis",
+        "Increase mandatory reporting on platform ticket volume"
+      ],
+      "answer": "Agree shared measures for platform value, responsiveness and sustainable capacity",
+      "explanation": "Local measures can create incentives that conflict with end-to-end value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-020",
+      "domain": "Operating model",
+      "question": "A business wants to move from project funding to persistent product funding. Which is an essential design consideration?",
+      "options": [
+        "How to review ongoing product outcomes and reallocate investment over time",
+        "How to permanently protect each team's budget from review",
+        "How to eliminate financial governance once product teams exist",
+        "How to convert every incident into an individual project"
+      ],
+      "answer": "How to review ongoing product outcomes and reallocate investment over time",
+      "explanation": "Persistent funding still requires portfolio-level review, accountability and reallocation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-021",
+      "domain": "Risk and resilience",
+      "question": "A proposed transformation introduces one identity platform across all regions. Which strategic risk deserves particular attention?",
+      "options": [
+        "Concentration of failure and compromise, including fallback and recovery capability",
+        "The initial training cost alone",
+        "The number of identity-related product features",
+        "Whether all regions use identical brand colors"
+      ],
+      "answer": "Concentration of failure and compromise, including fallback and recovery capability",
+      "explanation": "Shared strategic platforms may create systemic dependencies requiring resilience design.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-022",
+      "domain": "Risk and resilience",
+      "question": "A board accepts a defined level of technology risk in order to enter a new market. How should the strategy reflect this?",
+      "options": [
+        "Set explicit decision boundaries, monitoring triggers and risk-accountability arrangements",
+        "Treat risk appetite as a permanent exemption from controls",
+        "Let each team independently decide acceptable exposure",
+        "Remove the market initiative from risk reporting until launch"
+      ],
+      "answer": "Set explicit decision boundaries, monitoring triggers and risk-accountability arrangements",
+      "explanation": "Risk appetite guides decisions and monitoring; it does not eliminate governance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-023",
+      "domain": "Risk and resilience",
+      "question": "A supplier offers an attractive long-term discount in exchange for exclusive use of its platform. What is the strongest strategic concern?",
+      "options": [
+        "Loss of future flexibility and dependency relative to expected savings",
+        "Whether the discount is greater than last year's price increase",
+        "The supplier's immediate installation schedule",
+        "Whether competitors have signed similar contracts"
+      ],
+      "answer": "Loss of future flexibility and dependency relative to expected savings",
+      "explanation": "Total value includes switching options, resilience, exit terms and long-term dependency.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-024",
+      "domain": "Risk and resilience",
+      "question": "An AI-supported service performs well in pilot testing but its outputs vary by demographic and operational context. What is the best strategic decision?",
+      "options": [
+        "Define acceptable performance and risk boundaries, test affected groups and stage deployment with oversight",
+        "Scale rapidly because average performance exceeds the pilot target",
+        "Reject the entire service without assessing alternative designs",
+        "Allow local teams to decide safeguards without enterprise accountability"
+      ],
+      "answer": "Define acceptable performance and risk boundaries, test affected groups and stage deployment with oversight",
+      "explanation": "Responsible deployment considers variation, material harms, assurance and governance.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-025",
+      "domain": "Measurement",
+      "question": "A strategic objective is to shorten time to customer value. Which measure is most suitable?",
+      "options": [
+        "Elapsed time from validated customer need to realized benefit",
+        "Number of development tasks completed per sprint",
+        "Average CPU utilization of the delivery platform",
+        "Annual number of investment committee meetings"
+      ],
+      "answer": "Elapsed time from validated customer need to realized benefit",
+      "explanation": "A flow and outcome measure better represents the strategic objective than activity counts.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-026",
+      "domain": "Measurement",
+      "question": "A dashboard shows customer satisfaction improved after a digital investment, but no baseline or other influences were recorded. What should leadership conclude?",
+      "options": [
+        "The change is encouraging but attribution and benefit magnitude need stronger evidence",
+        "The full improvement must be credited to the digital investment",
+        "The investment failed because attribution is imperfect",
+        "All future investments should use customer satisfaction as their only measure"
+      ],
+      "answer": "The change is encouraging but attribution and benefit magnitude need stronger evidence",
+      "explanation": "Benefit evidence should distinguish observed outcomes from causal claims.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-027",
+      "domain": "Measurement",
+      "question": "A leading indicator improves while the desired lagging outcome remains unchanged. What is the best interpretation?",
+      "options": [
+        "Investigate the causal relationship, timing and possible unintended effects",
+        "Replace the lagging indicator with the leading indicator",
+        "Conclude that the strategy has succeeded",
+        "Immediately abandon the leading indicator and associated initiative"
+      ],
+      "answer": "Investigate the causal relationship, timing and possible unintended effects",
+      "explanation": "Leading indicators are hypotheses about future outcomes and should be validated.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-028",
+      "domain": "Measurement",
+      "question": "An initiative has achieved its original adoption target, but operating costs exceed the business case. What should the portfolio body do?",
+      "options": [
+        "Review actual benefits, total costs and options for improving or ending the investment",
+        "Continue indefinitely because adoption met target",
+        "Terminate immediately without assessing switching cost",
+        "Increase the adoption target to compensate for overspending"
+      ],
+      "answer": "Review actual benefits, total costs and options for improving or ending the investment",
+      "explanation": "Portfolio review should consider realized value and future marginal decisions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-029",
+      "domain": "Portfolio",
+      "question": "A new regulatory obligation displaces capacity from several discretionary initiatives. Which approach is most appropriate?",
+      "options": [
+        "Reassess the portfolio against mandatory obligations, strategic contribution and capacity",
+        "Ask every initiative to reduce its scope by the same percentage",
+        "Treat regulatory work as outside the portfolio and maintain all commitments",
+        "Prioritize only initiatives with the highest sunk cost"
+      ],
+      "answer": "Reassess the portfolio against mandatory obligations, strategic contribution and capacity",
+      "explanation": "Portfolio governance must allocate limited resources across changing constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-030",
+      "domain": "Portfolio",
+      "question": "An initiative has spent 70% of its budget and evidence suggests its remaining benefits are unlikely to justify further investment. What should guide continuation?",
+      "options": [
+        "Expected future value, remaining cost and risk, including exit consequences",
+        "The amount already spent as the principal reason to continue",
+        "The original business case regardless of new information",
+        "The need to keep every approved initiative active"
+      ],
+      "answer": "Expected future value, remaining cost and risk, including exit consequences",
+      "explanation": "Sunk costs are not a reason to continue an unviable investment; future consequences matter.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-031",
+      "domain": "Portfolio",
+      "question": "Two programmes depend on the same platform capability. Each has independently budgeted a different implementation. What should leadership do?",
+      "options": [
+        "Evaluate shared capability design, sequencing and ownership before allocating duplicate investment",
+        "Approve both independently to avoid programme interference",
+        "Force one programme to abandon its goals without evaluating alternatives",
+        "Wait until both implementations are complete to compare them"
+      ],
+      "answer": "Evaluate shared capability design, sequencing and ownership before allocating duplicate investment",
+      "explanation": "Portfolio-level visibility can reduce duplication and manage dependencies.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-032",
+      "domain": "Portfolio",
+      "question": "A strategy includes many desirable objectives but operational leaders cannot identify which take precedence. What is the most important improvement?",
+      "options": [
+        "Establish explicit priorities and decision rules for conflicting objectives",
+        "Add detailed delivery schedules to every objective",
+        "Increase the total number of strategic objectives",
+        "Delegate the priority decision to whichever supplier is available"
+      ],
+      "answer": "Establish explicit priorities and decision rules for conflicting objectives",
+      "explanation": "Strategy requires choices, especially under resource constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-033",
+      "domain": "Strategic execution",
+      "question": "A strategic programme is planned in annual phases despite volatile customer demand. Which adaptation best preserves governance while improving responsiveness?",
+      "options": [
+        "Use shorter review cycles and incrementally funded decisions against strategic outcomes",
+        "Remove budget and risk controls from all programme activities",
+        "Retain annual releases but add daily executive status meetings",
+        "Require every team to follow an identical detailed annual plan"
+      ],
+      "answer": "Use shorter review cycles and incrementally funded decisions against strategic outcomes",
+      "explanation": "Adaptive execution can preserve outcome accountability while reducing commitment under uncertainty.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-034",
+      "domain": "Strategic execution",
+      "question": "A pilot succeeds in a region with unusually high digital literacy. What should the strategy team do before broader rollout?",
+      "options": [
+        "Test whether results generalize across different user groups and operational conditions",
+        "Assume the same results will occur in every region",
+        "Discard the pilot because it was not globally representative",
+        "Require all regions to use the pilot's exact staffing model"
+      ],
+      "answer": "Test whether results generalize across different user groups and operational conditions",
+      "explanation": "A positive pilot provides evidence within its context; scaling needs validation of assumptions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-035",
+      "domain": "Strategic execution",
+      "question": "Executive sponsorship is strong but departments maintain conflicting performance incentives. Which intervention is most likely to improve alignment?",
+      "options": [
+        "Adjust performance objectives and governance to support shared strategic outcomes",
+        "Increase motivational communications without changing incentives",
+        "Create separate success definitions for every department",
+        "Require the transformation office to perform all departmental work"
+      ],
+      "answer": "Adjust performance objectives and governance to support shared strategic outcomes",
+      "explanation": "Incentives and decision mechanisms influence behavior more directly than statements alone.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-036",
+      "domain": "Strategic execution",
+      "question": "A mature digital service faces falling demand because customer needs have changed. What should strategy management evaluate?",
+      "options": [
+        "Repositioning, redesign or retirement based on future value and transition impact",
+        "Continue the service unchanged because it has historically succeeded",
+        "Increase the number of service features regardless of need",
+        "Withdraw the service immediately without considering consumers"
+      ],
+      "answer": "Repositioning, redesign or retirement based on future value and transition impact",
+      "explanation": "Strategy should manage services throughout their lifecycle, including decline and retirement.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-037",
+      "domain": "Leadership",
+      "question": "Two executives disagree about whether digital capabilities should be centralized or federated. What should facilitate the decision?",
+      "options": [
+        "Compare business needs, economies of scale, risk, local responsiveness and accountability",
+        "Select the preference of the executive with the largest department",
+        "Choose full centralization because it is easier to diagram",
+        "Allow both models indefinitely without clarifying interfaces"
+      ],
+      "answer": "Compare business needs, economies of scale, risk, local responsiveness and accountability",
+      "explanation": "Operating model choices should follow context and strategic outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-038",
+      "domain": "Leadership",
+      "question": "A team reports adverse results from an approved innovation experiment. What is the best leadership response?",
+      "options": [
+        "Assess the learning, refine the hypothesis and decide whether to continue or stop",
+        "Demand a positive outcome before releasing further evidence",
+        "Punish the team for departing from its forecast",
+        "Continue funding automatically to show commitment to innovation"
+      ],
+      "answer": "Assess the learning, refine the hypothesis and decide whether to continue or stop",
+      "explanation": "Innovation requires disciplined experimentation and psychological safety.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-039",
+      "domain": "Ecosystem",
+      "question": "A platform business depends on independent partners to deliver customer value. What should its strategy address?",
+      "options": [
+        "Partner incentives, standards, shared outcomes and governance of dependencies",
+        "Only internal application development milestones",
+        "Elimination of all partner decision authority",
+        "Separate metrics that ignore cross-partner outcomes"
+      ],
+      "answer": "Partner incentives, standards, shared outcomes and governance of dependencies",
+      "explanation": "Ecosystem value depends on coordination and aligned incentives across organizational boundaries.",
+      "origin": "original draft"
+    },
+    {
+      "id": "strategy-040",
+      "domain": "Ecosystem",
+      "question": "A service provider plans to discontinue an integration used by several partners. What is the most appropriate strategic approach?",
+      "options": [
+        "Assess ecosystem impact, alternatives, transition timing and communications before deciding",
+        "Remove the integration as soon as internal usage declines",
+        "Maintain it indefinitely without evaluating cost or strategic relevance",
+        "Tell partners only after technical shutdown"
+      ],
+      "answer": "Assess ecosystem impact, alternatives, transition timing and communications before deciding",
+      "explanation": "Service decisions should account for partner dependencies and transition consequences.",
+      "origin": "original draft"
     }
   ],
   "transform": [
@@ -786,6 +1234,454 @@ window.BANKS = {
       ],
       "answer": "Transparent learning and evidence-based adjustment",
       "explanation": "Psychological safety and learning support effective adaptation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-009",
+      "domain": "Transformation direction",
+      "question": "A retailer wants to transform fulfillment from batch processing to continuous flow. What should the sponsor establish before selecting technology?",
+      "options": [
+        "Desired customer and business outcomes, current constraints and success criteria",
+        "A preferred automation vendor and implementation deadline",
+        "A detailed future organization chart without process evidence",
+        "A list of all current software licenses"
+      ],
+      "answer": "Desired customer and business outcomes, current constraints and success criteria",
+      "explanation": "Transformation direction starts with outcomes and a diagnosis of the current environment.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-010",
+      "domain": "Transformation direction",
+      "question": "A transformation programme was approved primarily because competitors are investing in AI. What should leadership do before scaling?",
+      "options": [
+        "Clarify the business problem and test the assumptions connecting AI capability to measurable value",
+        "Increase funding to match the largest competitor's budget",
+        "Create an AI team and let it define value independently",
+        "Commit to deployment across every department"
+      ],
+      "answer": "Clarify the business problem and test the assumptions connecting AI capability to measurable value",
+      "explanation": "Transformation should be justified by business outcomes rather than technological fashion.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-011",
+      "domain": "Transformation direction",
+      "question": "A transformation team defines success as completing 12 migration projects. Which refinement is most useful?",
+      "options": [
+        "Specify the operational and customer outcomes those migrations should enable",
+        "Increase the target to 15 projects",
+        "Require each project to create a final presentation",
+        "Measure only whether projects close by the planned dates"
+      ],
+      "answer": "Specify the operational and customer outcomes those migrations should enable",
+      "explanation": "Migration completion is an output; transformation value is demonstrated by outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-012",
+      "domain": "Transformation direction",
+      "question": "A planned change affects a process already meeting customer needs. The proposed solution is materially more expensive. What should the transformation leader do?",
+      "options": [
+        "Validate the need and compare incremental value against costs and risks",
+        "Proceed because transformation must involve visible change",
+        "Replace the existing process before assessing alternatives",
+        "Treat the current process performance as irrelevant"
+      ],
+      "answer": "Validate the need and compare incremental value against costs and risks",
+      "explanation": "Transformation should focus on value and retain what works.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-013",
+      "domain": "Assessment",
+      "question": "Different teams describe the same current workflow in incompatible ways. Which approach gives the best baseline?",
+      "options": [
+        "Observe actual work, map the end-to-end flow and reconcile evidence with stakeholders",
+        "Use the longest existing procedure document as the authoritative account",
+        "Ask the sponsor to select one team's description",
+        "Measure each team separately without examining handoffs"
+      ],
+      "answer": "Observe actual work, map the end-to-end flow and reconcile evidence with stakeholders",
+      "explanation": "A shared evidence-based baseline reveals variation and cross-team constraints.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-014",
+      "domain": "Assessment",
+      "question": "A service experiences long waiting times even though each processing step is fast. What should the team examine?",
+      "options": [
+        "Queues, handoffs, work-in-progress and constraints across the value stream",
+        "The speed of the fastest processing step",
+        "The number of procedures available on the intranet",
+        "The individual performance ranking of each operator"
+      ],
+      "answer": "Queues, handoffs, work-in-progress and constraints across the value stream",
+      "explanation": "End-to-end delay often results from waiting and coordination rather than processing speed.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-015",
+      "domain": "Assessment",
+      "question": "A maturity assessment reveals a capability gap but the capability is not necessary for strategic outcomes. What should the transformation team do?",
+      "options": [
+        "Prioritize capabilities based on intended outcomes and risk rather than maximizing every score",
+        "Fund every capability until all maturity scores are equal",
+        "Reject the assessment as irrelevant to transformation",
+        "Set maximum maturity as the mandatory goal for all teams"
+      ],
+      "answer": "Prioritize capabilities based on intended outcomes and risk rather than maximizing every score",
+      "explanation": "A maturity score is a means to improvement, not an end in itself.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-016",
+      "domain": "Assessment",
+      "question": "A team measures current error rates only during a low-volume period. What should it do before using those data as a baseline?",
+      "options": [
+        "Include representative operating conditions and document limitations",
+        "Treat the current rate as universally representative",
+        "Adjust future targets to match the low-volume sample",
+        "Discard baseline measurement and use qualitative opinions only"
+      ],
+      "answer": "Include representative operating conditions and document limitations",
+      "explanation": "Baselines should reflect meaningful variation and support valid comparison.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-017",
+      "domain": "Change design",
+      "question": "A new platform will change responsibilities for several teams. What should the design include?",
+      "options": [
+        "Future roles, decision rights, workflows, skills and transition arrangements",
+        "A platform implementation plan without organizational changes",
+        "A communication plan only after deployment",
+        "A requirement that each team independently decide its new interfaces"
+      ],
+      "answer": "Future roles, decision rights, workflows, skills and transition arrangements",
+      "explanation": "Transformation design integrates people, processes and technology.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-018",
+      "domain": "Change design",
+      "question": "A proposed automated workflow removes a manual control used to detect fraudulent transactions. What should be done?",
+      "options": [
+        "Preserve the control objective with an appropriate tested alternative",
+        "Retain the entire manual workflow without reviewing its efficiency",
+        "Remove the control because automation eliminates all fraud risk",
+        "Delegate acceptance of the change to the automation developer"
+      ],
+      "answer": "Preserve the control objective with an appropriate tested alternative",
+      "explanation": "Optimization must preserve necessary control outcomes while redesigning activities.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-019",
+      "domain": "Change design",
+      "question": "A service must continue operating during migration to a new platform. Which design decision is most relevant?",
+      "options": [
+        "Define phased migration, reconciliation, rollback and operational readiness criteria",
+        "Choose the fastest possible single cutover regardless of risk",
+        "Move customer support to the new platform before training staff",
+        "Defer recovery planning until migration starts"
+      ],
+      "answer": "Define phased migration, reconciliation, rollback and operational readiness criteria",
+      "explanation": "Safe transition requires continuity and validated fallback arrangements.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-020",
+      "domain": "Change design",
+      "question": "The future-state design is detailed but affected users have not tested it. What should the team do?",
+      "options": [
+        "Validate representative user journeys before irreversible commitments",
+        "Finalize all procurement contracts before involving users",
+        "Assume design approval is equivalent to user acceptance",
+        "Limit feedback to members of the transformation office"
+      ],
+      "answer": "Validate representative user journeys before irreversible commitments",
+      "explanation": "Testing user journeys reveals adoption and usability risks early.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-021",
+      "domain": "Delivery",
+      "question": "An initiative has six workstreams with conflicting dependencies and release dates. What should programme coordination do?",
+      "options": [
+        "Establish integrated sequencing, dependency ownership and shared review points",
+        "Require all workstreams to use the same task estimation method",
+        "Ask each workstream to optimize its schedule independently",
+        "Delay reporting dependencies until the first release fails"
+      ],
+      "answer": "Establish integrated sequencing, dependency ownership and shared review points",
+      "explanation": "Integrated delivery manages interdependencies across workstreams.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-022",
+      "domain": "Delivery",
+      "question": "A pilot delivers strong results but requires unusually intensive support. What is the next best step?",
+      "options": [
+        "Assess whether the operating model can sustain support at scale and adapt the rollout",
+        "Roll out immediately because the pilot met its outcome target",
+        "End support abruptly to test user independence",
+        "Exclude support effort from cost estimates"
+      ],
+      "answer": "Assess whether the operating model can sustain support at scale and adapt the rollout",
+      "explanation": "Scaling needs evidence of operational feasibility, not only pilot effectiveness.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-023",
+      "domain": "Delivery",
+      "question": "A supplier delay threatens a release, but another increment can deliver independent value. What is the most appropriate action?",
+      "options": [
+        "Resequence increments after assessing dependencies, value and risk",
+        "Stop all work until the supplier delivers",
+        "Release the dependent components without verification",
+        "Maintain the original sequence regardless of available alternatives"
+      ],
+      "answer": "Resequence increments after assessing dependencies, value and risk",
+      "explanation": "Adaptive delivery can maintain value flow without compromising dependencies or controls.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-024",
+      "domain": "Delivery",
+      "question": "An agile delivery team demonstrates features every two weeks but operational teams cannot absorb releases at that pace. What should happen?",
+      "options": [
+        "Coordinate release cadence, readiness and feedback across delivery and operations",
+        "Require operations to accept every increment without preparation",
+        "Reduce delivery quality criteria to accelerate deployment",
+        "Stop all iterative delivery until the transformation ends"
+      ],
+      "answer": "Coordinate release cadence, readiness and feedback across delivery and operations",
+      "explanation": "End-to-end transformation aligns delivery speed with operational absorption.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-025",
+      "domain": "Adoption",
+      "question": "A new service receives high initial adoption because the old interface was disabled, but users report difficulty completing tasks. What should the team measure next?",
+      "options": [
+        "Successful completion, user experience and workaround behavior",
+        "Number of logins only",
+        "Percentage of old interfaces disabled",
+        "Number of training invitations accepted"
+      ],
+      "answer": "Successful completion, user experience and workaround behavior",
+      "explanation": "Forced usage does not establish effective adoption or realized value.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-026",
+      "domain": "Adoption",
+      "question": "Staff receive generic training but continue making errors in high-risk scenarios. What is the best response?",
+      "options": [
+        "Provide role-specific practice, feedback and support based on observed errors",
+        "Repeat the same presentation to every employee",
+        "Reduce the number of measured errors by changing reporting rules",
+        "Assume users will improve after the transformation closes"
+      ],
+      "answer": "Provide role-specific practice, feedback and support based on observed errors",
+      "explanation": "Learning interventions should address actual capability gaps and be evaluated.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-027",
+      "domain": "Adoption",
+      "question": "An influential manager opposes a transformation because it creates workload during peak season. How should the change lead respond?",
+      "options": [
+        "Explore timing and workload impacts, agree mitigation and maintain transparent communication",
+        "Escalate immediately for disciplinary action",
+        "Exclude the manager from planning and impose the original schedule",
+        "Offer to cancel all changes in the manager's department"
+      ],
+      "answer": "Explore timing and workload impacts, agree mitigation and maintain transparent communication",
+      "explanation": "Engagement identifies legitimate barriers and allows proportionate mitigation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-028",
+      "domain": "Adoption",
+      "question": "A transformation changes how staff are evaluated, but the old performance scorecard remains active. What should leadership do?",
+      "options": [
+        "Align incentives and accountability with the desired behaviors and outcomes",
+        "Ask staff to ignore their existing scorecards informally",
+        "Increase reporting under both conflicting scorecards indefinitely",
+        "Use communication campaigns instead of changing performance measures"
+      ],
+      "answer": "Align incentives and accountability with the desired behaviors and outcomes",
+      "explanation": "Performance mechanisms should reinforce the behaviors transformation requires.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-029",
+      "domain": "Governance",
+      "question": "A transformation's scope grows whenever sponsors request additional features. What is the best control?",
+      "options": [
+        "Assess new requests against outcomes, dependencies, capacity and decision authority",
+        "Approve all requests because senior sponsors made them",
+        "Freeze scope permanently regardless of changes in context",
+        "Let individual delivery teams decide all enterprise trade-offs"
+      ],
+      "answer": "Assess new requests against outcomes, dependencies, capacity and decision authority",
+      "explanation": "Transformation governance supports adaptive but accountable scope decisions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-030",
+      "domain": "Governance",
+      "question": "A risk register contains many entries but no named owners. What improvement has the highest priority?",
+      "options": [
+        "Assign accountable owners and define response and escalation arrangements",
+        "Create more detailed probability descriptions for every risk",
+        "Increase the frequency of register publication",
+        "Replace the register with a list of completed milestones"
+      ],
+      "answer": "Assign accountable owners and define response and escalation arrangements",
+      "explanation": "Risk response requires ownership and defined action, not merely documentation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-031",
+      "domain": "Governance",
+      "question": "A transformation team identifies an improvement that requires investment outside its approved authority. What should it do?",
+      "options": [
+        "Present the evidence, options and impact to the authorized decision body",
+        "Commit the expenditure and request approval retrospectively",
+        "Abandon the improvement without communicating its value",
+        "Ask a supplier to absorb the expense without changing the contract"
+      ],
+      "answer": "Present the evidence, options and impact to the authorized decision body",
+      "explanation": "Delegated decision rights should be respected while enabling informed escalation.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-032",
+      "domain": "Governance",
+      "question": "A programme reports all workstreams as green although an unresolved dependency threatens the overall benefit target. What should the sponsor request?",
+      "options": [
+        "Integrated outcome and dependency reporting with corrective ownership",
+        "Separate reports from each workstream with additional activity metrics",
+        "Removal of the dependency from the dashboard",
+        "A new delivery target for only the most successful workstream"
+      ],
+      "answer": "Integrated outcome and dependency reporting with corrective ownership",
+      "explanation": "Local success can conceal systemic failure; governance must examine end-to-end outcomes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-033",
+      "domain": "Measurement",
+      "question": "A new workflow reduces average processing time, but variability and severe delays increase. Which assessment is best?",
+      "options": [
+        "Examine the distribution, service targets and impact on affected users",
+        "Declare success based on the average alone",
+        "Return to the previous workflow automatically",
+        "Change the metric to total tasks completed"
+      ],
+      "answer": "Examine the distribution, service targets and impact on affected users",
+      "explanation": "Averages can conceal important tail outcomes and service reliability problems.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-034",
+      "domain": "Measurement",
+      "question": "A programme tracks savings from reduced staffing but also introduces new support and license costs. How should benefits be evaluated?",
+      "options": [
+        "Calculate net value using total relevant costs and realized outcomes",
+        "Report gross staffing savings only",
+        "Treat the new costs as unrelated because they belong to another team",
+        "Measure only the number of automated activities"
+      ],
+      "answer": "Calculate net value using total relevant costs and realized outcomes",
+      "explanation": "Benefits should account for costs and impacts across the relevant system.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-035",
+      "domain": "Measurement",
+      "question": "A transformation's target was agreed before demand increased sharply. How should the team interpret performance?",
+      "options": [
+        "Compare outcomes with the baseline and changed context, and reassess targets transparently",
+        "Retain all targets without considering external changes",
+        "Reset the baseline secretly to demonstrate success",
+        "Discard all prior performance evidence"
+      ],
+      "answer": "Compare outcomes with the baseline and changed context, and reassess targets transparently",
+      "explanation": "Contextual changes can affect interpretation and justify governed adjustments.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-036",
+      "domain": "Measurement",
+      "question": "A customer journey improvement has no current data on accessibility failures. What should the team do?",
+      "options": [
+        "Collect representative accessibility evidence and include it in outcome measurement",
+        "Use average satisfaction as a complete substitute",
+        "Assume the absence of reported failures proves accessibility",
+        "Evaluate accessibility only after project closure"
+      ],
+      "answer": "Collect representative accessibility evidence and include it in outcome measurement",
+      "explanation": "Undetected barriers require representative measurement rather than assumptions.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-037",
+      "domain": "Sustainment",
+      "question": "A transformation office plans to disband while several new controls lack operational owners. What must happen first?",
+      "options": [
+        "Assign operational accountability, support arrangements and performance monitoring",
+        "Transfer all documents to a shared folder and close the programme",
+        "Extend the transformation office indefinitely without ownership changes",
+        "Retain only the project completion dashboard"
+      ],
+      "answer": "Assign operational accountability, support arrangements and performance monitoring",
+      "explanation": "Operational handover must establish ownership and ongoing capability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-038",
+      "domain": "Sustainment",
+      "question": "A new process performs well for three months, then gradually reverts to old habits. What is the best next step?",
+      "options": [
+        "Identify systemic causes and reinforce ownership, feedback and enabling conditions",
+        "Restart the entire programme from its initial design",
+        "Punish all staff who used old procedures",
+        "Stop tracking performance because the initial target was achieved"
+      ],
+      "answer": "Identify systemic causes and reinforce ownership, feedback and enabling conditions",
+      "explanation": "Sustainment requires ongoing reinforcement and correction of regression causes.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-039",
+      "domain": "Sustainment",
+      "question": "A team identifies further improvement opportunities after a transformation has formally completed. How should they be handled?",
+      "options": [
+        "Integrate them into ongoing improvement prioritization with clear ownership",
+        "Reject them because the transformation budget has closed",
+        "Create a new major programme for every small improvement",
+        "Delay all further improvements until the next annual strategy review"
+      ],
+      "answer": "Integrate them into ongoing improvement prioritization with clear ownership",
+      "explanation": "Transformation should establish a continuing improvement capability.",
+      "origin": "original draft"
+    },
+    {
+      "id": "transform-040",
+      "domain": "Sustainment",
+      "question": "A legacy platform is scheduled for retirement after migration. What should be confirmed before shutdown?",
+      "options": [
+        "Data retention, dependency removal, user transition and approved decommissioning arrangements",
+        "Only that new software has been installed",
+        "That every original project milestone was marked complete",
+        "That the legacy supplier has stopped marketing the platform"
+      ],
+      "answer": "Data retention, dependency removal, user transition and approved decommissioning arrangements",
+      "explanation": "Retirement requires validation of dependencies, obligations and operational readiness.",
       "origin": "original draft"
     }
   ],
