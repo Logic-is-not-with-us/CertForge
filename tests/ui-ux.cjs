@@ -163,6 +163,7 @@ const server=http.createServer((req,res)=>{
    await page.context().setOffline(true);
    await page.reload({waitUntil:'load'});
    await page.locator('#resume').waitFor();
+   await page.waitForFunction(()=>{const b=document.querySelector('#offlinePrepare');return b&&!b.hidden&&b.disabled&&!navigator.onLine});
    assert(await page.locator('#offlinePrepare').isDisabled());
    await page.locator('#resume').click();
    assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')).pos),1);
