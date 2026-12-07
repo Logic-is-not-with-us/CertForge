@@ -48,7 +48,7 @@ No live exam questions, recalled exam items, leaked archives, paid question bank
 5. Preserve source attribution, license, reference URLs and review status in the normalized records.
 6. Validate the bank, check duplicates, and submit for independent review. Never inflate coverage using generated variants of the same item.
 
-At this checkpoint: 472 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
+At this checkpoint: 598 CertForge-authored draft questions, zero verified released historical exam questions imported. No claim of official item equivalence.
 
 ## V3 blueprint verification
 
@@ -57,3 +57,7 @@ Verified 7 December 2026: [PMP July 2026](https://www.pmi.org/certifications/pro
 ## V4 CISM practice expansion
 
 116 independently authored scenarios added against the [November 2026 official outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline). Total CISM bank: 150 items (27 governance, 30 risk, 50 programme, 43 incident). The additional items have topic tags and rationale. The earlier 34 remain original draft items. The domain allocation uses largest-remainder rounding; the published percentages do not prescribe an exact integer allocation. This is one full-length practice form, not a claim of psychometric equivalence, official scaled scoring, or released historical items. ISACA's [free official quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) is linked for external calibration. No provider items were copied; see [ISACA terms](https://www.isaca.org/terms-of-use).
+
+## V5 CGEIT practice expansion
+
+126 independently authored practice items added against the [official CGEIT outline](https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline), rechecked 7 December 2026. Bank: 150 items (60 governance, 23 resources, 39 benefits, 28 risk), using largest-remainder rounding with the resources domain receiving the tied remainder. New items carry topic tags, rationales and outline references. These are draft scenarios, not official examination items or independently calibrated substitutes. [ISACA's free CGEIT practice quiz](https://www.isaca.org/credentialing/cgeit/practice-quiz) remains linked for official practice.
