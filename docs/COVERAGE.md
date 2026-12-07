@@ -82,3 +82,7 @@ A full-length label reflects published count and, where available, domain quotas
 | TOGAF Enterprise Architecture | 10 | — | — | 0 | — |
 
 V11 external drafts remain unreviewed for version alignment, difficulty and correctness. AWS domain-mapped additions: 9 secure and 8 resilient; 103 other items remain unmapped. Table form capacity is retained conservatively at V10 levels pending blueprint verification.
+
+## V12 acquisition
+
+V12 adds 1,111 normalized candidates before baseline deduplication. The above table is the previously validated V11 snapshot until V12 CI reconciles the actual counts. Run `node tests/coverage-report.cjs` for a live, exact per-track report. No new fixed-length or adaptive fidelity claim is made.

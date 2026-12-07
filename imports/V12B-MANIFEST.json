@@ -79,7 +79,7 @@
       "accepted": 30
     }
   ],
-  "activation": "Pending baseline duplicate check and integration",
+  "activation": "Integrated; acceptance reconciliation in structural CI",
   "files": [
     "questions-licensed-v12b-1.js",
     "questions-licensed-v12b-2.js",
