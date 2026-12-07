@@ -355,6 +355,20 @@
         "questions-licensed-v14j-secplus.js",
         "questions-licensed-v14j-az900.js"
       ]
+    },
+    {
+      "id": "V14K",
+      "manifest": "imports/V14K-MANIFEST.json",
+      "staged": 278,
+      "files": [
+        "questions-licensed-v14k-ccna-1.js",
+        "questions-licensed-v14k-ccna-2.js",
+        "questions-licensed-v14k-ccna-3.js",
+        "questions-licensed-v14k-ccna-4.js",
+        "questions-licensed-v14k-ccnp-1.js",
+        "questions-licensed-v14k-ccnp-2.js",
+        "questions-licensed-v14k-ccnp-3.js"
+      ]
     }
   ]
 }

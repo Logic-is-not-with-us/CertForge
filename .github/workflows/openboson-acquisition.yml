@@ -1,10 +1,5 @@
 name: OpenBoson bulk acquisition
 on:
-  push:
-    paths:
-      - 'imports/OPENBOSON-PLAN.json'
-      - 'scripts/import-openboson.py'
-      - '.github/workflows/openboson-acquisition.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -44,4 +39,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- questions-licensed-v14k-*.js imports/V14K-MANIFEST.json imports/BULK-REGISTRY.json index.html docs/SOURCES.md docs/licenses/openboson-MIT.txt
           git commit -m "V14K: stage structurally validated OpenBoson Cisco question banks"
-          git push origin HEAD:refs/heads/acquisition/v14k-openboson
+          git push origin "HEAD:refs/heads/acquisition/openboson-${GITHUB_SHA:0:12}"

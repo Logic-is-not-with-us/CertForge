@@ -18,6 +18,7 @@ def strings(v,lo=2,hi=12): return isinstance(v,list) and lo<=len(v)<=hi and all(
 def normalize(q,track,domain):
     if q.get("license")!="MIT" or q.get("provenance")!="original" or q.get("provider")!="openboson":return None,"missing_item_provenance"
     if q.get("id") in plan["explicitExcludedIds"]:return None,"known_ambiguous_stem"
+    if not re.fullmatch(r"(ccna|encor)-[1-6]-\d+",str(q.get("id",""))):return None,"generated_family_excluded"
     if track not in q.get("cert_tags",[]):return None,"track_mismatch"
     stem=q.get("stem");ex=q.get("explanation");typ=q.get("type");key=q.get("correct") or {}
     if not goodstr(stem) or not goodstr(ex) or not goodstr(q.get("id")):return None,"missing_text"
@@ -47,7 +48,7 @@ def normalize(q,track,domain):
     else:return None,"unsupported_sim_or_type"
     return item,None
 def run_tests():
-    base={"id":"x","type":"single_choice","stem":"Which control?","explanation":"The correct control is A.","license":"MIT","provenance":"original","provider":"openboson","cert_tags":["ccna"],"choices":[{"id":"a","text":"A"},{"id":"b","text":"B"},{"id":"c","text":"C"}],"correct":{"answer":"a"}}
+    base={"id":"ccna-1-999","type":"single_choice","stem":"Which control?","explanation":"The correct control is A.","license":"MIT","provenance":"original","provider":"openboson","cert_tags":["ccna"],"choices":[{"id":"a","text":"A"},{"id":"b","text":"B"},{"id":"c","text":"C"}],"correct":{"answer":"a"}}
     assert normalize(base,"ccna","D")[0]["answer"]=="A"
     assert normalize({**base,"type":"sim"},"ccna","D")[1]=="unsupported_sim_or_type"
     assert normalize({**base,"correct":{"answer":"z"}},"ccna","D")[1]=="invalid_key"
