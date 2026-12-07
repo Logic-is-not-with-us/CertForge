@@ -369,6 +369,45 @@
         "questions-licensed-v14k-ccnp-2.js",
         "questions-licensed-v14k-ccnp-3.js"
       ]
+    },
+    {
+      "id": "V15A",
+      "manifest": "imports/V15A-MANIFEST.json",
+      "staged": 3028,
+      "files": [
+        "questions-licensed-v15a-awsdevops-1.js",
+        "questions-licensed-v15a-awsdevops-2.js",
+        "questions-licensed-v15a-awsdevops-3.js",
+        "questions-licensed-v15a-awsassoc-1.js",
+        "questions-licensed-v15a-awsassoc-2.js",
+        "questions-licensed-v15a-awsassoc-3.js",
+        "questions-licensed-v15a-awssec-1.js",
+        "questions-licensed-v15a-awssec-2.js",
+        "questions-licensed-v15a-az104-1.js",
+        "questions-licensed-v15a-az104-2.js",
+        "questions-licensed-v15a-az104-3.js",
+        "questions-licensed-v15a-az400-1.js",
+        "questions-licensed-v15a-az400-2.js",
+        "questions-licensed-v15a-az400-3.js",
+        "questions-licensed-v15a-az900-1.js",
+        "questions-licensed-v15a-az900-2.js",
+        "questions-licensed-v15a-az900-3.js",
+        "questions-licensed-v15a-gcpeng-1.js",
+        "questions-licensed-v15a-gcpeng-2.js",
+        "questions-licensed-v15a-gcpeng-3.js",
+        "questions-licensed-v15a-gcpca-1.js",
+        "questions-licensed-v15a-gcpca-2.js",
+        "questions-licensed-v15a-gcpca-3.js",
+        "questions-licensed-v15a-cka-1.js",
+        "questions-licensed-v15a-cka-2.js",
+        "questions-licensed-v15a-cka-3.js",
+        "questions-licensed-v15a-ckad-1.js",
+        "questions-licensed-v15a-ckad-2.js",
+        "questions-licensed-v15a-ckad-3.js",
+        "questions-licensed-v15a-cks-1.js",
+        "questions-licensed-v15a-cks-2.js",
+        "questions-licensed-v15a-cks-3.js"
+      ]
     }
   ]
 }
