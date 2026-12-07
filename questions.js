@@ -12477,6 +12477,1284 @@ window.BANKS = {
       "references": [
         "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
       ]
+    },
+    {
+      "id": "cisa-080",
+      "domain": "Operations",
+      "topic": "Service management",
+      "question": "A service desk closes tickets when a workaround is sent, without checking whether service was restored. What should audit assess?",
+      "options": [
+        "Whether closure criteria establish actual restoration and appropriate follow-up",
+        "Whether tickets are assigned alphabetically",
+        "Whether each workaround has a unique title",
+        "Whether the service desk uses a commercial tool"
+      ],
+      "answer": "Whether closure criteria establish actual restoration and appropriate follow-up",
+      "explanation": "Ticket closure is not evidence of successful restoration without appropriate validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-081",
+      "domain": "Operations",
+      "topic": "Service management",
+      "question": "A supplier excludes planned maintenance from availability calculations, although the contract does not permit that exclusion. What should audit do?",
+      "options": [
+        "Recalculate availability using the agreed service definition",
+        "Accept the supplier dashboard as authoritative",
+        "Change the contract retroactively",
+        "Exclude all maintenance and incidents"
+      ],
+      "answer": "Recalculate availability using the agreed service definition",
+      "explanation": "Performance must be measured using the approved contractual criteria.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-082",
+      "domain": "Operations",
+      "topic": "Problem management",
+      "question": "Repeated outages are resolved by restarting a component. Which evidence best supports effective problem management?",
+      "options": [
+        "Root cause analysis, corrective action and verified reduction in recurrence",
+        "A list of closed incident tickets",
+        "An increase in restart frequency",
+        "A new incident severity classification"
+      ],
+      "answer": "Root cause analysis, corrective action and verified reduction in recurrence",
+      "explanation": "Problem management addresses causes and recurrence, not just restoration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-083",
+      "domain": "Operations",
+      "topic": "Change management",
+      "question": "Emergency changes are routinely approved several weeks after deployment. What is the primary audit concern?",
+      "options": [
+        "Emergency authorization and retrospective review may not operate within required controls",
+        "Every emergency change must use the normal lead time",
+        "Emergency changes cannot be recorded",
+        "The system must be replaced"
+      ],
+      "answer": "Emergency authorization and retrospective review may not operate within required controls",
+      "explanation": "Expedited changes still require appropriate authorization and timely review.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-084",
+      "domain": "Operations",
+      "topic": "Change management",
+      "question": "An administrator deploys a different package than the one approved for release. Which control would most directly detect this?",
+      "options": [
+        "Verify the deployed artifact against an approved immutable identifier or hash",
+        "Review the administrator's training record",
+        "Compare package filenames only",
+        "Check whether the release occurred on schedule"
+      ],
+      "answer": "Verify the deployed artifact against an approved immutable identifier or hash",
+      "explanation": "Artifact identity links approval and actual deployment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-085",
+      "domain": "Operations",
+      "topic": "Configuration",
+      "question": "A configuration management database omits dependencies between critical services. Which audit objective is most affected?",
+      "options": [
+        "Reliable impact analysis for changes and incidents",
+        "Accuracy of employee payroll",
+        "Confidentiality of every database field",
+        "Validity of software trademarks"
+      ],
+      "answer": "Reliable impact analysis for changes and incidents",
+      "explanation": "Dependency information supports change risk assessment and recovery planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-086",
+      "domain": "Operations",
+      "topic": "Configuration",
+      "question": "An infrastructure-as-code repository is approved, but production settings can be changed manually. What should audit test?",
+      "options": [
+        "Detection and authorized resolution of configuration drift",
+        "The syntax highlighting of the repository",
+        "The number of commits per engineer",
+        "Whether every server has the same hostname"
+      ],
+      "answer": "Detection and authorized resolution of configuration drift",
+      "explanation": "Actual production state must be reconciled with approved configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-087",
+      "domain": "Operations",
+      "topic": "Capacity",
+      "question": "A capacity report shows average CPU utilization of 45%, but users report severe delays at peak times. What evidence should be examined?",
+      "options": [
+        "Peak utilization, queueing, latency and workload patterns",
+        "Annual average CPU alone",
+        "The processor's original purchase price",
+        "The number of monitoring dashboards"
+      ],
+      "answer": "Peak utilization, queueing, latency and workload patterns",
+      "explanation": "Averages can conceal saturation and poor performance during critical periods.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-088",
+      "domain": "Operations",
+      "topic": "Capacity",
+      "question": "Storage consumption grows by 10 TB monthly and only 25 TB remains. Assuming unchanged growth, how soon will capacity be exhausted?",
+      "options": [
+        "Approximately 2.5 months",
+        "Approximately 4 months",
+        "Approximately 10 months",
+        "Approximately 25 months"
+      ],
+      "answer": "Approximately 2.5 months",
+      "explanation": "Remaining capacity divided by monthly growth gives the approximate exhaustion time.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-089",
+      "domain": "Operations",
+      "topic": "Monitoring",
+      "question": "A critical alert is generated correctly but routed to an unattended mailbox. What is the most important deficiency?",
+      "options": [
+        "Detection does not trigger timely accountable response",
+        "The alert's technical threshold is necessarily incorrect",
+        "The monitoring software is necessarily obsolete",
+        "The alert should be removed"
+      ],
+      "answer": "Detection does not trigger timely accountable response",
+      "explanation": "Effective monitoring includes actionable routing and response ownership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-090",
+      "domain": "Operations",
+      "topic": "Monitoring",
+      "question": "A service-level metric uses synthetic tests from one location while the service serves multiple remote regions. What should audit verify?",
+      "options": [
+        "Whether monitoring represents material user locations and service conditions",
+        "Whether synthetic tests are prohibited",
+        "Whether the test account has administrator access",
+        "Whether every user has identical hardware"
+      ],
+      "answer": "Whether monitoring represents material user locations and service conditions",
+      "explanation": "Monitoring coverage must be representative of the service objective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-091",
+      "domain": "Operations",
+      "topic": "Batch processing",
+      "question": "A daily batch accepts a file containing 1,000 records, but only 980 are posted. What control best identifies the discrepancy?",
+      "options": [
+        "End-to-end record counts and exception reconciliation",
+        "Encryption of the source file alone",
+        "A successful job completion flag",
+        "A larger input buffer"
+      ],
+      "answer": "End-to-end record counts and exception reconciliation",
+      "explanation": "Reconciliation detects incomplete processing despite job-level success.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-092",
+      "domain": "Operations",
+      "topic": "Batch processing",
+      "question": "A failed payment job is automatically rerun after partially posting transactions. What should audit verify?",
+      "options": [
+        "Idempotency or controls preventing duplicate postings and reconciling partial results",
+        "Whether the retry runs more quickly",
+        "Whether the job name changes",
+        "Whether the payment system uses a relational database"
+      ],
+      "answer": "Idempotency or controls preventing duplicate postings and reconciling partial results",
+      "explanation": "Retries must not cause duplicate business effects.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-093",
+      "domain": "Operations",
+      "topic": "Data integrity",
+      "question": "A database transaction updates stock but fails to update the associated order record. Which property is most directly relevant?",
+      "options": [
+        "Atomicity",
+        "Availability zoning",
+        "Data compression",
+        "Confidentiality"
+      ],
+      "answer": "Atomicity",
+      "explanation": "Atomicity requires related transaction operations to succeed or fail together.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-094",
+      "domain": "Operations",
+      "topic": "Data integrity",
+      "question": "A financial interface uses a sequence number for each message. Which exception should trigger investigation?",
+      "options": [
+        "Missing or duplicate sequence numbers",
+        "A longer message description",
+        "An increase in encrypted messages",
+        "A changed display font"
+      ],
+      "answer": "Missing or duplicate sequence numbers",
+      "explanation": "Sequence gaps and duplicates can indicate incomplete or repeated processing.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-095",
+      "domain": "Operations",
+      "topic": "Virtualization",
+      "question": "A VM snapshot is retained for months on a busy database server. What operational concern should audit assess?",
+      "options": [
+        "Storage growth, performance impact and whether independent backups remain adequate",
+        "Whether snapshots always replace backups",
+        "Whether the guest OS license becomes invalid",
+        "Whether the snapshot necessarily contains malware"
+      ],
+      "answer": "Storage growth, performance impact and whether independent backups remain adequate",
+      "explanation": "Snapshots have lifecycle and performance consequences and are not substitutes for independent recovery arrangements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-096",
+      "domain": "Operations",
+      "topic": "Cloud operations",
+      "question": "An autoscaling policy has never been tested under representative traffic. What is the most useful evidence?",
+      "options": [
+        "Controlled load testing and verification of scaling, limits and recovery behavior",
+        "A screenshot showing autoscaling enabled",
+        "The cloud provider's general availability promise",
+        "The number of configured tags"
+      ],
+      "answer": "Controlled load testing and verification of scaling, limits and recovery behavior",
+      "explanation": "Configuration alone does not demonstrate capacity response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-097",
+      "domain": "Operations",
+      "topic": "Cloud operations",
+      "question": "A cloud service is deployed in two availability zones but depends on a single zonal database. What should audit conclude?",
+      "options": [
+        "A single-zone dependency may undermine the intended resilience",
+        "The application automatically tolerates every regional outage",
+        "The database is necessarily insecure",
+        "Multiple zones eliminate the need for recovery testing"
+      ],
+      "answer": "A single-zone dependency may undermine the intended resilience",
+      "explanation": "End-to-end resilience depends on all critical components.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-098",
+      "domain": "Operations",
+      "topic": "Maintenance",
+      "question": "A critical equipment maintenance contract expires before its replacement arrives. What should audit assess?",
+      "options": [
+        "Interim support arrangements, failure exposure and authorized risk treatment",
+        "Only the replacement's purchase price",
+        "Whether the new equipment has more features",
+        "The supplier's marketing material"
+      ],
+      "answer": "Interim support arrangements, failure exposure and authorized risk treatment",
+      "explanation": "Support gaps can increase operational risk during transitions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-099",
+      "domain": "Operations",
+      "topic": "Logging",
+      "question": "An operational log source uses unsynchronized clocks. Which objective is most affected?",
+      "options": [
+        "Reliable event correlation and incident chronology",
+        "Disk encryption strength",
+        "Application licensing",
+        "Physical asset classification"
+      ],
+      "answer": "Reliable event correlation and incident chronology",
+      "explanation": "Consistent time is essential for correlating distributed events.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-100",
+      "domain": "Operations",
+      "topic": "Job scheduling",
+      "question": "Two automated jobs update the same dataset concurrently without coordination. What should audit evaluate?",
+      "options": [
+        "Concurrency safeguards and reconciliation of processing integrity",
+        "Whether job names are unique",
+        "Whether both jobs run on the same weekday",
+        "Whether the scheduler has a modern interface"
+      ],
+      "answer": "Concurrency safeguards and reconciliation of processing integrity",
+      "explanation": "Concurrent changes can produce inconsistent or lost updates without appropriate controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-101",
+      "domain": "Operations",
+      "topic": "BIA",
+      "question": "A business impact analysis assigns recovery priorities according to server purchase prices. What should replace that criterion?",
+      "options": [
+        "Consequences of disruption over time and business dependencies",
+        "Server age alone",
+        "Number of operating system patches",
+        "Preference of the infrastructure administrator"
+      ],
+      "answer": "Consequences of disruption over time and business dependencies",
+      "explanation": "BIA identifies business impact and required recovery priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-102",
+      "domain": "Operations",
+      "topic": "BIA",
+      "question": "A business function tolerates at most two hours of lost transactions. Which recovery objective expresses that limit?",
+      "options": [
+        "Recovery point objective",
+        "Recovery time objective",
+        "Mean time to repair",
+        "Service availability percentage"
+      ],
+      "answer": "Recovery point objective",
+      "explanation": "RPO expresses tolerable data loss in time.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-103",
+      "domain": "Operations",
+      "topic": "BIA",
+      "question": "A process must resume within four hours after disruption. Which objective defines this requirement?",
+      "options": [
+        "Recovery time objective",
+        "Recovery point objective",
+        "Annual loss expectancy",
+        "Mean time between failures"
+      ],
+      "answer": "Recovery time objective",
+      "explanation": "RTO establishes the targeted elapsed time to restore service.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-104",
+      "domain": "Operations",
+      "topic": "Recovery",
+      "question": "A service has a 15-minute RPO but asynchronous replication sometimes lags by one hour. What is the audit finding?",
+      "options": [
+        "The demonstrated replication lag can exceed the required data-loss objective",
+        "The RTO is automatically one hour",
+        "Replication eliminates all backup requirements",
+        "The service is compliant because replication exists"
+      ],
+      "answer": "The demonstrated replication lag can exceed the required data-loss objective",
+      "explanation": "Replication performance must meet the actual RPO under relevant conditions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-105",
+      "domain": "Operations",
+      "topic": "Recovery",
+      "question": "A recovery site uses the same external network carrier and physical route as the primary site. What exposure is most significant?",
+      "options": [
+        "Common-cause connectivity failure",
+        "Inconsistent server naming",
+        "Increased software license counts",
+        "Lower application throughput in every scenario"
+      ],
+      "answer": "Common-cause connectivity failure",
+      "explanation": "Shared infrastructure can defeat geographic recovery arrangements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-106",
+      "domain": "Operations",
+      "topic": "Recovery",
+      "question": "A disaster recovery exercise restores servers but does not test business transactions. What is the main limitation?",
+      "options": [
+        "Recovery of usable business functionality is not established",
+        "Server recovery testing is never relevant",
+        "The backup media must be replaced",
+        "The test proves the recovery time objective was exceeded"
+      ],
+      "answer": "Recovery of usable business functionality is not established",
+      "explanation": "Technical restoration alone does not prove business service recovery.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-107",
+      "domain": "Operations",
+      "topic": "Recovery",
+      "question": "A backup system uses encryption keys stored only in the primary environment. What should audit verify?",
+      "options": [
+        "Independent secure availability of recovery keys during disruption",
+        "Whether encrypted backups are always unusable",
+        "Whether the key can be published to all operators",
+        "Whether compression is enabled"
+      ],
+      "answer": "Independent secure availability of recovery keys during disruption",
+      "explanation": "Recovery depends on access to protected keys even when primary systems fail.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-108",
+      "domain": "Operations",
+      "topic": "Recovery",
+      "question": "A restore exercise retrieves an outdated application configuration but current data. What should audit investigate?",
+      "options": [
+        "Consistency of recovery dependencies, configurations and data versions",
+        "The age of the recovery site's furniture",
+        "Only whether the data files open",
+        "Whether the application has a new logo"
+      ],
+      "answer": "Consistency of recovery dependencies, configurations and data versions",
+      "explanation": "A successful restore requires compatible components and configurations.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-109",
+      "domain": "Operations",
+      "topic": "Continuity",
+      "question": "A continuity plan assumes staff can travel to an alternate office during a regional emergency. What should be assessed?",
+      "options": [
+        "Availability of personnel and feasible alternatives under the scenario",
+        "Only the distance between office buildings",
+        "The number of printed plan copies",
+        "The office lease cost"
+      ],
+      "answer": "Availability of personnel and feasible alternatives under the scenario",
+      "explanation": "Plans should account for personnel and access constraints during disruption.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-110",
+      "domain": "Operations",
+      "topic": "Continuity",
+      "question": "A manual fallback process has never been tested at realistic transaction volume. What assurance gap remains?",
+      "options": [
+        "Ability to sustain required throughput and control integrity",
+        "Existence of the written manual",
+        "The automatic system's uptime",
+        "Whether the fallback requires paper"
+      ],
+      "answer": "Ability to sustain required throughput and control integrity",
+      "explanation": "Fallback arrangements need representative operational validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-111",
+      "domain": "Operations",
+      "topic": "Continuity",
+      "question": "A tabletop identifies several recovery gaps but no corrective owners or deadlines. What should audit recommend?",
+      "options": [
+        "Assign remediation ownership, due dates and retesting criteria",
+        "Repeat the tabletop unchanged",
+        "Classify the exercise as fully successful",
+        "Remove gaps from the report"
+      ],
+      "answer": "Assign remediation ownership, due dates and retesting criteria",
+      "explanation": "Exercise findings require accountable resolution and verification.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-112",
+      "domain": "Operations",
+      "topic": "Availability",
+      "question": "A cluster fails over automatically, but the application license is valid only on the original node. What should audit evaluate?",
+      "options": [
+        "Whether licensing and other dependencies permit functional failover",
+        "Only the cluster heartbeat interval",
+        "Whether both nodes have identical disk capacity",
+        "The number of approved software vendors"
+      ],
+      "answer": "Whether licensing and other dependencies permit functional failover",
+      "explanation": "Recovery arrangements must cover nontechnical and technical dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-113",
+      "domain": "Operations",
+      "topic": "Resilience",
+      "question": "An immutable backup policy permits the same compromised production administrator to shorten retention. What is the key issue?",
+      "options": [
+        "The protection may be bypassed through shared privileged authority",
+        "Immutable backups are never useful",
+        "Retention must always be indefinite",
+        "The backup size is necessarily too large"
+      ],
+      "answer": "The protection may be bypassed through shared privileged authority",
+      "explanation": "Effective immutability depends on enforced retention and separation of authority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-114",
+      "domain": "Operations",
+      "topic": "Operations",
+      "question": "A software patch is applied to a production fleet with no record of failed installations. What should audit request?",
+      "options": [
+        "Reconciliation of deployment results with actual installed versions and exceptions",
+        "The patch download count alone",
+        "A list of all vendor support contacts",
+        "Confirmation that the deployment job started"
+      ],
+      "answer": "Reconciliation of deployment results with actual installed versions and exceptions",
+      "explanation": "Deployment initiation does not establish successful coverage.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-115",
+      "domain": "Protection",
+      "topic": "Physical",
+      "question": "A server room access log shows employees entering using another person's badge. What is the primary weakness?",
+      "options": [
+        "Physical access attribution and enforcement of authorized identity",
+        "Encryption key length",
+        "Firewall rule management",
+        "Software version control"
+      ],
+      "answer": "Physical access attribution and enforcement of authorized identity",
+      "explanation": "Shared badges undermine individual accountability and access restrictions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-116",
+      "domain": "Protection",
+      "topic": "Physical",
+      "question": "A data center's environmental sensors alert only when the monitoring server in that same room is available. What should audit assess?",
+      "options": [
+        "Independent alerting and failure-mode coverage",
+        "Whether sensors use the same brand",
+        "Whether alerts have a consistent subject line",
+        "The number of server racks"
+      ],
+      "answer": "Independent alerting and failure-mode coverage",
+      "explanation": "Monitoring should remain effective during the failures it is intended to detect.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-117",
+      "domain": "Protection",
+      "topic": "Physical",
+      "question": "Equipment containing sensitive information is sent for repair. Which control is most relevant?",
+      "options": [
+        "Authorized custody and appropriate data removal or protection before transfer",
+        "A new asset depreciation schedule",
+        "An increase in the warranty period",
+        "A higher repair priority"
+      ],
+      "answer": "Authorized custody and appropriate data removal or protection before transfer",
+      "explanation": "Information protection continues when equipment leaves controlled premises.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-118",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "An account provisioning workflow uses a manager approval, but the system grants a role different from the approved one. What should audit test?",
+      "options": [
+        "Reconciliation of requested, approved and actually assigned permissions",
+        "Only the presence of the manager's signature",
+        "The employee's preferred username",
+        "The number of active directory domains"
+      ],
+      "answer": "Reconciliation of requested, approved and actually assigned permissions",
+      "explanation": "Authorization must match effective permissions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-119",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "A transferred employee retains privileges from the former department. Which lifecycle control failed?",
+      "options": [
+        "Mover access review and removal of obsolete entitlements",
+        "Initial identity enrollment",
+        "Password expiration alone",
+        "Physical visitor registration"
+      ],
+      "answer": "Mover access review and removal of obsolete entitlements",
+      "explanation": "Role changes should trigger reassessment and revocation of unnecessary access.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-120",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "A disabled employee account still has valid cloud refresh tokens. What should audit verify?",
+      "options": [
+        "Revocation of active sessions and downstream access as applicable",
+        "Only the disabled flag in the source directory",
+        "The employee's previous password complexity",
+        "The account's display name"
+      ],
+      "answer": "Revocation of active sessions and downstream access as applicable",
+      "explanation": "Effective offboarding may require revoking persistent sessions and federated access.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-121",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "A role review lists group names but hides nested memberships. What is the principal concern?",
+      "options": [
+        "Effective access may exceed the permissions visible in the review",
+        "Nested groups are prohibited in every system",
+        "The role names are too short",
+        "Password history cannot be verified"
+      ],
+      "answer": "Effective access may exceed the permissions visible in the review",
+      "explanation": "Effective permissions include indirect and inherited assignments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-122",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "An emergency privileged account is used regularly for routine administration. Which concern is most significant?",
+      "options": [
+        "Break-glass access is not restricted to exceptional controlled use",
+        "The account has a descriptive name",
+        "Routine administration cannot be logged",
+        "The emergency account has too few privileges"
+      ],
+      "answer": "Break-glass access is not restricted to exceptional controlled use",
+      "explanation": "Emergency accounts need restricted use, monitoring and accountability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-123",
+      "domain": "Protection",
+      "topic": "Identity",
+      "question": "A service account has an interactive sign-in capability but only runs a scheduled job. What should audit assess?",
+      "options": [
+        "Whether interactive access is necessary and appropriately restricted",
+        "Whether the account has a human-friendly display name",
+        "Whether all service accounts use the same password",
+        "Whether the job runs in the morning"
+      ],
+      "answer": "Whether interactive access is necessary and appropriately restricted",
+      "explanation": "Unnecessary interactive access increases misuse and compromise exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-124",
+      "domain": "Protection",
+      "topic": "Authentication",
+      "question": "A password reset process relies solely on easily obtained personal information. What is the main risk?",
+      "options": [
+        "Account recovery can bypass stronger authentication controls",
+        "Passwords cannot be stored securely",
+        "Users will always forget their passwords",
+        "Encryption keys become unavailable"
+      ],
+      "answer": "Account recovery can bypass stronger authentication controls",
+      "explanation": "Recovery channels must provide assurance consistent with account risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-125",
+      "domain": "Protection",
+      "topic": "Authentication",
+      "question": "A privileged application enforces MFA but permits a legacy authentication endpoint without MFA. What should audit examine?",
+      "options": [
+        "Whether alternative authentication paths bypass the intended control",
+        "Whether MFA prompts appear in a modern interface",
+        "The number of authentication applications",
+        "The length of the application's URL"
+      ],
+      "answer": "Whether alternative authentication paths bypass the intended control",
+      "explanation": "All relevant access paths need equivalent policy enforcement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-126",
+      "domain": "Protection",
+      "topic": "Authorization",
+      "question": "An application checks whether a user is authenticated but not whether they own the requested record. What is the principal issue?",
+      "options": [
+        "Broken object-level authorization",
+        "Weak transport encryption",
+        "Insufficient database indexing",
+        "Excessive network latency"
+      ],
+      "answer": "Broken object-level authorization",
+      "explanation": "Authentication establishes identity, not authorization for a specific object.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-127",
+      "domain": "Protection",
+      "topic": "Authorization",
+      "question": "A report export function returns fields hidden in the normal interface. What should audit test?",
+      "options": [
+        "Server-side authorization of exported data and fields",
+        "Whether the export button is visually prominent",
+        "The spreadsheet file extension",
+        "Whether exported files have a company logo"
+      ],
+      "answer": "Server-side authorization of exported data and fields",
+      "explanation": "Authorization must be enforced across every retrieval path.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-128",
+      "domain": "Protection",
+      "topic": "Network",
+      "question": "A firewall rule allows any source to access a management interface intended for a restricted subnet. What should audit prioritize?",
+      "options": [
+        "Review effective exposure and validate least-privilege network restrictions",
+        "Increase the interface's logging retention only",
+        "Replace every firewall immediately",
+        "Change the management interface's display name"
+      ],
+      "answer": "Review effective exposure and validate least-privilege network restrictions",
+      "explanation": "Excessive network access undermines intended isolation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-129",
+      "domain": "Protection",
+      "topic": "Network",
+      "question": "Two workloads are segmented at network level but share an unrestricted management plane. What should be assessed?",
+      "options": [
+        "Whether privileged management paths bypass segmentation objectives",
+        "The workloads' CPU utilization",
+        "Whether both workloads use IPv6",
+        "The number of switches deployed"
+      ],
+      "answer": "Whether privileged management paths bypass segmentation objectives",
+      "explanation": "Management-plane access can cross otherwise isolated trust boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-130",
+      "domain": "Protection",
+      "topic": "Network",
+      "question": "A TLS endpoint presents an expired certificate, and clients are configured to ignore certificate errors. What is the main risk?",
+      "options": [
+        "Loss of reliable server authentication and increased interception exposure",
+        "All traffic necessarily becomes unencrypted",
+        "The server necessarily loses its IP address",
+        "The network becomes unavailable in every case"
+      ],
+      "answer": "Loss of reliable server authentication and increased interception exposure",
+      "explanation": "Ignoring validation undermines authenticated encrypted connections.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-131",
+      "domain": "Protection",
+      "topic": "Network",
+      "question": "A wireless guest network can directly reach internal directory services. What is the key control issue?",
+      "options": [
+        "Insufficient network isolation between guest and trusted resources",
+        "Lack of wireless signal strength",
+        "Too few guest SSIDs",
+        "Use of dynamic IP addresses"
+      ],
+      "answer": "Insufficient network isolation between guest and trusted resources",
+      "explanation": "Guest networks should not have unnecessary access to internal services.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-132",
+      "domain": "Protection",
+      "topic": "Cryptography",
+      "question": "A database uses encryption at rest, but its application role can read every record. Which risk remains?",
+      "options": [
+        "Unauthorized access through excessive application privileges",
+        "Encryption necessarily fails to protect stolen media",
+        "The database has no integrity capability",
+        "The database cannot be backed up"
+      ],
+      "answer": "Unauthorized access through excessive application privileges",
+      "explanation": "At-rest encryption does not substitute for access authorization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-133",
+      "domain": "Protection",
+      "topic": "Cryptography",
+      "question": "Encryption keys are stored beside the encrypted files under identical access controls. What should audit evaluate?",
+      "options": [
+        "Separation and protection of keys relative to protected data",
+        "Whether files and keys use matching names",
+        "Whether the key files are compressed",
+        "The size of the encrypted files alone"
+      ],
+      "answer": "Separation and protection of keys relative to protected data",
+      "explanation": "Access to both ciphertext and key may defeat confidentiality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-134",
+      "domain": "Protection",
+      "topic": "Cryptography",
+      "question": "A system stores passwords using unsalted fast hashes. What control improvement is most appropriate?",
+      "options": [
+        "Use a suitable password hashing algorithm with unique salts and appropriate work factors",
+        "Encrypt passwords using a shared reversible key",
+        "Store passwords as plain text with access logging",
+        "Hash all passwords using one global salt and a fast general-purpose hash"
+      ],
+      "answer": "Use a suitable password hashing algorithm with unique salts and appropriate work factors",
+      "explanation": "Password-specific hashing and unique salts reduce offline guessing effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-135",
+      "domain": "Protection",
+      "topic": "Cryptography",
+      "question": "A signed software package is accepted without verifying its signature. What is the missing control?",
+      "options": [
+        "Verification of signature validity and trusted signing identity before use",
+        "An additional package filename extension",
+        "Encryption of the release notes",
+        "An increase in the file download speed"
+      ],
+      "answer": "Verification of signature validity and trusted signing identity before use",
+      "explanation": "A signature provides assurance only when validated against a trusted key.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-136",
+      "domain": "Protection",
+      "topic": "Data protection",
+      "question": "A DLP control inspects email attachments but not browser uploads to approved SaaS services. What should audit assess?",
+      "options": [
+        "Coverage of relevant data egress channels and compensating controls",
+        "Whether email attachment names are descriptive",
+        "Whether the browser uses a dark theme",
+        "Whether the DLP vendor supports printing"
+      ],
+      "answer": "Coverage of relevant data egress channels and compensating controls",
+      "explanation": "Protection must account for actual information flows.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-137",
+      "domain": "Protection",
+      "topic": "Data protection",
+      "question": "A data export is pseudonymized but can be reidentified using a readily accessible lookup table. How should audit view it?",
+      "options": [
+        "It remains potentially identifiable and requires appropriate safeguards",
+        "It is automatically anonymous because direct names are removed",
+        "It can be published without restrictions",
+        "The lookup table eliminates all privacy risk"
+      ],
+      "answer": "It remains potentially identifiable and requires appropriate safeguards",
+      "explanation": "Pseudonymization does not necessarily remove reidentification risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-138",
+      "domain": "Protection",
+      "topic": "Data protection",
+      "question": "A retention job deletes records from production but leaves unrestricted copies in analytics storage. What should audit verify?",
+      "options": [
+        "Consistent lifecycle enforcement across relevant copies and documented exceptions",
+        "Only successful completion of the production deletion job",
+        "Whether analytics queries are fast",
+        "The number of databases owned by IT"
+      ],
+      "answer": "Consistent lifecycle enforcement across relevant copies and documented exceptions",
+      "explanation": "Retention and disposal obligations may apply across multiple copies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-139",
+      "domain": "Protection",
+      "topic": "Data protection",
+      "question": "A classified document is downloaded to a managed laptop and then synced to an unauthorized personal service. Which control objective is unmet?",
+      "options": [
+        "Control of information transfer and use beyond the original repository",
+        "Availability of the original document",
+        "Database transaction atomicity",
+        "Software asset inventory completeness"
+      ],
+      "answer": "Control of information transfer and use beyond the original repository",
+      "explanation": "Information protection must follow data across authorized and unauthorized channels.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-140",
+      "domain": "Protection",
+      "topic": "Vulnerability",
+      "question": "A scanner reports a critical vulnerability on a server that was decommissioned months ago. What should audit investigate first?",
+      "options": [
+        "Asset and scan population accuracy before relying on exposure reports",
+        "Whether the vulnerability identifier is long enough",
+        "Whether the finding requires an immediate production patch",
+        "Whether every critical result should be deleted"
+      ],
+      "answer": "Asset and scan population accuracy before relying on exposure reports",
+      "explanation": "Reliable vulnerability reporting depends on an accurate asset population.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-141",
+      "domain": "Protection",
+      "topic": "Vulnerability",
+      "question": "A patch compliance dashboard excludes unsupported systems from its denominator. What should audit challenge?",
+      "options": [
+        "Whether material unpatched exposure is concealed by reporting scope",
+        "Whether all supported systems were patched",
+        "The dashboard's chart type",
+        "The number of patch administrators"
+      ],
+      "answer": "Whether material unpatched exposure is concealed by reporting scope",
+      "explanation": "Exclusions can produce misleading compliance metrics.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-142",
+      "domain": "Protection",
+      "topic": "Vulnerability",
+      "question": "A penetration test covers only authenticated web functionality and excludes APIs used by mobile clients. What is the key limitation?",
+      "options": [
+        "Material attack surfaces may remain unassessed",
+        "The test necessarily found no valid vulnerabilities",
+        "All web tests must be discarded",
+        "Mobile APIs are always outside audit scope"
+      ],
+      "answer": "Material attack surfaces may remain unassessed",
+      "explanation": "Testing scope must reflect relevant exposure and interfaces.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-143",
+      "domain": "Protection",
+      "topic": "Endpoint",
+      "question": "Endpoint protection reports a healthy agent on a device, but policy changes disabled its detection modules. What evidence matters most?",
+      "options": [
+        "Effective detection configuration and representative test events",
+        "The agent's installation status alone",
+        "The device's purchase date",
+        "The software license invoice"
+      ],
+      "answer": "Effective detection configuration and representative test events",
+      "explanation": "An installed agent is not proof of effective detection.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-144",
+      "domain": "Protection",
+      "topic": "Endpoint",
+      "question": "A removable-media policy blocks ordinary users but exempts all local administrators without review. What should audit evaluate?",
+      "options": [
+        "Whether privileged exemptions create unauthorized transfer exposure",
+        "Whether removable media has enough capacity",
+        "The number of USB ports on each device",
+        "Whether the policy document includes illustrations"
+      ],
+      "answer": "Whether privileged exemptions create unauthorized transfer exposure",
+      "explanation": "Exceptions must be governed and assessed against the control objective.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-145",
+      "domain": "Protection",
+      "topic": "Incident",
+      "question": "A security team investigates an incident by editing original log files to add comments. What is the key concern?",
+      "options": [
+        "Evidence integrity and ability to demonstrate an unaltered original",
+        "The log files become too small",
+        "The incident must automatically be classified as minor",
+        "Comments always expose credentials"
+      ],
+      "answer": "Evidence integrity and ability to demonstrate an unaltered original",
+      "explanation": "Original evidence should be preserved and annotations kept separately.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-146",
+      "domain": "Protection",
+      "topic": "Incident",
+      "question": "A containment procedure removes affected accounts but fails to revoke their API credentials. What should audit verify?",
+      "options": [
+        "Containment covers all relevant credential and access paths",
+        "Only removal of visible user accounts",
+        "Whether API names match employee names",
+        "The number of remaining application features"
+      ],
+      "answer": "Containment covers all relevant credential and access paths",
+      "explanation": "Residual credentials may permit continued unauthorized activity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-147",
+      "domain": "Protection",
+      "topic": "Incident",
+      "question": "A post-incident action is closed after a policy revision without testing. What should audit request?",
+      "options": [
+        "Evidence the revised control addresses the cause and operates effectively",
+        "The revised policy's page count",
+        "A verbal confirmation from the document author",
+        "Deletion of the original incident record"
+      ],
+      "answer": "Evidence the revised control addresses the cause and operates effectively",
+      "explanation": "Remediation assurance requires evidence of effectiveness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-148",
+      "domain": "Protection",
+      "topic": "Cloud security",
+      "question": "A cloud object storage bucket is marked private but an account-level policy grants external access. What should audit examine?",
+      "options": [
+        "Effective permissions across all applicable policy layers",
+        "Only the bucket's private label",
+        "The physical location of the cloud console",
+        "The size of objects stored"
+      ],
+      "answer": "Effective permissions across all applicable policy layers",
+      "explanation": "Effective authorization depends on interacting policies, not a single setting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-149",
+      "domain": "Protection",
+      "topic": "Cloud security",
+      "question": "A workload uses long-lived cloud API keys embedded in deployment files. What control most directly reduces the exposure?",
+      "options": [
+        "Short-lived workload identities and scoped permissions with secret remediation",
+        "A longer filename for deployment files",
+        "A shared unrestricted API key",
+        "An additional public repository backup"
+      ],
+      "answer": "Short-lived workload identities and scoped permissions with secret remediation",
+      "explanation": "Workload identities reduce persistent secret exposure and support least privilege.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
+    },
+    {
+      "id": "cisa-150",
+      "domain": "Protection",
+      "topic": "AI security",
+      "question": "An AI retrieval service can expose documents from another user's workspace. Which control should be tested?",
+      "options": [
+        "Document-level authorization enforced during retrieval and response generation",
+        "The fluency of generated answers alone",
+        "The number of indexed documents",
+        "The color of the chat interface"
+      ],
+      "answer": "Document-level authorization enforced during retrieval and response generation",
+      "explanation": "AI retrieval must enforce the same access boundaries as the underlying information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
+      ]
     }
   ],
   "crisc": [
