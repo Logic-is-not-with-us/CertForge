@@ -20758,5 +20758,1377 @@ window.BANKS = {
         "https://www.isc2.org/certifications/issmp"
       ]
     }
+  ],
+  "gsec": [
+    {
+      "id": "gsec-001",
+      "domain": "Defense",
+      "question": "Which control most directly reduces unnecessary network service exposure?",
+      "options": [
+        "Disable unused services and restrict necessary ports",
+        "Increase log retention alone",
+        "Assign every host a public address"
+      ],
+      "answer": "Disable unused services and restrict necessary ports",
+      "explanation": "Reducing reachable services limits attack surface.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    },
+    {
+      "id": "gsec-002",
+      "domain": "Crypto",
+      "question": "What does a cryptographic hash comparison verify when a trusted reference is available?",
+      "options": [
+        "Whether data matches the reference digest",
+        "Whether the sender is authorized without other evidence",
+        "Whether the content is confidential"
+      ],
+      "answer": "Whether data matches the reference digest",
+      "explanation": "Hashes support integrity checks against trusted reference values.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    },
+    {
+      "id": "gsec-003",
+      "domain": "Network",
+      "question": "Which protocol provides authenticated encrypted remote shell access?",
+      "options": [
+        "SSH",
+        "Telnet",
+        "TFTP"
+      ],
+      "answer": "SSH",
+      "explanation": "SSH protects remote shell sessions using cryptographic authentication and encryption.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    },
+    {
+      "id": "gsec-004",
+      "domain": "Endpoint",
+      "question": "An endpoint's protection agent is installed but its detection module is disabled. What should be validated?",
+      "options": [
+        "Effective policy and detection operation",
+        "Installation date only",
+        "The vendor's market share"
+      ],
+      "answer": "Effective policy and detection operation",
+      "explanation": "Installation alone does not demonstrate protection.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    },
+    {
+      "id": "gsec-005",
+      "domain": "Authentication",
+      "question": "Why use unique salts when hashing passwords?",
+      "options": [
+        "Reduce effectiveness of precomputed hash attacks and identical-password comparisons",
+        "Make passwords recoverable without a key",
+        "Replace a slow password hashing algorithm"
+      ],
+      "answer": "Reduce effectiveness of precomputed hash attacks and identical-password comparisons",
+      "explanation": "Salts make identical passwords produce distinct stored hashes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    },
+    {
+      "id": "gsec-006",
+      "domain": "Response",
+      "question": "What is a useful first step when a suspected incident alert arrives?",
+      "options": [
+        "Validate the alert and assess affected assets and urgency",
+        "Delete all associated logs",
+        "Announce confirmed compromise immediately"
+      ],
+      "answer": "Validate the alert and assess affected assets and urgency",
+      "explanation": "Triage establishes confidence, scope and priority.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/security-essentials-gsec/"
+      ]
+    }
+  ],
+  "gcih": [
+    {
+      "id": "gcih-001",
+      "domain": "Triage",
+      "question": "Several alerts involve the same privileged identity. What should an incident handler establish?",
+      "options": [
+        "Whether evidence supports a related incident and its scope",
+        "Whether all alerts have identical names",
+        "Whether the user has a recent performance review"
+      ],
+      "answer": "Whether evidence supports a related incident and its scope",
+      "explanation": "Correlation supports scoping and response prioritization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    },
+    {
+      "id": "gcih-002",
+      "domain": "Containment",
+      "question": "A compromised identity has active cloud sessions. What should responders consider in addition to password reset?",
+      "options": [
+        "Revocation of active tokens and sessions as applicable",
+        "Renaming the identity",
+        "Increasing password length on unrelated accounts"
+      ],
+      "answer": "Revocation of active tokens and sessions as applicable",
+      "explanation": "Persistent sessions can survive credential changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    },
+    {
+      "id": "gcih-003",
+      "domain": "Evidence",
+      "question": "Why document collection timestamps and clock offsets?",
+      "options": [
+        "Support defensible event correlation and chronology",
+        "Make every event appear simultaneous",
+        "Replace custody records"
+      ],
+      "answer": "Support defensible event correlation and chronology",
+      "explanation": "Time normalization helps reconstruct events while preserving originals.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    },
+    {
+      "id": "gcih-004",
+      "domain": "Eradication",
+      "question": "A rebuilt server retains the weakness associated with initial compromise. What should occur before reconnection?",
+      "options": [
+        "Remediate the enabling condition and validate the build",
+        "Reconnect because the disk was replaced",
+        "Delete the incident record"
+      ],
+      "answer": "Remediate the enabling condition and validate the build",
+      "explanation": "Eradication addresses enabling weaknesses as well as artifacts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    },
+    {
+      "id": "gcih-005",
+      "domain": "Recovery",
+      "question": "Which criterion is relevant before returning a recovered service to operation?",
+      "options": [
+        "Validated security and functional readiness under approved conditions",
+        "The number of incident tickets closed",
+        "Only the age of backup media"
+      ],
+      "answer": "Validated security and functional readiness under approved conditions",
+      "explanation": "Recovery must restore trustworthy operation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    },
+    {
+      "id": "gcih-006",
+      "domain": "Lessons",
+      "question": "An incident was detected late because a log source failed silently. What corrective action fits?",
+      "options": [
+        "Monitor source health and test detection end to end",
+        "Increase unrelated alert volume",
+        "Remove the source from all future coverage"
+      ],
+      "answer": "Monitor source health and test detection end to end",
+      "explanation": "Source health and test evidence address the underlying gap.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-incident-handler-gcih/"
+      ]
+    }
+  ],
+  "gcfa": [
+    {
+      "id": "gcfa-001",
+      "domain": "Acquisition",
+      "question": "What should accompany a forensic disk image?",
+      "options": [
+        "Verified hashes and documented collection and custody",
+        "Only the analyst's name",
+        "A modified copy of original files"
+      ],
+      "answer": "Verified hashes and documented collection and custody",
+      "explanation": "Integrity verification and custody support defensible evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    },
+    {
+      "id": "gcfa-002",
+      "domain": "Timeline",
+      "question": "A system's timestamps are offset by one hour from reference time. What should analysts do?",
+      "options": [
+        "Preserve raw timestamps and document normalization",
+        "Overwrite timestamps in the original evidence",
+        "Discard all events from that system"
+      ],
+      "answer": "Preserve raw timestamps and document normalization",
+      "explanation": "Normalization should not alter original evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    },
+    {
+      "id": "gcfa-003",
+      "domain": "Memory",
+      "question": "Why may volatile memory be collected during incident investigation?",
+      "options": [
+        "It can contain transient runtime state unavailable on disk",
+        "It always proves the identity of an attacker",
+        "It replaces every disk acquisition"
+      ],
+      "answer": "It can contain transient runtime state unavailable on disk",
+      "explanation": "Volatile data can reveal processes and connections lost on shutdown.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    },
+    {
+      "id": "gcfa-004",
+      "domain": "Artifacts",
+      "question": "An account appears in a suspicious logon event. What conclusion is justified?",
+      "options": [
+        "The account was observed in the event; attribution requires more evidence",
+        "The legitimate owner necessarily performed the action",
+        "Every action by that account is malicious"
+      ],
+      "answer": "The account was observed in the event; attribution requires more evidence",
+      "explanation": "Credential use is not conclusive personal attribution.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    },
+    {
+      "id": "gcfa-005",
+      "domain": "Analysis",
+      "question": "Why correlate multiple independent artifact sources?",
+      "options": [
+        "Test hypotheses and reduce reliance on one incomplete source",
+        "Guarantee every hypothesis is correct",
+        "Eliminate the need to preserve evidence"
+      ],
+      "answer": "Test hypotheses and reduce reliance on one incomplete source",
+      "explanation": "Corroboration improves confidence and identifies discrepancies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    },
+    {
+      "id": "gcfa-006",
+      "domain": "Reporting",
+      "question": "How should uncertain forensic findings be reported?",
+      "options": [
+        "Separate observations, inferences and limitations",
+        "Present every hypothesis as established fact",
+        "Exclude conflicting evidence"
+      ],
+      "answer": "Separate observations, inferences and limitations",
+      "explanation": "Transparency preserves evidentiary reliability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/"
+      ]
+    }
+  ],
+  "gcia": [
+    {
+      "id": "gcia-001",
+      "domain": "Packet analysis",
+      "question": "Which TCP flag normally initiates a new connection?",
+      "options": [
+        "SYN",
+        "FIN",
+        "RST"
+      ],
+      "answer": "SYN",
+      "explanation": "SYN initiates TCP connection establishment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    },
+    {
+      "id": "gcia-002",
+      "domain": "Protocols",
+      "question": "A capture contains repeated DNS queries with NXDOMAIN responses. What can be inferred?",
+      "options": [
+        "Resolution failed for those queried names; cause requires context",
+        "A breach is conclusively proven",
+        "Every query reached the named host"
+      ],
+      "answer": "Resolution failed for those queried names; cause requires context",
+      "explanation": "NXDOMAIN indicates nonexistence as reported by the resolver.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    },
+    {
+      "id": "gcia-003",
+      "domain": "Traffic",
+      "question": "A sensor sees only one direction of a connection. What limitation matters?",
+      "options": [
+        "Incomplete session reconstruction",
+        "All packet headers become invalid",
+        "Encryption is necessarily absent"
+      ],
+      "answer": "Incomplete session reconstruction",
+      "explanation": "Asymmetric visibility limits analysis.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    },
+    {
+      "id": "gcia-004",
+      "domain": "Detection",
+      "question": "Why tune signatures using representative normal traffic?",
+      "options": [
+        "Reduce false positives while preserving useful detection",
+        "Disable every alert that occurs often",
+        "Guarantee detection of all novel attacks"
+      ],
+      "answer": "Reduce false positives while preserving useful detection",
+      "explanation": "Contextual tuning improves signal quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    },
+    {
+      "id": "gcia-005",
+      "domain": "Encryption",
+      "question": "What can passive analysis commonly observe in encrypted traffic without keys?",
+      "options": [
+        "Connection metadata and traffic patterns, subject to visibility",
+        "Every encrypted application payload",
+        "All user passwords"
+      ],
+      "answer": "Connection metadata and traffic patterns, subject to visibility",
+      "explanation": "Encryption protects content but some metadata remains observable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    },
+    {
+      "id": "gcia-006",
+      "domain": "Logging",
+      "question": "Why synchronize clocks across network sensors?",
+      "options": [
+        "Correlate events across observation points",
+        "Increase packet size",
+        "Remove routing loops"
+      ],
+      "answer": "Correlate events across observation points",
+      "explanation": "Time consistency supports correlation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/"
+      ]
+    }
+  ],
+  "ceh": [
+    {
+      "id": "ceh-001",
+      "domain": "Ethics",
+      "question": "What must precede a penetration test of a third-party system?",
+      "options": [
+        "Explicit authorization and agreed scope",
+        "A successful scan",
+        "A public DNS name"
+      ],
+      "answer": "Explicit authorization and agreed scope",
+      "explanation": "Testing requires permission and boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    },
+    {
+      "id": "ceh-002",
+      "domain": "Reconnaissance",
+      "question": "Which activity is passive information gathering?",
+      "options": [
+        "Reviewing public certificate transparency records",
+        "Sending exploit payloads to a server",
+        "Changing remote configuration"
+      ],
+      "answer": "Reviewing public certificate transparency records",
+      "explanation": "Passive reconnaissance uses existing public information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    },
+    {
+      "id": "ceh-003",
+      "domain": "Assessment",
+      "question": "A scanner reports a finding with a high severity score. What should be done?",
+      "options": [
+        "Validate applicability and report contextual risk",
+        "Claim successful exploitation without evidence",
+        "Delete the finding because it is automated"
+      ],
+      "answer": "Validate applicability and report contextual risk",
+      "explanation": "Scanner output requires validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    },
+    {
+      "id": "ceh-004",
+      "domain": "Web security",
+      "question": "What control best mitigates SQL injection in database access?",
+      "options": [
+        "Parameterized statements",
+        "Client-side input length checks alone",
+        "Renaming database columns"
+      ],
+      "answer": "Parameterized statements",
+      "explanation": "Parameterization separates data from executable query syntax.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    },
+    {
+      "id": "ceh-005",
+      "domain": "Identity",
+      "question": "What is the risk of reusing privileged passwords across systems?",
+      "options": [
+        "Compromise can spread across accounts and systems",
+        "It guarantees stronger authentication",
+        "It removes the need for logging"
+      ],
+      "answer": "Compromise can spread across accounts and systems",
+      "explanation": "Credential reuse increases shared exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    },
+    {
+      "id": "ceh-006",
+      "domain": "Reporting",
+      "question": "What should a responsible assessment report include?",
+      "options": [
+        "Scope, evidence, limitations, impact and remediation",
+        "Only a list of tool names",
+        "Unverified claims of compromise"
+      ],
+      "answer": "Scope, evidence, limitations, impact and remediation",
+      "explanation": "Evidence-based reports support remediation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
+      ]
+    }
+  ],
+  "pentest": [
+    {
+      "id": "pentest-001",
+      "domain": "Planning",
+      "question": "A test scope excludes production systems. A discovered endpoint appears production-linked. What should the tester do?",
+      "options": [
+        "Confirm scope and obtain authorization before testing it",
+        "Test it because it was discovered",
+        "Remove all evidence of discovery"
+      ],
+      "answer": "Confirm scope and obtain authorization before testing it",
+      "explanation": "Authorization defines permissible activity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    },
+    {
+      "id": "pentest-002",
+      "domain": "Reporting",
+      "question": "A finding cannot be reproduced consistently. How should it be handled?",
+      "options": [
+        "Describe observed evidence, uncertainty and validation limitations",
+        "Report it as a guaranteed exploit",
+        "Increase severity without analysis"
+      ],
+      "answer": "Describe observed evidence, uncertainty and validation limitations",
+      "explanation": "Uncertainty should be disclosed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    },
+    {
+      "id": "pentest-003",
+      "domain": "Web",
+      "question": "Which defense prevents untrusted input from becoming executable SQL syntax?",
+      "options": [
+        "Parameterized query execution",
+        "Hiding error messages alone",
+        "Encoding an entire database"
+      ],
+      "answer": "Parameterized query execution",
+      "explanation": "Parameterized queries separate instructions and values.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    },
+    {
+      "id": "pentest-004",
+      "domain": "Network",
+      "question": "A host is not responsive to ICMP. What does that establish?",
+      "options": [
+        "Only that the tested ICMP response was not observed",
+        "The host definitely does not exist",
+        "All TCP ports are closed"
+      ],
+      "answer": "Only that the tested ICMP response was not observed",
+      "explanation": "Filtering can prevent ICMP responses independently of host availability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    },
+    {
+      "id": "pentest-005",
+      "domain": "Identity",
+      "question": "What makes a privilege finding material?",
+      "options": [
+        "Unauthorized effective access and its business consequences",
+        "The account's name length",
+        "The number of UI menus"
+      ],
+      "answer": "Unauthorized effective access and its business consequences",
+      "explanation": "Effective privileges and consequences determine risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    },
+    {
+      "id": "pentest-006",
+      "domain": "Remediation",
+      "question": "What is the purpose of a retest?",
+      "options": [
+        "Verify the reported weakness is corrected within agreed scope",
+        "Repeat only unrelated scans",
+        "Assume the fix works from the ticket status"
+      ],
+      "answer": "Verify the reported weakness is corrected within agreed scope",
+      "explanation": "Retesting provides evidence of remediation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/pentest"
+      ]
+    }
+  ],
+  "linuxplus": [
+    {
+      "id": "linuxplus-001",
+      "domain": "Permissions",
+      "question": "What does chmod 640 on a regular file grant the group?",
+      "options": [
+        "Read only",
+        "Read and write",
+        "Execute only"
+      ],
+      "answer": "Read only",
+      "explanation": "The group digit 4 grants read permission.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    },
+    {
+      "id": "linuxplus-002",
+      "domain": "Processes",
+      "question": "Which command displays systemd service status for nginx?",
+      "options": [
+        "systemctl status nginx",
+        "chmod nginx",
+        "df nginx"
+      ],
+      "answer": "systemctl status nginx",
+      "explanation": "systemctl status shows service state and recent logs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    },
+    {
+      "id": "linuxplus-003",
+      "domain": "Storage",
+      "question": "Which command reports filesystem space usage?",
+      "options": [
+        "df -h",
+        "ip addr",
+        "whoami"
+      ],
+      "answer": "df -h",
+      "explanation": "df reports mounted filesystem capacity and usage.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    },
+    {
+      "id": "linuxplus-004",
+      "domain": "Networking",
+      "question": "Which command shows IP addresses assigned to interfaces?",
+      "options": [
+        "ip addr",
+        "lsblk",
+        "journalctl -b"
+      ],
+      "answer": "ip addr",
+      "explanation": "ip addr displays interface addresses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    },
+    {
+      "id": "linuxplus-005",
+      "domain": "Logs",
+      "question": "Which command queries logs for a systemd unit?",
+      "options": [
+        "journalctl -u unitname",
+        "mount -a unitname",
+        "passwd unitname"
+      ],
+      "answer": "journalctl -u unitname",
+      "explanation": "journalctl can filter by unit.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    },
+    {
+      "id": "linuxplus-006",
+      "domain": "Shell",
+      "question": "What does a pipeline using the vertical bar operator do?",
+      "options": [
+        "Connect standard output of one command to standard input of the next",
+        "Run every command as root",
+        "Write all output to a file automatically"
+      ],
+      "answer": "Connect standard output of one command to standard input of the next",
+      "explanation": "Pipelines connect command streams.",
+      "origin": "original draft",
+      "references": [
+        "https://www.comptia.org/certifications/linux"
+      ]
+    }
+  ],
+  "ccna": [
+    {
+      "id": "ccna-001",
+      "domain": "IPv4",
+      "question": "How many usable host addresses are in a conventional IPv4 /26 subnet?",
+      "options": [
+        "62",
+        "64",
+        "30"
+      ],
+      "answer": "62",
+      "explanation": "A /26 has 64 addresses, with network and broadcast excluded.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    },
+    {
+      "id": "ccna-002",
+      "domain": "Routing",
+      "question": "Which route is preferred when both /16 and /24 match the same destination?",
+      "options": [
+        "The /24 route",
+        "The /16 route",
+        "The route with the oldest timestamp"
+      ],
+      "answer": "The /24 route",
+      "explanation": "Longest prefix match takes precedence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    },
+    {
+      "id": "ccna-003",
+      "domain": "Switching",
+      "question": "What is the purpose of an 802.1Q trunk?",
+      "options": [
+        "Carry traffic for multiple VLANs across one link",
+        "Encrypt Ethernet payloads",
+        "Assign IP addresses to hosts"
+      ],
+      "answer": "Carry traffic for multiple VLANs across one link",
+      "explanation": "VLAN tagging identifies traffic across a trunk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    },
+    {
+      "id": "ccna-004",
+      "domain": "Wireless",
+      "question": "What is the purpose of WPA3-Personal SAE?",
+      "options": [
+        "Password-authenticated key establishment with improved resistance to offline guessing",
+        "Replace all IP routing",
+        "Provide DNS caching"
+      ],
+      "answer": "Password-authenticated key establishment with improved resistance to offline guessing",
+      "explanation": "SAE is the WPA3-Personal authentication mechanism.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    },
+    {
+      "id": "ccna-005",
+      "domain": "Security",
+      "question": "What does DHCP snooping help prevent?",
+      "options": [
+        "Untrusted DHCP servers supplying client configuration",
+        "Every possible Layer 3 attack",
+        "All wireless interference"
+      ],
+      "answer": "Untrusted DHCP servers supplying client configuration",
+      "explanation": "Trusted-port enforcement helps prevent rogue DHCP responses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    },
+    {
+      "id": "ccna-006",
+      "domain": "Automation",
+      "question": "Which data format is commonly used in REST API responses?",
+      "options": [
+        "JSON",
+        "ARP",
+        "STP BPDU"
+      ],
+      "answer": "JSON",
+      "explanation": "JSON is a common structured representation for API data.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+      ]
+    }
+  ],
+  "ccnp": [
+    {
+      "id": "ccnp-001",
+      "domain": "Routing",
+      "question": "What is the purpose of an OSPF area boundary?",
+      "options": [
+        "Limit certain flooding and support hierarchical routing design",
+        "Eliminate all routing adjacencies",
+        "Replace IP addressing"
+      ],
+      "answer": "Limit certain flooding and support hierarchical routing design",
+      "explanation": "Areas help structure link-state routing.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    },
+    {
+      "id": "ccnp-002",
+      "domain": "BGP",
+      "question": "What is the purpose of the LOCAL_PREF attribute within an autonomous system?",
+      "options": [
+        "Influence preferred outbound path selection",
+        "Specify the Ethernet frame size",
+        "Define DNS record lifetime"
+      ],
+      "answer": "Influence preferred outbound path selection",
+      "explanation": "Higher local preference is normally preferred.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    },
+    {
+      "id": "ccnp-003",
+      "domain": "Switching",
+      "question": "Why deploy first-hop redundancy?",
+      "options": [
+        "Maintain a usable default gateway through gateway failure",
+        "Replace all dynamic routing",
+        "Increase host subnet size"
+      ],
+      "answer": "Maintain a usable default gateway through gateway failure",
+      "explanation": "First-hop redundancy protects gateway availability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    },
+    {
+      "id": "ccnp-004",
+      "domain": "Assurance",
+      "question": "Interface error counters rise while traffic load stays low. What should be examined?",
+      "options": [
+        "Physical links, optics, negotiation and error trends",
+        "Only routing policy",
+        "Only the DHCP lease duration"
+      ],
+      "answer": "Physical links, optics, negotiation and error trends",
+      "explanation": "Link-layer faults can occur independently of load.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    },
+    {
+      "id": "ccnp-005",
+      "domain": "Virtualization",
+      "question": "What does a VRF enable?",
+      "options": [
+        "Separate routing tables on a shared device",
+        "A single routing table for all tenants",
+        "Automatic encryption of every packet"
+      ],
+      "answer": "Separate routing tables on a shared device",
+      "explanation": "VRFs provide routing separation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    },
+    {
+      "id": "ccnp-006",
+      "domain": "Automation",
+      "question": "Why validate intended network state after automated changes?",
+      "options": [
+        "Successful execution does not establish operational correctness",
+        "Automation removes all need for testing",
+        "A successful API response proves every route works"
+      ],
+      "answer": "Successful execution does not establish operational correctness",
+      "explanation": "Post-change verification checks actual outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+      ]
+    }
+  ],
+  "ccnpsec": [
+    {
+      "id": "ccnpsec-001",
+      "domain": "Segmentation",
+      "question": "A firewall policy permits an application subnet to reach every management port. What should be refined?",
+      "options": [
+        "Limit access to required flows and management identities",
+        "Permit all ports to simplify support",
+        "Disable traffic logging"
+      ],
+      "answer": "Limit access to required flows and management identities",
+      "explanation": "Least privilege constrains unnecessary reachability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    },
+    {
+      "id": "ccnpsec-002",
+      "domain": "VPN",
+      "question": "What is a key purpose of IKE in IPsec deployments?",
+      "options": [
+        "Negotiate security associations and keying material",
+        "Assign VLAN tags",
+        "Perform web caching"
+      ],
+      "answer": "Negotiate security associations and keying material",
+      "explanation": "IKE establishes negotiated IPsec parameters and keys.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    },
+    {
+      "id": "ccnpsec-003",
+      "domain": "Identity",
+      "question": "What does a network access control policy use to determine access?",
+      "options": [
+        "Identity, device posture and authorized policy criteria",
+        "The cable color alone",
+        "The switch's purchase date"
+      ],
+      "answer": "Identity, device posture and authorized policy criteria",
+      "explanation": "NAC can enforce contextual access.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    },
+    {
+      "id": "ccnpsec-004",
+      "domain": "Visibility",
+      "question": "Why correlate firewall logs with identity events?",
+      "options": [
+        "Link traffic to contextual identities and access decisions",
+        "Replace firewall enforcement",
+        "Guarantee personal attribution"
+      ],
+      "answer": "Link traffic to contextual identities and access decisions",
+      "explanation": "Correlation improves investigation context.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    },
+    {
+      "id": "ccnpsec-005",
+      "domain": "Secure access",
+      "question": "Why separate management-plane access from ordinary user traffic?",
+      "options": [
+        "Reduce exposure of privileged interfaces",
+        "Increase broadcast domain size",
+        "Eliminate the need for authentication"
+      ],
+      "answer": "Reduce exposure of privileged interfaces",
+      "explanation": "Management access is a high-value trust boundary.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    },
+    {
+      "id": "ccnpsec-006",
+      "domain": "Resilience",
+      "question": "What should be tested after a security appliance failover?",
+      "options": [
+        "Policy enforcement, session behavior and critical connectivity",
+        "Only the standby device's display",
+        "Only the purchase order status"
+      ],
+      "answer": "Policy enforcement, session behavior and critical connectivity",
+      "explanation": "Security and service behavior both matter during failover.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html"
+      ]
+    }
+  ],
+  "awsassoc": [
+    {
+      "id": "awsassoc-001",
+      "domain": "Resilience",
+      "question": "Which RDS option supports automatic failover to a standby in another Availability Zone for supported engines?",
+      "options": [
+        "Multi-AZ deployment",
+        "A larger single-AZ instance",
+        "A read-only S3 bucket"
+      ],
+      "answer": "Multi-AZ deployment",
+      "explanation": "Multi-AZ improves database availability through standby failover.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    },
+    {
+      "id": "awsassoc-002",
+      "domain": "Storage",
+      "question": "Which S3 feature preserves prior object versions?",
+      "options": [
+        "Versioning",
+        "Transfer Acceleration",
+        "Bucket naming"
+      ],
+      "answer": "Versioning",
+      "explanation": "Versioning retains multiple versions of objects.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    },
+    {
+      "id": "awsassoc-003",
+      "domain": "Networking",
+      "question": "What enables private subnet instances to initiate IPv4 internet connections without accepting unsolicited inbound connections?",
+      "options": [
+        "A NAT gateway with appropriate routing",
+        "An internet gateway alone on private instances",
+        "An S3 lifecycle rule"
+      ],
+      "answer": "A NAT gateway with appropriate routing",
+      "explanation": "NAT supports outbound access using translated addresses.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    },
+    {
+      "id": "awsassoc-004",
+      "domain": "Identity",
+      "question": "How should an EC2 application obtain AWS permissions without embedded long-lived keys?",
+      "options": [
+        "An instance role",
+        "Hard-coded access keys",
+        "A shared root credential"
+      ],
+      "answer": "An instance role",
+      "explanation": "Instance roles provide temporary credentials.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    },
+    {
+      "id": "awsassoc-005",
+      "domain": "Cost",
+      "question": "A workload has predictable steady compute usage. What pricing option should be evaluated?",
+      "options": [
+        "Savings Plans or applicable reservations",
+        "Unlimited on-demand usage without comparison",
+        "A new AWS account for each request"
+      ],
+      "answer": "Savings Plans or applicable reservations",
+      "explanation": "Commitment-based discounts may suit predictable demand.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    },
+    {
+      "id": "awsassoc-006",
+      "domain": "Messaging",
+      "question": "Which service provides a managed message queue to decouple components?",
+      "options": [
+        "Amazon SQS",
+        "Amazon Route 53",
+        "AWS IAM"
+      ],
+      "answer": "Amazon SQS",
+      "explanation": "SQS supports asynchronous decoupling.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+      ]
+    }
+  ],
+  "awsdevops": [
+    {
+      "id": "awsdevops-001",
+      "domain": "Delivery",
+      "question": "What should a deployment pipeline verify before promotion to production?",
+      "options": [
+        "Required tests, artifact identity and approval criteria",
+        "Only build duration",
+        "Only repository size"
+      ],
+      "answer": "Required tests, artifact identity and approval criteria",
+      "explanation": "Promotion gates preserve release assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    },
+    {
+      "id": "awsdevops-002",
+      "domain": "Deployment",
+      "question": "What does a canary deployment achieve?",
+      "options": [
+        "Expose a limited portion of traffic to a new version before wider rollout",
+        "Replace every instance simultaneously",
+        "Disable monitoring until rollout ends"
+      ],
+      "answer": "Expose a limited portion of traffic to a new version before wider rollout",
+      "explanation": "Canaries limit initial exposure and enable observation.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    },
+    {
+      "id": "awsdevops-003",
+      "domain": "IaC",
+      "question": "Why detect CloudFormation stack drift?",
+      "options": [
+        "Identify actual resource configuration diverging from the declared template",
+        "Increase template indentation",
+        "Automatically prove every control is effective"
+      ],
+      "answer": "Identify actual resource configuration diverging from the declared template",
+      "explanation": "Drift detection identifies configuration discrepancies.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    },
+    {
+      "id": "awsdevops-004",
+      "domain": "Observability",
+      "question": "Which AWS service collects metrics and supports alarms?",
+      "options": [
+        "Amazon CloudWatch",
+        "AWS Organizations",
+        "Amazon ECR"
+      ],
+      "answer": "Amazon CloudWatch",
+      "explanation": "CloudWatch provides metrics, logs and alarms.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    },
+    {
+      "id": "awsdevops-005",
+      "domain": "Incident",
+      "question": "What should a rollback mechanism preserve?",
+      "options": [
+        "A known-good artifact and controlled restoration criteria",
+        "Only the latest failed version",
+        "Unrestricted production credentials"
+      ],
+      "answer": "A known-good artifact and controlled restoration criteria",
+      "explanation": "Rollback requires verified prior state and authorized triggers.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    },
+    {
+      "id": "awsdevops-006",
+      "domain": "Security",
+      "question": "Why separate pipeline roles by stage?",
+      "options": [
+        "Restrict permissions to necessary deployment actions",
+        "Share administrator access across environments",
+        "Avoid all audit records"
+      ],
+      "answer": "Restrict permissions to necessary deployment actions",
+      "explanation": "Stage-specific roles reduce privilege and cross-environment exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+      ]
+    }
+  ],
+  "gcpca": [
+    {
+      "id": "gcpca-001",
+      "domain": "Architecture",
+      "question": "A stateless application must tolerate one zone failure. What design is most relevant?",
+      "options": [
+        "Deploy across zones with load balancing and resilient dependencies",
+        "Use a larger VM in one zone",
+        "Use only a single zonal disk"
+      ],
+      "answer": "Deploy across zones with load balancing and resilient dependencies",
+      "explanation": "Resilience requires distinct failure domains.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    },
+    {
+      "id": "gcpca-002",
+      "domain": "Data",
+      "question": "Which service is designed for serverless analytical SQL over large datasets?",
+      "options": [
+        "BigQuery",
+        "Cloud DNS",
+        "Cloud NAT"
+      ],
+      "answer": "BigQuery",
+      "explanation": "BigQuery is a managed analytics warehouse.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    },
+    {
+      "id": "gcpca-003",
+      "domain": "Identity",
+      "question": "What should a workload use instead of embedded service account keys where supported?",
+      "options": [
+        "Workload identity or attached service account credentials",
+        "Shared owner keys",
+        "Public anonymous permissions"
+      ],
+      "answer": "Workload identity or attached service account credentials",
+      "explanation": "Managed identities reduce static secret exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    },
+    {
+      "id": "gcpca-004",
+      "domain": "Networking",
+      "question": "What does Shared VPC support?",
+      "options": [
+        "Central network administration with service projects using shared resources",
+        "Automatic public access to all VMs",
+        "A separate physical data center per subnet"
+      ],
+      "answer": "Central network administration with service projects using shared resources",
+      "explanation": "Shared VPC separates network ownership and project workloads.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    },
+    {
+      "id": "gcpca-005",
+      "domain": "Cost",
+      "question": "A batch workload tolerates interruption. What compute option may reduce cost?",
+      "options": [
+        "Spot VMs with interruption-aware design",
+        "Always use the largest standard VM",
+        "Disable budget visibility"
+      ],
+      "answer": "Spot VMs with interruption-aware design",
+      "explanation": "Spot capacity trades availability guarantees for lower cost.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    },
+    {
+      "id": "gcpca-006",
+      "domain": "Governance",
+      "question": "Where should organization-wide resource constraints be enforced?",
+      "options": [
+        "Organization policies at appropriate hierarchy levels",
+        "Individual VM names",
+        "Only developer documentation"
+      ],
+      "answer": "Organization policies at appropriate hierarchy levels",
+      "explanation": "Organization Policy provides centrally applied constraints.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-architect"
+      ]
+    }
+  ],
+  "gcpsec": [
+    {
+      "id": "gcpsec-001",
+      "domain": "Identity",
+      "question": "Which practice reduces reliance on downloaded service account keys?",
+      "options": [
+        "Use Workload Identity Federation where appropriate",
+        "Create permanent keys for every application",
+        "Share organization administrator credentials"
+      ],
+      "answer": "Use Workload Identity Federation where appropriate",
+      "explanation": "Federation enables short-lived identity access.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    },
+    {
+      "id": "gcpsec-002",
+      "domain": "Data",
+      "question": "What does Cloud KMS provide?",
+      "options": [
+        "Managed cryptographic key operations and lifecycle management",
+        "A replacement for IAM authorization",
+        "A general-purpose SQL engine"
+      ],
+      "answer": "Managed cryptographic key operations and lifecycle management",
+      "explanation": "KMS manages keys used by encryption and signing operations.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    },
+    {
+      "id": "gcpsec-003",
+      "domain": "Perimeter",
+      "question": "Which service helps mitigate data exfiltration from supported Google managed services through service perimeters?",
+      "options": [
+        "VPC Service Controls",
+        "Cloud CDN",
+        "Cloud DNS"
+      ],
+      "answer": "VPC Service Controls",
+      "explanation": "VPC Service Controls applies additional service boundary restrictions.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    },
+    {
+      "id": "gcpsec-004",
+      "domain": "Network",
+      "question": "Which principle should govern firewall rules?",
+      "options": [
+        "Allow only required sources, destinations and ports",
+        "Allow all traffic within every project",
+        "Disable logging for privileged traffic"
+      ],
+      "answer": "Allow only required sources, destinations and ports",
+      "explanation": "Least-privilege network policies reduce exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    },
+    {
+      "id": "gcpsec-005",
+      "domain": "Monitoring",
+      "question": "Which service aggregates security findings across Google Cloud assets?",
+      "options": [
+        "Security Command Center",
+        "Cloud Scheduler",
+        "Cloud Translation"
+      ],
+      "answer": "Security Command Center",
+      "explanation": "Security Command Center supports security posture and findings management.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    },
+    {
+      "id": "gcpsec-006",
+      "domain": "Incident",
+      "question": "A service account key is suspected compromised. What should be coordinated?",
+      "options": [
+        "Revoke or disable the credential, investigate activity and restore safe workload access",
+        "Rename the key file only",
+        "Delete audit logs"
+      ],
+      "answer": "Revoke or disable the credential, investigate activity and restore safe workload access",
+      "explanation": "Containment must address the credential and observed usage.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-security-engineer"
+      ]
+    }
   ]
 };
