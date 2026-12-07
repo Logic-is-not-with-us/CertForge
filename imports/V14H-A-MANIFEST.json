@@ -1,0 +1,73 @@
+{
+  "version": "14h-a",
+  "baseline": "23d514bf613372e0b2018527b253f63dfca2842f",
+  "source": "jalirkan/certifications",
+  "revision": "3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d",
+  "staged": 134,
+  "files": [
+    "questions-licensed-v14h-a-1.js",
+    "questions-licensed-v14h-a-2.js",
+    "questions-licensed-v14h-a-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d1a-expert.json",
+      "found": 3,
+      "accepted": 3,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d1a-planning.json",
+      "found": 26,
+      "accepted": 26,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d1b-execution.json",
+      "found": 34,
+      "accepted": 34,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d1b-expert.json",
+      "found": 4,
+      "accepted": 4,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d2a-expert.json",
+      "found": 4,
+      "accepted": 4,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d2a-it-governance.json",
+      "found": 38,
+      "accepted": 38,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d2b-expert.json",
+      "found": 3,
+      "accepted": 3,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d2b-it-management.json",
+      "found": 22,
+      "accepted": 22,
+      "excluded": 0
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Separately licensed content packs remain CC BY-SA 4.0; no relicensing of existing software/content. Source mapped to existing CISA domain labels; independent review pending."
+}

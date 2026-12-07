@@ -289,6 +289,86 @@
         "questions-licensed-v14g-cc-3.js",
         "questions-licensed-v14g-cc-4.js"
       ]
+    },
+    {
+      "id": "V14H-A",
+      "manifest": "imports/V14H-A-MANIFEST.json",
+      "staged": 134,
+      "files": [
+        "questions-licensed-v14h-a-1.js",
+        "questions-licensed-v14h-a-2.js",
+        "questions-licensed-v14h-a-3.js"
+      ]
+    },
+    {
+      "id": "V14H-B",
+      "manifest": "imports/V14H-B-MANIFEST.json",
+      "staged": 218,
+      "files": [
+        "questions-licensed-v14h-b-1.js",
+        "questions-licensed-v14h-b-2.js",
+        "questions-licensed-v14h-b-3.js",
+        "questions-licensed-v14h-b-4.js"
+      ]
+    },
+    {
+      "id": "V14H-C",
+      "manifest": "imports/V14H-C-MANIFEST.json",
+      "staged": 149,
+      "files": [
+        "questions-licensed-v14h-c-1.js",
+        "questions-licensed-v14h-c-2.js",
+        "questions-licensed-v14h-c-3.js"
+      ]
+    },
+    {
+      "id": "V14I-A",
+      "manifest": "imports/V14I-A-MANIFEST.json",
+      "staged": 250,
+      "files": [
+        "questions-licensed-v14i-a-1.js",
+        "questions-licensed-v14i-a-2.js",
+        "questions-licensed-v14i-a-3.js",
+        "questions-licensed-v14i-a-4.js",
+        "questions-licensed-v14i-a-5.js"
+      ]
+    },
+    {
+      "id": "V14I-B",
+      "manifest": "imports/V14I-B-MANIFEST.json",
+      "staged": 250,
+      "files": [
+        "questions-licensed-v14i-b-1.js",
+        "questions-licensed-v14i-b-2.js",
+        "questions-licensed-v14i-b-3.js",
+        "questions-licensed-v14i-b-4.js",
+        "questions-licensed-v14i-b-5.js"
+      ]
+    },
+    {
+      "id": "V14J",
+      "manifest": "imports/V14J-MANIFEST.json",
+      "staged": 150,
+      "files": [
+        "questions-licensed-v14j-awsassoc.js",
+        "questions-licensed-v14j-cc.js",
+        "questions-licensed-v14j-secplus.js",
+        "questions-licensed-v14j-az900.js"
+      ]
+    },
+    {
+      "id": "V14K",
+      "manifest": "imports/V14K-MANIFEST.json",
+      "staged": 278,
+      "files": [
+        "questions-licensed-v14k-ccna-1.js",
+        "questions-licensed-v14k-ccna-2.js",
+        "questions-licensed-v14k-ccna-3.js",
+        "questions-licensed-v14k-ccna-4.js",
+        "questions-licensed-v14k-ccnp-1.js",
+        "questions-licensed-v14k-ccnp-2.js",
+        "questions-licensed-v14k-ccnp-3.js"
+      ]
     }
   ]
 }

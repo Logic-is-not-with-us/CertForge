@@ -1,0 +1,36 @@
+{
+  "source": "Elshayib/OpenBoson",
+  "revision": "5f5741fef748ab58c5b570d9d7ec15e75d86bae3",
+  "license": "MIT",
+  "tracks": {
+    "ccna": {
+      "path": "ccna",
+      "version": "200-301 v1.1",
+      "domains": [
+        "Network Fundamentals",
+        "Network Access",
+        "IP Connectivity",
+        "IP Services",
+        "Security Fundamentals",
+        "Automation and Programmability"
+      ]
+    },
+    "ccnp": {
+      "path": "encor",
+      "version": "350-401 ENCOR v1.2",
+      "domains": [
+        "Architecture",
+        "Virtualization",
+        "Infrastructure",
+        "Network Assurance",
+        "Security",
+        "Automation"
+      ]
+    }
+  },
+  "batch": "V14K",
+  "explicitExcludedIds": [
+    "ccna-1-003"
+  ],
+  "activation": "Candidate branch only; structural tests required, independent content review not implied."
+}

@@ -1,0 +1,155 @@
+{
+  "version": "14k",
+  "baseline": "a90d37534c7b9a66594c98f2782df1db3aedbab2",
+  "source": "Elshayib/OpenBoson",
+  "revision": "5f5741fef748ab58c5b570d9d7ec15e75d86bae3",
+  "license": "MIT",
+  "staged": 278,
+  "files": [
+    "questions-licensed-v14k-ccna-1.js",
+    "questions-licensed-v14k-ccna-2.js",
+    "questions-licensed-v14k-ccna-3.js",
+    "questions-licensed-v14k-ccna-4.js",
+    "questions-licensed-v14k-ccnp-1.js",
+    "questions-licensed-v14k-ccnp-2.js",
+    "questions-licensed-v14k-ccnp-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-1.yaml",
+      "raw": 158,
+      "accepted": 30,
+      "known_ambiguous_stem": 1,
+      "repeated_option_set": 92,
+      "existing_or_duplicate": 1,
+      "generated_family_excluded": 34,
+      "type_single-response": 27,
+      "type_multiple-response": 1,
+      "type_matching": 1,
+      "type_ordering": 1
+    },
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-2.yaml",
+      "raw": 110,
+      "accepted": 23,
+      "repeated_option_set": 58,
+      "existing_or_duplicate": 1,
+      "generated_family_excluded": 28,
+      "type_multiple-response": 1,
+      "type_single-response": 20,
+      "type_matching": 1,
+      "type_ordering": 1
+    },
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-3.yaml",
+      "raw": 66,
+      "accepted": 29,
+      "unsupported_sim_or_type": 1,
+      "repeated_option_set": 30,
+      "existing_or_duplicate": 1,
+      "generated_family_excluded": 5,
+      "type_ordering": 1,
+      "type_single-response": 27,
+      "type_matching": 1
+    },
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-4.yaml",
+      "raw": 108,
+      "accepted": 20,
+      "repeated_option_set": 58,
+      "existing_or_duplicate": 1,
+      "generated_family_excluded": 29,
+      "type_single-response": 20
+    },
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-5.yaml",
+      "raw": 120,
+      "accepted": 23,
+      "repeated_option_set": 56,
+      "generated_family_excluded": 41,
+      "type_single-response": 23
+    },
+    {
+      "track": "ccna",
+      "path": "content/questions/ccna/domain-6.yaml",
+      "raw": 84,
+      "accepted": 19,
+      "repeated_option_set": 38,
+      "generated_family_excluded": 27,
+      "type_single-response": 18,
+      "type_matching": 1
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-1.yaml",
+      "raw": 69,
+      "accepted": 20,
+      "repeated_option_set": 35,
+      "existing_or_duplicate": 6,
+      "generated_family_excluded": 8,
+      "type_single-response": 20
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-2.yaml",
+      "raw": 50,
+      "accepted": 17,
+      "repeated_option_set": 25,
+      "existing_or_duplicate": 4,
+      "generated_family_excluded": 4,
+      "type_single-response": 16,
+      "type_multiple-response": 1
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-3.yaml",
+      "raw": 70,
+      "accepted": 37,
+      "repeated_option_set": 25,
+      "existing_or_duplicate": 4,
+      "generated_family_excluded": 4,
+      "type_single-response": 36,
+      "type_ordering": 1
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-4.yaml",
+      "raw": 90,
+      "accepted": 16,
+      "repeated_option_set": 54,
+      "existing_or_duplicate": 7,
+      "generated_family_excluded": 13,
+      "type_single-response": 16
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-5.yaml",
+      "raw": 67,
+      "accepted": 25,
+      "repeated_option_set": 32,
+      "existing_or_duplicate": 5,
+      "generated_family_excluded": 5,
+      "type_single-response": 24,
+      "type_matching": 1
+    },
+    {
+      "track": "ccnp",
+      "path": "content/questions/encor/domain-6.yaml",
+      "raw": 105,
+      "accepted": 19,
+      "invalid_choices": 1,
+      "repeated_option_set": 57,
+      "existing_or_duplicate": 8,
+      "generated_family_excluded": 20,
+      "type_single-response": 19
+    }
+  ],
+  "activation": "Integrated as licensed practice drafts; independent technical and version review pending.",
+  "screenedCandidateCommit": "17c7a9ab7c6fd0048edea0c8d0e5bdd1a1741222",
+  "notes": "Candidate sample exposed low-value generated families. All gen/nsc/v05 and other non-base source IDs excluded; only original numbered per-domain items retained. This conservative restriction does not establish item-level technical review."
+}

@@ -1,0 +1,88 @@
+{
+  "version": "14h-b",
+  "baseline": "b789e609b091504499c5a24ec417dee0407d18ac",
+  "source": "jalirkan/certifications",
+  "revision": "3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d",
+  "staged": 218,
+  "files": [
+    "questions-licensed-v14h-b-1.js",
+    "questions-licensed-v14h-b-2.js",
+    "questions-licensed-v14h-b-3.js",
+    "questions-licensed-v14h-b-4.js"
+  ],
+  "tracks": [
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d3-expert.json",
+      "found": 5,
+      "accepted": 5,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d3a-acquisition-and-development.json",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d3b-implementation.json",
+      "found": 33,
+      "accepted": 33,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4-expert.json",
+      "found": 11,
+      "accepted": 11,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4a-information-systems-operations-002.json",
+      "found": 16,
+      "accepted": 16,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4a-information-systems-operations-003.json",
+      "found": 35,
+      "accepted": 35,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4a-information-systems-operations.json",
+      "found": 38,
+      "accepted": 38,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4b-business-resilience-002.json",
+      "found": 8,
+      "accepted": 8,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4b-business-resilience-003.json",
+      "found": 20,
+      "accepted": 20,
+      "excluded": 0
+    },
+    {
+      "track": "cisa",
+      "path": "cisa/questions/d4b-business-resilience.json",
+      "found": 22,
+      "accepted": 22,
+      "excluded": 0
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Separately licensed content packs remain CC BY-SA 4.0. Source mapped to existing CISA domain labels; independent review pending."
+}

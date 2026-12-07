@@ -1,0 +1,40 @@
+name: V15A bulk study acquisition
+on:
+  push:
+    paths:
+      - 'scripts/activate-study-drafts.cjs'
+      - '.github/workflows/v15a-study-acquisition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch pinned source
+        run: |
+          git init "$RUNNER_TEMP/certops-source"
+          git -C "$RUNNER_TEMP/certops-source" remote add origin https://github.com/mchittineni/certops.git
+          git -C "$RUNNER_TEMP/certops-source" fetch --depth=1 origin 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522
+          git -C "$RUNNER_TEMP/certops-source" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/certops-source" rev-parse HEAD)" = 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522
+      - run: node scripts/bulk-source-screen.cjs "$RUNNER_TEMP/certops-source" "$RUNNER_TEMP/bulk-screen-out"
+      - run: node scripts/activate-study-drafts.cjs "$RUNNER_TEMP/bulk-screen-out"
+      - run: node tests/validate.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - name: Publish candidate branch
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- questions-licensed-v15a-*.js imports/V15A-MANIFEST.json imports/BULK-REGISTRY.json index.html docs/SOURCES.md
+          git commit -m "V15A: integrate screened supplemental study drafts"
+          git push origin "HEAD:refs/heads/acquisition/v15a-study-${GITHUB_SHA:0:12}"

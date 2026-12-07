@@ -1,0 +1,6 @@
+Pathfinder original practice content, LegiosAI, 2026.
+Source: https://github.com/legiosai/pathfinder/tree/be653ec83c36ea8bd608eade7bbc7aad9579fc0b/data/practice
+Content license: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/legalcode
+Upstream README: https://github.com/legiosai/pathfinder/blob/be653ec83c36ea8bd608eade7bbc7aad9579fc0b/README.md
+The question data is separately licensed from the application code.
+CertForge adaptation: English text extracted, schema and answer identifiers normalized; attribution preserved.

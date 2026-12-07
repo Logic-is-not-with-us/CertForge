@@ -143,3 +143,31 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14G GCP and ISC2 expansion
 
 462 original MIT practice candidates from [GCP PCA](https://github.com/sanda82/gcp-pca) and [ISC2 CC simulator](https://github.com/MRG-Hazmatz/isc2-cc-exam-simulator). Pinned revisions and notices retained. Case-study-dependent PCA questions excluded; ISC2 items are not claimed as validated for the current adaptive blueprint. See `imports/V14G-MANIFEST.json`.
+
+## V14H-A CISA expansion
+
+134 original CISA practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. The adapted content files in `imports/V14H-A-MANIFEST.json` are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), separately from the software and other question packs. Source attribution, adaptation statement, rationales and license notice preserved. No official ISACA questions are reproduced. Independent technical review pending.
+
+## V14H-B CISA expansion
+
+218 original audit practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. Adapted content packs in `imports/V14H-B-MANIFEST.json` remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending.
+
+## V14H-C CISA expansion
+
+149 original security audit practice candidates from [Justin](https://github.com/jalirkan/certifications), pinned 3ed231fbd9127df2ec4bd6a5756fdcf130d9d96d. Adapted content packs in `imports/V14H-C-MANIFEST.json` remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending.
+
+## V14I-A AZ-305 expansion
+
+250 practice candidates from [CertOps](https://github.com/mchittineni/certops), pinned 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Selected AZ-305 bank passing the upstream repeat and filler audits. Adapted question packs remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending; see `imports/V14I-A-MANIFEST.json`.
+
+## V14I-B AZ-305 expansion
+
+250 practice candidates from [CertOps](https://github.com/mchittineni/certops), pinned 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Selected AZ-305 bank passing the upstream repeat and filler audits. Adapted question packs remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending; see `imports/V14I-B-MANIFEST.json`.
+
+## V14J current-version practice expansion
+
+150 original CC BY 4.0 English practice candidates from [Pathfinder](https://github.com/legiosai/pathfinder), pinned be653ec83c36ea8bd608eade7bbc7aad9579fc0b. See `imports/V14J-MANIFEST.json`. Source versions: AWS SAA-C03, ISC2 CC September 2026, Security+ SY0-801 and AZ-900 July 2026. Independent technical review pending. Official Microsoft, Cisco and ISC2 profile facts checked 2026-12-07; exact question counts not invented. Published weight ranges/rounded percentages retained separately where runtime mapping is not established.
+
+## V14K Cisco source expansion
+
+278 licensed original-numbered OpenBoson practice drafts from https://github.com/Elshayib/OpenBoson pinned 5f5741fef748ab58c5b570d9d7ec15e75d86bae3. The source-level acquisition identified 496 structurally eligible candidates; subsequent sampling revealed generic generated items, so 218 generated-family records were removed before activation. Only numbered base items retained. Matching and ordering preserved. Unsupported practical simulations excluded. Not independently reviewed; source version mapping remains subject to review. See imports/V14K-MANIFEST.json and source screening job 47917594091.
