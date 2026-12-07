@@ -38,6 +38,13 @@ const server=http.createServer((req,res)=>{
    await page.locator('#theme').click();
    await page.locator('[data-favorite="itil"]').click();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
+   await page.locator('#savedNav').click();
+   assert.equal(await page.locator('#pageTitle').innerText(),'Saved');
+   assert.equal(await page.locator('#savedCards [data-cert]').count(),1);
+   assert.equal(await page.locator('#savedNav').getAttribute('aria-current'),'page');
+   await capture(page,'saved',viewport);
+   await page.locator('#home').click();
+   assert.equal(await page.locator('#home').getAttribute('aria-current'),'page');
    await page.locator('#toggleFilters').click();
    await page.locator('#coverageFilter').selectOption('favorites');
    assert.equal(await page.locator('[data-cert]').count(),1);

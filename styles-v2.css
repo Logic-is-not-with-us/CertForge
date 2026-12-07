@@ -454,3 +454,33 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .planpanel .plan-settings .planform{margin-top:10px}
  .headnav #home,.headnav #progressNav{min-height:52px}
 }
+
+
+/* Dedicated saved workspace and consistent three-tab navigation. */
+#savedCards.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 16px}
+.saved-section{margin-bottom:24px}
+.saved-section h2{display:flex;gap:8px;align-items:center;font-size:17px;margin-bottom:10px}
+.saved-section h2 span{font-size:12px;color:var(--muted);font-weight:500}
+.saved-section .empty-state{background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:16px;font-size:14px}
+.saved-section .empty-state p{margin:0 0 8px}
+.saved-review{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border-bottom:1px solid var(--edge);padding:12px}
+.saved-review strong{font-size:14px;overflow-wrap:anywhere}
+.saved-review p{margin:3px 0 0}
+.saved-review button{flex:none;font-size:13px}
+@media(max-width:780px){
+ .headnav{grid-template-columns:repeat(3,minmax(0,1fr));padding:3px 10px max(5px,env(safe-area-inset-bottom))}
+ .headnav #savedNav{display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:52px;font-size:12px;padding:5px;border:0;border-radius:6px;box-shadow:none}
+ .headnav button[aria-current=page]{background:transparent;color:var(--accent);font-weight:750;box-shadow:none!important}
+ .headnav button[aria-current=page] svg{stroke-width:2.4}
+ .headnav button[aria-current=page] span{position:relative}
+ .headnav button[aria-current=page] span:after{content:'';position:absolute;bottom:-4px;left:25%;right:25%;height:2px;background:var(--accent);border-radius:2px}
+ #savedCards.grid{grid-template-columns:minmax(0,1fr);gap:0;margin:0 -14px}
+ .saved-section{margin-bottom:20px}
+ .catalog-listhead #savedOnly{display:none}
+ .questionpanel h2{font-size:clamp(19px,5vw,22px);font-weight:650;line-height:1.38}
+ .choice{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px 10px;align-items:center}
+ .choice>span:nth-child(2){font-size:15px;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+ .choice .verdict{grid-column:2;justify-self:start}
+ .navigator-sheet .sheet-header{padding:8px 14px}
+ .saved-review{padding:12px 10px}
+}
