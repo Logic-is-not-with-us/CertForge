@@ -111,3 +111,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14B AWS expansion
 
 500 original practice candidates from zghanw's MIT-licensed [SAA-C03](https://github.com/zghanw/aws-solutions-architect-associate) and [SCS-C03](https://github.com/zghanw/aws-security-specialty) banks, pinned revisions in `imports/V14B-MANIFEST.json`. Upstream declares no actual exam, paid course, or dump questions. All option rationales retained; domain labels match existing verified blueprint configuration. Independent technical/semantic duplicate review remains pending. Final exact acceptance is reconciled in CI.
+
+## V14C CompTIA expansion
+
+543 normalized original MIT practice candidates from [Bazeeza/Comptia-Exam-Practice](https://github.com/Bazeeza/Comptia-Exam-Practice), pinned 71c87ad02f8345a1745c8832fa95de73ca5d6990. Quick drills and unsupported PBQs excluded. Text exhibits, source objective and difficulty tags, and answer rationales retained. Network+ N10-009 and Security+ SY0-801 official objective documents verify maximum 90 items, 90 minutes and domain weights; the catalog configures a 90-item maximum-length approximation. PBQ counts and scaled scoring are not reproduced; older unmapped content is not counted toward weighted form capacity. See `imports/V14C-MANIFEST.json` for exact source counts and exclusions. Independent technical review pending.

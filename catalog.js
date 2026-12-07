@@ -342,17 +342,29 @@ window.CATALOG = [
   },
   {
     "id": "secplus",
-    "name": "Security+",
+    "name": "Security+ (SY0-801)",
     "provider": "CompTIA",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 90,
     "pass": null,
     "source": "https://www.comptia.org/certifications/security",
-    "note": "Performance tasks not yet simulated",
+    "note": "Official exam: up to 90 items in 90 minutes, multiple-choice and performance-based. CertForge uses the maximum-length practice form; PBQ simulation, proprietary scaled scoring and independent item review remain incomplete. Older/unmapped items excluded from weighted capacity.",
     "practice": null,
     "format": "mixed",
-    "versionNote": null
+    "versionNote": "Current SY0-801 source bank; earlier material not independently version-reviewed.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-07",
+    "formatSource": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf",
+    "blueprintSource": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf",
+    "blueprintVerified": "2026-12-07",
+    "weights": {
+      "General Security Concepts": 16,
+      "Threats, Vulnerabilities, and Attacks": 24,
+      "Security Architecture": 19,
+      "Security Operations": 27,
+      "Security Program Management and Oversight": 14
+    }
   },
   {
     "id": "cysa",
@@ -756,16 +768,29 @@ window.CATALOG = [
   },
   {
     "id": "network",
-    "name": "Network+",
+    "name": "Network+ (N10-009)",
     "provider": "CompTIA",
     "category": "Infrastructure",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 90,
     "pass": null,
     "source": "https://www.comptia.org/certifications/network",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official exam: up to 90 items in 90 minutes, multiple-choice and performance-based. CertForge uses the maximum-length practice form; PBQ simulation, proprietary scaled scoring and independent item review remain incomplete. Older/unmapped items excluded from weighted capacity.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-07",
+    "formatSource": "https://assets.ctfassets.net/82ripq7fjls2/113XqW3JHT7AlIU33M63I0/af42da2af7383a38f318bad10aa9afbd/Network_Plus_N10-009_Exam_Objectives.pdf",
+    "blueprintSource": "https://assets.ctfassets.net/82ripq7fjls2/113XqW3JHT7AlIU33M63I0/af42da2af7383a38f318bad10aa9afbd/Network_Plus_N10-009_Exam_Objectives.pdf",
+    "blueprintVerified": "2026-12-07",
+    "weights": {
+      "Networking Concepts": 23,
+      "Network Implementation": 20,
+      "Network Operations": 19,
+      "Network Security": 14,
+      "Network Troubleshooting": 24
+    },
+    "versionNote": "Current N10-009 source bank; earlier material not independently version-reviewed."
   },
   {
     "id": "linuxplus",

@@ -159,6 +159,23 @@
         "questions-licensed-v14b-awssec-5.js",
         "questions-licensed-v14b-awssec-6.js"
       ]
+    },
+    {
+      "id": "V14C",
+      "manifest": "imports/V14C-MANIFEST.json",
+      "staged": 543,
+      "files": [
+        "questions-licensed-v14c-network-1.js",
+        "questions-licensed-v14c-network-2.js",
+        "questions-licensed-v14c-network-3.js",
+        "questions-licensed-v14c-network-4.js",
+        "questions-licensed-v14c-network-5.js",
+        "questions-licensed-v14c-secplus-1.js",
+        "questions-licensed-v14c-secplus-2.js",
+        "questions-licensed-v14c-secplus-3.js",
+        "questions-licensed-v14c-secplus-4.js",
+        "questions-licensed-v14c-secplus-5.js"
+      ]
     }
   ]
 }
