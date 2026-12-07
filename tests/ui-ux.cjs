@@ -150,9 +150,11 @@ const server=http.createServer((req,res)=>{
    await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
    assert.equal(await page.locator('#planTarget').inputValue(),'10');
 
+   if(await page.locator('.analytics-disclosure').getAttribute('open')===null)await page.locator('.analytics-disclosure summary').click();
    await page.locator('#progressMode').selectOption('exam');
    assert.equal(await page.locator('[data-result]').count(),0);
    await page.locator('#resetAnalytics').click();
+   if(await page.locator('.analytics-disclosure').getAttribute('open')===null)await page.locator('.analytics-disclosure summary').click();
    assert.equal(await page.locator('[data-result]').count(),1);
    await page.locator('#progressCert').selectOption('itil');
    assert.equal(await page.locator('[data-result]').count(),1);

@@ -484,3 +484,22 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .navigator-sheet .sheet-header{padding:8px 14px}
  .saved-review{padding:12px 10px}
 }
+
+
+/* Keep the learning overview compact, with optional history controls. */
+.analytics-disclosure{margin:12px 0 20px;background:var(--panel);border:1px solid var(--edge);border-radius:8px}
+.analytics-disclosure>summary{cursor:pointer;font-size:14px;font-weight:650;padding:12px 14px;min-height:44px}
+.analytics-disclosure .analyticsfilters{border:0;border-top:1px solid var(--edge);border-radius:0;box-shadow:none;margin:0;padding:12px 14px}
+.analytics-disclosure .analyticsfilters p:last-child{margin:0}
+@media(max-width:780px){
+ .section-jumps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 12px;padding:0;overflow:visible}
+ .section-jumps button{min-width:0;padding:7px 3px;font-size:12px}
+ .analytics-disclosure{margin:10px 0 14px}
+ .progresssummary{padding:12px}
+ .progresssummary .progressmetrics{gap:6px 12px;margin:10px 0}
+ .progresssummary .progressmetrics strong{font-size:23px}
+ .progresssummary .progressmetrics span{font-size:12px}
+ .history-title{margin:16px 0 8px}
+ .historylist{gap:6px}
+ .historyrow{border-radius:8px}
+}
