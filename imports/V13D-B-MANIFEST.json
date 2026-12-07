@@ -1,0 +1,129 @@
+{
+  "version": "13d-b",
+  "baseline": "c540aa3b0589efe229e1d9f62b6a9420d55b178b",
+  "source": "Jamonygr/az104-azure-administrator-labs",
+  "revision": "d53857e01631ab7d19d2d6c6c4509051c9798e30",
+  "license": "MIT",
+  "staged": 600,
+  "tracks": [
+    {
+      "track": "az104",
+      "path": "labs/14-container-apps/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/15-app-service-scale-slots/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/16-app-service-tls-dns-backup-network/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/17-vnet-subnets-peering-public-ip/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/18-routing-nsg-asg/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/19-service-private-endpoints/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/20-azure-dns-bastion/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/21-load-balancer-network-watcher/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/22-azure-monitor-logs-insights/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/23-monitor-alerts-actions/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/24-azure-backup-restore/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    },
+    {
+      "track": "az104",
+      "path": "labs/25-site-recovery-failover/assessment/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "rejected": 0,
+      "duplicates": 0,
+      "nearDuplicates": 0
+    }
+  ],
+  "files": [
+    "questions-licensed-v13d-b-1.js",
+    "questions-licensed-v13d-b-2.js",
+    "questions-licensed-v13d-b-3.js",
+    "questions-licensed-v13d-b-4.js",
+    "questions-licensed-v13d-b-5.js",
+    "questions-licensed-v13d-b-6.js",
+    "questions-licensed-v13d-b-7.js",
+    "questions-licensed-v13d-b-8.js"
+  ],
+  "activation": "Pending integration"
+}
