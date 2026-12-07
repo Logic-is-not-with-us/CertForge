@@ -65,7 +65,9 @@ window.CATALOG = [
     "practiceKind": "Official preparation (free samples and paid mocks)",
     "sections": 3,
     "breakMinutes": 10,
-    "formatSource": "https://www.pmi.org/certifications/project-management-pmp"
+    "formatSource": "https://www.pmi.org/certifications/project-management-pmp",
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.pmi.org/certifications/project-management-pmp/new-exam"
   },
   {
     "id": "cobit",
@@ -94,7 +96,15 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/cism/cism-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice"
+    "practiceKind": "Free official practice",
+    "weights": {
+      "Governance": 18,
+      "Risk": 20,
+      "Programme": 33,
+      "Incident": 29
+    },
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
   },
   {
     "id": "cgeit",
@@ -115,7 +125,9 @@ window.CATALOG = [
       "Resources": 15,
       "Benefits": 26,
       "Risk": 19
-    }
+    },
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
   },
   {
     "id": "cisa",
@@ -130,7 +142,16 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice"
+    "practiceKind": "Free official practice",
+    "weights": {
+      "Audit process": 18,
+      "Governance": 18,
+      "Systems acquisition": 12,
+      "Operations": 26,
+      "Protection": 26
+    },
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline"
   },
   {
     "id": "crisc",
@@ -145,7 +166,15 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/crisc/crisc-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice"
+    "practiceKind": "Free official practice",
+    "weights": {
+      "Governance": 26,
+      "Assessment": 22,
+      "Response": 32,
+      "Technology": 20
+    },
+    "blueprintVerified": "2026-12-07",
+    "blueprintSource": "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline"
   },
   {
     "id": "cissp",
