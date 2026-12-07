@@ -20895,6 +20895,516 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "itilproduct-011",
+      "domain": "Strategy",
+      "question": "A digital product is funded as a one-time project, but customers need regular enhancements. Which change best supports lifecycle management?",
+      "options": [
+        "Provide durable product ownership and funding linked to ongoing outcomes",
+        "Extend the original project indefinitely without reviewing its business case",
+        "Transfer all enhancement requests to the service desk"
+      ],
+      "answer": "Provide durable product ownership and funding linked to ongoing outcomes",
+      "explanation": "A durable product operating model supports continuous evolution and accountable value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-012",
+      "domain": "Strategy",
+      "question": "Two customer segments use the same product for different purposes. How should a team determine priorities?",
+      "options": [
+        "Evaluate segment needs, strategic importance and shared or distinct capabilities",
+        "Prioritize only the largest segment by headcount",
+        "Require one universal journey regardless of need"
+      ],
+      "answer": "Evaluate segment needs, strategic importance and shared or distinct capabilities",
+      "explanation": "Segment context helps identify valuable common and differentiated capabilities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-013",
+      "domain": "Strategy",
+      "question": "A proposed product enters a crowded market. What should the product strategy clarify before scaling?",
+      "options": [
+        "Target users, distinctive value and evidence supporting the opportunity",
+        "The complete feature list of every competitor",
+        "The final technical stack without market validation"
+      ],
+      "answer": "Target users, distinctive value and evidence supporting the opportunity",
+      "explanation": "Strategy should identify a defensible value proposition.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-014",
+      "domain": "Strategy",
+      "question": "An enterprise product portfolio has overlapping offerings serving the same customers. What should portfolio management evaluate?",
+      "options": [
+        "Distinct value propositions, duplication and migration implications",
+        "Whether the oldest product should automatically be removed",
+        "Whether teams can have identical staffing levels"
+      ],
+      "answer": "Distinct value propositions, duplication and migration implications",
+      "explanation": "Portfolio choices should consider net value and transition effects.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-015",
+      "domain": "Discovery",
+      "question": "An interviewee requests a dashboard but describes difficulty making timely decisions. What should the team investigate?",
+      "options": [
+        "The underlying decision need and the circumstances creating delay",
+        "The preferred dashboard color palette",
+        "The number of charts to implement immediately"
+      ],
+      "answer": "The underlying decision need and the circumstances creating delay",
+      "explanation": "Discovery examines needs rather than accepting a proposed solution as the requirement.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-016",
+      "domain": "Discovery",
+      "question": "A prototype receives favorable comments but users do not complete its core task. What is the strongest next evidence?",
+      "options": [
+        "Observe representative users completing realistic tasks and investigate failure points",
+        "Repeat the satisfaction survey with the same questions",
+        "Commit to production based on positive comments"
+      ],
+      "answer": "Observe representative users completing realistic tasks and investigate failure points",
+      "explanation": "Observed behavior can reveal usability and value gaps hidden by stated preference.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-017",
+      "domain": "Discovery",
+      "question": "A product experiment targets only expert users even though most customers are novices. What should change?",
+      "options": [
+        "Include representative novice users and evaluate differences in outcomes",
+        "Increase the number of expert participants only",
+        "Use expert performance as the expected novice result"
+      ],
+      "answer": "Include representative novice users and evaluate differences in outcomes",
+      "explanation": "Representative evidence is needed to generalize findings.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-018",
+      "domain": "Discovery",
+      "question": "A team has three alternative solutions to an uncertain need. Which activity is most useful before selecting one?",
+      "options": [
+        "Run proportionate comparative tests against agreed outcome criteria",
+        "Fully build every alternative before deciding",
+        "Select whichever has the highest estimated feature count"
+      ],
+      "answer": "Run proportionate comparative tests against agreed outcome criteria",
+      "explanation": "Early comparative experiments reduce uncertainty without unnecessary investment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-019",
+      "domain": "Value",
+      "question": "A subscription product increases sign-ups through a promotion but retention decreases. What should be examined?",
+      "options": [
+        "Cohort retention, acquisition cost and long-term customer value",
+        "Total sign-ups alone",
+        "The number of marketing channels"
+      ],
+      "answer": "Cohort retention, acquisition cost and long-term customer value",
+      "explanation": "Growth metrics can conceal low-quality acquisition and poor retention.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-020",
+      "domain": "Value",
+      "question": "A product feature saves customers time but increases fraud exposure. What should the product manager do?",
+      "options": [
+        "Evaluate customer value with risk owners and design safeguards or alternatives",
+        "Reject every efficiency improvement automatically",
+        "Release based only on customer time savings"
+      ],
+      "answer": "Evaluate customer value with risk owners and design safeguards or alternatives",
+      "explanation": "Value includes benefits, cost and risk; trade-offs require accountable decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-021",
+      "domain": "Value",
+      "question": "A proposed feature has strong revenue potential but duplicates an existing product capability. What should be assessed?",
+      "options": [
+        "Incremental portfolio value and reuse or integration opportunities",
+        "Only the new product's standalone revenue forecast",
+        "The number of teams requesting it"
+      ],
+      "answer": "Incremental portfolio value and reuse or integration opportunities",
+      "explanation": "Portfolio-level assessment prevents double-counting and duplication.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-022",
+      "domain": "Value",
+      "question": "Which evidence best supports a claim that a new self-service capability reduces support costs?",
+      "options": [
+        "Comparable actual support demand and effort, including any shifted workload",
+        "Number of portal visits alone",
+        "Number of knowledge articles published"
+      ],
+      "answer": "Comparable actual support demand and effort, including any shifted workload",
+      "explanation": "Realized benefit requires evidence of net operational impact.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-023",
+      "domain": "Design",
+      "question": "A product uses a common identity service shared by other products. What should its design account for?",
+      "options": [
+        "Shared dependency capacity, access, resilience and change coordination",
+        "Only the product's individual interface",
+        "A requirement to duplicate identity for every product"
+      ],
+      "answer": "Shared dependency capacity, access, resilience and change coordination",
+      "explanation": "Integrated products rely on dependencies that affect outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-024",
+      "domain": "Design",
+      "question": "A feature meets functional requirements but is difficult for assistive technology users. What should design address?",
+      "options": [
+        "Inclusive interaction requirements and representative accessibility validation",
+        "Only faster rendering",
+        "A separate inaccessible version with fewer features"
+      ],
+      "answer": "Inclusive interaction requirements and representative accessibility validation",
+      "explanation": "Usable value depends on accessible design for affected users.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-025",
+      "domain": "Design",
+      "question": "A product team wants to minimize launch effort by deferring data retention design. What should be evaluated?",
+      "options": [
+        "Information lifecycle and applicable requirements before commitments create avoidable risk",
+        "Only storage cost after launch",
+        "Whether users notice retention settings"
+      ],
+      "answer": "Information lifecycle and applicable requirements before commitments create avoidable risk",
+      "explanation": "Lifecycle requirements affect architecture and protection from the outset.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-026",
+      "domain": "Design",
+      "question": "A service-consuming product depends on a supplier's API with an uncertain support horizon. What should be considered?",
+      "options": [
+        "Interface lifecycle, fallback options, migration feasibility and contractual commitments",
+        "Only the API's current response time",
+        "The supplier's promotional roadmap as a guaranteed commitment"
+      ],
+      "answer": "Interface lifecycle, fallback options, migration feasibility and contractual commitments",
+      "explanation": "Design should account for long-term dependency and change risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-027",
+      "domain": "Delivery",
+      "question": "A deployment succeeds technically but adoption is weak because users have not been prepared. What should the team improve?",
+      "options": [
+        "Coordinated adoption activities and operational readiness measures",
+        "Deployment frequency alone",
+        "The number of project status reports"
+      ],
+      "answer": "Coordinated adoption activities and operational readiness measures",
+      "explanation": "Delivery must enable actual use and outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-028",
+      "domain": "Delivery",
+      "question": "A product release contains multiple unrelated changes, making failures difficult to isolate. Which improvement is appropriate?",
+      "options": [
+        "Use smaller controlled increments with suitable verification and recovery arrangements",
+        "Increase release scope to reduce the number of release events",
+        "Disable post-release monitoring to simplify diagnosis"
+      ],
+      "answer": "Use smaller controlled increments with suitable verification and recovery arrangements",
+      "explanation": "Smaller increments can improve feedback and reduce recovery complexity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-029",
+      "domain": "Delivery",
+      "question": "A feature has passed tests but its support workflow is not established. What should happen before general release?",
+      "options": [
+        "Agree proportionate support readiness and ownership with relevant teams",
+        "Assume the product team can handle every incident indefinitely",
+        "Publish only the feature's release notes"
+      ],
+      "answer": "Agree proportionate support readiness and ownership with relevant teams",
+      "explanation": "Support capability forms part of product readiness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-030",
+      "domain": "Delivery",
+      "question": "A product team can expose a new feature gradually. Which measure best informs wider rollout?",
+      "options": [
+        "Actual feature outcomes, reliability and adverse effects in the initial cohort",
+        "The number of completed development tasks",
+        "The release announcement's reach"
+      ],
+      "answer": "Actual feature outcomes, reliability and adverse effects in the initial cohort",
+      "explanation": "Progressive rollout uses evidence to manage exposure and value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-031",
+      "domain": "Operations",
+      "question": "A product's support costs rise after each release due to avoidable defects. What should be examined?",
+      "options": [
+        "Feedback between operational incidents, product quality and prioritization",
+        "Only support staffing levels",
+        "Only release cadence without defect evidence"
+      ],
+      "answer": "Feedback between operational incidents, product quality and prioritization",
+      "explanation": "Operational learning should influence product development and quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-032",
+      "domain": "Operations",
+      "question": "A product has inconsistent service commitments across its supporting teams. What should its owner coordinate?",
+      "options": [
+        "End-to-end outcome expectations and dependency responsibilities",
+        "Independent targets with no overall accountability",
+        "The same response target for every issue regardless of impact"
+      ],
+      "answer": "End-to-end outcome expectations and dependency responsibilities",
+      "explanation": "Integrated delivery requires coherent commitments across dependencies.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-033",
+      "domain": "Operations",
+      "question": "A legacy feature is rarely used but supports an important annual business activity. What should precede retirement?",
+      "options": [
+        "Validate actual dependencies, timing and available alternatives",
+        "Retire immediately based on monthly use",
+        "Keep every historical feature permanently"
+      ],
+      "answer": "Validate actual dependencies, timing and available alternatives",
+      "explanation": "Usage frequency alone does not establish business significance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-034",
+      "domain": "Operations",
+      "question": "A product team receives repeated requests for a workaround to the same defect. What should it prioritize?",
+      "options": [
+        "Evaluate the underlying problem and permanent improvement against other value opportunities",
+        "Treat every workaround as an independent customer feature",
+        "Measure only the number of workaround requests resolved"
+      ],
+      "answer": "Evaluate the underlying problem and permanent improvement against other value opportunities",
+      "explanation": "Repeated operational issues can indicate a product improvement opportunity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-035",
+      "domain": "Measurement",
+      "question": "A team measures product success only by release frequency. What should be added?",
+      "options": [
+        "Measures of customer outcomes, adoption, reliability and costs",
+        "Number of source-code changes",
+        "Number of internal planning meetings"
+      ],
+      "answer": "Measures of customer outcomes, adoption, reliability and costs",
+      "explanation": "Delivery activity does not establish value realization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-036",
+      "domain": "Measurement",
+      "question": "A product metric changes definition during a trial. How should results be interpreted?",
+      "options": [
+        "Document the change and establish comparable measures or disclose limitations",
+        "Compare the old and new figures as identical",
+        "Report only the improved result"
+      ],
+      "answer": "Document the change and establish comparable measures or disclose limitations",
+      "explanation": "Consistent definitions enable defensible comparison.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-037",
+      "domain": "Measurement",
+      "question": "A product improves average response time but severe latency remains for some users. What should the team examine?",
+      "options": [
+        "Distribution of performance and affected user segments",
+        "Average alone because it improved",
+        "Only the number of requests"
+      ],
+      "answer": "Distribution of performance and affected user segments",
+      "explanation": "Tail latency and segments reveal material experience gaps.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-038",
+      "domain": "Measurement",
+      "question": "A proposed outcome target could encourage staff to hide customer complaints. What should be reviewed?",
+      "options": [
+        "Incentives, measurement definitions and complementary indicators",
+        "Only the dashboard presentation",
+        "Whether complaint reporting can be removed"
+      ],
+      "answer": "Incentives, measurement definitions and complementary indicators",
+      "explanation": "Metrics should reinforce desired behavior rather than conceal issues.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-039",
+      "domain": "Improvement",
+      "question": "A product team has limited capacity and rising technical debt. What should guide allocation?",
+      "options": [
+        "Expected value, lifecycle risk and effects on future delivery capability",
+        "All capacity to new features regardless of consequences",
+        "All capacity to refactoring without evaluating outcomes"
+      ],
+      "answer": "Expected value, lifecycle risk and effects on future delivery capability",
+      "explanation": "Investment should balance current value and sustainable future capability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilproduct-040",
+      "domain": "Improvement",
+      "question": "A product improvement delivers no measurable benefit after a fair trial. What should the team do?",
+      "options": [
+        "Review assumptions and decide whether to adapt, stop or investigate further",
+        "Continue solely because the initial investment was approved",
+        "Redefine the success target to match results"
+      ],
+      "answer": "Review assumptions and decide whether to adapt, stop or investigate further",
+      "explanation": "Evidence-based improvement includes stopping ineffective initiatives.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179"
+      ],
+      "examVersion": "5"
     }
   ],
   "itilservice": [
@@ -21057,6 +21567,516 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "itilservice-011",
+      "domain": "Strategy",
+      "question": "A service supports a business capability whose strategic priority has declined. What should the service owner review?",
+      "options": [
+        "Future demand, service value and appropriate investment or retirement options",
+        "Only its existing service desk workload",
+        "The original procurement price"
+      ],
+      "answer": "Future demand, service value and appropriate investment or retirement options",
+      "explanation": "Service portfolios should respond to changing business priorities.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-012",
+      "domain": "Strategy",
+      "question": "A proposed service is technically feasible but the provider cannot sustain the operating model. What should happen?",
+      "options": [
+        "Assess lifecycle resources and alternatives before making commitments",
+        "Accept the service because development can finish",
+        "Transfer operating responsibility without agreement"
+      ],
+      "answer": "Assess lifecycle resources and alternatives before making commitments",
+      "explanation": "Service viability includes ongoing delivery and support.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-013",
+      "domain": "Strategy",
+      "question": "Two services offer similar user outcomes but differ in operating cost and risk. What should determine investment?",
+      "options": [
+        "Comparative lifecycle value, requirements and exposure",
+        "The service with the most features",
+        "The cheapest initial installation"
+      ],
+      "answer": "Comparative lifecycle value, requirements and exposure",
+      "explanation": "Service choices should balance outcomes, cost and risk.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-014",
+      "domain": "Strategy",
+      "question": "A business unit wants a service tailored to a temporary campaign. What should the provider clarify?",
+      "options": [
+        "Required outcomes, duration, service commitments and exit arrangements",
+        "A permanent service by default",
+        "A universal service level independent of campaign needs"
+      ],
+      "answer": "Required outcomes, duration, service commitments and exit arrangements",
+      "explanation": "Service arrangements should reflect context and lifecycle.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-015",
+      "domain": "Design",
+      "question": "A proposed service design assumes unlimited availability from a supporting supplier. What should be validated?",
+      "options": [
+        "Actual supplier commitments, failure scenarios and dependency readiness",
+        "Only the supplier's website uptime claim",
+        "The service name"
+      ],
+      "answer": "Actual supplier commitments, failure scenarios and dependency readiness",
+      "explanation": "Service design should use verified dependency assumptions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-016",
+      "domain": "Design",
+      "question": "A business requires data restoration within two hours and tolerates thirty minutes of data loss. Which design criteria reflect this?",
+      "options": [
+        "RTO of two hours and RPO of thirty minutes",
+        "RPO of two hours and RTO of thirty minutes",
+        "Both targets set to the same value"
+      ],
+      "answer": "RTO of two hours and RPO of thirty minutes",
+      "explanation": "RTO concerns restoration time and RPO concerns tolerated data loss.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-017",
+      "domain": "Design",
+      "question": "A service is designed for average demand but experiences predictable seasonal peaks. What should be considered?",
+      "options": [
+        "Peak capacity, demand management and service performance under load",
+        "Only average annual usage",
+        "Maximum utilization without reserve"
+      ],
+      "answer": "Peak capacity, demand management and service performance under load",
+      "explanation": "Capacity design should reflect variability and requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-018",
+      "domain": "Design",
+      "question": "A service changes the information it collects from consumers. What should be assessed?",
+      "options": [
+        "Purpose, handling obligations, protection and effects on service experience",
+        "Only storage capacity",
+        "Whether the new form has fewer fields"
+      ],
+      "answer": "Purpose, handling obligations, protection and effects on service experience",
+      "explanation": "Information handling requirements affect service design.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-019",
+      "domain": "Relationships",
+      "question": "A customer requests a higher availability commitment without additional funding. What should the provider do?",
+      "options": [
+        "Discuss options, cost, risk and achievable service levels",
+        "Promise the target without checking feasibility",
+        "Refuse discussion because the current contract exists"
+      ],
+      "answer": "Discuss options, cost, risk and achievable service levels",
+      "explanation": "Service relationships support informed agreement on trade-offs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-020",
+      "domain": "Relationships",
+      "question": "A supplier meets an infrastructure SLA while the customer's end-to-end process fails. What should be reviewed?",
+      "options": [
+        "Dependency and service-level alignment with the business outcome",
+        "Only whether supplier invoices were paid",
+        "Whether infrastructure uptime can be reported more often"
+      ],
+      "answer": "Dependency and service-level alignment with the business outcome",
+      "explanation": "Component compliance may not establish end-to-end service performance.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-021",
+      "domain": "Relationships",
+      "question": "A business unit is uncertain who owns service requests that cross multiple teams. What should be clarified?",
+      "options": [
+        "Accountability, routing and handoff arrangements across teams",
+        "Only the number of ticket categories",
+        "A separate request portal for each team without coordination"
+      ],
+      "answer": "Accountability, routing and handoff arrangements across teams",
+      "explanation": "Clear responsibilities reduce handoff failures.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-022",
+      "domain": "Relationships",
+      "question": "A service consumer provides new regulatory constraints during contract renewal. What should happen?",
+      "options": [
+        "Review applicability and update service arrangements through authorized agreement",
+        "Renew unchanged because the previous year was successful",
+        "Ask the consumer to waive legal obligations"
+      ],
+      "answer": "Review applicability and update service arrangements through authorized agreement",
+      "explanation": "Service commitments must reflect relevant changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-023",
+      "domain": "Transition",
+      "question": "A release plan omits support knowledge and incident escalation details. What should be added?",
+      "options": [
+        "Operational acceptance criteria, knowledge transfer and escalation ownership",
+        "Only a revised development schedule",
+        "Only a user interface demonstration"
+      ],
+      "answer": "Operational acceptance criteria, knowledge transfer and escalation ownership",
+      "explanation": "Transition readiness includes sustainable support.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-024",
+      "domain": "Transition",
+      "question": "A proposed service change affects a critical shared dependency. What should the change authority assess?",
+      "options": [
+        "Cross-service impact, risk, timing and recovery arrangements",
+        "Only the requesting team's benefit",
+        "Only whether the change is categorized as standard"
+      ],
+      "answer": "Cross-service impact, risk, timing and recovery arrangements",
+      "explanation": "Shared dependencies require coordinated impact assessment.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-025",
+      "domain": "Transition",
+      "question": "A standard change begins to cause repeated failures after an environmental change. What should happen?",
+      "options": [
+        "Review its authorization model, assumptions and suitability for standard treatment",
+        "Continue because standard changes can never be risky",
+        "Reclassify all changes as emergencies"
+      ],
+      "answer": "Review its authorization model, assumptions and suitability for standard treatment",
+      "explanation": "Pre-authorized models require review when conditions change.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-026",
+      "domain": "Transition",
+      "question": "A service transition needs a cutover that could interrupt customer operations. What should be agreed?",
+      "options": [
+        "A coordinated window, communication, success criteria and rollback arrangements",
+        "Only the technical deployment start time",
+        "A promise that disruption is impossible"
+      ],
+      "answer": "A coordinated window, communication, success criteria and rollback arrangements",
+      "explanation": "Controlled transition addresses customer impact and recoverability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-027",
+      "domain": "Operations",
+      "question": "A monitoring system detects a service failure but no team receives the alert. What is the principal gap?",
+      "options": [
+        "Effective event routing and accountable response",
+        "A missing service catalogue image",
+        "Inadequate incident closure wording"
+      ],
+      "answer": "Effective event routing and accountable response",
+      "explanation": "Detection must lead to appropriate response.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-028",
+      "domain": "Operations",
+      "question": "Several incident records describe one service outage. What should the service team do?",
+      "options": [
+        "Correlate evidence and coordinate restoration while preserving relevant records",
+        "Close every duplicate without investigating relationships",
+        "Investigate only the first user's device"
+      ],
+      "answer": "Correlate evidence and coordinate restoration while preserving relevant records",
+      "explanation": "Related incidents may require coordinated service restoration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-029",
+      "domain": "Operations",
+      "question": "A low-severity technical alert affects a time-critical business process. What should guide priority?",
+      "options": [
+        "Business impact and urgency in context",
+        "The technical severity label alone",
+        "The order in which alerts arrived"
+      ],
+      "answer": "Business impact and urgency in context",
+      "explanation": "Incident priority should reflect actual service impact.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-030",
+      "domain": "Operations",
+      "question": "A workaround restores service but leaves an underlying defect. How should it be handled?",
+      "options": [
+        "Restore service and assess problem investigation or known-error management",
+        "Treat restoration as proof the cause is eliminated",
+        "Keep the incident open indefinitely until every future risk disappears"
+      ],
+      "answer": "Restore service and assess problem investigation or known-error management",
+      "explanation": "Incident restoration and problem resolution are distinct.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-031",
+      "domain": "Operations",
+      "question": "A recurring request is simple, predictable and low risk. What should the provider consider?",
+      "options": [
+        "A standardized fulfillment model with appropriate authorization and measurement",
+        "A unique manual approval process for every instance regardless of need",
+        "Unrestricted automatic access for all users"
+      ],
+      "answer": "A standardized fulfillment model with appropriate authorization and measurement",
+      "explanation": "Standardization can improve repeatability while preserving controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-032",
+      "domain": "Operations",
+      "question": "A service desk receives a request for access beyond the requester's entitlement. What should happen?",
+      "options": [
+        "Route through appropriate authorization and fulfill only approved access",
+        "Grant access to meet response time",
+        "Reject every future request from the user"
+      ],
+      "answer": "Route through appropriate authorization and fulfill only approved access",
+      "explanation": "Fulfillment must respect entitlement and approval requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-033",
+      "domain": "Resilience",
+      "question": "A critical service has redundant application servers but one database dependency. What should continuity planning address?",
+      "options": [
+        "End-to-end failure modes and recovery of all critical dependencies",
+        "Only application server uptime",
+        "The number of redundant servers alone"
+      ],
+      "answer": "End-to-end failure modes and recovery of all critical dependencies",
+      "explanation": "Resilience must cover the complete service path.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-034",
+      "domain": "Resilience",
+      "question": "A recovery exercise restores technical components but users cannot complete transactions. What should be improved?",
+      "options": [
+        "Functional recovery validation and dependency coordination",
+        "Only server restart speed",
+        "A policy counting all server restores as successful service recovery"
+      ],
+      "answer": "Functional recovery validation and dependency coordination",
+      "explanation": "Recovery must deliver usable service outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-035",
+      "domain": "Resilience",
+      "question": "A provider wants to reduce recovery costs by using a site sharing the primary site's power and network. What should be assessed?",
+      "options": [
+        "Common-cause exposure and ability to meet recovery requirements",
+        "Only the alternate site's lease price",
+        "Only the number of available desks"
+      ],
+      "answer": "Common-cause exposure and ability to meet recovery requirements",
+      "explanation": "Shared failure modes can undermine continuity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-036",
+      "domain": "Resilience",
+      "question": "A service depends on a supplier with no tested exit arrangement. What should service management evaluate?",
+      "options": [
+        "Portability, transition options, retained obligations and business continuity",
+        "The supplier's sales forecast",
+        "The service catalogue description alone"
+      ],
+      "answer": "Portability, transition options, retained obligations and business continuity",
+      "explanation": "Dependency management includes continuity and exit planning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-037",
+      "domain": "Measurement",
+      "question": "A service reports 99.9% availability but excluded failures during business-critical hours. What should be reviewed?",
+      "options": [
+        "Measurement definitions and business relevance of excluded periods",
+        "Only the total number of service users",
+        "Whether the report uses decimal places"
+      ],
+      "answer": "Measurement definitions and business relevance of excluded periods",
+      "explanation": "Availability measures should reflect agreed conditions and actual impact.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-038",
+      "domain": "Measurement",
+      "question": "A service desk reduces average handling time while first-contact resolution deteriorates. What should management do?",
+      "options": [
+        "Balance efficiency with resolution quality and user outcomes",
+        "Continue optimizing handling time alone",
+        "Stop measuring resolution quality"
+      ],
+      "answer": "Balance efficiency with resolution quality and user outcomes",
+      "explanation": "Complementary measures prevent local optimization.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-039",
+      "domain": "Improvement",
+      "question": "A service improvement requires changes to several practices and teams. What should be established?",
+      "options": [
+        "Integrated plan, accountable ownership and outcome measures",
+        "Independent tasks without shared success criteria",
+        "A target to update every document regardless of value"
+      ],
+      "answer": "Integrated plan, accountable ownership and outcome measures",
+      "explanation": "Improvement should be coordinated around desired outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilservice-040",
+      "domain": "Improvement",
+      "question": "An improvement backlog contains many low-cost suggestions and one high-impact resilience gap. What should guide prioritization?",
+      "options": [
+        "Value, risk, dependencies and feasible resource allocation",
+        "Complete all low-cost suggestions first regardless of risk",
+        "Choose only the oldest request"
+      ],
+      "answer": "Value, risk, dependencies and feasible resource allocation",
+      "explanation": "Improvement priorities should reflect material outcomes and exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181"
+      ],
+      "examVersion": "5"
     }
   ],
   "itilexperience": [
@@ -21219,6 +22239,516 @@ window.BANKS = {
       "references": [
         "https://www.peoplecert.org/"
       ]
+    },
+    {
+      "id": "itilexperience-011",
+      "domain": "Strategy",
+      "question": "A digital service serves employees and external customers with different expectations. What should its experience strategy establish?",
+      "options": [
+        "Relevant outcomes and journey needs for each group with shared principles",
+        "A single satisfaction target without segment analysis",
+        "Different designs based solely on device brand"
+      ],
+      "answer": "Relevant outcomes and journey needs for each group with shared principles",
+      "explanation": "Experience strategy should reflect meaningful user contexts.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-012",
+      "domain": "Strategy",
+      "question": "A provider wants to improve experience by maximizing engagement time. What should be challenged?",
+      "options": [
+        "Whether longer engagement reflects user value or unnecessary effort",
+        "Whether every user can be required to remain online",
+        "Whether session counts can replace outcomes"
+      ],
+      "answer": "Whether longer engagement reflects user value or unnecessary effort",
+      "explanation": "Longer sessions may indicate friction rather than value.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-013",
+      "domain": "Strategy",
+      "question": "A customer values predictable service more than additional features. What should the experience roadmap prioritize?",
+      "options": [
+        "Reliability, transparency and outcome consistency informed by evidence",
+        "Feature volume regardless of customer priorities",
+        "Visual novelty as the sole differentiator"
+      ],
+      "answer": "Reliability, transparency and outcome consistency informed by evidence",
+      "explanation": "Experience priorities should reflect actual user needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-014",
+      "domain": "Strategy",
+      "question": "A business seeks experience improvements that conflict with information protection requirements. What should design do?",
+      "options": [
+        "Find alternatives balancing usability, protection and authorized constraints",
+        "Remove necessary controls without approval",
+        "Ignore experience because security is required"
+      ],
+      "answer": "Find alternatives balancing usability, protection and authorized constraints",
+      "explanation": "Experience and protection can often be reconciled through thoughtful design.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-015",
+      "domain": "Research",
+      "question": "An experience survey includes only customers who successfully completed a transaction. What bias may result?",
+      "options": [
+        "People who abandoned the journey are underrepresented",
+        "The survey necessarily overrepresents all dissatisfied users",
+        "Every response becomes inaccurate"
+      ],
+      "answer": "People who abandoned the journey are underrepresented",
+      "explanation": "Selection bias can exclude important failure experiences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-016",
+      "domain": "Research",
+      "question": "A product team asks users whether they like a proposed design but never observes them using it. What is missing?",
+      "options": [
+        "Behavioral evidence from representative tasks",
+        "A guarantee that users will purchase the product",
+        "A larger development team"
+      ],
+      "answer": "Behavioral evidence from representative tasks",
+      "explanation": "Observed task behavior complements stated preference.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-017",
+      "domain": "Research",
+      "question": "A user interview reveals a complex accessibility need. What should the team do before generalizing?",
+      "options": [
+        "Seek additional representative evidence while addressing material individual barriers appropriately",
+        "Assume every user has the same need",
+        "Dismiss it because the participant is unusual"
+      ],
+      "answer": "Seek additional representative evidence while addressing material individual barriers appropriately",
+      "explanation": "Research should understand variation and not disregard material exclusion.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-018",
+      "domain": "Research",
+      "question": "A customer journey spans a mobile app and a telephone support channel. What should researchers examine?",
+      "options": [
+        "Cross-channel continuity, handoffs and user effort",
+        "Only the mobile app's visual layout",
+        "Only call duration without context"
+      ],
+      "answer": "Cross-channel continuity, handoffs and user effort",
+      "explanation": "Experience extends across interactions and channels.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-019",
+      "domain": "Journey",
+      "question": "Users must repeatedly enter the same information when moving between service stages. What should the team investigate?",
+      "options": [
+        "Whether secure information continuity can reduce unnecessary repetition",
+        "Whether all forms can be longer",
+        "Whether users can be asked to memorize more data"
+      ],
+      "answer": "Whether secure information continuity can reduce unnecessary repetition",
+      "explanation": "Removing unnecessary repeated effort can improve the journey.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-020",
+      "domain": "Journey",
+      "question": "A customer receives conflicting instructions from different support channels. What should be improved?",
+      "options": [
+        "Consistent knowledge, clear ownership and coordinated communication",
+        "The number of support channels alone",
+        "Independent scripts without shared content"
+      ],
+      "answer": "Consistent knowledge, clear ownership and coordinated communication",
+      "explanation": "Consistent information supports trust and successful outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-021",
+      "domain": "Journey",
+      "question": "A workflow requires users to visit a second portal solely to learn the status of a request. What should the team evaluate?",
+      "options": [
+        "Provide appropriate status visibility within the user's natural journey",
+        "Remove all status information",
+        "Require more separate portal accounts"
+      ],
+      "answer": "Provide appropriate status visibility within the user's natural journey",
+      "explanation": "Status visibility can reduce unnecessary effort and uncertainty.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-022",
+      "domain": "Journey",
+      "question": "An online service works well until an exception requires human assistance. What should experience design include?",
+      "options": [
+        "Clear escalation and assisted paths for exceptional needs",
+        "A requirement that every user use self-service indefinitely",
+        "Removal of human support options"
+      ],
+      "answer": "Clear escalation and assisted paths for exceptional needs",
+      "explanation": "Experience design should cover exceptions as well as standard paths.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-023",
+      "domain": "Accessibility",
+      "question": "A website offers high contrast but interactive controls lack accessible names. What should be addressed?",
+      "options": [
+        "Meaningful semantic labels and testing with assistive technologies",
+        "Only increase text size further",
+        "Remove keyboard navigation"
+      ],
+      "answer": "Meaningful semantic labels and testing with assistive technologies",
+      "explanation": "Accessibility requires multiple complementary properties.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-024",
+      "domain": "Accessibility",
+      "question": "A user can navigate a form by keyboard but cannot identify validation errors. What improvement is appropriate?",
+      "options": [
+        "Expose clear, associated error messages and focus guidance",
+        "Display errors through color alone",
+        "Remove form validation"
+      ],
+      "answer": "Expose clear, associated error messages and focus guidance",
+      "explanation": "Accessible feedback should identify errors and support correction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-025",
+      "domain": "Accessibility",
+      "question": "A video provides essential instructions without captions or transcript. What should be considered?",
+      "options": [
+        "Accessible alternatives conveying the same relevant information",
+        "Require users to listen at higher volume",
+        "Provide unrelated written material"
+      ],
+      "answer": "Accessible alternatives conveying the same relevant information",
+      "explanation": "Equivalent accessible content supports diverse needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-026",
+      "domain": "Accessibility",
+      "question": "A team wants to verify a new interface's accessibility. What is a useful testing approach?",
+      "options": [
+        "Combine automated checks, manual evaluation and representative user testing",
+        "Rely only on a single automated score",
+        "Inspect only the design mockup"
+      ],
+      "answer": "Combine automated checks, manual evaluation and representative user testing",
+      "explanation": "Automated tests cannot establish all aspects of accessibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-027",
+      "domain": "Trust",
+      "question": "An AI assistant answers confidently but sometimes invents facts. What should experience design provide?",
+      "options": [
+        "Clear limitations, reliable source grounding and an appropriate human or verified fallback",
+        "More persuasive language to increase trust",
+        "Hide uncertainty indicators"
+      ],
+      "answer": "Clear limitations, reliable source grounding and an appropriate human or verified fallback",
+      "explanation": "Trust should be calibrated to actual reliability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-028",
+      "domain": "Trust",
+      "question": "A service requires users to share sensitive data before showing why it is needed. What should be improved?",
+      "options": [
+        "Explain relevant purpose and necessity before collection where appropriate",
+        "Collect additional information to increase personalization",
+        "Hide all data handling information"
+      ],
+      "answer": "Explain relevant purpose and necessity before collection where appropriate",
+      "explanation": "Transparent purpose supports informed and trustworthy use.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-029",
+      "domain": "Trust",
+      "question": "An automated decision affects a customer, who cannot understand or challenge it. What should the design consider?",
+      "options": [
+        "Appropriate explanation, review channels and accountable escalation",
+        "Make the interface more visually authoritative",
+        "Remove every record of the decision"
+      ],
+      "answer": "Appropriate explanation, review channels and accountable escalation",
+      "explanation": "Consequential automation requires suitable transparency and recourse.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-030",
+      "domain": "Trust",
+      "question": "A service outage leaves customers unsure whether transactions succeeded. What communication is valuable?",
+      "options": [
+        "Timely factual status, uncertainty, next actions and reconciliation guidance",
+        "A guarantee that all transactions succeeded without evidence",
+        "Silence until every technical detail is known"
+      ],
+      "answer": "Timely factual status, uncertainty, next actions and reconciliation guidance",
+      "explanation": "Clear communication reduces uncertainty and helps customers act safely.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-031",
+      "domain": "Measurement",
+      "question": "A service's net promoter score rises after dissatisfied users stop responding. What should be investigated?",
+      "options": [
+        "Response composition and other outcome or behavior evidence",
+        "Treat the score as proof every journey improved",
+        "Remove previous survey data"
+      ],
+      "answer": "Response composition and other outcome or behavior evidence",
+      "explanation": "Changes in sample composition can distort trends.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-032",
+      "domain": "Measurement",
+      "question": "A redesigned workflow reduces completion time but increases erroneous submissions. What should be measured?",
+      "options": [
+        "Completion quality, rework and overall user effort",
+        "Time reduction alone",
+        "The number of design changes"
+      ],
+      "answer": "Completion quality, rework and overall user effort",
+      "explanation": "Speed and quality should be assessed together.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-033",
+      "domain": "Measurement",
+      "question": "A support team wants to assess whether a knowledge article helps users. Which evidence is most useful?",
+      "options": [
+        "Successful resolution and user feedback after relevant article use",
+        "Number of article characters",
+        "The author's training certificates"
+      ],
+      "answer": "Successful resolution and user feedback after relevant article use",
+      "explanation": "Knowledge effectiveness depends on actual usefulness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-034",
+      "domain": "Measurement",
+      "question": "A service improvement has uneven results across regions. What should reporting include?",
+      "options": [
+        "Segmented outcomes, contextual differences and limitations",
+        "Only the global average",
+        "Only the region with the best results"
+      ],
+      "answer": "Segmented outcomes, contextual differences and limitations",
+      "explanation": "Segmentation prevents material variation from being concealed.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-035",
+      "domain": "Measurement",
+      "question": "A team wants to compare task completion before and after a redesign. What should it control where feasible?",
+      "options": [
+        "Comparable tasks, populations and operating conditions",
+        "Only screen color",
+        "Different task difficulty by design"
+      ],
+      "answer": "Comparable tasks, populations and operating conditions",
+      "explanation": "Comparable conditions support meaningful interpretation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-036",
+      "domain": "Improvement",
+      "question": "A service has several friction points, but one affects a vulnerable user group disproportionately. What should prioritization consider?",
+      "options": [
+        "Severity, affected users, obligations, value and feasible improvements",
+        "Only the number of users affected",
+        "Only the cheapest visual changes"
+      ],
+      "answer": "Severity, affected users, obligations, value and feasible improvements",
+      "explanation": "Material harm and exclusion matter even for smaller groups.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-037",
+      "domain": "Improvement",
+      "question": "An experiment improves one channel but increases demand for another. What should be evaluated?",
+      "options": [
+        "Net end-to-end experience and operational effects",
+        "Only the improved channel's metric",
+        "Only the number of experiment participants"
+      ],
+      "answer": "Net end-to-end experience and operational effects",
+      "explanation": "Local gains may shift costs and friction.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-038",
+      "domain": "Improvement",
+      "question": "A proposed experience change has no defined success criterion. What should the team establish?",
+      "options": [
+        "A measurable hypothesis, relevant guardrails and evaluation method",
+        "A commitment to implement it across all services",
+        "A retrospective success definition after release"
+      ],
+      "answer": "A measurable hypothesis, relevant guardrails and evaluation method",
+      "explanation": "Predefined evaluation criteria improve learning.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-039",
+      "domain": "Improvement",
+      "question": "An experience improvement fails because the responsible team cannot change a dependent workflow. What should management address?",
+      "options": [
+        "Cross-team ownership, dependencies and coordinated authority",
+        "Ask the team to repeat the same change",
+        "Remove the dependent workflow from measurement"
+      ],
+      "answer": "Cross-team ownership, dependencies and coordinated authority",
+      "explanation": "End-to-end improvement requires workable cross-team coordination.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
+    },
+    {
+      "id": "itilexperience-040",
+      "domain": "Improvement",
+      "question": "A product team gathers feedback continuously but does not act on it. What should improve?",
+      "options": [
+        "A governed mechanism for prioritizing, acting on and closing the feedback loop",
+        "Increase survey frequency alone",
+        "Replace all user feedback with technical metrics"
+      ],
+      "answer": "A governed mechanism for prioritizing, acting on and closing the feedback loop",
+      "explanation": "Feedback creates value when it informs decisions and actions.",
+      "origin": "original draft",
+      "references": [
+        "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177"
+      ],
+      "examVersion": "5"
     }
   ],
   "acp": [
