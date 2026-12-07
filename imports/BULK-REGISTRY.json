@@ -142,6 +142,23 @@
       "files": [
         "questions-licensed-v14a-1.js"
       ]
+    },
+    {
+      "id": "V14B",
+      "manifest": "imports/V14B-MANIFEST.json",
+      "staged": 500,
+      "files": [
+        "questions-licensed-v14b-awsassoc-1.js",
+        "questions-licensed-v14b-awsassoc-2.js",
+        "questions-licensed-v14b-awsassoc-3.js",
+        "questions-licensed-v14b-awsassoc-4.js",
+        "questions-licensed-v14b-awssec-1.js",
+        "questions-licensed-v14b-awssec-2.js",
+        "questions-licensed-v14b-awssec-3.js",
+        "questions-licensed-v14b-awssec-4.js",
+        "questions-licensed-v14b-awssec-5.js",
+        "questions-licensed-v14b-awssec-6.js"
+      ]
     }
   ]
 }
