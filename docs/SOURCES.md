@@ -131,3 +131,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14E-A AZ-900 curriculum expansion
 
 300 original MIT assessment candidates from [Jamonygr/az900-azure-fundamentals-labs](https://github.com/Jamonygr/az900-azure-fundamentals-labs), pinned 9ef68a537fe4928dd8583e5c6776ec077763329d. Source IDs, documentation links, difficulty labels, and option rationales retained. Source lab domains align with the [July 20, 2026 AZ-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900). Independent technical and semantic duplicate review pending. See `imports/V14E-A-MANIFEST.json`. Not historical exam items.
+
+## V14E-B AZ-900 curriculum expansion
+
+300 original MIT assessment candidates from [Jamonygr/az900-azure-fundamentals-labs](https://github.com/Jamonygr/az900-azure-fundamentals-labs), pinned 9ef68a537fe4928dd8583e5c6776ec077763329d. Source IDs, documentation links, difficulty labels, and option rationales retained. Source lab domains align with the [July 20, 2026 AZ-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900). Independent technical and semantic duplicate review pending. See `imports/V14E-B-MANIFEST.json`. Not historical exam items.

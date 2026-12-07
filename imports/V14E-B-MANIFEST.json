@@ -1,0 +1,104 @@
+{
+  "version": "v14e-b",
+  "baseline": "47b4862a357b6062b24f060cabebbbcea5c31469",
+  "source": "Jamonygr/az900-azure-fundamentals-labs",
+  "revision": "9ef68a537fe4928dd8583e5c6776ec077763329d",
+  "license": "MIT",
+  "staged": 300,
+  "files": [
+    "questions-licensed-v14e-b-11.js",
+    "questions-licensed-v14e-b-12.js",
+    "questions-licensed-v14e-b-13.js",
+    "questions-licensed-v14e-b-14.js",
+    "questions-licensed-v14e-b-15.js",
+    "questions-licensed-v14e-b-16.js",
+    "questions-licensed-v14e-b-17.js",
+    "questions-licensed-v14e-b-18.js",
+    "questions-licensed-v14e-b-19.js",
+    "questions-licensed-v14e-b-20.js"
+  ],
+  "tracks": [
+    {
+      "track": "az900",
+      "path": "labs/11-identity-directory/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/12-authentication-rbac/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/13-security-models/questions.json",
+      "domain": "Describe Azure architecture and services",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/14-cost-tags/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/15-policy-locks/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/16-purview-compliance/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/17-management-tools/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/18-arm-infrastructure/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/19-advisor-health/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    },
+    {
+      "track": "az900",
+      "path": "labs/20-azure-monitor/questions.json",
+      "domain": "Describe Azure management and governance",
+      "found": 30,
+      "accepted": 30,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Source curriculum domain mapped to current official top-level syllabus; independent review pending."
+}
