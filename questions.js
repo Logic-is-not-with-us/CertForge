@@ -22130,5 +22130,1965 @@ window.BANKS = {
         "https://cloud.google.com/learn/certification/cloud-security-engineer"
       ]
     }
+  ],
+  "oscp": [
+    {
+      "id": "oscp-001",
+      "domain": "Scope",
+      "question": "A discovered host is outside the authorized lab range. What should a candidate do?",
+      "options": [
+        "Exclude it from testing unless scope is explicitly extended",
+        "Test it because it is reachable",
+        "Copy its credentials into the report"
+      ],
+      "answer": "Exclude it from testing unless scope is explicitly extended",
+      "explanation": "Authorized scope governs all testing activity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    },
+    {
+      "id": "oscp-002",
+      "domain": "Enumeration",
+      "question": "Why maintain structured notes on lab hosts and services?",
+      "options": [
+        "Track observations, hypotheses and evidence for reproducible assessment",
+        "Guarantee that every open port is vulnerable",
+        "Replace authorization requirements"
+      ],
+      "answer": "Track observations, hypotheses and evidence for reproducible assessment",
+      "explanation": "Structured notes support analysis and reporting.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    },
+    {
+      "id": "oscp-003",
+      "domain": "Validation",
+      "question": "A lab scanner reports a vulnerability without supporting evidence. What should be established?",
+      "options": [
+        "Applicability to the specific lab configuration and reproducible evidence",
+        "Successful compromise based solely on scanner output",
+        "A higher severity rating automatically"
+      ],
+      "answer": "Applicability to the specific lab configuration and reproducible evidence",
+      "explanation": "Assessment claims must be supported by evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    },
+    {
+      "id": "oscp-004",
+      "domain": "Privilege",
+      "question": "Why review effective permissions in an authorized training environment?",
+      "options": [
+        "Understand whether configured access exceeds intended authority",
+        "Assume every user has administrator privileges",
+        "Disable all access controls on the host"
+      ],
+      "answer": "Understand whether configured access exceeds intended authority",
+      "explanation": "Permissions analysis identifies security boundary weaknesses.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    },
+    {
+      "id": "oscp-005",
+      "domain": "Reporting",
+      "question": "What should a lab assessment report distinguish?",
+      "options": [
+        "Verified findings, evidence, scope and limitations",
+        "Every hypothesis as a proven finding",
+        "Tool names as sufficient evidence"
+      ],
+      "answer": "Verified findings, evidence, scope and limitations",
+      "explanation": "Reproducibility and accurate claims support assessment quality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    },
+    {
+      "id": "oscp-006",
+      "domain": "Remediation",
+      "question": "What should a candidate verify when retesting a corrected lab weakness?",
+      "options": [
+        "The specific weakness is no longer reproducible and required functionality remains",
+        "Only the host's IP address changed",
+        "All unrelated hosts are patched"
+      ],
+      "answer": "The specific weakness is no longer reproducible and required functionality remains",
+      "explanation": "Retests should address the original finding and relevant functionality.",
+      "origin": "original draft",
+      "references": [
+        "https://www.offsec.com/courses/pen-200/"
+      ]
+    }
+  ],
+  "ccie": [
+    {
+      "id": "ccie-001",
+      "domain": "Routing",
+      "question": "Two redundant paths use different protocols. What should be validated during failover testing?",
+      "options": [
+        "Convergence, forwarding behavior and application reachability",
+        "Only the number of routing neighbors",
+        "Whether both routers have identical names"
+      ],
+      "answer": "Convergence, forwarding behavior and application reachability",
+      "explanation": "Protocol state alone does not establish end-to-end service.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    },
+    {
+      "id": "ccie-002",
+      "domain": "BGP",
+      "question": "A route is received but not selected as best. What should be examined?",
+      "options": [
+        "Candidate paths, policy attributes and next-hop reachability",
+        "Only interface descriptions",
+        "Only DHCP bindings"
+      ],
+      "answer": "Candidate paths, policy attributes and next-hop reachability",
+      "explanation": "BGP selection depends on path attributes and validity.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    },
+    {
+      "id": "ccie-003",
+      "domain": "OSPF",
+      "question": "An OSPF adjacency remains in EXSTART. Which area is worth investigating?",
+      "options": [
+        "MTU compatibility and adjacency negotiation",
+        "DNS record expiration only",
+        "Wireless channel width"
+      ],
+      "answer": "MTU compatibility and adjacency negotiation",
+      "explanation": "MTU mismatch is a common EXSTART issue.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    },
+    {
+      "id": "ccie-004",
+      "domain": "Overlay",
+      "question": "What is the purpose of a VXLAN VNI?",
+      "options": [
+        "Identify a virtual network segment",
+        "Specify a TCP port for every application",
+        "Replace an IP routing table"
+      ],
+      "answer": "Identify a virtual network segment",
+      "explanation": "VNIs identify overlay segments.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    },
+    {
+      "id": "ccie-005",
+      "domain": "Automation",
+      "question": "A configuration deployment succeeds but route reachability fails. What should the engineer do?",
+      "options": [
+        "Compare intended and operational state and perform controlled rollback or remediation",
+        "Assume the API success proves connectivity",
+        "Disable all change verification"
+      ],
+      "answer": "Compare intended and operational state and perform controlled rollback or remediation",
+      "explanation": "Operational validation determines deployment success.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    },
+    {
+      "id": "ccie-006",
+      "domain": "Design",
+      "question": "Two redundant uplinks traverse the same physical conduit. What limitation should the design document?",
+      "options": [
+        "Common-cause physical failure exposure",
+        "Guaranteed independent path resilience",
+        "Automatic encryption of traffic"
+      ],
+      "answer": "Common-cause physical failure exposure",
+      "explanation": "Physical diversity matters to actual resilience.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html"
+      ]
+    }
+  ],
+  "rhce": [
+    {
+      "id": "rhce-001",
+      "domain": "Ansible",
+      "question": "What makes an Ansible task idempotent?",
+      "options": [
+        "Repeated execution converges on the intended state without unnecessary changes",
+        "Every run creates a new copy",
+        "Every run must fail after the first"
+      ],
+      "answer": "Repeated execution converges on the intended state without unnecessary changes",
+      "explanation": "Idempotency supports repeatable configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    },
+    {
+      "id": "rhce-002",
+      "domain": "Inventory",
+      "question": "What does an Ansible inventory describe?",
+      "options": [
+        "Managed hosts and group membership",
+        "Only package versions",
+        "Only the controller's disks"
+      ],
+      "answer": "Managed hosts and group membership",
+      "explanation": "Inventories define target hosts and groups.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    },
+    {
+      "id": "rhce-003",
+      "domain": "Variables",
+      "question": "Why avoid storing plaintext secrets directly in version-controlled playbooks?",
+      "options": [
+        "Prevent unauthorized disclosure and use protected secret handling",
+        "Ensure passwords are identical across hosts",
+        "Disable all playbook review"
+      ],
+      "answer": "Prevent unauthorized disclosure and use protected secret handling",
+      "explanation": "Secrets require appropriate access and storage controls.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    },
+    {
+      "id": "rhce-004",
+      "domain": "Handlers",
+      "question": "When is a notified Ansible handler normally executed?",
+      "options": [
+        "When triggered by a changed task, at the appropriate handler execution point",
+        "On every task regardless of change",
+        "Only when inventory is empty"
+      ],
+      "answer": "When triggered by a changed task, at the appropriate handler execution point",
+      "explanation": "Handlers commonly perform actions such as restarting services after changes.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    },
+    {
+      "id": "rhce-005",
+      "domain": "Templates",
+      "question": "Which templating engine is commonly used by Ansible?",
+      "options": [
+        "Jinja2",
+        "SQL",
+        "BGP"
+      ],
+      "answer": "Jinja2",
+      "explanation": "Jinja2 renders files using variables and template logic.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    },
+    {
+      "id": "rhce-006",
+      "domain": "Validation",
+      "question": "After applying a playbook, what should a candidate verify?",
+      "options": [
+        "Resulting service state and idempotency on subsequent runs",
+        "Only that the YAML file exists",
+        "Only that the controller has network access"
+      ],
+      "answer": "Resulting service state and idempotency on subsequent runs",
+      "explanation": "Execution success and intended system state are distinct.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhce"
+      ]
+    }
+  ],
+  "rhcsa": [
+    {
+      "id": "rhcsa-001",
+      "domain": "Storage",
+      "question": "Which command lists block devices and their relationships?",
+      "options": [
+        "lsblk",
+        "ip route",
+        "hostnamectl"
+      ],
+      "answer": "lsblk",
+      "explanation": "lsblk displays block device information.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    },
+    {
+      "id": "rhcsa-002",
+      "domain": "Users",
+      "question": "Which command adds an existing user to a supplementary group without replacing other memberships?",
+      "options": [
+        "usermod -aG group user",
+        "usermod -G group user",
+        "chmod group user"
+      ],
+      "answer": "usermod -aG group user",
+      "explanation": "The append flag preserves existing supplementary memberships.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    },
+    {
+      "id": "rhcsa-003",
+      "domain": "Services",
+      "question": "Which command enables a systemd service to start at boot?",
+      "options": [
+        "systemctl enable service",
+        "systemctl status service",
+        "journalctl service"
+      ],
+      "answer": "systemctl enable service",
+      "explanation": "Enable creates the relevant startup links or configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    },
+    {
+      "id": "rhcsa-004",
+      "domain": "Permissions",
+      "question": "What does the setgid bit on a directory commonly cause?",
+      "options": [
+        "New entries inherit the directory's group",
+        "All users become root",
+        "Files become automatically encrypted"
+      ],
+      "answer": "New entries inherit the directory's group",
+      "explanation": "Setgid supports consistent group ownership in shared directories.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    },
+    {
+      "id": "rhcsa-005",
+      "domain": "SELinux",
+      "question": "Why use restorecon on a mislabeled file?",
+      "options": [
+        "Restore its expected SELinux file context based on policy",
+        "Remove every permission from the file",
+        "Disable SELinux permanently"
+      ],
+      "answer": "Restore its expected SELinux file context based on policy",
+      "explanation": "restorecon reapplies default file context mappings.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    },
+    {
+      "id": "rhcsa-006",
+      "domain": "Scheduling",
+      "question": "What does the cron expression 0 2 * * * mean?",
+      "options": [
+        "Run daily at 02:00",
+        "Run every two minutes",
+        "Run only on the second day of each month"
+      ],
+      "answer": "Run daily at 02:00",
+      "explanation": "Cron fields specify minute, hour, day, month and weekday.",
+      "origin": "original draft",
+      "references": [
+        "https://www.redhat.com/en/services/certification/rhcsa"
+      ]
+    }
+  ],
+  "cka": [
+    {
+      "id": "cka-001",
+      "domain": "Scheduling",
+      "question": "A Pod remains Pending with an insufficient CPU event. What should be reviewed?",
+      "options": [
+        "Resource requests and available node capacity",
+        "Only container image size",
+        "The Service's external IP"
+      ],
+      "answer": "Resource requests and available node capacity",
+      "explanation": "Scheduling depends on resources requested and available.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    },
+    {
+      "id": "cka-002",
+      "domain": "Workloads",
+      "question": "Which Kubernetes controller maintains a desired number of interchangeable Pods through ReplicaSets?",
+      "options": [
+        "Deployment",
+        "ConfigMap",
+        "PersistentVolume"
+      ],
+      "answer": "Deployment",
+      "explanation": "Deployments manage replicas and rolling updates.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    },
+    {
+      "id": "cka-003",
+      "domain": "Networking",
+      "question": "A Service has no endpoints despite matching-looking Pod names. What should be checked?",
+      "options": [
+        "Label selectors and Pod readiness",
+        "Only the namespace's creation date",
+        "Only the Service's DNS suffix"
+      ],
+      "answer": "Label selectors and Pod readiness",
+      "explanation": "Endpoint membership depends on selectors and readiness.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    },
+    {
+      "id": "cka-004",
+      "domain": "Storage",
+      "question": "What does a PersistentVolumeClaim request?",
+      "options": [
+        "Storage meeting specified requirements",
+        "A new node",
+        "A cluster-wide administrator role"
+      ],
+      "answer": "Storage meeting specified requirements",
+      "explanation": "PVCs request storage resources.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    },
+    {
+      "id": "cka-005",
+      "domain": "Troubleshooting",
+      "question": "Which command describes a Pod and shows related events?",
+      "options": [
+        "kubectl describe pod NAME",
+        "kubectl get namespaces only",
+        "kubectl version"
+      ],
+      "answer": "kubectl describe pod NAME",
+      "explanation": "Describe provides state and event details.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    },
+    {
+      "id": "cka-006",
+      "domain": "Maintenance",
+      "question": "Why cordon a node before planned maintenance?",
+      "options": [
+        "Prevent new Pods from being scheduled there",
+        "Delete every existing Pod immediately",
+        "Remove all cluster network policies"
+      ],
+      "answer": "Prevent new Pods from being scheduled there",
+      "explanation": "Cordon marks a node unschedulable.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cka/"
+      ]
+    }
+  ],
+  "cks": [
+    {
+      "id": "cks-001",
+      "domain": "RBAC",
+      "question": "Which practice limits a workload's Kubernetes API privileges?",
+      "options": [
+        "Use a dedicated service account with narrowly scoped roles",
+        "Bind cluster-admin to every Pod",
+        "Share one unrestricted token"
+      ],
+      "answer": "Use a dedicated service account with narrowly scoped roles",
+      "explanation": "Least privilege reduces workload compromise impact.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    },
+    {
+      "id": "cks-002",
+      "domain": "Network policy",
+      "question": "What is required for NetworkPolicy enforcement?",
+      "options": [
+        "A compatible network plugin supporting policy enforcement",
+        "Only creation of a ConfigMap",
+        "A public IP for every Pod"
+      ],
+      "answer": "A compatible network plugin supporting policy enforcement",
+      "explanation": "Policy objects need implementation by the network layer.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    },
+    {
+      "id": "cks-003",
+      "domain": "Workloads",
+      "question": "Which container security context setting prevents privilege escalation where supported?",
+      "options": [
+        "allowPrivilegeEscalation: false",
+        "hostNetwork: true",
+        "privileged: true"
+      ],
+      "answer": "allowPrivilegeEscalation: false",
+      "explanation": "The false setting limits acquiring additional privileges.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    },
+    {
+      "id": "cks-004",
+      "domain": "Supply chain",
+      "question": "Why pin container images to verified digests?",
+      "options": [
+        "Ensure deployment refers to an immutable artifact identity",
+        "Guarantee every image has no vulnerability",
+        "Enable every tag to change freely"
+      ],
+      "answer": "Ensure deployment refers to an immutable artifact identity",
+      "explanation": "Digests identify specific image content.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    },
+    {
+      "id": "cks-005",
+      "domain": "Secrets",
+      "question": "What does base64 encoding of Kubernetes Secret data provide?",
+      "options": [
+        "Encoding rather than encryption",
+        "Guaranteed confidentiality",
+        "A substitute for RBAC"
+      ],
+      "answer": "Encoding rather than encryption",
+      "explanation": "Base64 is reversible; secrets need separate protections.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    },
+    {
+      "id": "cks-006",
+      "domain": "Monitoring",
+      "question": "What should an alert on unexpected privileged container creation trigger?",
+      "options": [
+        "Authorized investigation and validation of policy enforcement",
+        "Deletion of all audit records",
+        "Disabling every admission control"
+      ],
+      "answer": "Authorized investigation and validation of policy enforcement",
+      "explanation": "Unexpected privilege changes warrant investigation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/cks/"
+      ]
+    }
+  ],
+  "ckad": [
+    {
+      "id": "ckad-001",
+      "domain": "Workloads",
+      "question": "Which resource is suitable for a finite task expected to complete?",
+      "options": [
+        "Job",
+        "Deployment",
+        "Service"
+      ],
+      "answer": "Job",
+      "explanation": "Jobs manage run-to-completion workloads.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    },
+    {
+      "id": "ckad-002",
+      "domain": "Configuration",
+      "question": "How can an application receive nonconfidential environment configuration without rebuilding its image?",
+      "options": [
+        "Reference a ConfigMap",
+        "Embed cluster-admin credentials",
+        "Change the image digest manually"
+      ],
+      "answer": "Reference a ConfigMap",
+      "explanation": "ConfigMaps decouple configuration from images.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    },
+    {
+      "id": "ckad-003",
+      "domain": "Health",
+      "question": "What does a readiness probe determine?",
+      "options": [
+        "Whether a container is ready to receive traffic",
+        "Whether every node should restart",
+        "Whether the image is signed"
+      ],
+      "answer": "Whether a container is ready to receive traffic",
+      "explanation": "Readiness affects endpoint eligibility.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    },
+    {
+      "id": "ckad-004",
+      "domain": "Deployment",
+      "question": "What is a rolling update intended to support?",
+      "options": [
+        "Gradual replacement of workload replicas",
+        "Deleting all replicas before creating any by definition",
+        "Disabling application health checks"
+      ],
+      "answer": "Gradual replacement of workload replicas",
+      "explanation": "Rolling updates balance transition and availability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    },
+    {
+      "id": "ckad-005",
+      "domain": "Networking",
+      "question": "What is the purpose of a Service for a changing set of Pods?",
+      "options": [
+        "Provide stable access to selected backends",
+        "Store application source code",
+        "Schedule containers on nodes"
+      ],
+      "answer": "Provide stable access to selected backends",
+      "explanation": "Services abstract changing endpoint membership.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    },
+    {
+      "id": "ckad-006",
+      "domain": "Resources",
+      "question": "What does a CPU request primarily influence?",
+      "options": [
+        "Scheduling and resource allocation",
+        "Container image name",
+        "Secret encryption"
+      ],
+      "answer": "Scheduling and resource allocation",
+      "explanation": "Requests inform scheduling and resource guarantees.",
+      "origin": "original draft",
+      "references": [
+        "https://www.cncf.io/training/certification/ckad/"
+      ]
+    }
+  ],
+  "az400": [
+    {
+      "id": "az400-001",
+      "domain": "Pipelines",
+      "question": "Why promote the same verified build artifact across environments?",
+      "options": [
+        "Preserve artifact identity and reduce untested differences",
+        "Guarantee all environment settings are identical",
+        "Avoid version control"
+      ],
+      "answer": "Preserve artifact identity and reduce untested differences",
+      "explanation": "Artifact promotion strengthens release traceability.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    },
+    {
+      "id": "az400-002",
+      "domain": "Source control",
+      "question": "How can a repository enforce review before changes reach a protected branch?",
+      "options": [
+        "Branch policies with required reviews and validation",
+        "Allow every contributor direct unrestricted pushes",
+        "Use descriptive commit messages alone"
+      ],
+      "answer": "Branch policies with required reviews and validation",
+      "explanation": "Branch policies enforce defined requirements.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    },
+    {
+      "id": "az400-003",
+      "domain": "Secrets",
+      "question": "Where should pipeline credentials be retrieved from?",
+      "options": [
+        "Approved secret management or federated workload identity",
+        "Plaintext source files",
+        "Public issue comments"
+      ],
+      "answer": "Approved secret management or federated workload identity",
+      "explanation": "Managed secrets and federation reduce disclosure exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    },
+    {
+      "id": "az400-004",
+      "domain": "Deployment",
+      "question": "What does a deployment ring strategy support?",
+      "options": [
+        "Progressive rollout and observation before wider release",
+        "Immediate deployment to every endpoint",
+        "Removal of rollback options"
+      ],
+      "answer": "Progressive rollout and observation before wider release",
+      "explanation": "Rings limit initial exposure.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    },
+    {
+      "id": "az400-005",
+      "domain": "Observability",
+      "question": "What should a release health gate evaluate?",
+      "options": [
+        "Representative service metrics and defined failure thresholds",
+        "Number of commits alone",
+        "The developer's preferred editor"
+      ],
+      "answer": "Representative service metrics and defined failure thresholds",
+      "explanation": "Health gates use operational evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    },
+    {
+      "id": "az400-006",
+      "domain": "IaC",
+      "question": "Why review infrastructure deployment plans?",
+      "options": [
+        "Identify intended changes, destructive actions and policy implications",
+        "Replace all post-deployment verification",
+        "Guarantee the plan cannot fail"
+      ],
+      "answer": "Identify intended changes, destructive actions and policy implications",
+      "explanation": "Plan review supports controlled infrastructure changes.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/az-400/"
+      ]
+    }
+  ],
+  "sc200": [
+    {
+      "id": "sc200-001",
+      "domain": "SIEM",
+      "question": "Which language is commonly used for Microsoft Sentinel log queries?",
+      "options": [
+        "Kusto Query Language",
+        "HTML",
+        "Bash exclusively"
+      ],
+      "answer": "Kusto Query Language",
+      "explanation": "KQL is used to query Log Analytics and Sentinel data.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    },
+    {
+      "id": "sc200-002",
+      "domain": "Detection",
+      "question": "An analytics rule stops firing after a connector change. What should be validated?",
+      "options": [
+        "Data ingestion, schema and representative rule behavior",
+        "Only the rule's display name",
+        "Only the number of incidents last year"
+      ],
+      "answer": "Data ingestion, schema and representative rule behavior",
+      "explanation": "Detection depends on available and correctly mapped telemetry.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    },
+    {
+      "id": "sc200-003",
+      "domain": "Investigation",
+      "question": "An incident groups several alerts for the same user. What should an analyst establish?",
+      "options": [
+        "Related evidence, affected entities and incident scope",
+        "That the legitimate user necessarily committed the activity",
+        "That every alert is a false positive"
+      ],
+      "answer": "Related evidence, affected entities and incident scope",
+      "explanation": "Correlation is evidence for investigation, not automatic attribution.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    },
+    {
+      "id": "sc200-004",
+      "domain": "Response",
+      "question": "Why use approved automation playbooks?",
+      "options": [
+        "Execute repeatable response steps within controlled authority",
+        "Eliminate all human oversight for every destructive action",
+        "Delete evidence after every alert"
+      ],
+      "answer": "Execute repeatable response steps within controlled authority",
+      "explanation": "Automation should be governed and proportionate.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    },
+    {
+      "id": "sc200-005",
+      "domain": "Endpoint",
+      "question": "A device is suspected of compromise. What should determine whether to isolate it?",
+      "options": [
+        "Confidence, business impact and authorized containment criteria",
+        "Only the device's hostname",
+        "Only the installed OS language"
+      ],
+      "answer": "Confidence, business impact and authorized containment criteria",
+      "explanation": "Isolation is a disruptive action requiring contextual judgment.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    },
+    {
+      "id": "sc200-006",
+      "domain": "Threat hunting",
+      "question": "What distinguishes proactive hunting from routine alert triage?",
+      "options": [
+        "Investigating hypotheses using available telemetry rather than only reacting to alerts",
+        "Ignoring evidence until an alert is created",
+        "Automatically classifying every unusual event as a breach"
+      ],
+      "answer": "Investigating hypotheses using available telemetry rather than only reacting to alerts",
+      "explanation": "Hunting tests hypotheses proactively.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-200/"
+      ]
+    }
+  ],
+  "sc300": [
+    {
+      "id": "sc300-001",
+      "domain": "Identity",
+      "question": "Which Microsoft Entra capability can apply access requirements based on user, resource and contextual signals?",
+      "options": [
+        "Conditional Access",
+        "Azure DNS",
+        "Azure Files"
+      ],
+      "answer": "Conditional Access",
+      "explanation": "Conditional Access evaluates signals and enforces access policies.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    },
+    {
+      "id": "sc300-002",
+      "domain": "Privileged access",
+      "question": "What is a purpose of Privileged Identity Management?",
+      "options": [
+        "Time-bound and governed activation of privileged roles",
+        "Permanent administrator access for all employees",
+        "Replacement of every audit log"
+      ],
+      "answer": "Time-bound and governed activation of privileged roles",
+      "explanation": "PIM reduces standing privilege.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    },
+    {
+      "id": "sc300-003",
+      "domain": "Applications",
+      "question": "How should an Azure workload authenticate to supported resources without stored credentials?",
+      "options": [
+        "Use a managed identity",
+        "Use a shared Global Administrator password",
+        "Enable anonymous access"
+      ],
+      "answer": "Use a managed identity",
+      "explanation": "Managed identities provide platform-managed credentials.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    },
+    {
+      "id": "sc300-004",
+      "domain": "Governance",
+      "question": "What is the purpose of an access review?",
+      "options": [
+        "Periodically validate continued need for access",
+        "Automatically approve all historical entitlements",
+        "Replace authentication entirely"
+      ],
+      "answer": "Periodically validate continued need for access",
+      "explanation": "Reviews support removal of unnecessary access.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    },
+    {
+      "id": "sc300-005",
+      "domain": "External identities",
+      "question": "A guest no longer needs access. What should administrators verify?",
+      "options": [
+        "Removal of relevant assignments and access according to lifecycle policy",
+        "Only the guest's display name",
+        "Only the invitation email date"
+      ],
+      "answer": "Removal of relevant assignments and access according to lifecycle policy",
+      "explanation": "External access requires lifecycle management.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    },
+    {
+      "id": "sc300-006",
+      "domain": "Authentication",
+      "question": "What is a reason to protect emergency-access accounts separately?",
+      "options": [
+        "Preserve controlled access during failures while monitoring exceptional use",
+        "Use them routinely for ordinary work",
+        "Share their credentials with all users"
+      ],
+      "answer": "Preserve controlled access during failures while monitoring exceptional use",
+      "explanation": "Emergency access needs resilient and restricted governance.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/sc-300/"
+      ]
+    }
+  ],
+  "md102": [
+    {
+      "id": "md102-001",
+      "domain": "Enrollment",
+      "question": "What should be configured to enroll corporate devices into managed endpoint administration?",
+      "options": [
+        "Appropriate Intune enrollment and identity configuration",
+        "A public anonymous administration account",
+        "Unmanaged local administrator access"
+      ],
+      "answer": "Appropriate Intune enrollment and identity configuration",
+      "explanation": "Enrollment establishes device management relationships.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    },
+    {
+      "id": "md102-002",
+      "domain": "Compliance",
+      "question": "A device fails a required compliance policy. What can Conditional Access use to restrict resource access?",
+      "options": [
+        "Device compliance state when configured",
+        "The device's wallpaper",
+        "The user's office phone number"
+      ],
+      "answer": "Device compliance state when configured",
+      "explanation": "Conditional Access can use compliance signals.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    },
+    {
+      "id": "md102-003",
+      "domain": "Applications",
+      "question": "What is a key difference between required and available app assignments in Intune?",
+      "options": [
+        "Required assignments deploy automatically under applicable conditions; available apps can be user initiated",
+        "Available apps always uninstall other applications",
+        "Required apps never use targeting"
+      ],
+      "answer": "Required assignments deploy automatically under applicable conditions; available apps can be user initiated",
+      "explanation": "Assignment intent governs installation behavior.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    },
+    {
+      "id": "md102-004",
+      "domain": "Updates",
+      "question": "Why use staged update deployment rings?",
+      "options": [
+        "Validate updates on a limited population before broader rollout",
+        "Disable all security updates permanently",
+        "Guarantee no update can fail"
+      ],
+      "answer": "Validate updates on a limited population before broader rollout",
+      "explanation": "Rings manage deployment risk.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    },
+    {
+      "id": "md102-005",
+      "domain": "Security",
+      "question": "What should be verified after applying a disk encryption policy?",
+      "options": [
+        "Actual encryption state, recovery key handling and exceptions",
+        "Only the policy's display name",
+        "Only the computer purchase date"
+      ],
+      "answer": "Actual encryption state, recovery key handling and exceptions",
+      "explanation": "Configuration assignment does not establish encryption success.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    },
+    {
+      "id": "md102-006",
+      "domain": "Troubleshooting",
+      "question": "A configuration profile reports conflicts on a device. What should be examined?",
+      "options": [
+        "Effective settings, assignment overlap and conflicting policy sources",
+        "Only Wi-Fi signal strength",
+        "Only the device color"
+      ],
+      "answer": "Effective settings, assignment overlap and conflicting policy sources",
+      "explanation": "Conflicting settings can prevent intended configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/md-102/"
+      ]
+    }
+  ],
+  "ms102": [
+    {
+      "id": "ms102-001",
+      "domain": "Tenant",
+      "question": "Which approach limits administrator permissions in Microsoft 365?",
+      "options": [
+        "Assign appropriate least-privilege roles",
+        "Assign Global Administrator to every helpdesk user",
+        "Share one unrestricted account"
+      ],
+      "answer": "Assign appropriate least-privilege roles",
+      "explanation": "Role separation limits excessive privileges.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    },
+    {
+      "id": "ms102-002",
+      "domain": "Identity",
+      "question": "What should be checked when a synchronized user's cloud account remains active after termination?",
+      "options": [
+        "Source identity state, synchronization and relevant sessions and assignments",
+        "Only the display name",
+        "Only mailbox size"
+      ],
+      "answer": "Source identity state, synchronization and relevant sessions and assignments",
+      "explanation": "Offboarding includes downstream access lifecycle.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    },
+    {
+      "id": "ms102-003",
+      "domain": "Security",
+      "question": "What is a purpose of Microsoft Defender for Office 365 Safe Links?",
+      "options": [
+        "Evaluate supported links for malicious destinations as configured",
+        "Replace every identity control",
+        "Encrypt all SharePoint sites"
+      ],
+      "answer": "Evaluate supported links for malicious destinations as configured",
+      "explanation": "Safe Links provides URL protection.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    },
+    {
+      "id": "ms102-004",
+      "domain": "Compliance",
+      "question": "What should guide retention policy configuration?",
+      "options": [
+        "Applicable obligations, information lifecycle and approved retention requirements",
+        "Storage cost alone",
+        "A uniform indefinite retention rule"
+      ],
+      "answer": "Applicable obligations, information lifecycle and approved retention requirements",
+      "explanation": "Retention needs a lawful and business-appropriate basis.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    },
+    {
+      "id": "ms102-005",
+      "domain": "Mail",
+      "question": "A user reports missing legitimate inbound email. What should administrators examine?",
+      "options": [
+        "Message trace, quarantine and relevant mail-flow rules",
+        "Only the user's desktop wallpaper",
+        "Only SharePoint storage usage"
+      ],
+      "answer": "Message trace, quarantine and relevant mail-flow rules",
+      "explanation": "Mail-flow evidence helps identify delivery disposition.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    },
+    {
+      "id": "ms102-006",
+      "domain": "Governance",
+      "question": "Why review license assignments periodically?",
+      "options": [
+        "Ensure required entitlements and identify unnecessary consumption",
+        "Guarantee users never need role changes",
+        "Replace all security policy reviews"
+      ],
+      "answer": "Ensure required entitlements and identify unnecessary consumption",
+      "explanation": "License governance connects entitlement and use.",
+      "origin": "original draft",
+      "references": [
+        "https://learn.microsoft.com/en-us/credentials/exams/ms-102/"
+      ]
+    }
+  ],
+  "iso27001la": [
+    {
+      "id": "iso27001la-001",
+      "domain": "Audit programme",
+      "question": "What should determine ISMS audit scope and criteria?",
+      "options": [
+        "Applicable requirements, objectives, boundaries and risk context",
+        "The auditor's personal software preferences",
+        "The number of employees alone"
+      ],
+      "answer": "Applicable requirements, objectives, boundaries and risk context",
+      "explanation": "Scope and criteria establish the basis for assurance.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27001la-002",
+      "domain": "Evidence",
+      "question": "A manager says a control operates but provides no evidence. What should the auditor do?",
+      "options": [
+        "Seek corroborating objective evidence before concluding",
+        "Treat the statement as conclusive",
+        "Create evidence on management's behalf"
+      ],
+      "answer": "Seek corroborating objective evidence before concluding",
+      "explanation": "Audit conclusions require sufficient appropriate evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27001la-003",
+      "domain": "Nonconformity",
+      "question": "What should a defensible nonconformity identify?",
+      "options": [
+        "Applicable requirement and objective evidence of failure to meet it",
+        "Only a personal preference",
+        "Only an unrelated industry benchmark"
+      ],
+      "answer": "Applicable requirement and objective evidence of failure to meet it",
+      "explanation": "Nonconformities connect criteria to evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27001la-004",
+      "domain": "Independence",
+      "question": "An auditor previously designed the control being assessed. What should be considered?",
+      "options": [
+        "Self-review risk and appropriate independence safeguards",
+        "Automatic approval because of expertise",
+        "The control must be exempt forever"
+      ],
+      "answer": "Self-review risk and appropriate independence safeguards",
+      "explanation": "Objectivity requires managing conflicts.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27001la-005",
+      "domain": "Corrective action",
+      "question": "A corrective action changes a policy but the underlying problem persists. What should be assessed?",
+      "options": [
+        "Root cause, effective implementation and verified results",
+        "Document formatting alone",
+        "Number of policy pages"
+      ],
+      "answer": "Root cause, effective implementation and verified results",
+      "explanation": "Effective corrective action addresses causes and recurrence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27001la-006",
+      "domain": "Reporting",
+      "question": "How should disputed audit findings be handled?",
+      "options": [
+        "Review evidence and criteria objectively and document relevant disagreement",
+        "Remove every disputed finding",
+        "Allow management to rewrite the evidence"
+      ],
+      "answer": "Review evidence and criteria objectively and document relevant disagreement",
+      "explanation": "Audit reporting must preserve independence and evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    }
+  ],
+  "iso27005": [
+    {
+      "id": "iso27005-001",
+      "domain": "Context",
+      "question": "What should precede detailed information security risk assessment?",
+      "options": [
+        "Define scope, context and risk criteria",
+        "Purchase a scanner",
+        "Select treatment without assessment"
+      ],
+      "answer": "Define scope, context and risk criteria",
+      "explanation": "Context provides assessment boundaries and decision criteria.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27005-002",
+      "domain": "Identification",
+      "question": "What makes a risk scenario meaningful?",
+      "options": [
+        "A plausible event, affected information or objectives and consequences",
+        "Only a vulnerability identifier",
+        "A list of vendor names"
+      ],
+      "answer": "A plausible event, affected information or objectives and consequences",
+      "explanation": "Scenarios connect exposure to potential effects.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27005-003",
+      "domain": "Analysis",
+      "question": "How should uncertainty in likelihood and impact be handled?",
+      "options": [
+        "Document assumptions and ranges or qualitative limitations",
+        "Present an exact unsupported figure",
+        "Ignore uncertain scenarios"
+      ],
+      "answer": "Document assumptions and ranges or qualitative limitations",
+      "explanation": "Transparent assumptions support informed decisions.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27005-004",
+      "domain": "Evaluation",
+      "question": "What is compared during risk evaluation?",
+      "options": [
+        "Analyzed risk against established risk criteria",
+        "Vendor prices against asset names",
+        "Control counts against employee headcount"
+      ],
+      "answer": "Analyzed risk against established risk criteria",
+      "explanation": "Evaluation informs whether treatment or acceptance is needed.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27005-005",
+      "domain": "Treatment",
+      "question": "What should a risk treatment plan specify?",
+      "options": [
+        "Selected actions, accountable owners, resources and monitoring",
+        "Only target dates without responsibility",
+        "All risks as permanently accepted"
+      ],
+      "answer": "Selected actions, accountable owners, resources and monitoring",
+      "explanation": "Treatment requires accountable execution.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso27005-006",
+      "domain": "Monitoring",
+      "question": "When should a risk be reassessed outside scheduled review?",
+      "options": [
+        "When material assumptions, threats or business conditions change",
+        "Only when the original risk owner leaves",
+        "Never after acceptance"
+      ],
+      "answer": "When material assumptions, threats or business conditions change",
+      "explanation": "Risk assessment is maintained as context evolves.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    }
+  ],
+  "iso20000": [
+    {
+      "id": "iso20000-001",
+      "domain": "Scope",
+      "question": "What should define a service management system's scope?",
+      "options": [
+        "Services, organizational boundaries, relevant dependencies and requirements",
+        "Only the service desk's physical location",
+        "Every external service without regard to control"
+      ],
+      "answer": "Services, organizational boundaries, relevant dependencies and requirements",
+      "explanation": "Scope identifies the services and arrangements governed.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso20000-002",
+      "domain": "Planning",
+      "question": "What should service management objectives include?",
+      "options": [
+        "Measurable relevant outcomes and plans to achieve them",
+        "Unmeasurable aspirations only",
+        "A requirement to maximize all metrics"
+      ],
+      "answer": "Measurable relevant outcomes and plans to achieve them",
+      "explanation": "Objectives support evaluation and improvement.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso20000-003",
+      "domain": "Relationships",
+      "question": "Why align service agreements with customer requirements?",
+      "options": [
+        "Establish agreed service expectations and accountability",
+        "Replace operational monitoring",
+        "Guarantee no incident can occur"
+      ],
+      "answer": "Establish agreed service expectations and accountability",
+      "explanation": "Agreements define relevant commitments.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso20000-004",
+      "domain": "Change",
+      "question": "What should occur before a significant service change?",
+      "options": [
+        "Assess impact, risk and required authorization",
+        "Deploy immediately if requested by any user",
+        "Remove monitoring during change"
+      ],
+      "answer": "Assess impact, risk and required authorization",
+      "explanation": "Controlled changes protect service outcomes.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso20000-005",
+      "domain": "Assurance",
+      "question": "What should internal audit of a service management system evaluate?",
+      "options": [
+        "Conformity and effective implementation against applicable criteria",
+        "Only the number of service desk tickets",
+        "Only vendor certifications"
+      ],
+      "answer": "Conformity and effective implementation against applicable criteria",
+      "explanation": "Audit assesses requirements and implementation evidence.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    },
+    {
+      "id": "iso20000-006",
+      "domain": "Improvement",
+      "question": "A recurring service failure continues despite prompt incident resolution. What should management address?",
+      "options": [
+        "Underlying causes and effectiveness of corrective action",
+        "Ticket closure speed alone",
+        "The visual design of reports"
+      ],
+      "answer": "Underlying causes and effectiveness of corrective action",
+      "explanation": "Continual improvement targets actual service performance.",
+      "origin": "original draft",
+      "references": [
+        "https://pecb.com/"
+      ]
+    }
+  ],
+  "isa62443": [
+    {
+      "id": "isa62443-001",
+      "domain": "Risk",
+      "question": "Why should industrial cybersecurity assessment consider physical safety?",
+      "options": [
+        "Cyber events can affect process integrity, equipment and people",
+        "Industrial networks never handle sensitive data",
+        "Safety replaces every cybersecurity control"
+      ],
+      "answer": "Cyber events can affect process integrity, equipment and people",
+      "explanation": "Operational technology risks include physical consequences.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    },
+    {
+      "id": "isa62443-002",
+      "domain": "Zones",
+      "question": "What is a security zone in an industrial system context?",
+      "options": [
+        "A grouping of assets sharing common security requirements",
+        "A geographical location only",
+        "A type of firewall vendor"
+      ],
+      "answer": "A grouping of assets sharing common security requirements",
+      "explanation": "Zones organize assets with common protection needs.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    },
+    {
+      "id": "isa62443-003",
+      "domain": "Conduits",
+      "question": "What is the purpose of a conduit?",
+      "options": [
+        "Group and control communications between zones",
+        "Replace every local controller",
+        "Store incident evidence"
+      ],
+      "answer": "Group and control communications between zones",
+      "explanation": "Conduits define communication relationships and protection.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    },
+    {
+      "id": "isa62443-004",
+      "domain": "Access",
+      "question": "A remote maintenance supplier needs temporary access to a controller network. What is appropriate?",
+      "options": [
+        "Authorized scoped access with monitoring and controlled duration",
+        "Permanent unrestricted connectivity",
+        "Shared credentials with all contractors"
+      ],
+      "answer": "Authorized scoped access with monitoring and controlled duration",
+      "explanation": "Remote access must respect industrial trust boundaries.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    },
+    {
+      "id": "isa62443-005",
+      "domain": "Lifecycle",
+      "question": "Why verify patches in a representative OT environment before deployment?",
+      "options": [
+        "Assess compatibility, safety and operational effects",
+        "Avoid every security update indefinitely",
+        "Ensure all controllers use identical operating systems"
+      ],
+      "answer": "Assess compatibility, safety and operational effects",
+      "explanation": "Operational constraints require controlled validation.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    },
+    {
+      "id": "isa62443-006",
+      "domain": "Resilience",
+      "question": "A security control could interrupt a safety-critical process. What should guide implementation?",
+      "options": [
+        "Joint assessment of cybersecurity, safety and operational requirements",
+        "Immediate deployment without operational consultation",
+        "Exclusion of the process from all protection"
+      ],
+      "answer": "Joint assessment of cybersecurity, safety and operational requirements",
+      "explanation": "OT security must account for safety and availability.",
+      "origin": "original draft",
+      "references": [
+        "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program"
+      ]
+    }
+  ],
+  "gcpeng": [
+    {
+      "id": "gcpeng-001",
+      "domain": "Compute",
+      "question": "Which tool provides the Google Cloud command-line interface?",
+      "options": [
+        "gcloud CLI",
+        "kubectl alone for every cloud resource",
+        "Azure CLI"
+      ],
+      "answer": "gcloud CLI",
+      "explanation": "gcloud manages many Google Cloud resources.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    },
+    {
+      "id": "gcpeng-002",
+      "domain": "IAM",
+      "question": "How should a user receive permission to perform specific project tasks?",
+      "options": [
+        "Assign an appropriate role at the necessary scope",
+        "Grant organization owner to every user",
+        "Use anonymous access"
+      ],
+      "answer": "Assign an appropriate role at the necessary scope",
+      "explanation": "IAM roles and scope constrain permissions.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    },
+    {
+      "id": "gcpeng-003",
+      "domain": "Storage",
+      "question": "Which service stores objects in buckets?",
+      "options": [
+        "Cloud Storage",
+        "Cloud SQL",
+        "Cloud DNS"
+      ],
+      "answer": "Cloud Storage",
+      "explanation": "Cloud Storage is an object storage service.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    },
+    {
+      "id": "gcpeng-004",
+      "domain": "Networking",
+      "question": "A VM should have no public IP but needs outbound internet access. Which option may help?",
+      "options": [
+        "Cloud NAT with suitable network configuration",
+        "An unrestricted public IP",
+        "A Cloud Storage bucket"
+      ],
+      "answer": "Cloud NAT with suitable network configuration",
+      "explanation": "Cloud NAT provides outbound address translation.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    },
+    {
+      "id": "gcpeng-005",
+      "domain": "Operations",
+      "question": "Which service provides metrics, dashboards and alerting?",
+      "options": [
+        "Cloud Monitoring",
+        "Cloud Translation",
+        "Cloud Build alone"
+      ],
+      "answer": "Cloud Monitoring",
+      "explanation": "Cloud Monitoring provides observability.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    },
+    {
+      "id": "gcpeng-006",
+      "domain": "Deployment",
+      "question": "Why select the correct project and region before deploying resources?",
+      "options": [
+        "Control resource placement, permissions and billing context",
+        "Guarantee zero cost",
+        "Eliminate IAM configuration"
+      ],
+      "answer": "Control resource placement, permissions and billing context",
+      "explanation": "Project and location affect governance and operations.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-engineer"
+      ]
+    }
+  ],
+  "gcpdev": [
+    {
+      "id": "gcpdev-001",
+      "domain": "Applications",
+      "question": "Which service runs stateless containers without managing server infrastructure?",
+      "options": [
+        "Cloud Run",
+        "Cloud DNS",
+        "Cloud Interconnect"
+      ],
+      "answer": "Cloud Run",
+      "explanation": "Cloud Run is a managed container runtime.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    },
+    {
+      "id": "gcpdev-002",
+      "domain": "Messaging",
+      "question": "What service supports asynchronous publish-subscribe messaging?",
+      "options": [
+        "Pub/Sub",
+        "Cloud KMS",
+        "Cloud NAT"
+      ],
+      "answer": "Pub/Sub",
+      "explanation": "Pub/Sub decouples message producers and consumers.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    },
+    {
+      "id": "gcpdev-003",
+      "domain": "Reliability",
+      "question": "A subscriber may receive a message more than once. What should its processing design support?",
+      "options": [
+        "Idempotency or deduplication",
+        "Assume duplicates cannot occur under any configuration",
+        "Delete every message before processing"
+      ],
+      "answer": "Idempotency or deduplication",
+      "explanation": "Robust consumers account for delivery semantics.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    },
+    {
+      "id": "gcpdev-004",
+      "domain": "Secrets",
+      "question": "Where should application secrets be stored?",
+      "options": [
+        "Secret Manager or an approved equivalent",
+        "Public source repositories",
+        "Container image metadata in plaintext"
+      ],
+      "answer": "Secret Manager or an approved equivalent",
+      "explanation": "Secret management protects sensitive configuration.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    },
+    {
+      "id": "gcpdev-005",
+      "domain": "Delivery",
+      "question": "What should automated tests validate before promotion?",
+      "options": [
+        "Functional behavior, security requirements and deployment readiness",
+        "Only the number of source files",
+        "Only the build timestamp"
+      ],
+      "answer": "Functional behavior, security requirements and deployment readiness",
+      "explanation": "Test evidence supports controlled delivery.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    },
+    {
+      "id": "gcpdev-006",
+      "domain": "Observability",
+      "question": "Why include trace correlation identifiers in application telemetry?",
+      "options": [
+        "Connect related requests across distributed services",
+        "Replace all access controls",
+        "Increase response payload sizes"
+      ],
+      "answer": "Connect related requests across distributed services",
+      "explanation": "Correlation supports distributed troubleshooting.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-developer"
+      ]
+    }
+  ],
+  "gcpnet": [
+    {
+      "id": "gcpnet-001",
+      "domain": "VPC",
+      "question": "What is a characteristic of a Google Cloud VPC network?",
+      "options": [
+        "It is global with regional subnets",
+        "Every VPC is confined to one zone",
+        "Every subnet spans all regions"
+      ],
+      "answer": "It is global with regional subnets",
+      "explanation": "VPC networks span regions while subnets are regional.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    },
+    {
+      "id": "gcpnet-002",
+      "domain": "Connectivity",
+      "question": "Which service provides private connectivity between supported Google Cloud and on-premises networks over dedicated or partner links?",
+      "options": [
+        "Cloud Interconnect",
+        "Cloud CDN",
+        "Cloud Translation"
+      ],
+      "answer": "Cloud Interconnect",
+      "explanation": "Interconnect supports private network connectivity.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    },
+    {
+      "id": "gcpnet-003",
+      "domain": "Routing",
+      "question": "What does Cloud Router provide for supported hybrid connectivity?",
+      "options": [
+        "Dynamic BGP route exchange",
+        "Application source code storage",
+        "End-user authentication"
+      ],
+      "answer": "Dynamic BGP route exchange",
+      "explanation": "Cloud Router exchanges dynamic routes.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    },
+    {
+      "id": "gcpnet-004",
+      "domain": "DNS",
+      "question": "Which service provides managed authoritative DNS?",
+      "options": [
+        "Cloud DNS",
+        "Cloud Armor",
+        "Cloud Logging"
+      ],
+      "answer": "Cloud DNS",
+      "explanation": "Cloud DNS hosts managed DNS zones.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    },
+    {
+      "id": "gcpnet-005",
+      "domain": "Security",
+      "question": "Which service offers edge security policies for supported load-balanced applications?",
+      "options": [
+        "Cloud Armor",
+        "Cloud NAT",
+        "Cloud SQL"
+      ],
+      "answer": "Cloud Armor",
+      "explanation": "Cloud Armor provides application-edge protection.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    },
+    {
+      "id": "gcpnet-006",
+      "domain": "Troubleshooting",
+      "question": "A new firewall rule appears correct but traffic fails. What should be checked?",
+      "options": [
+        "Effective policy, routes, endpoints and relevant connectivity evidence",
+        "Only rule names",
+        "Only project billing labels"
+      ],
+      "answer": "Effective policy, routes, endpoints and relevant connectivity evidence",
+      "explanation": "Connectivity depends on multiple interacting controls.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/cloud-network-engineer"
+      ]
+    }
+  ],
+  "gcpops": [
+    {
+      "id": "gcpops-001",
+      "domain": "Detection",
+      "question": "Which Google security operations language is designed for detection rules?",
+      "options": [
+        "YARA-L",
+        "CSS",
+        "SQL DDL exclusively"
+      ],
+      "answer": "YARA-L",
+      "explanation": "YARA-L is used for Google Security Operations detections.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    },
+    {
+      "id": "gcpops-002",
+      "domain": "Telemetry",
+      "question": "A detection rule depends on a newly changed log parser. What should be verified?",
+      "options": [
+        "Normalized event fields and representative detection behavior",
+        "Only the parser's display name",
+        "Only the source's monthly invoice"
+      ],
+      "answer": "Normalized event fields and representative detection behavior",
+      "explanation": "Detection logic depends on reliable parsing and data.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    },
+    {
+      "id": "gcpops-003",
+      "domain": "Investigation",
+      "question": "What is the purpose of pivoting from an alert to related entities?",
+      "options": [
+        "Establish context and test incident-scope hypotheses",
+        "Automatically prove every entity is compromised",
+        "Delete unrelated evidence"
+      ],
+      "answer": "Establish context and test incident-scope hypotheses",
+      "explanation": "Entity pivots help correlate observations.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    },
+    {
+      "id": "gcpops-004",
+      "domain": "Response",
+      "question": "What should an automated containment action consider?",
+      "options": [
+        "Authorization, confidence, impact and evidence preservation",
+        "Only the alert's visual severity color",
+        "A requirement to act without logging"
+      ],
+      "answer": "Authorization, confidence, impact and evidence preservation",
+      "explanation": "Response automation must be governed.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    },
+    {
+      "id": "gcpops-005",
+      "domain": "Threat intelligence",
+      "question": "Why assess intelligence relevance to the monitored environment?",
+      "options": [
+        "Avoid treating every external indicator as actionable internal exposure",
+        "Assume all indicators are malicious forever",
+        "Replace investigation with intelligence subscriptions"
+      ],
+      "answer": "Avoid treating every external indicator as actionable internal exposure",
+      "explanation": "Intelligence requires contextual validation.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    },
+    {
+      "id": "gcpops-006",
+      "domain": "Metrics",
+      "question": "What measure helps identify a detection coverage gap?",
+      "options": [
+        "Relevant sources not reporting expected telemetry",
+        "Total number of analysts' certifications",
+        "Number of dashboard widgets"
+      ],
+      "answer": "Relevant sources not reporting expected telemetry",
+      "explanation": "Missing telemetry can prevent detection.",
+      "origin": "original draft",
+      "references": [
+        "https://cloud.google.com/learn/certification/security-operations-engineer"
+      ]
+    }
   ]
 };
