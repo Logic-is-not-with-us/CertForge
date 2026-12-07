@@ -429,3 +429,28 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .progressmetrics>div,.resultmetrics>div{background:transparent;border:0;padding:6px 0}
  .resultmetrics>div+div{border-left:1px solid var(--edge);padding-left:12px}
 }
+
+
+/* Reduce initial screen density; keep available modes and settings discoverable. */
+.plan-settings{margin-top:12px;border-top:1px solid var(--edge);padding-top:10px}
+.plan-settings summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--accent);min-height:40px;display:flex;align-items:center}
+.plan-settings summary:before{content:'+';margin-right:7px;font-size:18px}
+.plan-settings[open] summary:before{content:'−'}
+.plan-settings p{margin:5px 0 10px}
+.target-cert{color:var(--muted);font-size:13px;margin:0 0 5px}
+@media(max-width:780px){
+ .setup-session .mode.unavailable{display:none}
+ .setup-session .modes{margin-bottom:14px}
+ .setup-session .mode:nth-child(-n+2){min-height:70px}
+ .setup-session #examSettings{border-top:0;margin-top:0;padding-top:0}
+ .setup-session .notice{margin:8px 0}
+ .setup-start{gap:8px}
+ .navigator-sheet #navigator>summary{display:none}
+ .navigator-sheet .navfilter{margin:0 0 8px}
+ .planpanel .plantoday{margin-top:7px;padding:0;border:0;background:transparent}
+ .planpanel .planmetrics{margin:10px 0 12px}
+ .planpanel #startPlan{width:100%;min-height:44px}
+ .planpanel .planheadline strong{font-size:18px}
+ .planpanel .plan-settings .planform{margin-top:10px}
+ .headnav #home,.headnav #progressNav{min-height:52px}
+}

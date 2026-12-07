@@ -128,6 +128,11 @@ const server=http.createServer((req,res)=>{
    await page.locator('#planTarget').selectOption('10');
    await page.locator('#studyPlanForm button[type=submit]').click();
    assert(await page.locator('#startPlan').isVisible());
+   assert(await page.locator('.plan-settings').count()===1);
+   assert(await page.locator('#studyPlanForm').isHidden());
+   await page.locator('.plan-settings summary').click();
+   assert(await page.locator('#studyPlanForm').isVisible());
+   await page.locator('.plan-settings summary').click();
    await capture(page,'learning-target',viewport);
    assert((await page.locator('.planheadline').innerText()).includes('1 / 10'));
    const target=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.plan')));
