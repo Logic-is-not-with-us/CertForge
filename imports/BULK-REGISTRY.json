@@ -210,6 +210,18 @@
         "questions-licensed-v14d-b-19.js",
         "questions-licensed-v14d-b-20.js"
       ]
+    },
+    {
+      "id": "V14D-C",
+      "manifest": "imports/V14D-C-MANIFEST.json",
+      "staged": 250,
+      "files": [
+        "questions-licensed-v14d-c-21.js",
+        "questions-licensed-v14d-c-22.js",
+        "questions-licensed-v14d-c-23.js",
+        "questions-licensed-v14d-c-24.js",
+        "questions-licensed-v14d-c-25.js"
+      ]
     }
   ]
 }

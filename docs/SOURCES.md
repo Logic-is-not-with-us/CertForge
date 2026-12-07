@@ -123,3 +123,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14D-B AZ-400 curriculum expansion
 
 500 staged original MIT assessment candidates from [Jamonygr/az400-azure-devops-engineer-labs](https://github.com/Jamonygr/az400-azure-devops-engineer-labs), pinned 63d897409ade6eb39903832a989cebf464fccd37. Source aligns its curriculum to July 27, 2026 objectives. Preserved source IDs, references, option rationales and objective labels; official exam weighting and independent review pending. See `imports/V14D-B-MANIFEST.json`. Not historical exam items.
+
+## V14D-C AZ-400 curriculum expansion
+
+250 staged original MIT assessment candidates from [Jamonygr/az400-azure-devops-engineer-labs](https://github.com/Jamonygr/az400-azure-devops-engineer-labs), pinned 63d897409ade6eb39903832a989cebf464fccd37. Source aligns its curriculum to July 27, 2026 objectives. Preserved source IDs, references, option rationales and objective labels; official exam weighting and independent review pending. See `imports/V14D-C-MANIFEST.json`. Not historical exam items.
