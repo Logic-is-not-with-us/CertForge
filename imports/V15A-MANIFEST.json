@@ -1,0 +1,156 @@
+{
+  "version": "15a",
+  "source": "mchittineni/certops",
+  "revision": "7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522",
+  "license": "CC-BY-SA-4.0",
+  "staged": 3028,
+  "files": [
+    "questions-licensed-v15a-awsdevops-1.js",
+    "questions-licensed-v15a-awsdevops-2.js",
+    "questions-licensed-v15a-awsdevops-3.js",
+    "questions-licensed-v15a-awsassoc-1.js",
+    "questions-licensed-v15a-awsassoc-2.js",
+    "questions-licensed-v15a-awsassoc-3.js",
+    "questions-licensed-v15a-awssec-1.js",
+    "questions-licensed-v15a-awssec-2.js",
+    "questions-licensed-v15a-az104-1.js",
+    "questions-licensed-v15a-az104-2.js",
+    "questions-licensed-v15a-az104-3.js",
+    "questions-licensed-v15a-az400-1.js",
+    "questions-licensed-v15a-az400-2.js",
+    "questions-licensed-v15a-az400-3.js",
+    "questions-licensed-v15a-az900-1.js",
+    "questions-licensed-v15a-az900-2.js",
+    "questions-licensed-v15a-az900-3.js",
+    "questions-licensed-v15a-gcpeng-1.js",
+    "questions-licensed-v15a-gcpeng-2.js",
+    "questions-licensed-v15a-gcpeng-3.js",
+    "questions-licensed-v15a-gcpca-1.js",
+    "questions-licensed-v15a-gcpca-2.js",
+    "questions-licensed-v15a-gcpca-3.js",
+    "questions-licensed-v15a-cka-1.js",
+    "questions-licensed-v15a-cka-2.js",
+    "questions-licensed-v15a-cka-3.js",
+    "questions-licensed-v15a-ckad-1.js",
+    "questions-licensed-v15a-ckad-2.js",
+    "questions-licensed-v15a-ckad-3.js",
+    "questions-licensed-v15a-cks-1.js",
+    "questions-licensed-v15a-cks-2.js",
+    "questions-licensed-v15a-cks-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "awsdevops",
+      "raw": 227,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 0,
+      "accepted": 227
+    },
+    {
+      "track": "awsassoc",
+      "raw": 299,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 0,
+      "accepted": 299
+    },
+    {
+      "track": "awssec",
+      "raw": 198,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 0,
+      "accepted": 198
+    },
+    {
+      "track": "az104",
+      "raw": 300,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 0,
+      "accepted": 300
+    },
+    {
+      "track": "az400",
+      "raw": 265,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 4,
+      "accepted": 261
+    },
+    {
+      "track": "az900",
+      "raw": 298,
+      "existing": 0,
+      "duplicate_options": 4,
+      "weak": 0,
+      "invalid_reference": 4,
+      "accepted": 290
+    },
+    {
+      "track": "gcpeng",
+      "raw": 299,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 0,
+      "accepted": 299
+    },
+    {
+      "track": "gcpca",
+      "raw": 300,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 4,
+      "accepted": 296
+    },
+    {
+      "track": "cka",
+      "raw": 299,
+      "existing": 0,
+      "duplicate_options": 1,
+      "weak": 0,
+      "invalid_reference": 1,
+      "accepted": 297
+    },
+    {
+      "track": "ckad",
+      "raw": 299,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 25,
+      "accepted": 274
+    },
+    {
+      "track": "cks",
+      "raw": 300,
+      "existing": 0,
+      "duplicate_options": 0,
+      "weak": 0,
+      "invalid_reference": 13,
+      "accepted": 287
+    }
+  ],
+  "activation": "Supplemental study only. No timed mock exam or capacity credit. Independent technical and version review pending.",
+  "excludedSourceTracks": [
+    "az305 (already imported)",
+    "ccsp (source filler and version problems)"
+  ],
+  "sourceScreenTotals": {
+    "raw": 6500,
+    "invalid_or_unsupported": 0,
+    "template_filler": 250,
+    "existing": 500,
+    "duplicate_stem_or_id": 0,
+    "repeated_option_set": 2616,
+    "quarantined": 3134
+  }
+}
