@@ -185,7 +185,9 @@ const server=http.createServer((req,res)=>{
    await page.locator('#back').click();
    await page.locator('#discard').click();
    await page.locator('[data-cert="itil"]').click();
-   await page.locator('#length').selectOption('10');
+   await page.locator('[data-length="10"]').click();
+   assert.equal(await page.locator('#length').inputValue(),'10');
+   assert.equal(await page.locator('[data-length="10"]').getAttribute('aria-pressed'),'true');
    await page.locator('#timeAllowance').selectOption('1.5');
    await page.locator('#begin').click();
    const timed=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')));
@@ -201,6 +203,14 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('.feedback').count(),0);
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);
+   await page.evaluate(()=>{const original=Storage.prototype.setItem;window.__cfRestoreStorage=()=>{Storage.prototype.setItem=original};Storage.prototype.setItem=function(k,v){if(k==='certforge.v2')throw new DOMException('Quota','QuotaExceededError');return original.call(this,k,v)}});
+   await page.locator('[data-answer="0"]').click();
+   assert(await page.locator('#sessionStorageWarning').isVisible());
+   await exitSession(page);
+   assert(await page.locator('.questionpanel').isVisible());
+   await page.evaluate(()=>window.__cfRestoreStorage());
+   await page.locator('[data-answer="0"]').click();
+   assert(await page.locator('#sessionStorageWarning').isHidden());
    await exitSession(page);
    await page.goto('http://127.0.0.1:'+server.address().port+'/#cert/itil');
    await page.locator('#begin').waitFor();

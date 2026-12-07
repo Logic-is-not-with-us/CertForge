@@ -521,3 +521,13 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
 :root[data-theme=dark] .certmonogram[data-provider="peoplecert"],:root[data-theme=dark] .certmonogram[data-provider="pmi"]{background:#403352;color:#d7c1ff}
 :root[data-theme=dark] .certmonogram[data-provider="isc2"],:root[data-theme=dark] .certmonogram[data-provider="isaca"]{background:#243e37;color:#9de4c7}
 @media(max-width:780px){.certmonogram{border-radius:7px}.certprovider{font-size:11px}.certbody strong{font-weight:650}.certmeta{font-variant-numeric:tabular-nums}}
+
+
+/* Mobile10: quicker session selection and visible save-failure recovery. */
+.quick-lengths{display:flex;flex-wrap:wrap;gap:6px;margin:-2px 0 14px}
+.quick-lengths button{flex:1 1 auto;min-height:40px;font-size:12px;border-radius:7px;padding:7px 10px}
+.quick-lengths button[aria-pressed=true]{background:var(--soft);border-color:var(--accent);color:var(--accent)}
+.storage-alert{background:var(--errorbg);color:var(--danger);border:1px solid var(--danger);padding:11px 13px;margin:8px 0 14px;border-radius:7px;font-size:13px}
+.storage-dialog{width:min(460px,94vw);padding:18px}
+.storage-dialog .actions{display:grid;grid-template-columns:1fr}
+@media(max-width:780px){.quick-lengths{margin:0 0 12px;gap:5px}.quick-lengths button{padding:6px 7px;font-size:12px;min-height:40px}}
