@@ -12,7 +12,9 @@ window.CATALOG = [
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Official mocks (may require purchase)"
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": false,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "strategy",
@@ -27,7 +29,9 @@ window.CATALOG = [
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Official mocks (may require purchase)"
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "transform",
@@ -42,7 +46,9 @@ window.CATALOG = [
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Official mocks (may require purchase)"
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "pmp",
@@ -385,14 +391,16 @@ window.CATALOG = [
     "name": "PRINCE2 Practitioner",
     "provider": "PeopleCert",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
-    "source": "https://www.peoplecert.org/",
-    "note": "Planned project management track",
+    "count": 56,
+    "minutes": 150,
+    "pass": 60,
+    "source": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-practitioner-3581",
+    "note": "56 questions and subquestions, worth 70 marks. Current diagnostic does not reproduce weighted objective testing.",
     "practice": null,
-    "format": "fixed",
-    "versionNote": null
+    "format": "mixed",
+    "versionNote": null,
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "ccnp",
@@ -418,7 +426,7 @@ window.CATALOG = [
     "minutes": null,
     "pass": null,
     "source": "https://www.offsec.com/courses/pen-200/",
-    "note": "Planned lab track; multiple choice cannot reproduce practical exam",
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading.",
     "practice": null,
     "format": "lab",
     "versionNote": null
@@ -442,42 +450,48 @@ window.CATALOG = [
     "name": "ITIL Product v5",
     "provider": "PeopleCert",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
-    "source": "https://www.peoplecert.org/",
+    "count": 40,
+    "minutes": 90,
+    "pass": 70,
+    "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review.",
-    "practiceKind": "Official mocks (may require purchase)"
+    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "itilservice",
     "name": "ITIL Service v5",
     "provider": "PeopleCert",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
-    "source": "https://www.peoplecert.org/",
+    "count": 40,
+    "minutes": 90,
+    "pass": 70,
+    "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review.",
-    "practiceKind": "Official mocks (may require purchase)"
+    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "itilexperience",
     "name": "ITIL Experience v5",
     "provider": "PeopleCert",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
-    "source": "https://www.peoplecert.org/",
+    "count": 40,
+    "minutes": 90,
+    "pass": 70,
+    "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177",
     "format": "fixed",
     "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
-    "note": "Catalog entry; format and bank require review.",
-    "practiceKind": "Official mocks (may require purchase)"
+    "note": "Open-book PeopleCert exam. Original diagnostic practice; complete official syllabus review pending.",
+    "practiceKind": "Official mocks (may require purchase)",
+    "openBook": true,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "capm",
@@ -550,39 +564,42 @@ window.CATALOG = [
     "name": "PRINCE2 Foundation",
     "provider": "PeopleCert",
     "category": "Management",
-    "count": null,
-    "minutes": null,
-    "pass": null,
-    "source": "https://www.peoplecert.org/",
+    "count": 60,
+    "minutes": 60,
+    "pass": 60,
+    "source": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/",
     "format": "fixed",
-    "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "practice": "https://www.peoplecert.org/browse-mock-exams/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2%207%20Foundation%20Mock%20exam-3580",
+    "note": "PRINCE2 7 Foundation; original diagnostic bank.",
+    "openBook": false,
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "aaia",
     "name": "AAIA",
     "provider": "ISACA",
     "category": "Governance",
-    "count": null,
+    "count": 90,
     "minutes": null,
     "pass": null,
-    "source": "https://www.isaca.org/credentialing/aaia",
+    "source": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
     "format": "fixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "90-question official outline; starter diagnostic, no official scoring or domain weighting yet."
   },
   {
     "id": "cgrc",
     "name": "CGRC",
     "provider": "ISC2",
     "category": "Governance",
-    "count": null,
-    "minutes": null,
+    "count": 125,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.isc2.org/certifications/cgrc",
-    "format": "fixed",
+    "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "125 items, including advanced item types; original short diagnostic only.",
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "sscp",
@@ -606,13 +623,14 @@ window.CATALOG = [
     "name": "CSSLP",
     "provider": "ISC2",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 125,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.isc2.org/certifications/csslp",
-    "format": "fixed",
+    "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "125 items, including advanced item types; original short diagnostic only.",
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "cc",
@@ -636,13 +654,14 @@ window.CATALOG = [
     "name": "ISSMP",
     "provider": "ISC2",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 125,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.isc2.org/certifications/issmp",
-    "format": "fixed",
+    "format": "mixed",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "125 items, including advanced item types; original short diagnostic only.",
+    "formatVerified": "2026-12-07"
   },
   {
     "id": "gsec",
@@ -787,7 +806,7 @@ window.CATALOG = [
     "source": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html",
     "format": "lab",
     "practice": "https://learningnetwork.cisco.com/s/exam-topics-and-study-materials",
-    "note": "Practical track; requires a separate lab environment.",
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading.",
     "practiceKind": "Official preparation resources"
   },
   {
@@ -801,7 +820,7 @@ window.CATALOG = [
     "source": "https://www.redhat.com/en/services/certification/rhce",
     "format": "lab",
     "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading."
   },
   {
     "id": "rhcsa",
@@ -814,7 +833,7 @@ window.CATALOG = [
     "source": "https://www.redhat.com/en/services/certification/rhcsa",
     "format": "lab",
     "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading."
   },
   {
     "id": "cka",
@@ -827,7 +846,7 @@ window.CATALOG = [
     "source": "https://www.cncf.io/training/certification/cka/",
     "format": "lab",
     "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading."
   },
   {
     "id": "cks",
@@ -840,7 +859,7 @@ window.CATALOG = [
     "source": "https://www.cncf.io/training/certification/cks/",
     "format": "lab",
     "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading."
   },
   {
     "id": "ckad",
@@ -853,7 +872,7 @@ window.CATALOG = [
     "source": "https://www.cncf.io/training/certification/ckad/",
     "format": "lab",
     "practice": null,
-    "note": "Practical track; requires a separate lab environment."
+    "note": "Performance-based certification. Theory diagnostic and self-assessed exercises are available; no hosted practical exam or automated lab grading."
   },
   {
     "id": "awsassoc",
