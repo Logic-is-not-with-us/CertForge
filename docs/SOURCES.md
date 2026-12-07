@@ -159,3 +159,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14I-A AZ-305 expansion
 
 250 practice candidates from [CertOps](https://github.com/mchittineni/certops), pinned 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Selected AZ-305 bank passing the upstream repeat and filler audits. Adapted question packs remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending; see `imports/V14I-A-MANIFEST.json`.
+
+## V14I-B AZ-305 expansion
+
+250 practice candidates from [CertOps](https://github.com/mchittineni/certops), pinned 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Selected AZ-305 bank passing the upstream repeat and filler audits. Adapted question packs remain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Independent technical review pending; see `imports/V14I-B-MANIFEST.json`.

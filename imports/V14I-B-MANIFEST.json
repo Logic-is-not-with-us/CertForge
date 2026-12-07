@@ -1,0 +1,89 @@
+{
+  "version": "14i-b",
+  "baseline": "77160f1309a79edcdd711f248f8b517f1825e7f0",
+  "source": "mchittineni/certops",
+  "revision": "7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522",
+  "license": "CC-BY-SA-4.0",
+  "staged": 250,
+  "files": [
+    "questions-licensed-v14i-b-1.js",
+    "questions-licensed-v14i-b-2.js",
+    "questions-licensed-v14i-b-3.js",
+    "questions-licensed-v14i-b-4.js",
+    "questions-licensed-v14i-b-5.js"
+  ],
+  "tracks": [
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-11.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-12.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-13.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-14.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-15.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-16.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-17.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-18.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-19.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    },
+    {
+      "track": "az305",
+      "path": "src/data/certs/azure-az305/questions/pack-20.js",
+      "found": 25,
+      "accepted": 25,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "AZ-305 source bank passing upstream filler/repeat audit; duplicate option sets and invalid records excluded. Separately licensed CC BY-SA 4.0 content; independent review pending."
+}
