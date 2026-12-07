@@ -2,11 +2,12 @@
 
 Free, independent certification practice for IT management, governance, cybersecurity, cloud and infrastructure professionals.
 
-## V7 checkpoint
+## V8 checkpoint
 
-- 74 certification catalog entries, 25 internal question banks, 1,093 original draft questions (including 10 multiple-response items).
-- 37 certification entries link to provider-hosted preparation resources; some require purchase.
-- Nine full-length-by-question-count sets: three ITIL tracks, CISM, CGEIT, CISA, CRISC, COBIT 7 Foundation and PMP. CISM, CGEIT, CISA and CRISC have 150 questions each. COBIT 7 has 75 questions, 120 minutes and a 65% threshold. PMP has 192 available questions and assembles a 180-question, 240-minute form with rounded domain weights, grouped case studies and two optional timed breaks. Other banks are diagnostic only.
+- 74 certification catalog entries, 74 internal question banks, 1,783 original draft questions (including 10 multiple-response items). Every bank has at least 10 items.
+- 38 certification entries link to provider-hosted preparation resources; some require purchase.
+- Thirteen full-length-by-question-count sets: all six ITIL v5 tracks, PMP, CISM, CGEIT, CISA, CRISC, COBIT 7 and PRINCE2 7 Foundation. The other 61 tracks remain short diagnostics, including seven performance-based tracks.
+- 21 self-assessed practical exercises across OSCP, CCIE, RHCE, RHCSA, CKA, CKS and CKAD. A separate authorized lab environment is required; no automated execution or grading.
 - Responsive desktop/mobile UI, light/dark themes, exam and study modes, multi-select support, explanations, saved sessions, domain scores, attempt review, and mistake practice.
 - Six verified published domain-weight profiles (PMP, CISM, CGEIT, CISA, CRISC, COBIT 7); visible bank shortfalls and fallback-sampling disclosures.
 - Local exposure tracking and domain-constrained form capacity. See [complete coverage register](docs/COVERAGE.md).
