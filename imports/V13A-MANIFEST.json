@@ -1,0 +1,81 @@
+{
+  "version": "13a",
+  "baseline": "b63b7cf332fbfc7c75243079be0118c7411ba9ad",
+  "staged": 642,
+  "tracks": [
+    {
+      "track": "cc",
+      "found": 200,
+      "accepted": 200
+    },
+    {
+      "track": "pmp",
+      "path": "js/data/questions-people.js",
+      "found": 73,
+      "accepted": 73
+    },
+    {
+      "track": "pmp",
+      "path": "js/data/questions-process.js",
+      "found": 97,
+      "accepted": 97
+    },
+    {
+      "track": "pmp",
+      "path": "js/data/questions-business.js",
+      "found": 62,
+      "accepted": 62
+    },
+    {
+      "track": "ccsp",
+      "path": "certifications/ISC2/ISC2 CCSP/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "cissp",
+      "path": "certifications/ISC2/ISC2 CISSP/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "acp",
+      "path": "certifications/Project Management Institute/PMI Agile Certified Practitioner/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "scrum",
+      "path": "certifications/Scrum.org/Professional Scrum Master I/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "ccna",
+      "path": "certifications/Cisco/Cisco Certified Network Associate/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "secplus",
+      "path": "certifications/CompTIA/CompTIA Security+/foundation.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "track": "az900",
+      "path": "certifications/Microsoft/Microsoft Certified: Azure Fundamentals/foundation.md",
+      "found": 30,
+      "accepted": 30
+    }
+  ],
+  "files": [
+    "questions-licensed-v13a-1.js",
+    "questions-licensed-v13a-2.js",
+    "questions-licensed-v13a-3.js",
+    "questions-licensed-v13a-4.js",
+    "questions-licensed-v13a-5.js",
+    "questions-licensed-v13a-6.js"
+  ],
+  "activation": "Integrated; acceptance reconciled in CI"
+}

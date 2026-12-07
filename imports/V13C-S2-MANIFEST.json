@@ -1,0 +1,24 @@
+{
+  "version": "13c-s2",
+  "baseline": "812a5e28fce981a737a8fdb6f3e67bb4dbfc7ea7",
+  "source": "Pirate-960/Cloud-Study-PCSE",
+  "revision": "fded5861890da85278ff361b1f9e04a322b8484c",
+  "license": "MIT",
+  "staged": 500,
+  "tracks": [
+    {
+      "track": "gcpsec",
+      "section": 2,
+      "found": 500,
+      "accepted": 500
+    }
+  ],
+  "files": [
+    "questions-licensed-v13c-s2-1.js",
+    "questions-licensed-v13c-s2-2.js",
+    "questions-licensed-v13c-s2-3.js",
+    "questions-licensed-v13c-s2-4.js",
+    "questions-licensed-v13c-s2-5.js"
+  ],
+  "activation": "Pending integration"
+}
