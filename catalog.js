@@ -62,7 +62,10 @@ window.CATALOG = [
       "Process": 41,
       "Business environment": 26
     },
-    "practiceKind": "Official preparation (free samples and paid mocks)"
+    "practiceKind": "Official preparation (free samples and paid mocks)",
+    "sections": 3,
+    "breakMinutes": 10,
+    "formatSource": "https://www.pmi.org/certifications/project-management-pmp"
   },
   {
     "id": "cobit",
@@ -106,7 +109,13 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/cgeit/practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice"
+    "practiceKind": "Free official practice",
+    "weights": {
+      "Governance": 40,
+      "Resources": 15,
+      "Benefits": 26,
+      "Risk": 19
+    }
   },
   {
     "id": "cisa",
@@ -144,14 +153,18 @@ window.CATALOG = [
     "provider": "ISC2",
     "category": "Security",
     "count": null,
-    "minutes": null,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.isc2.org/certifications/CISSP",
-    "note": "Adaptive official exam; static practice only",
+    "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
     "practice": "https://www.isc2.org/certifications/cissp/cissp-self-study-resources",
     "format": "adaptive",
     "versionNote": "New outline effective 15 April 2027; current bank is not version-reviewed.",
-    "practiceKind": "Official preparation resources"
+    "practiceKind": "Official preparation resources",
+    "minCount": 100,
+    "maxCount": 150,
+    "navigation": "forward",
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
   },
   {
     "id": "ccsp",
@@ -159,13 +172,17 @@ window.CATALOG = [
     "provider": "ISC2",
     "category": "Security",
     "count": null,
-    "minutes": null,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
-    "note": "Adaptive official exam; static practice only",
+    "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
     "practice": null,
     "format": "adaptive",
-    "versionNote": null
+    "versionNote": null,
+    "minCount": 100,
+    "maxCount": 150,
+    "navigation": "forward",
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
   },
   {
     "id": "iso27001",
@@ -246,15 +263,16 @@ window.CATALOG = [
     "name": "AWS Security Specialty (SCS-C03)",
     "provider": "AWS",
     "category": "Cloud",
-    "count": null,
-    "minutes": null,
+    "count": 65,
+    "minutes": 170,
     "pass": null,
     "source": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03.html",
-    "note": "Verify current exam code before studying",
+    "note": "SCS-C03; multiple-choice and multiple-response exam. Draft bank needs review.",
     "practice": "https://aws.amazon.com/certification/certification-prep/",
     "format": "mixed",
     "versionNote": null,
-    "practiceKind": "Official practice sets (free and paid resources)"
+    "practiceKind": "Official practice sets (free and paid resources)",
+    "formatSource": "https://aws.amazon.com/certification/certified-security-specialty/"
   },
   {
     "id": "secplus",
@@ -522,12 +540,16 @@ window.CATALOG = [
     "provider": "ISC2",
     "category": "Security",
     "count": null,
-    "minutes": null,
+    "minutes": 120,
     "pass": null,
     "source": "https://www.isc2.org/certifications/sscp",
     "format": "adaptive",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
+    "minCount": 100,
+    "maxCount": 125,
+    "navigation": "forward",
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
   },
   {
     "id": "csslp",
@@ -548,12 +570,16 @@ window.CATALOG = [
     "provider": "ISC2",
     "category": "Security",
     "count": null,
-    "minutes": null,
+    "minutes": 120,
     "pass": null,
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Catalog entry; format and bank require review."
+    "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
+    "minCount": 100,
+    "maxCount": 125,
+    "navigation": "forward",
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
   },
   {
     "id": "issmp",
