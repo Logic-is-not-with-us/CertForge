@@ -429,3 +429,77 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
  .progressmetrics>div,.resultmetrics>div{background:transparent;border:0;padding:6px 0}
  .resultmetrics>div+div{border-left:1px solid var(--edge);padding-left:12px}
 }
+
+
+/* Reduce initial screen density; keep available modes and settings discoverable. */
+.plan-settings{margin-top:12px;border-top:1px solid var(--edge);padding-top:10px}
+.plan-settings summary{cursor:pointer;font-size:13px;font-weight:650;color:var(--accent);min-height:40px;display:flex;align-items:center}
+.plan-settings summary:before{content:'+';margin-right:7px;font-size:18px}
+.plan-settings[open] summary:before{content:'−'}
+.plan-settings p{margin:5px 0 10px}
+.target-cert{color:var(--muted);font-size:13px;margin:0 0 5px}
+@media(max-width:780px){
+ .setup-session .mode.unavailable{display:none}
+ .setup-session .modes{margin-bottom:14px}
+ .setup-session .mode:nth-child(-n+2){min-height:70px}
+ .setup-session #examSettings{border-top:0;margin-top:0;padding-top:0}
+ .setup-session .notice{margin:8px 0}
+ .setup-start{gap:8px}
+ .navigator-sheet #navigator>summary{display:none}
+ .navigator-sheet .navfilter{margin:0 0 8px}
+ .planpanel .plantoday{margin-top:7px;padding:0;border:0;background:transparent}
+ .planpanel .planmetrics{margin:10px 0 12px}
+ .planpanel #startPlan{width:100%;min-height:44px}
+ .planpanel .planheadline strong{font-size:18px}
+ .planpanel .plan-settings .planform{margin-top:10px}
+ .headnav #home,.headnav #progressNav{min-height:52px}
+}
+
+
+/* Dedicated saved workspace and consistent three-tab navigation. */
+#savedCards.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 16px}
+.saved-section{margin-bottom:24px}
+.saved-section h2{display:flex;gap:8px;align-items:center;font-size:17px;margin-bottom:10px}
+.saved-section h2 span{font-size:12px;color:var(--muted);font-weight:500}
+.saved-section .empty-state{background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:16px;font-size:14px}
+.saved-section .empty-state p{margin:0 0 8px}
+.saved-review{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);border-bottom:1px solid var(--edge);padding:12px}
+.saved-review strong{font-size:14px;overflow-wrap:anywhere}
+.saved-review p{margin:3px 0 0}
+.saved-review button{flex:none;font-size:13px}
+@media(max-width:780px){
+ .headnav{grid-template-columns:repeat(3,minmax(0,1fr));padding:3px 10px max(5px,env(safe-area-inset-bottom))}
+ .headnav #savedNav{display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:52px;font-size:12px;padding:5px;border:0;border-radius:6px;box-shadow:none}
+ .headnav button[aria-current=page]{background:transparent;color:var(--accent);font-weight:750;box-shadow:none!important}
+ .headnav button[aria-current=page] svg{stroke-width:2.4}
+ .headnav button[aria-current=page] span{position:relative}
+ .headnav button[aria-current=page] span:after{content:'';position:absolute;bottom:-4px;left:25%;right:25%;height:2px;background:var(--accent);border-radius:2px}
+ #savedCards.grid{grid-template-columns:minmax(0,1fr);gap:0;margin:0 -14px}
+ .saved-section{margin-bottom:20px}
+ .catalog-listhead #savedOnly{display:none}
+ .questionpanel h2{font-size:clamp(19px,5vw,22px);font-weight:650;line-height:1.38}
+ .choice{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px 10px;align-items:center}
+ .choice>span:nth-child(2){font-size:15px;line-height:1.45;min-width:0;overflow-wrap:anywhere}
+ .choice .verdict{grid-column:2;justify-self:start}
+ .navigator-sheet .sheet-header{padding:8px 14px}
+ .saved-review{padding:12px 10px}
+}
+
+
+/* Keep the learning overview compact, with optional history controls. */
+.analytics-disclosure{margin:12px 0 20px;background:var(--panel);border:1px solid var(--edge);border-radius:8px}
+.analytics-disclosure>summary{cursor:pointer;font-size:14px;font-weight:650;padding:12px 14px;min-height:44px}
+.analytics-disclosure .analyticsfilters{border:0;border-top:1px solid var(--edge);border-radius:0;box-shadow:none;margin:0;padding:12px 14px}
+.analytics-disclosure .analyticsfilters p:last-child{margin:0}
+@media(max-width:780px){
+ .section-jumps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 12px;padding:0;overflow:visible}
+ .section-jumps button{min-width:0;padding:7px 3px;font-size:12px}
+ .analytics-disclosure{margin:10px 0 14px}
+ .progresssummary{padding:12px}
+ .progresssummary .progressmetrics{gap:6px 12px;margin:10px 0}
+ .progresssummary .progressmetrics strong{font-size:23px}
+ .progresssummary .progressmetrics span{font-size:12px}
+ .history-title{margin:16px 0 8px}
+ .historylist{gap:6px}
+ .historyrow{border-radius:8px}
+}

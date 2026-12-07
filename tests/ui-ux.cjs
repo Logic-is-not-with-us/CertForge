@@ -38,6 +38,13 @@ const server=http.createServer((req,res)=>{
    await page.locator('#theme').click();
    await page.locator('[data-favorite="itil"]').click();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
+   await page.locator('#savedNav').click();
+   assert.equal(await page.locator('#pageTitle').innerText(),'Saved');
+   assert.equal(await page.locator('#savedCards [data-cert]').count(),1);
+   assert.equal(await page.locator('#savedNav').getAttribute('aria-current'),'page');
+   await capture(page,'saved',viewport);
+   await page.locator('#home').click();
+   assert.equal(await page.locator('#home').getAttribute('aria-current'),'page');
    await page.locator('#toggleFilters').click();
    await page.locator('#coverageFilter').selectOption('favorites');
    assert.equal(await page.locator('[data-cert]').count(),1);
@@ -128,6 +135,11 @@ const server=http.createServer((req,res)=>{
    await page.locator('#planTarget').selectOption('10');
    await page.locator('#studyPlanForm button[type=submit]').click();
    assert(await page.locator('#startPlan').isVisible());
+   assert(await page.locator('.plan-settings').count()===1);
+   assert(await page.locator('#studyPlanForm').isHidden());
+   await page.locator('.plan-settings summary').click();
+   assert(await page.locator('#studyPlanForm').isVisible());
+   await page.locator('.plan-settings summary').click();
    await capture(page,'learning-target',viewport);
    assert((await page.locator('.planheadline').innerText()).includes('1 / 10'));
    const target=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.plan')));
@@ -138,9 +150,11 @@ const server=http.createServer((req,res)=>{
    await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
    assert.equal(await page.locator('#planTarget').inputValue(),'10');
 
+   if(await page.locator('.analytics-disclosure').getAttribute('open')===null)await page.locator('.analytics-disclosure summary').click();
    await page.locator('#progressMode').selectOption('exam');
    assert.equal(await page.locator('[data-result]').count(),0);
    await page.locator('#resetAnalytics').click();
+   if(await page.locator('.analytics-disclosure').getAttribute('open')===null)await page.locator('.analytics-disclosure summary').click();
    assert.equal(await page.locator('[data-result]').count(),1);
    await page.locator('#progressCert').selectOption('itil');
    assert.equal(await page.locator('[data-result]').count(),1);
