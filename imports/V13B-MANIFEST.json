@@ -1,0 +1,88 @@
+{
+  "version": "13b",
+  "baseline": "779ca0d6b9dfac72190c7c638a9b18e27f507120",
+  "source": "PatrickWiloak/security-zero-to-hero",
+  "revision": "021a0c2bde383e6a3c0c4ea189223d0128657037",
+  "license": "CC-BY-4.0",
+  "staged": 302,
+  "tracks": [
+    {
+      "id": "awssec",
+      "path": "resources/practice-questions/aws-security-specialty-scs-c03.md",
+      "found": 29,
+      "accepted": 29
+    },
+    {
+      "id": "sc100",
+      "path": "resources/practice-questions/azure-cybersecurity-architect-sc-100.md",
+      "found": 19,
+      "accepted": 19
+    },
+    {
+      "id": "sc300",
+      "path": "resources/practice-questions/azure-identity-access-sc-300.md",
+      "found": 19,
+      "accepted": 19
+    },
+    {
+      "id": "sc200",
+      "path": "resources/practice-questions/azure-security-operations-sc-200.md",
+      "found": 20,
+      "accepted": 20
+    },
+    {
+      "id": "cysa",
+      "path": "resources/practice-questions/comptia-cysa-plus.md",
+      "found": 20,
+      "accepted": 20
+    },
+    {
+      "id": "secplus",
+      "path": "resources/practice-questions/comptia-security-plus.md",
+      "found": 20,
+      "accepted": 20
+    },
+    {
+      "id": "securityx",
+      "path": "resources/practice-questions/comptia-securityx.md",
+      "found": 27,
+      "accepted": 27
+    },
+    {
+      "id": "gcpsec",
+      "path": "resources/practice-questions/gcp-cloud-security-engineer.md",
+      "found": 40,
+      "accepted": 40
+    },
+    {
+      "id": "gcpops",
+      "path": "resources/practice-questions/gcp-security-operations-engineer.md",
+      "found": 31,
+      "accepted": 31
+    },
+    {
+      "id": "aaia",
+      "path": "resources/practice-questions/isaca-aaia.md",
+      "found": 28,
+      "accepted": 28
+    },
+    {
+      "id": "cisa",
+      "path": "resources/practice-questions/isaca-cisa.md",
+      "found": 30,
+      "accepted": 30
+    },
+    {
+      "id": "cism",
+      "path": "resources/practice-questions/isaca-cism.md",
+      "found": 19,
+      "accepted": 19
+    }
+  ],
+  "files": [
+    "questions-licensed-v13b-1.js",
+    "questions-licensed-v13b-2.js",
+    "questions-licensed-v13b-3.js"
+  ],
+  "activation": "Pending integration"
+}
