@@ -171,3 +171,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14K Cisco source expansion
 
 278 licensed original-numbered OpenBoson practice drafts from https://github.com/Elshayib/OpenBoson pinned 5f5741fef748ab58c5b570d9d7ec15e75d86bae3. The source-level acquisition identified 496 structurally eligible candidates; subsequent sampling revealed generic generated items, so 218 generated-family records were removed before activation. Only numbered base items retained. Matching and ordering preserved. Unsupported practical simulations excluded. Not independently reviewed; source version mapping remains subject to review. See imports/V14K-MANIFEST.json and source screening job 47917594091.
+
+## V15A supplemental study collection
+
+3028 screened CertOps licensed practice drafts from pinned revision 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Supplemental study only; not eligible for timed mock exams or weighted capacity. Repeated options, existing items, weak/missing text and non-provider reference hosts screened; no item-level technical review claimed. CC BY-SA 4.0 attribution and adaptation notices preserved. CCSP excluded. See imports/V15A-MANIFEST.json.
