@@ -1,0 +1,94 @@
+{
+  "version": "v14d-a",
+  "baseline": "d9d19dc08dc8544fc0e7a34129afeddb69fb4c3c",
+  "source": "Jamonygr/az400-azure-devops-engineer-labs",
+  "revision": "63d897409ade6eb39903832a989cebf464fccd37",
+  "license": "MIT",
+  "staged": 500,
+  "files": [
+    "questions-licensed-v14d-a-01.js",
+    "questions-licensed-v14d-a-02.js",
+    "questions-licensed-v14d-a-03.js",
+    "questions-licensed-v14d-a-04.js",
+    "questions-licensed-v14d-a-05.js",
+    "questions-licensed-v14d-a-06.js",
+    "questions-licensed-v14d-a-07.js",
+    "questions-licensed-v14d-a-08.js",
+    "questions-licensed-v14d-a-09.js",
+    "questions-licensed-v14d-a-10.js"
+  ],
+  "tracks": [
+    {
+      "track": "az400",
+      "path": "labs/01-work-tracking-traceability/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/02-devops-metrics/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/03-collaboration-documentation/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/04-branching-pull-requests/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/05-repository-administration/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/06-git-recovery-history/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/07-packages-versioning/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/08-tests-coverage-gates/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/09-github-actions-ci/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    },
+    {
+      "track": "az400",
+      "path": "labs/10-azure-pipelines-ci/questions.yml",
+      "found": 50,
+      "accepted": 50,
+      "excluded": 0
+    }
+  ],
+  "activation": "Integrated; acceptance reconciliation in CI",
+  "notes": "Curriculum assessment items parsed as JSON without execution. Source IDs, objective references and per-option rationales preserved. Domain mapping and independent technical review pending."
+}

@@ -115,3 +115,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V14C CompTIA expansion
 
 543 normalized original MIT practice candidates from [Bazeeza/Comptia-Exam-Practice](https://github.com/Bazeeza/Comptia-Exam-Practice), pinned 71c87ad02f8345a1745c8832fa95de73ca5d6990. Quick drills and unsupported PBQs excluded. Text exhibits, source objective and difficulty tags, and answer rationales retained. Network+ N10-009 and Security+ SY0-801 official objective documents verify maximum 90 items, 90 minutes and domain weights; the catalog configures a 90-item maximum-length approximation. PBQ counts and scaled scoring are not reproduced; older unmapped content is not counted toward weighted form capacity. See `imports/V14C-MANIFEST.json` for exact source counts and exclusions. Independent technical review pending.
+
+## V14D-A AZ-400 curriculum expansion
+
+500 staged original MIT assessment candidates from [Jamonygr/az400-azure-devops-engineer-labs](https://github.com/Jamonygr/az400-azure-devops-engineer-labs), pinned 63d897409ade6eb39903832a989cebf464fccd37. Source aligns its curriculum to July 27, 2026 objectives. Preserved source IDs, references, option rationales and objective labels; official exam weighting and independent review pending. See `imports/V14D-A-MANIFEST.json`. Not historical exam items.
