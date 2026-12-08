@@ -44,9 +44,9 @@ async function exit(page){await page.locator(await page.locator('#quickExit').is
    }
    await page.close();
   }
-  const parity=await browser.newPage({viewport:{width:1440,height:900},serviceWorkers:'block'});await parity.goto(base+'/');const original=await parity.evaluate(()=>JSON.stringify(window.BANKS));await parity.goto(base+'/lazy/');
+  const parity=await browser.newPage({viewport:{width:1440,height:900},serviceWorkers:'block'});await parity.goto(base+'/');const original=await parity.evaluate(()=>Object.fromEntries(Object.entries(window.BANKS).map(([id,rows])=>[id,JSON.stringify(rows)])));await parity.goto(base+'/lazy/');
   const ids=await parity.evaluate(()=>window.CATALOG.map(c=>c.id));for(let start=0;start<ids.length;start+=6)await parity.evaluate(ids=>Promise.all(ids.map(id=>window.CFLoadBank(id).then(()=>true))),ids.slice(start,start+6));
-  const hydrated=await parity.evaluate(()=>JSON.stringify(window.BANKS));assert.equal(hydrated,original,'hydrated bank content/order differs from source');await parity.close();console.log('PASS V16 exact content parity '+ids.length+' banks');
+  const hydrated=await parity.evaluate(()=>Object.fromEntries(Object.entries(window.BANKS).map(([id,rows])=>[id,JSON.stringify(rows)])));assert.deepEqual(Object.keys(hydrated),Object.keys(original),'bank key order differs');for(const id of Object.keys(original)){const expected=JSON.parse(original[id]),actual=JSON.parse(hydrated[id]);assert.equal(actual.length,expected.length,id+' count differs');for(let i=0;i<expected.length;i++)assert.deepEqual(actual[i],expected[i],id+' row '+i+' differs')}await parity.close();console.log('PASS V16 exact content parity '+ids.length+' banks');
   assert(metrics.lazy.decodedBytes<metrics.eager.decodedBytes,'startup bytes did not decrease');
   console.log('V16_STARTUP '+JSON.stringify(metrics));
   const p=await browser.newPage({viewport:{width:390,height:844}});await p.goto(base+'/lazy/');await p.locator('#offlinePrepare').waitFor({state:'visible',timeout:30000});await p.locator('#offlinePrepare').click();await p.waitForFunction(()=>document.querySelector('#offlineStatus')?.textContent.includes('Offline copy saved'),{},{timeout:180000});

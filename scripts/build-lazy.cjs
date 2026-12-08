@@ -9,8 +9,9 @@ const box={window:{}};vm.runInNewContext(read('catalog.js'),box,{filename:'catal
 for(const [,name] of tags){assert(/^questions[a-zA-Z0-9.-]*\.js$/.test(name),'Unsafe source path');vm.runInNewContext(read(name),box,{filename:name})}
 const {CATALOG,BANKS}=box.window,metadata={},files={},ids=new Set();
 fs.mkdirSync(path.join(out,'banks'),{recursive:true});
-for(const c of CATALOG){
- assert(/^[a-z0-9-]+$/.test(c.id)&&Array.isArray(BANKS[c.id]),'Invalid bank '+c.id);
+const profiles=new Map(CATALOG.map(c=>[c.id,c]));
+for(const id of Object.keys(BANKS)){const c=profiles.get(id);
+ assert(c&&/^[a-z0-9-]+$/.test(c.id)&&Array.isArray(BANKS[c.id]),'Invalid bank '+id);
  const rows=BANKS[c.id],body=JSON.stringify(rows),digest=crypto.createHash('sha256').update(body).digest('hex').slice(0,16),file='banks/'+c.id+'.'+digest+'.json';
  metadata[c.id]=rows.map(q=>{assert(!ids.has(q.id),'Duplicate '+q.id);ids.add(q.id);return {id:q.id,domain:q.domain,...(q.studyOnly===true?{studyOnly:true}:{})}});
  files[c.id]=file;fs.writeFileSync(path.join(out,file),body);
