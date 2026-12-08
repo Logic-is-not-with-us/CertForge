@@ -539,3 +539,6 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
 
 /* V17: forward-only rules kept visible without occupying the answer workspace. */
 .exam-rule{display:flex;gap:8px 12px;flex-wrap:wrap;align-items:baseline;font-size:12px;padding:8px 12px;margin:8px 0;border:1px solid var(--edge);border-radius:7px;color:var(--muted)}.exam-rule strong{color:var(--text);font-size:12px}@media(max-width:780px){.exam-rule{gap:2px;padding:7px 9px;display:grid}.exam-rule span{font-size:11px}}
+
+/* V17 section review and scheduled breaks */
+#sectionReview{width:min(560px,94vw);max-height:86dvh;overflow:auto;padding:20px}#sectionReview .submitquestions{max-height:36dvh;overflow:auto;margin:10px 0}#sectionReview .actions{margin-top:14px}.break-panel{max-width:520px;margin:auto;text-align:center}.break-panel .actions{justify-content:center;flex-wrap:wrap}.break-panel .score{font-variant-numeric:tabular-nums}@media(max-width:780px){#sectionReview{padding:14px}#sectionReview .actions{display:grid;grid-template-columns:1fr}.break-panel .actions{display:grid;grid-template-columns:1fr}}
