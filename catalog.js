@@ -563,7 +563,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/certified-associate-capm",
     "format": "mixed",
     "practice": "https://www.pmi.org/shop/p-/elearning/certified-associate-in-project-management-capm-practice-exam/el107",
-    "note": "Published 150 questions in 180 minutes. Current bank is diagnostic until sufficient distinct items and blueprint coverage are available; advanced item formats and official scoring not reproduced.",
+    "note": "150 questions, 180 minutes; published domain weighting. Practice scoring is not PMI scoring; advanced item formats are not reproduced.",
     "externalMocks": [
       {
         "url": "https://passpup.com/exams/capm/",
@@ -573,7 +573,16 @@ window.CATALOG = [
     ],
     "practiceKind": "Official CAPM practice exam (paid)",
     "formatVerified": "2026-12-08",
-    "formatSource": "https://www.pmi.org/certifications/certified-associate-capm"
+    "formatSource": "https://www.pmi.org/certifications/certified-associate-capm",
+    "weights": {
+      "Project Management Fundamentals and Core Concepts": 36,
+      "Predictive, Plan-Based Methodologies": 17,
+      "Agile Frameworks and Methodologies": 20,
+      "Business Analysis Frameworks": 27
+    },
+    "blueprintSource": "https://www.pmi.org/certifications/certified-associate-capm",
+    "blueprintVerified": "2026-12-08",
+    "pretest": 15
   },
   {
     "id": "acp",
@@ -723,7 +732,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",

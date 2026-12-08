@@ -408,6 +408,44 @@
         "questions-licensed-v15a-cks-2.js",
         "questions-licensed-v15a-cks-3.js"
       ]
+    },
+    {
+      "id": "V15C",
+      "manifest": "imports/V15C-MANIFEST.json",
+      "staged": 2721,
+      "files": [
+        "questions-licensed-v15c-itil-1.js",
+        "questions-licensed-v15c-itil-2.js",
+        "questions-licensed-v15c-itil-3.js",
+        "questions-licensed-v15c-prince2f-1.js",
+        "questions-licensed-v15c-prince2f-2.js",
+        "questions-licensed-v15c-prince2f-3.js",
+        "questions-licensed-v15c-pmp-1.js",
+        "questions-licensed-v15c-pmp-2.js",
+        "questions-licensed-v15c-pmp-3.js",
+        "questions-licensed-v15c-capm-1.js",
+        "questions-licensed-v15c-capm-2.js",
+        "questions-licensed-v15c-capm-3.js",
+        "questions-licensed-v15c-awsassoc-1.js",
+        "questions-licensed-v15c-awsassoc-2.js",
+        "questions-licensed-v15c-network-1.js",
+        "questions-licensed-v15c-network-2.js",
+        "questions-licensed-v15c-ccna-1.js",
+        "questions-licensed-v15c-ccna-2.js",
+        "questions-licensed-v15c-cissp-1.js",
+        "questions-licensed-v15c-cissp-2.js",
+        "questions-licensed-v15c-cissp-3.js",
+        "questions-licensed-v15c-az104-1.js",
+        "questions-licensed-v15c-az104-2.js",
+        "questions-licensed-v15c-az900-1.js",
+        "questions-licensed-v15c-az900-2.js",
+        "questions-licensed-v15c-az305-1.js",
+        "questions-licensed-v15c-az305-2.js",
+        "questions-licensed-v15c-gcpeng-1.js",
+        "questions-licensed-v15c-gcpeng-2.js",
+        "questions-licensed-v15c-gcpca-1.js",
+        "questions-licensed-v15c-gcpca-2.js"
+      ]
     }
   ]
 }
