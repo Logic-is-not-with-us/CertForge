@@ -179,3 +179,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V15B external mock source discovery (2026-12-08)
 
 See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised items linked from corresponding profiles. Noncommercial redistribution only; no questions copied pending licensing decision. Content and difficulty not independently established. Prior-version CISM, CCSP, CC and Security+ banks excluded. Eight Microsoft links use the provider's November 30 assessment directory; official assessments are external. CAPM published 150-item, 180-minute profile recorded. No change to internal question counts.
+
+## V15C PassPup noncommercial source
+
+2721 structurally screened original practice drafts (1726 eligible for timed practice sampling; 995 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V15C-MANIFEST.json.
