@@ -6,6 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
 jobs:
   audit:
     runs-on: ubuntu-24.04
@@ -36,5 +39,6 @@ jobs:
           git config user.name "CertForge acquisition"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add imports/review/V19-REVIEW-QUEUE.json docs/acquisition/V19-depth.json
+          if git diff --cached --quiet; then echo "Reports already current"; exit 0; fi
           git commit -m "V19: preserve detailed depth report and item review queue"
           git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

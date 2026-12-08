@@ -1,11 +1,8 @@
 name: V18 replica readiness audit
 on:
-  push:
-    branches: [acquisition/v16-licensed-depth]
-    paths: ['.github/workflows/v18-replica-readiness.yml', 'tests/strict-forms.cjs', 'tests/strict-forms-test.cjs', 'tests/replica-readiness.cjs', 'imports/REPLICA-ACCEPTANCE.json']
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-24.04
@@ -26,9 +23,3 @@ jobs:
         with:
           name: v18-replica-readiness
           path: docs/acquisition/V18-replica-readiness.json
-      - run: |
-          git config user.name "CertForge acquisition"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/acquisition/V18-replica-readiness.json
-          git commit -m "V18: record replica readiness and two/three-form deficits"
-          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
