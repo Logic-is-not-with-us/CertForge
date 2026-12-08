@@ -250,6 +250,9 @@ const server=http.createServer((req,res)=>{
    await page.evaluate(()=>{window.BANKS.itil=[{id:'qa-study-only',domain:'QA',studyOnly:true,question:'Supplemental QA item',options:['A','B'],answer:'A',explanation:'A'}]});
    await page.locator('[data-cert="itil"]').click();
    assert(await page.locator('input[value=exam]').isDisabled());
+   assert(await page.locator('.tier-details summary').isVisible());
+   assert((await page.locator('.tier-details summary').innerText()).includes('excluded from timed exams'));
+   assert(await page.locator('.tier-details p').isHidden());
    assert(await page.locator('input[value=study]').isChecked());
    assert(await page.locator('#begin').isEnabled());
    await page.locator('#begin').click();
