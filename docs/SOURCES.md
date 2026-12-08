@@ -175,3 +175,7 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V15A supplemental study collection
 
 3028 screened CertOps licensed practice drafts from pinned revision 7dbbcd0ee318799a6454ee2ba5d2dcf2f0257522. Supplemental study only; not eligible for timed mock exams or weighted capacity. Repeated options, existing items, weak/missing text and non-provider reference hosts screened; no item-level technical review claimed. CC BY-SA 4.0 attribution and adaptation notices preserved. CCSP excluded. See imports/V15A-MANIFEST.json.
+
+## V15B external mock source discovery (2026-12-08)
+
+See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised items linked from corresponding profiles. Noncommercial redistribution only; no questions copied pending licensing decision. Content and difficulty not independently established. Prior-version CISM, CCSP, CC and Security+ banks excluded. Eight Microsoft links use the provider's November 30 assessment directory; official assessments are external. CAPM published 150-item, 180-minute profile recorded. No change to internal question counts.

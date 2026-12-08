@@ -1,0 +1,334 @@
+{
+  "checked": "2026-12-08",
+  "purpose": "External exam-style resources; no external items counted in internal library.",
+  "passpup": {
+    "url": "https://passpup.com/",
+    "terms": "https://passpup.com/terms/",
+    "license": "CC-BY-NC-4.0",
+    "advertisedTotal": 6181,
+    "overlappingLinkedItems": 2733,
+    "disposition": "Link only pending noncommercial content decision; no copying. Full technical and difficulty review pending.",
+    "banks": [
+      {
+        "track": "itil",
+        "url": "https://passpup.com/exams/itil-5-foundation/",
+        "items": 229,
+        "version": "Version 5.0 (February 2026)",
+        "status": "format-aligned",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "prince2f",
+        "url": "https://passpup.com/exams/prince2-foundation/",
+        "items": 206,
+        "version": "PRINCE2 7",
+        "status": "format-aligned",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "pmp",
+        "url": "https://passpup.com/exams/pmp/",
+        "items": 207,
+        "version": "July 2026 ECO",
+        "status": "format-aligned",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "capm",
+        "url": "https://passpup.com/exams/capm/",
+        "items": 203,
+        "version": "2023 ECO",
+        "status": "format-aligned",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "cissp",
+        "url": "https://passpup.com/exams/cissp/",
+        "items": 287,
+        "version": "April 2024 outline",
+        "status": "CAT not reproduced",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "awsassoc",
+        "url": "https://passpup.com/exams/aws-saa-c03/",
+        "items": 200,
+        "version": "SAA-C03",
+        "status": "format-aligned",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "az104",
+        "url": "https://passpup.com/exams/az-104/",
+        "items": 200,
+        "version": "AZ-104",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "az900",
+        "url": "https://passpup.com/exams/az-900/",
+        "items": 200,
+        "version": "AZ-900",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "az305",
+        "url": "https://passpup.com/exams/az-305/",
+        "items": 200,
+        "version": "AZ-305",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "ccna",
+        "url": "https://passpup.com/exams/ccna/",
+        "items": 200,
+        "version": "200-301",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "network",
+        "url": "https://passpup.com/exams/comptia-network-plus/",
+        "items": 200,
+        "version": "N10-009",
+        "status": "PBQs not established",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "gcpeng",
+        "url": "https://passpup.com/exams/gcp-ace/",
+        "items": 201,
+        "version": "Associate Cloud Engineer",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      },
+      {
+        "track": "gcpca",
+        "url": "https://passpup.com/exams/gcp-pca/",
+        "items": 200,
+        "version": "Professional Cloud Architect",
+        "status": "version-review",
+        "license": "CC-BY-NC-4.0",
+        "disposition": "external-link-only",
+        "checked": "2026-12-08"
+      }
+    ]
+  },
+  "official": [
+    {
+      "track": "az104",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-43cb319ee6436b163afb130cedc008b5af26d82c4921b4bab5b265d83bc33907",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "az305",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-45b05816a546e99ea5872f433ac74e8fe88c3614934fe90ab2dad0c10bcb313c",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "az400",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-e42a56bc58805f6b63308f96b14b14fbb72a57fa5b482f8395cd272b368c20d8",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "az900",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b63ed7aafdc4b4b208aa02e956faaef1e70c50f656b8244a45c9f33e2a6104c0",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "md102",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-57e330bf940c3190307c3cf3ac748b36ab3f679ffbaf34ba8b4d121fe28d5c3f",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "sc100",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5aaddaeb8308eacc2c95ee8fe2abf7df504571a6568b56151b2aae7c89285485",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "sc200",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7e91d9f7f202163853f15bc13c1d15ecf71e36738c2bf0b0938e9979ce304678",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "sc300",
+      "url": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9170bd1835d0135db1ac9c66c30647089047f26f041be093e111963322607699",
+      "kind": "official practice assessment",
+      "checked": "2026-12-08",
+      "disposition": "link-only",
+      "source": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+      "note": "Listed in provider directory updated 2026-11-30; sign-in flow not tested. Not full exam or live items."
+    },
+    {
+      "track": "itil",
+      "url": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1/ITIL%205%20Foundation%20Version%2050%20Mock%20exam4155",
+      "kind": "Official version 5 mock (may require purchase)",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "capm",
+      "url": "https://www.pmi.org/shop/p-/elearning/certified-associate-in-project-management-capm-practice-exam/el107",
+      "kind": "Official CAPM practice exam (paid)",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "cism",
+      "url": "https://www.isaca.org/credentialing/cism/cism-practice-quiz",
+      "kind": "Free official practice quiz",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "cisa",
+      "url": "https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz",
+      "kind": "Free official practice quiz",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "crisc",
+      "url": "https://www.isaca.org/credentialing/crisc/crisc-practice-quiz",
+      "kind": "Free official practice quiz",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "cgeit",
+      "url": "https://www.isaca.org/credentialing/cgeit/practice-quiz",
+      "kind": "Free official practice quiz",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "prince2f",
+      "url": "https://www.peoplecert.org/browse-mock-exams/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2%207%20Foundation%20Mock%20exam-3580",
+      "kind": "Official version 7 mock (may require purchase)",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    },
+    {
+      "track": "pmp",
+      "url": "https://www.pmi.org/blog/pmp-practice-questions",
+      "kind": "Official preparation (free samples and paid mocks)",
+      "checked": "2026-12-08",
+      "disposition": "link-only"
+    }
+  ],
+  "rejected": [
+    {
+      "track": "cism",
+      "items": 200,
+      "source": "https://passpup.com/exams/cism/",
+      "reason": "2022 job practice; superseded 3 November 2026."
+    },
+    {
+      "track": "ccsp",
+      "items": 204,
+      "source": "https://passpup.com/exams/ccsp/",
+      "reason": "2022 fixed 150/240 differs from August 2026 CAT 100–150/180."
+    },
+    {
+      "track": "cc",
+      "items": 201,
+      "source": "https://passpup.com/exams/isc2-cc/",
+      "reason": "Old outline, not September 2026."
+    },
+    {
+      "track": "secplus",
+      "items": 200,
+      "source": "https://passpup.com/",
+      "reason": "SY0-701, not current catalog SY0-801."
+    },
+    {
+      "track": "sc200",
+      "items": 360,
+      "source": "https://github.com/Kr4k0w/SC-200_Practice_Exams",
+      "reason": "AI-assisted; author warns of wrong keys and version issues; no mock admission."
+    },
+    {
+      "track": "sc200",
+      "items": 80,
+      "source": "https://github.com/projectvelox/sc-200-reviewer",
+      "reason": "Third-party PDF transcription; redistribution rights not demonstrated."
+    },
+    {
+      "track": "md102",
+      "items": 34,
+      "source": "https://github.com/chris-yooo/md102",
+      "reason": "Includes recalled material; no license file."
+    }
+  ],
+  "additionalLeads": [
+    {
+      "source": "https://github.com/Aristote-code/pmp-2026-practice-simulator",
+      "items": 720,
+      "reason": "Four 180-question forms; no redistribution license located; permission needed."
+    },
+    {
+      "source": "https://github.com/prof-rizwan/security-plus",
+      "items": 500,
+      "reason": "CC BY-NC-SA 4.0; prior SY0-701 version; PBQ design reference only."
+    },
+    {
+      "source": "https://github.com/fabricio852/cloud-certification-practice-questions",
+      "reason": "CC BY 4.0 public samples only; full paid bank not licensed for reuse."
+    }
+  ]
+}

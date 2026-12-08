@@ -9,12 +9,19 @@ window.CATALOG = [
     "pass": 65,
     "source": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
     "note": "Foundation concepts; original practice",
-    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1",
+    "practice": "https://www.peoplecert.org/browse-mock-exams/it-governance-and-service-management/ITIL-1/ITIL%205%20Foundation%20Version%2050%20Mock%20exam4155",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Official mocks (may require purchase)",
+    "practiceKind": "Official version 5 mock (may require purchase)",
     "openBook": false,
-    "formatVerified": "2026-12-07"
+    "formatVerified": "2026-12-07",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/itil-5-foundation/",
+        "label": "PassPup independent practice (229 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Published length and duration aligned; not an official exam."
+      }
+    ]
   },
   {
     "id": "strategy",
@@ -80,7 +87,14 @@ window.CATALOG = [
       84,
       84
     ],
-    "practiceApproachNote": "PMI specifies approximately 40% predictive and 60% agile/hybrid. Approach tags are not yet enforced in form sampling."
+    "practiceApproachNote": "PMI specifies approximately 40% predictive and 60% agile/hybrid. Approach tags are not yet enforced in form sampling.",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/pmp/",
+        "label": "PassPup independent practice (207 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Published length and duration aligned; not an official exam."
+      }
+    ]
   },
   {
     "id": "cobit",
@@ -123,7 +137,7 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/cism/cism-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice",
+    "practiceKind": "Free official practice quiz",
     "weights": {
       "Governance": 18,
       "Risk": 20,
@@ -146,7 +160,7 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/cgeit/practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice",
+    "practiceKind": "Free official practice quiz",
     "weights": {
       "Governance": 40,
       "Resources": 15,
@@ -169,7 +183,7 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/en/credentialing/cisa/cisa-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice",
+    "practiceKind": "Free official practice quiz",
     "weights": {
       "Audit process": 18,
       "Governance": 18,
@@ -193,7 +207,7 @@ window.CATALOG = [
     "practice": "https://www.isaca.org/credentialing/crisc/crisc-practice-quiz",
     "format": "fixed",
     "versionNote": null,
-    "practiceKind": "Free official practice",
+    "practiceKind": "Free official practice quiz",
     "weights": {
       "Governance": 26,
       "Assessment": 22,
@@ -220,7 +234,14 @@ window.CATALOG = [
     "minCount": 100,
     "maxCount": 150,
     "navigation": "forward",
-    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/cissp/",
+        "label": "PassPup independent practice (287 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Not an official adaptive exam."
+      }
+    ]
   },
   {
     "id": "ccsp",
@@ -264,10 +285,17 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-104/",
     "note": "Static practice; labs and scaled scores not simulated",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-43cb319ee6436b163afb130cedc008b5af26d82c4921b4bab5b265d83bc33907",
     "format": "mixed",
     "versionNote": null,
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/az-104/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "az305",
@@ -279,10 +307,17 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-305/",
     "note": "Static practice",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-45b05816a546e99ea5872f433ac74e8fe88c3614934fe90ab2dad0c10bcb313c",
     "format": "mixed",
     "versionNote": null,
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/az-305/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "sc100",
@@ -294,10 +329,10 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-100/",
     "note": "Static practice",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-5aaddaeb8308eacc2c95ee8fe2abf7df504571a6568b56151b2aae7c89285485",
     "format": "mixed",
     "versionNote": null,
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)"
   },
   {
     "id": "awspro",
@@ -522,13 +557,23 @@ window.CATALOG = [
     "name": "CAPM",
     "provider": "PMI",
     "category": "Management",
-    "count": null,
-    "minutes": null,
+    "count": 150,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.pmi.org/certifications/certified-associate-capm",
     "format": "mixed",
-    "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "practice": "https://www.pmi.org/shop/p-/elearning/certified-associate-in-project-management-capm-practice-exam/el107",
+    "note": "Published 150 questions in 180 minutes. Current bank is diagnostic until sufficient distinct items and blueprint coverage are available; advanced item formats and official scoring not reproduced.",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/capm/",
+        "label": "PassPup independent practice (203 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Published length and duration aligned; not an official exam."
+      }
+    ],
+    "practiceKind": "Official CAPM practice exam (paid)",
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://www.pmi.org/certifications/certified-associate-capm"
   },
   {
     "id": "acp",
@@ -599,7 +644,15 @@ window.CATALOG = [
     "practice": "https://www.peoplecert.org/browse-mock-exams/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2%207%20Foundation%20Mock%20exam-3580",
     "note": "60-question PRINCE2 7 Foundation draft practice form; official weighting and difficulty not independently validated.",
     "openBook": false,
-    "formatVerified": "2026-12-07"
+    "formatVerified": "2026-12-07",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/prince2-foundation/",
+        "label": "PassPup independent practice (206 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Published length and duration aligned; not an official exam."
+      }
+    ],
+    "practiceKind": "Official version 7 mock (may require purchase)"
   },
   {
     "id": "aaia",
@@ -803,7 +856,14 @@ window.CATALOG = [
       "Network Security": 14,
       "Network Troubleshooting": 24
     },
-    "versionNote": "Current N10-009 source bank; earlier material not independently version-reviewed."
+    "versionNote": "Current N10-009 source bank; earlier material not independently version-reviewed.",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/comptia-network-plus/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Practical item fidelity unverified."
+      }
+    ]
   },
   {
     "id": "linuxplus",
@@ -833,7 +893,14 @@ window.CATALOG = [
     "practiceKind": "Free official practice",
     "formatVerified": "2026-12-07",
     "formatSource": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccna.html",
-    "versionNote": "200-301 v1.1 current through February 2, 2027; v2.0 begins February 3, 2027."
+    "versionNote": "200-301 v1.1 current through February 2, 2027; v2.0 begins February 3, 2027.",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/ccna/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "ccnpsec",
@@ -949,7 +1016,14 @@ window.CATALOG = [
     },
     "blueprintSource": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/",
     "blueprintVerified": "2026-12-07",
-    "formatSource": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+    "formatSource": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/aws-saa-c03/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Published length and duration aligned; not an official exam."
+      }
+    ]
   },
   {
     "id": "awsdevops",
@@ -977,7 +1051,14 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-architect",
     "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Official preparation resources"
+    "practiceKind": "Official preparation resources",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/gcp-pca/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "gcpsec",
@@ -1003,9 +1084,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
     "format": "mixed",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-b63ed7aafdc4b4b208aa02e956faaef1e70c50f656b8244a45c9f33e2a6104c0",
     "note": "Official duration 45 minutes. Published domain ranges recorded; exact exam item count not confirmed. Diagnostic only; earlier items require review.",
-    "practiceKind": "Free official practice assessments (where available)",
+    "practiceKind": "Official current practice assessment (free, sign-in)",
     "formatVerified": "2026-12-07",
     "formatSource": "https://learn.microsoft.com/en-us/certifications/exams/az-900/",
     "blueprintSource": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900",
@@ -1023,7 +1104,14 @@ window.CATALOG = [
         30,
         35
       ]
-    }
+    },
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/az-900/",
+        "label": "PassPup independent practice (200 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "az400",
@@ -1035,9 +1123,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/az-400/",
     "format": "mixed",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-e42a56bc58805f6b63308f96b14b14fbb72a57fa5b482f8395cd272b368c20d8",
     "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)"
   },
   {
     "id": "sc200",
@@ -1049,9 +1137,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-200/",
     "format": "mixed",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-7e91d9f7f202163853f15bc13c1d15ecf71e36738c2bf0b0938e9979ce304678",
     "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)"
   },
   {
     "id": "sc300",
@@ -1063,9 +1151,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/sc-300/",
     "format": "mixed",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-9170bd1835d0135db1ac9c66c30647089047f26f041be093e111963322607699",
     "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)"
   },
   {
     "id": "md102",
@@ -1077,9 +1165,9 @@ window.CATALOG = [
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
     "format": "mixed",
-    "practice": "https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications",
+    "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-57e330bf940c3190307c3cf3ac748b36ab3f679ffbaf34ba8b4d121fe28d5c3f",
     "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Free official practice assessments (where available)"
+    "practiceKind": "Official current practice assessment (free, sign-in)"
   },
   {
     "id": "ms102",
@@ -1159,7 +1247,14 @@ window.CATALOG = [
     "format": "mixed",
     "practice": "https://cloud.google.com/learn/certification/cloud-engineer",
     "practiceKind": "Official sample questions via exam page",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
+    "externalMocks": [
+      {
+        "url": "https://passpup.com/exams/gcp-ace/",
+        "label": "PassPup independent practice (201 questions)",
+        "note": "External source; content and difficulty not independently reviewed. Confirm the current exam outline before use."
+      }
+    ]
   },
   {
     "id": "gcpdev",
