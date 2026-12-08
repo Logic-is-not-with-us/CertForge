@@ -446,6 +446,28 @@
         "questions-licensed-v15c-gcpca-1.js",
         "questions-licensed-v15c-gcpca-2.js"
       ]
+    },
+    {
+      "id": "V16A",
+      "manifest": "imports/V16A-MANIFEST.json",
+      "staged": 1477,
+      "files": [
+        "questions-licensed-v16a-cisa-1.js",
+        "questions-licensed-v16a-cisa-2.js",
+        "questions-licensed-v16a-cisa-3.js",
+        "questions-licensed-v16a-cisa-4.js",
+        "questions-licensed-v16a-cisa-5.js",
+        "questions-licensed-v16a-cism-1.js",
+        "questions-licensed-v16a-cism-2.js",
+        "questions-licensed-v16a-cism-3.js",
+        "questions-licensed-v16a-cism-4.js",
+        "questions-licensed-v16a-ccsp-1.js",
+        "questions-licensed-v16a-ccsp-2.js",
+        "questions-licensed-v16a-ccsp-3.js",
+        "questions-licensed-v16a-ccsp-4.js",
+        "questions-licensed-v16a-ccsp-5.js",
+        "questions-licensed-v16a-ccsp-6.js"
+      ]
     }
   ]
 }

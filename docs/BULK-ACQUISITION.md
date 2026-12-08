@@ -16,3 +16,5 @@ Mechanically screened openly licensed material with unresolved version or repeti
 ## Noncommercial source license policy (2026-12-08)
 
 Owner confirmed CertForge is free and noncommercial. CC BY-NC 4.0 content may be admitted with explicit content-level attribution, upstream terms, adaptation notice and license URL. Do not relicense such content as MIT or use it commercially without permission. License eligibility is separate from exam version and technical correctness. PassPup question pages are explicitly covered by its terms; source hashes, record counts and exclusions are reconciled. Current-version banks are draft timed-practice candidates, not official or independently validated items. Undated or insufficiently checked banks are study-only.
+
+CC BY-NC-SA 4.0 is supported for separately licensed noncommercial content packs with full attribution and adaptation notices. ShareAlike applies to the adapted question content, not unrelated software.

@@ -183,3 +183,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V15C PassPup noncommercial source
 
 2721 structurally screened original practice drafts (1726 eligible for timed practice sampling; 995 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V15C-MANIFEST.json.
+
+## V16A depth acquisition
+
+1477 normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16A-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.
