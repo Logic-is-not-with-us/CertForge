@@ -13,6 +13,7 @@ const match={id:'m',domain:'D',kind:'matching',options:['1','2'],pairs:{A:'1',B:
 assert(E.correct(order,['A','B','C']));assert(!E.correct(order,['B','A','C']));assert(!E.complete(order,['A','B']));assert(!E.validResponse(order,['A','A','C']));
 assert(E.correct(match,{A:'1',B:'2',C:'2'}));assert(!E.correct(match,{A:'2',B:'1',C:'2'}));assert(!E.complete(match,{A:'1'}));assert(!E.validResponse(match,{A:'1',X:'2'}));
 assert.equal(E.grade([order,match],{o:['A','B'],m:{A:'1',B:'2',C:'2'}}).answered,1);
+const cat={format:'adaptive',minCount:100,maxCount:150,minutes:180};assert.equal(E.practiceSeconds(cat,100),10800);assert.equal(E.practiceSeconds(cat,150),10800);assert.equal(E.practiceSeconds(cat,50),5400);assert.equal(E.practiceSeconds(cat,100,1.5),16200);assert.equal(E.practiceLengths(cat,500,'exam').at(-1),150);assert.equal(E.practiceLengths(cat,500,'study').at(-1),500);assert.equal(E.practiceSeconds({count:40,minutes:60},10,1.5),1350);
 
 let failOfflineAsset=false;
 const server=http.createServer((req,res)=>{
@@ -245,6 +246,24 @@ const server=http.createServer((req,res)=>{
    await page.locator('#offlineRemove').click();
    await page.waitForFunction(()=>document.querySelector('#offlineRemove').hidden);
    assert(await page.evaluate(()=>!!localStorage.getItem('certforge.v2')));
+   // Forward-only adaptive diagnostics use the published time budget, not a generic 90s/item.
+   await page.locator('#discard').click();
+   await page.evaluate(()=>{window.BANKS.cissp=Array.from({length:160},(_,i)=>({id:'qa-cat-'+i,domain:'QA',question:'Synthetic CAT fixture '+i,options:['A','B','C'],answer:'A',explanation:'A'}))});
+   await page.locator('#search').fill('CISSP');
+   await page.locator('[data-cert="cissp"]').click();
+   assert.equal(await page.locator('#length').inputValue(),'100');
+   assert.equal(await page.locator('#length option').last().getAttribute('value'),'150');
+   await page.locator('#length').selectOption('150');
+   await page.locator('#begin').click();
+   assert(await page.locator('.exam-rule').isVisible());
+   assert(await page.locator('#next').isDisabled());
+   assert(await page.locator('#prev').isDisabled());
+   assert(Math.abs(await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.deadline-s.started})-10800000)<1000);
+   await page.locator('[data-answer="0"]').click();
+   await page.locator('#next').click();
+   assert(await page.locator('#prev').isDisabled());
+   await exitSession(page);
+   await page.locator('#search').fill('');
    // A synthetic all-study bank must not offer timed practice.
    await page.locator('#discard').click();
    await page.evaluate(()=>{window.BANKS.itil=[{id:'qa-study-only',domain:'QA',studyOnly:true,question:'Supplemental QA item',options:['A','B'],answer:'A',explanation:'A'}]});

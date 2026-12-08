@@ -1,0 +1,3 @@
+# V17 examination experience
+
+Forward-only non-adaptive diagnostics now use the published duration for a fixed practice length within the documented CAT item range. Shorter diagnostics prorate against the minimum. Timed CAT selections are capped at the published maximum; study mode remains unrestricted. No CAT item adaptation or official scaled scoring is claimed. Fixed-count profiles retain proportional duration, and unknown-length profiles use explicitly labelled estimated timing. Visible forward-only rules and the Confirm & next control reflect the irreversible navigation. Source catalog values are unchanged. Synthetic fixtures exercise timing, selection limits and navigation without shipping invented content into the library.
