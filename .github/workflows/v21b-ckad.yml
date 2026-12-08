@@ -1,0 +1,149 @@
+name: V21B CKAD complete practical source intake
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v21b-ckad.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inventory pinned source and preserve selected practical assets
+        run: |
+          python - <<'PY'
+          import collections,hashlib,json,pathlib,re,subprocess,tempfile,shutil,os
+          P=pathlib.Path
+          repo="TiPunchLabs/ckad-dojo"
+          rev="8555a97951858176773fd91da9fc69e4d41f7967"
+          dest=P("imports/review/V21B-ckad")
+          assert not dest.exists()
+          dest.mkdir(parents=True)
+          license_path=P("docs/licenses/ckad-dojo-v21b-CC-BY-NC-SA-4.0.txt")
+          selected={1,2,3,5,10,11}
+          credits={4:"aravind4799",6:"dgkanatsios",7:"dgkanatsios",8:"dgkanatsios",9:"dgkanatsios",12:"Sai7Teja",13:"Sai7Teja",14:"Sai7Teja",15:"Sai7Teja",16:"Sai7Teja",17:"Sai7Teja",18:"Sai7Teja",19:"Sai7Teja",20:"Sai7Teja"}
+          weights={"Application Design and Build":20,"Application Deployment":20,"Application Observability and Maintenance":15,"Application Environment, Configuration and Security":25,"Services and Networking":20}
+          def canon(x):
+              return re.sub(r"\s+"," ",x.replace("&","and").strip())
+          def read(p):return p.read_text(encoding="utf8")
+          def digest(b):return hashlib.sha256(b).hexdigest()
+          def write(p,x):P(p).write_text(json.dumps(x,indent=2,ensure_ascii=True)+"\n",encoding="utf8")
+          def confval(s,key):
+              m=re.search(r"(?m)^"+key+r"=(\d+)\s*$",s)
+              return int(m[1]) if m else None
+          def heading_blocks(text):
+              # Inventory exact markdown headings. No commands are executed.
+              pat=r"(?m)^##\s+Question\s+(\d+)\s*(?:\||:|-|–)?\s*([^\n]*)"
+              ms=list(re.finditer(pat,text))
+              return [(int(m[1]),m[2].strip(),text[m.start():ms[i+1].start() if i+1<len(ms) else len(text)]) for i,m in enumerate(ms)]
+          rows=[]
+          with tempfile.TemporaryDirectory() as td:
+              src=P(td)/"source"
+              subprocess.run(["git","init","-q",str(src)],check=True)
+              subprocess.run(["git","-C",str(src),"fetch","--depth=1","https://github.com/"+repo+".git",rev],check=True,timeout=120)
+              subprocess.run(["git","-C",str(src),"checkout","--detach","FETCH_HEAD"],check=True)
+              assert subprocess.check_output(["git","-C",str(src),"rev-parse","HEAD"],text=True).strip()==rev
+              license=read(src/"LICENSE");readme=read(src/"README.md")
+              assert "Copyright (c) 2025 Xavier" in license and "CC BY-NC-SA 4.0" in license and "ShareAlike" in license
+              assert "398 questions" in readme and "20 Dojos" in readme
+              license_path.write_text(license+"\n\nSource: https://github.com/"+repo+"/tree/"+rev+"\nSource author: Xavier Guéret and contributors; individual third-party credits retained in inventory.\nLicense URL: https://creativecommons.org/licenses/by-nc-sa/4.0/\nChanges: copied selected files byte-for-byte for noncommercial static review, executable scripts stored with .review.txt extension. No source code executed. Adaptations remain under CC BY-NC-SA 4.0.\n",encoding="utf8")
+              for i in range(1,21):
+                  base=src/"exams"/f"ckad-simulation{i}"
+                  q=read(base/"questions.md");s=read(base/"solutions.md");c=read(base/"exam.conf")
+                  tasks=heading_blocks(q);solutions=heading_blocks(s)
+                  num=[x[0] for x in tasks];solnums=[x[0] for x in solutions]
+                  configured=confval(c,"TOTAL_QUESTIONS");duration=confval(c,"EXAM_DURATION");points=confval(c,"TOTAL_POINTS");preview=confval(c,"PREVIEW_QUESTIONS")
+                  domains=collections.Counter();unmapped=collections.Counter();point_total=0;point_missing=[];taskmeta=[]
+                  for n,title,block in tasks:
+                      dm=re.search(r"\|\s*\*\*CNCF Domain\*\*\s*\|\s*([^|\n]+)",block)
+                      pm=re.search(r"\|\s*\*\*Points\*\*\s*\|\s*(\d+)",block)
+                      name=canon(dm[1]) if dm else None
+                      p=int(pm[1]) if pm else None
+                      if p is None:point_missing.append(n)
+                      else:point_total+=p
+                      if name in weights:domains[name]+=p or 0
+                      else:unmapped[name or "(missing)"]+=1
+                      taskmeta.append({"number":n,"title":title,"sourceDomain":name,"sourcePoints":p,"solutionHeadingFound":n in solnums,"taskSha256":digest(block.encode())})
+                  row={"set":i,"sourceURL":f"https://github.com/{repo}/tree/{rev}/exams/ckad-simulation{i}","sourceCredit":credits.get(i,"Repository author/contributors; no separate credit in roster"),"configuredTasks":configured,"parsedTasks":len(tasks),"parsedSolutions":len(solutions),"previewTasks":preview,"sourceMinutes":duration,"configuredPoints":points,"parsedPoints":point_total,"missingPoints":point_missing,"uniqueTaskNumbers":len(set(num))==len(num),"solutionNumberCoverage":set(num)==set(solnums),"officialRange15to20":configured is not None and 15<=configured<=20,"domainPoints":domains,"unmappedDomains":unmapped,"taskMetadata":taskmeta,"files":[],"activation":"source-linked inventory only; credited adaptations require upstream rights reconciliation"}
+                  if i in selected:
+                      # Copy only the source examination folder, not the application or runtime.
+                      # No symlinks, executable mode or scripts outside review namespace.
+                      target=dest/f"simulation{i}"
+                      for p in sorted(base.rglob("*")):
+                          if p.is_symlink():raise AssertionError("Unexpected symlink: "+str(p))
+                          if not p.is_file():continue
+                          rel=p.relative_to(base)
+                          if p.suffix in (".sh",".py") or p.name=="exam.conf" or p.stat().st_mode&0o111:
+                              rel=rel.with_name(rel.name+".review.txt")
+                          b=p.read_bytes();assert len(b)<1_000_000
+                          out=target/rel;out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(b);out.chmod(0o644)
+                          row["files"].append({"sourcePath":str(p.relative_to(src)),"localPath":str(out),"sha256":digest(b),"bytes":len(b)})
+                      row["activation"]="review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests"
+                  # Do not assert exact totals when source documentation disagrees; expose discrepancies.
+                  row["structuralIssues"]=[]
+                  if configured!=len(tasks):row["structuralIssues"].append("task count mismatch")
+                  if not row["uniqueTaskNumbers"]:row["structuralIssues"].append("repeated question number")
+                  if not row["solutionNumberCoverage"]:row["structuralIssues"].append("solution heading mismatch")
+                  if points!=point_total or point_missing:row["structuralIssues"].append("source points not reconciled")
+                  if unmapped:row["structuralIssues"].append("unmapped source domains")
+                  if duration!=120:row["structuralIssues"].append("duration mismatch")
+                  if not row["officialRange15to20"]:row["structuralIssues"].append("source task count outside official published range")
+                  if re.search(r"(?m)^ALLOW_HINTS=true",c):row["structuralIssues"].append("disable hints for timed exam")
+                  if re.search(r"(?m)^ALLOW_TIMER_PAUSE=true",c):row["structuralIssues"].append("review timer pause for exam mode")
+                  rows.append(row)
+          assert len(rows)==20 and sum(bool(x["files"]) for x in rows)==6
+          assert all(r["configuredTasks"] and r["sourceMinutes"] and r["parsedTasks"]>0 for r in rows if r["set"] in selected)
+          manifest={"batch":"V21B","track":"ckad","repo":repo,"revision":rev,"license":"CC-BY-NC-SA-4.0","licenseNotice":str(license_path),"official":{"minTasks":15,"maxTasks":20,"minutes":120,"kubernetesVersion":"1.37","weights":weights,"source":"https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/","formatSource":"https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad","verified":"2026-12-08"},"sourceCurriculumVersion":"1.35 (README badge); mismatch to current official environment requires review","sourceAdvertisedTasks":398,"sourceSets":20,"parsedTasks":sum(x["parsedTasks"] for x in rows),"copiedSets":6,"copiedTasks":sum(x["parsedTasks"] for x in rows if x["files"]),"copiedFiles":sum(len(x["files"]) for x in rows),"linkedSets":14,"newRuntimeQuestions":0,"verifiedRunnableForms":0,"distinctScenarioFamilies":None,"rows":rows}
+          write("imports/V21B-CKAD-MANIFEST.json",manifest)
+          write("v21b-report.json",manifest)
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V21B CKAD practical source inventory\n\nTiPunchLabs/ckad-dojo by Xavier Guéret and contributors, CC BY-NC-SA 4.0, pinned {rev}: {manifest['parsedTasks']} parsed task headings across 20 source sets; {manifest['copiedTasks']} tasks across six complete source snapshots retained in review namespace with solutions, setup/templates, and static scoring assets. Fourteen credited adapted sets are source-linked only until upstream rights reconciled. Source v1.35 differs from current official v1.37. No upstream commands executed, no verified runnable forms or runtime question additions. See imports/V21B-CKAD-MANIFEST.json.\n")
+          print(json.dumps({k:v for k,v in manifest.items() if k!="rows"},indent=2))
+          print(json.dumps([{"set":r["set"],"tasks":r["parsedTasks"],"issues":r["structuralIssues"]} for r in rows]))
+          PY
+      - name: Verify hashes and runtime invariants
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib
+          m=json.load(open("imports/V21B-CKAD-MANIFEST.json"))
+          assert m["sourceSets"]==20 and m["copiedSets"]==6 and m["newRuntimeQuestions"]==0
+          for r in m["rows"]:
+              for f in r["files"]:
+                  p=pathlib.Path(f["localPath"])
+                  assert p.is_file() and not p.is_symlink() and not p.stat().st_mode&0o111
+                  assert hashlib.sha256(p.read_bytes()).hexdigest()==f["sha256"]
+          print("V21B_STATIC_ASSET_INTEGRITY PASS")
+          PY
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v21b-coverage.json
+          node -e "const r=require('./v21b-coverage.json');if(r.total!==24615||r.tracks!==74)throw Error('Unexpected runtime count')"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v21b-ckad-review
+          path: |
+            v21b-report.json
+            v21b-coverage.json
+            imports/V21B-CKAD-MANIFEST.json
+            imports/review/V21B-ckad/
+            docs/licenses/ckad-dojo-v21b-CC-BY-NC-SA-4.0.txt
+      - name: Publish validated static review assets
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V21B-CKAD-MANIFEST.json imports/review/V21B-ckad docs/licenses/ckad-dojo-v21b-CC-BY-NC-SA-4.0.txt docs/SOURCES.md
+          git commit -m "V21B: preserve complete licensed CKAD practice task sets and source inventory"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
