@@ -199,3 +199,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V17B pinned JSON acquisition
 
 127 normalized TOGAF Foundation study-only drafts by Chaouki Sahli (MIT). 881 source records retained in non-runtime review files: AI-generated SSCP/CCSP and gradient-scored TOGAF Practitioner variants. No timed eligibility or distinct Practitioner form claim. See imports/V17B-MANIFEST.json and original license notices.
+
+## V17C gap-focused intake
+
+243 additional study-only drafts from previously unused CertSherpa PMP/SAP banks and CC BY 4.0 ENCOR bank. Pinned revisions, author attribution, notices and source references retained. MD-102 lab quiz inventory and rejected/permission-required search findings recorded without copying restricted text. See imports/V17C-MANIFEST.json and imports/V17C-DISCOVERY.json.

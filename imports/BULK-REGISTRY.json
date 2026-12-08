@@ -516,6 +516,17 @@
         "questions-licensed-v17b-togaf-1.js",
         "questions-licensed-v17b-togaf-2.js"
       ]
+    },
+    {
+      "id": "V17C",
+      "manifest": "imports/V17C-MANIFEST.json",
+      "staged": 243,
+      "files": [
+        "questions-licensed-v17c-awspro-1.js",
+        "questions-licensed-v17c-awspro-2.js",
+        "questions-licensed-v17c-ccnp-1.js",
+        "questions-licensed-v17c-pmp-1.js"
+      ]
     }
   ]
 }

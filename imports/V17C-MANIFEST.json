@@ -1,0 +1,45 @@
+{
+  "batch": "V17C",
+  "baseline": 23947,
+  "staged": 243,
+  "files": [
+    "questions-licensed-v17c-awspro-1.js",
+    "questions-licensed-v17c-awspro-2.js",
+    "questions-licensed-v17c-ccnp-1.js",
+    "questions-licensed-v17c-pmp-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "pmp",
+      "repo": "ThanhNguyxnOrg/awesome-cert-sherpa",
+      "revision": "80ca48c3d330bf820181d8b7e00722ba792a573e",
+      "path": "bank/pm-itsm/pmp.yml",
+      "raw": 100,
+      "accepted": 94,
+      "repeated_option_set": 6
+    },
+    {
+      "track": "awspro",
+      "repo": "ThanhNguyxnOrg/awesome-cert-sherpa",
+      "revision": "80ca48c3d330bf820181d8b7e00722ba792a573e",
+      "path": "bank/cloud/aws-sap.yml",
+      "raw": 120,
+      "accepted": 119,
+      "repeated_option_set": 1
+    },
+    {
+      "track": "ccnp",
+      "repo": "PatrickWiloak/cloud-zero-to-hero",
+      "revision": "337dac1d159b78a21f6a07163cf6f66f9b9b7272",
+      "path": "resources/practice-questions/cisco-ccnp-encor-350-401.md",
+      "raw": 30,
+      "accepted": 30
+    }
+  ],
+  "licenseNotices": [
+    "docs/licenses/sherpa-v17c-MIT.txt",
+    "docs/licenses/cloud-v17c-CC-BY-4.0.txt"
+  ],
+  "activation": "Study only; version, technical and item-type review pending",
+  "discovery": "imports/V17C-DISCOVERY.json"
+}
