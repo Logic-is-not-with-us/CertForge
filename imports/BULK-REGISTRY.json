@@ -498,6 +498,15 @@
         "questions-licensed-v16b-network-4.js",
         "questions-licensed-v16b-network-5.js"
       ]
+    },
+    {
+      "id": "V16C",
+      "manifest": "imports/V16C-MANIFEST.json",
+      "staged": 44,
+      "files": [
+        "questions-licensed-v16c-prince2-1.js",
+        "questions-licensed-v16c-pgmp-1.js"
+      ]
     }
   ]
 }
