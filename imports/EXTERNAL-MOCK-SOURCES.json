@@ -7,7 +7,7 @@
     "license": "CC-BY-NC-4.0",
     "advertisedTotal": 6181,
     "overlappingLinkedItems": 2733,
-    "disposition": "Link only pending noncommercial content decision; no copying. Full technical and difficulty review pending.",
+    "disposition": "Noncommercial reuse authorized by project owner 2026-12-08; external links remain available. Content imports require source license, version and structural gates; no assumption of technical approval.",
     "banks": [
       {
         "track": "itil",
@@ -139,7 +139,8 @@
         "disposition": "external-link-only",
         "checked": "2026-12-08"
       }
-    ]
+    ],
+    "ownerDecision": "Free, noncommercial project; preserve NC restrictions on imported content."
   },
   "official": [
     {

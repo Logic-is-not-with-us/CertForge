@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "batch": "V15C",
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "license": "CC-BY-NC-4.0",
+  "ownerDecision": "2026-12-08: free and noncommercial",
+  "tracks": {
+    "itil": {
+      "slug": "itil-5-foundation",
+      "count": 229,
+      "domains": 7,
+      "version": "ITIL Foundation (Version 5)",
+      "examEligible": true
+    },
+    "prince2f": {
+      "slug": "prince2-foundation",
+      "count": 206,
+      "domains": 11,
+      "version": "PRINCE2 7",
+      "examEligible": true
+    },
+    "pmp": {
+      "slug": "pmp",
+      "count": 207,
+      "domains": 3,
+      "version": "July 2026",
+      "examEligible": true
+    },
+    "capm": {
+      "slug": "capm",
+      "count": 203,
+      "domains": 4,
+      "version": "2023 Exam Content Outline",
+      "examEligible": true
+    },
+    "awsassoc": {
+      "slug": "aws-saa-c03",
+      "count": 200,
+      "domains": 4,
+      "version": "SAA-C03",
+      "examEligible": true
+    },
+    "network": {
+      "slug": "comptia-network-plus",
+      "count": 200,
+      "domains": 5,
+      "version": "N10-009",
+      "examEligible": true
+    },
+    "ccna": {
+      "slug": "ccna",
+      "count": 200,
+      "domains": 6,
+      "version": "200-301 v1.1",
+      "examEligible": true
+    },
+    "cissp": {
+      "slug": "cissp",
+      "count": 287,
+      "domains": 8,
+      "version": "April 2024",
+      "examEligible": true
+    },
+    "az104": {
+      "slug": "az-104",
+      "count": 200,
+      "domains": 5,
+      "version": "2026 skills outline",
+      "examEligible": false
+    },
+    "az900": {
+      "slug": "az-900",
+      "count": 200,
+      "domains": 3,
+      "version": "2026 skills outline",
+      "examEligible": false
+    },
+    "az305": {
+      "slug": "az-305",
+      "count": 200,
+      "domains": 4,
+      "version": "source outline not dated",
+      "examEligible": false
+    },
+    "gcpeng": {
+      "slug": "gcp-ace",
+      "count": 201,
+      "domains": 4,
+      "version": "source outline not dated",
+      "examEligible": false
+    },
+    "gcpca": {
+      "slug": "gcp-pca",
+      "count": 200,
+      "domains": 6,
+      "version": "source outline not dated",
+      "examEligible": false
+    }
+  },
+  "capmWeights": {
+    "Project Management Fundamentals and Core Concepts": 36,
+    "Predictive, Plan-Based Methodologies": 17,
+    "Agile Frameworks and Methodologies": 20,
+    "Business Analysis Frameworks": 27
+  },
+  "excluded": [
+    "CISM older outline",
+    "CCSP older format",
+    "ISC2 CC older outline",
+    "Security+ SY0-701"
+  ]
+}

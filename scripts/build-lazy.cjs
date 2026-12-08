@@ -3,8 +3,8 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),cryp
 const root=path.resolve(__dirname,'..'),out=path.resolve(process.argv[2]||path.join(root,'.build','lazy'));
 if(out===root||!out.startsWith(root+path.sep+'.build'+path.sep))throw Error('Output must be inside .build/');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8'),html=read('index.html');
-const tags=[...html.matchAll(/<script src="(questions[^"?]+\.js)(?:\?[^"]*)?"><\/script>/g)];
-assert(tags.length,'No question scripts found');
+const tags=[...html.matchAll(/<script src="(questions[^"?]*\.js)(?:\?[^"]*)?"><\/script>/g)];
+assert(tags.length&&tags[0][1]==='questions.js','Base bank missing or out of order');
 const box={window:{}};vm.runInNewContext(read('catalog.js'),box,{filename:'catalog.js'});
 for(const [,name] of tags){assert(/^questions[a-zA-Z0-9.-]*\.js$/.test(name),'Unsafe source path');vm.runInNewContext(read(name),box,{filename:name})}
 const {CATALOG,BANKS}=box.window,metadata={},files={},ids=new Set();
