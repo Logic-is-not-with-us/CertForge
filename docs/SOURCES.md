@@ -203,3 +203,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V17C gap-focused intake
 
 243 additional study-only drafts from previously unused CertSherpa PMP/SAP banks and CC BY 4.0 ENCOR bank. Pinned revisions, author attribution, notices and source references retained. MD-102 lab quiz inventory and rejected/permission-required search findings recorded without copying restricted text. See imports/V17C-MANIFEST.json and imports/V17C-DISCOVERY.json.
+
+## V17D practical acquisition
+
+209 complete CC BY-NC-SA 4.0 multi-field exhibit scenarios (697 fields) retained in standalone review datasets; existing 1,367 V16B MCQs reconciled structurally. No upstream code executed; no runtime activation or extra question count. See imports/V17D-MANIFEST.json. Multi-field renderer and grading require implementation with UI/UX workstream.

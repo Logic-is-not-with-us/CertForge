@@ -1,0 +1,1904 @@
+{
+  "track": "linuxplus",
+  "source": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+  "sourceSha256": "af9c952083a567527c1b2a3908c6fc4f43536dfaaddff2daf3842416e8e48f6a",
+  "licenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+  "activation": "none; standalone review dataset, not loaded or counted in timed practice",
+  "items": [
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-001",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Extend the /data Volume",
+      "brief": "A new 500G disk was hot-added to lab-srv01. Bring it into the existing vg_data volume group and grow the /data XFS filesystem online without unmounting.",
+      "exhibitTitle": "lab-srv01:/dev",
+      "exhibitText": "New disk: /dev/sdb (500G)\n  VG: vg_data (1 PV, 0 free)\n  LV: /dev/vg_data/data  mounted /data (xfs)\n\n# Steps to complete:\n1 ____ /dev/sdb              (init PV)\n2 ____ vg_data /dev/sdb       (add to VG)\n3 ____ -L +500G /dev/vg_data/data\n4 ____ /data                  (grow fs online)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Step 1 command (initialize PV)",
+          "options": [
+            "mkfs.xfs",
+            "pvcreate",
+            "fdisk",
+            "mount"
+          ],
+          "correctIndex": 1,
+          "explanation": "pvcreate initializes /dev/sdb as an LVM physical volume; mkfs would format it, fdisk only partitions, and mount attaches a filesystem.",
+          "studyHint": "Prepare the disk for LVM."
+        },
+        {
+          "id": "f2",
+          "label": "Step 2 command (add PV to VG)",
+          "options": [
+            "vgcreate",
+            "vgextend",
+            "vgchange",
+            "vgscan"
+          ],
+          "correctIndex": 1,
+          "explanation": "vgextend adds a PV to an existing VG; vgcreate would make a new VG, vgchange toggles VG attributes, and vgscan only scans for VGs.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Step 3 command (grow the LV)",
+          "options": [
+            "lvcreate",
+            "lvextend",
+            "lvreduce",
+            "lvchange"
+          ],
+          "correctIndex": 1,
+          "explanation": "lvextend grows the logical volume; lvcreate makes a new LV, lvreduce shrinks it, and lvchange edits attributes only.",
+          "studyHint": null
+        },
+        {
+          "id": "f4",
+          "label": "Step 4 command (grow XFS online)",
+          "options": [
+            "resize2fs",
+            "xfs_growfs",
+            "mkfs.xfs",
+            "tune2fs"
+          ],
+          "correctIndex": 1,
+          "explanation": "XFS grows with xfs_growfs; resize2fs is for ext filesystems, mkfs.xfs would destroy data, and tune2fs tunes ext params.",
+          "studyHint": null
+        }
+      ],
+      "summary": "pvcreate the disk, vgextend the VG, lvextend the LV, then xfs_growfs to grow the mounted filesystem.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-001",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-002",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Partition and Format a New Disk",
+      "brief": "Disk /dev/sdc must hold a single GPT data partition spanning the whole disk, formatted ext4 and mounted at /srv/files. Choose the right tools.",
+      "exhibitTitle": "build-host:/dev/sdc",
+      "exhibitText": "/dev/sdc  1.0T  (no partition table)\n\n# parted -s /dev/sdc mklabel ____\n# parted -s /dev/sdc mkpart primary 0% 100%\n# ____ /dev/sdc1            (format ext4)\n# mount /dev/sdc1 /srv/files",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Label type for a >2TB-capable modern disk",
+          "options": [
+            "msdos",
+            "gpt",
+            "loop",
+            "bsd"
+          ],
+          "correctIndex": 1,
+          "explanation": "gpt supports disks larger than 2TB and more than 4 primary partitions; msdos (MBR) is the legacy 2TB-limited scheme, loop and bsd are not appropriate here.",
+          "studyHint": "Not the legacy MBR scheme."
+        },
+        {
+          "id": "f2",
+          "label": "Command to create the ext4 filesystem",
+          "options": [
+            "mkfs.ext4",
+            "mkfs.xfs",
+            "mke2fs -t xfs",
+            "mkswap"
+          ],
+          "correctIndex": 0,
+          "explanation": "mkfs.ext4 makes the requested ext4 filesystem; mkfs.xfs makes XFS, the mke2fs line requests xfs which is invalid, and mkswap makes swap space.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Tool to confirm the new partition's UUID for fstab",
+          "options": [
+            "lsof",
+            "blkid",
+            "ps",
+            "du"
+          ],
+          "correctIndex": 1,
+          "explanation": "blkid prints block-device UUIDs and types for fstab; lsof lists open files, ps lists processes, and du reports disk usage.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Create a GPT label, one full-disk partition, format it ext4 with mkfs.ext4, and grab its UUID via blkid before mounting.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-002",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-003",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Repair a Broken fstab Entry",
+      "brief": "After a reboot the server dropped to emergency mode because /backup failed to mount. Correct the malformed /etc/fstab line so the XFS volume mounts read-write at boot.",
+      "exhibitTitle": "/etc/fstab",
+      "exhibitText": "#                        \n  UUID=8f3a-...e21  /backup   xfs    defaults    ____   ____\n  (current pass value caused fsck to run on xfs)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Correct <dump> field value",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "auto"
+          ],
+          "correctIndex": 1,
+          "explanation": "0 disables the legacy dump backup flag, which is standard today; 1 would enable dump, 2 is invalid for this field, and auto is not a valid value.",
+          "studyHint": "Modern systems do not use the dump utility."
+        },
+        {
+          "id": "f2",
+          "label": "Correct <pass> field for an XFS volume",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "XFS journals internally and ignores fsck, so pass must be 0; 1 is reserved for root only, and 2 would wrongly schedule an fsck pass.",
+          "studyHint": "XFS does not use boot-time fsck."
+        },
+        {
+          "id": "f3",
+          "label": "Mount option to ensure read-write access",
+          "options": [
+            "ro",
+            "rw",
+            "noauto",
+            "sync"
+          ],
+          "correctIndex": 1,
+          "explanation": "rw (included in defaults) mounts read-write; ro mounts read-only, noauto skips boot mounting entirely, and sync only changes write buffering.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Set dump to 0 and pass to 0 for the XFS volume so it mounts rw at boot without triggering an unnecessary fsck.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-003",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-004",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Build a RAID 1 Mirror with mdadm",
+      "brief": "Two identical 1TB disks (/dev/sdd, /dev/sde) must form a mirrored array at /dev/md0, formatted XFS. Pick the correct mdadm options and verification command.",
+      "exhibitTitle": "storage:/dev/md",
+      "exhibitText": "/dev/sdd 1T   /dev/sde 1T\n\n# mdadm --create /dev/md0 --level=____ \\\n        --raid-devices=2 /dev/sdd /dev/sde\n# mkfs.xfs /dev/md0\n# ____ --detail /dev/md0   (verify)\n# cat /proc/mdstat",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "RAID level for a two-disk mirror",
+          "options": [
+            "0",
+            "1",
+            "5",
+            "10"
+          ],
+          "correctIndex": 1,
+          "explanation": "RAID 1 mirrors data across both disks for redundancy; RAID 0 stripes with no redundancy, and RAID 5/10 each need more than two devices.",
+          "studyHint": "Redundancy, not striping."
+        },
+        {
+          "id": "f2",
+          "label": "Command to view detailed array status",
+          "options": [
+            "mdadm",
+            "fdisk",
+            "lvs",
+            "parted"
+          ],
+          "correctIndex": 0,
+          "explanation": "mdadm --detail reports array state and members; fdisk and parted manage partitions, and lvs reports LVM logical volumes, not md arrays.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "File that shows live array sync progress",
+          "options": [
+            "/etc/mdadm.conf",
+            "/proc/mdstat",
+            "/var/log/syslog",
+            "/sys/class/net"
+          ],
+          "correctIndex": 1,
+          "explanation": "/proc/mdstat shows md device status and resync progress; mdadm.conf stores config, syslog holds general logs, and /sys/class/net is for network devices.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Create the array at RAID level 1 across both disks, format md0 XFS, and verify with mdadm --detail plus /proc/mdstat.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-004",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-005",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Add Swap on a Logical Volume",
+      "brief": "Memory pressure requires a dedicated 4G swap LV named swaplv in vg_sys. Format it as swap, activate it, and ensure it persists across reboots.",
+      "exhibitTitle": "app01:/dev/vg_sys",
+      "exhibitText": "VG: vg_sys (40G free)\n\n# lvcreate -L 4G -n swaplv vg_sys\n# ____ /dev/vg_sys/swaplv      (format swap)\n# ____ /dev/vg_sys/swaplv      (activate now)\n# fstab: /dev/vg_sys/swaplv  none  ____  defaults 0 0",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Command to format the LV as swap",
+          "options": [
+            "mkfs.ext4",
+            "mkswap",
+            "mkfs.xfs",
+            "fallocate"
+          ],
+          "correctIndex": 1,
+          "explanation": "mkswap writes a swap signature to the device; mkfs.ext4 and mkfs.xfs create filesystems, and fallocate only preallocates file space.",
+          "studyHint": null
+        },
+        {
+          "id": "f2",
+          "label": "Command to activate swap immediately",
+          "options": [
+            "swapon",
+            "swapoff",
+            "mount",
+            "modprobe"
+          ],
+          "correctIndex": 0,
+          "explanation": "swapon enables the swap device now; swapoff disables it, mount is for filesystems, and modprobe loads kernel modules.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "fstab <type> field for a swap area",
+          "options": [
+            "xfs",
+            "swap",
+            "none",
+            "auto"
+          ],
+          "correctIndex": 1,
+          "explanation": "The type field must read swap for a swap entry; xfs/auto are filesystem types, and none belongs in the mount-point column instead.",
+          "studyHint": null
+        }
+      ],
+      "summary": "mkswap the new LV, swapon to enable it now, and add an fstab line with type swap so it persists.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-005",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-006",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 1,
+      "title": "Shrink an ext4 Logical Volume",
+      "brief": "The /home ext4 volume is oversized. Safely reduce it from 200G to 120G, reclaiming space to the VG, in the correct order to avoid data loss.",
+      "exhibitTitle": "fileserver:/dev/vg_home",
+      "exhibitText": "LV: /dev/vg_home/home  200G  ext4  mounted /home\n\n# Correct ordered procedure:\n  a) umount /home\n  b) e2fsck -f /dev/vg_home/home\n  c) ____ /dev/vg_home/home 120G   (shrink fs)\n  d) ____ -L 120G /dev/vg_home/home (shrink LV)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Step c filesystem-resize command",
+          "options": [
+            "xfs_growfs",
+            "resize2fs",
+            "tune2fs",
+            "lvreduce"
+          ],
+          "correctIndex": 1,
+          "explanation": "resize2fs resizes ext2/3/4 filesystems and must shrink the fs first; xfs_growfs only grows XFS (and XFS cannot shrink), tune2fs edits params, and lvreduce is the LV step.",
+          "studyHint": "ext4 resize tool."
+        },
+        {
+          "id": "f2",
+          "label": "Step d logical-volume command",
+          "options": [
+            "lvextend",
+            "lvreduce",
+            "vgreduce",
+            "lvremove"
+          ],
+          "correctIndex": 1,
+          "explanation": "lvreduce shrinks the LV after the fs is shrunk; lvextend grows it, vgreduce removes a PV from a VG, and lvremove deletes the LV entirely.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Why must the filesystem shrink before the LV",
+          "options": [
+            "To speed up the resize",
+            "So the LV is never smaller than its filesystem",
+            "To preserve the UUID",
+            "To skip the fsck"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shrinking the fs first guarantees the LV never becomes smaller than the data, preventing corruption; the other reasons are not why ordering matters.",
+          "studyHint": "Avoiding truncation of live data."
+        }
+      ],
+      "summary": "Unmount, fsck, resize2fs the ext4 filesystem down first, then lvreduce the LV so the volume never holds more data than its container.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-006",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-007",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "Assign a Static IP with nmcli",
+      "brief": "Host web02 must get a permanent static address 10.20.0.50/24 with gateway 10.20.0.1 and DNS 10.20.0.2 on connection eth0. Complete the nmcli workflow.",
+      "exhibitTitle": "web02:nmcli",
+      "exhibitText": "con: eth0  (currently DHCP)\n\n# nmcli con mod eth0 ipv4.addresses 10.20.0.50/24\n# nmcli con mod eth0 ipv4.gateway 10.20.0.1\n# nmcli con mod eth0 ipv4.dns 10.20.0.2\n# nmcli con mod eth0 ipv4.method ____\n# nmcli con ____ eth0      (apply)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "ipv4.method value for a static address",
+          "options": [
+            "auto",
+            "manual",
+            "disabled",
+            "link-local"
+          ],
+          "correctIndex": 1,
+          "explanation": "manual tells NetworkManager to use the configured static address; auto means DHCP, disabled turns off IPv4, and link-local only assigns a 169.254 address.",
+          "studyHint": "The opposite of DHCP."
+        },
+        {
+          "id": "f2",
+          "label": "Final nmcli subcommand to apply changes",
+          "options": [
+            "reload",
+            "up",
+            "edit",
+            "clone"
+          ],
+          "correctIndex": 1,
+          "explanation": "nmcli con up reactivates the connection with the new settings; reload re-reads files without reactivating, edit opens interactive mode, and clone copies a profile.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to verify the address took effect",
+          "options": [
+            "ip addr show eth0",
+            "route print",
+            "arp -a",
+            "hostname"
+          ],
+          "correctIndex": 0,
+          "explanation": "ip addr show eth0 displays the interface's assigned addresses; route print is Windows syntax, arp shows the neighbor cache, and hostname prints the system name.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Set the address, gateway, and DNS, switch ipv4.method to manual, bring the connection up, and confirm with ip addr.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-007",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-008",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "DNS Resolution Failure Triage",
+      "brief": "Users on app03 can ping 8.8.8.8 by IP but cannot resolve hostnames. Read the diagnostics and identify the layer at fault and the fix.",
+      "exhibitTitle": "app03:triage",
+      "exhibitText": "$ ping -c1 8.8.8.8        -> 0% loss\n  $ ping -c1 example.com    -> Name or service not known\n  $ cat /etc/resolv.conf    -> (empty)\n  $ dig @1.1.1.1 example.com -> ANSWER SECTION ok",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Which layer is at fault",
+          "options": [
+            "Physical link",
+            "Default gateway",
+            "DNS resolution",
+            "Local firewall"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pinging an IP succeeds but name lookups fail and an explicit resolver works, so DNS configuration is the fault; the link, gateway, and firewall are clearly functioning.",
+          "studyHint": "IP works, names do not."
+        },
+        {
+          "id": "f2",
+          "label": "What resolv.conf needs to contain",
+          "options": [
+            "a search domain only",
+            "a nameserver line",
+            "a gateway line",
+            "an interface name"
+          ],
+          "correctIndex": 1,
+          "explanation": "A nameserver directive points the resolver at a DNS server; a search domain alone cannot resolve, and gateway/interface settings do not belong in resolv.conf.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Tool that confirmed DNS itself is reachable",
+          "options": [
+            "dig",
+            "traceroute",
+            "ss",
+            "ethtool"
+          ],
+          "correctIndex": 0,
+          "explanation": "dig @1.1.1.1 proved an external resolver answers, isolating the fault to local config; traceroute maps routes, ss shows sockets, and ethtool reports link state.",
+          "studyHint": null
+        }
+      ],
+      "summary": "IP connectivity is fine but resolv.conf has no nameserver; adding a valid nameserver line restores name resolution.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-008",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-009",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "Fix a Missing Default Route",
+      "brief": "db01 reaches hosts on its own subnet but nothing beyond it. Use the routing output to spot the problem and add the correct default gateway persistently.",
+      "exhibitTitle": "db01:routing",
+      "exhibitText": "$ ip route\n  10.50.0.0/24 dev eth0 proto kernel scope link\n  (no default route present)\n\n  Gateway for this subnet: 10.50.0.1\n# ip route add ____ via 10.50.0.1 dev eth0",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Destination keyword for a default route",
+          "options": [
+            "0.0.0.0",
+            "default",
+            "local",
+            "broadcast"
+          ],
+          "correctIndex": 1,
+          "explanation": "default (equivalent to 0.0.0.0/0) routes all non-local traffic to the gateway; bare 0.0.0.0 is incomplete syntax, and local/broadcast are special route tables.",
+          "studyHint": "Catch-all for off-subnet traffic."
+        },
+        {
+          "id": "f2",
+          "label": "Symptom that points to a missing gateway",
+          "options": [
+            "Cannot ping own IP",
+            "Same-subnet works, off-subnet fails",
+            "DNS fails only",
+            "Interface is down"
+          ],
+          "correctIndex": 1,
+          "explanation": "Reaching the local subnet but nothing beyond it is the classic missing-default-route signature; the other symptoms indicate link, DNS, or interface faults instead.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "nmcli way to make the gateway persistent",
+          "options": [
+            "nmcli con mod eth0 ipv4.gateway 10.50.0.1",
+            "nmcli dev disconnect eth0",
+            "nmcli radio wifi off",
+            "nmcli general hostname db01"
+          ],
+          "correctIndex": 0,
+          "explanation": "Setting ipv4.gateway via nmcli con mod persists across reboots; disconnecting the device, toggling wifi, or setting the hostname do not configure routing.",
+          "studyHint": null
+        }
+      ],
+      "summary": "The routing table lacks a default route; add one via 10.50.0.1 and persist it with nmcli ipv4.gateway.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-009",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-010",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "Netplan YAML for a Static Interface",
+      "brief": "On an Ubuntu server, complete the Netplan file so ens3 uses a static 192.168.10.5/24 address with gateway 192.168.10.1 and apply it.",
+      "exhibitTitle": "/etc/netplan/01-net.yaml",
+      "exhibitText": "network:\n    version: 2\n    renderer: networkd\n    ethernets:\n      ens3:\n        dhcp4: ____\n        addresses: [192.168.10.5/24]\n        routes:\n          - to: default\n            via: 192.168.10.1\n        nameservers:\n          addresses: [192.168.10.2]",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "dhcp4 value for a static-only config",
+          "options": [
+            "true",
+            "false",
+            "yes",
+            "manual"
+          ],
+          "correctIndex": 1,
+          "explanation": "dhcp4: false disables DHCP so the static address is used; true/yes would request DHCP, and manual is not a valid Netplan boolean.",
+          "studyHint": "Disable dynamic addressing."
+        },
+        {
+          "id": "f2",
+          "label": "Command to apply the Netplan config",
+          "options": [
+            "netplan try",
+            "netplan apply",
+            "systemctl restart networkd",
+            "ip link set ens3 up"
+          ],
+          "correctIndex": 1,
+          "explanation": "netplan apply commits the config and reconfigures interfaces; netplan try only tests with rollback, and the other commands do not parse the YAML.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Most likely error if indentation is wrong",
+          "options": [
+            "Kernel panic",
+            "YAML parse/validation error",
+            "Disk full",
+            "Permission denied on /dev"
+          ],
+          "correctIndex": 1,
+          "explanation": "Netplan is YAML, so bad indentation yields a parse/validation error; it does not cause a panic, disk-full, or a /dev permission problem.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Set dhcp4 to false, define the static address, default route, and DNS, then run netplan apply to activate it.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-010",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-011",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "Port Reachability with ss and firewalld",
+      "brief": "Clients cannot reach the web service on cache01 port 8080. The daemon is listening, so localize the block and open the port persistently.",
+      "exhibitTitle": "cache01:port-check",
+      "exhibitText": "$ ss -ltnp | grep 8080\n  LISTEN 0 128 *:8080 *:*  users:((nginx))\n  $ curl localhost:8080      -> 200 OK\n  $ curl http://cache01:8080 (remote) -> timeout\n  $ firewall-cmd --list-ports -> (8080 absent)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What ss and the local curl prove",
+          "options": [
+            "The service is down",
+            "The service is up and bound",
+            "DNS is broken",
+            "The disk is full"
+          ],
+          "correctIndex": 1,
+          "explanation": "A LISTEN socket plus a local 200 OK proves the service is up and bound; a down service, DNS, or disk fault would not produce these results.",
+          "studyHint": "Service vs network."
+        },
+        {
+          "id": "f2",
+          "label": "firewalld command to open 8080 permanently",
+          "options": [
+            "firewall-cmd --add-port=8080/tcp",
+            "firewall-cmd --permanent --add-port=8080/tcp",
+            "firewall-cmd --panic-on",
+            "firewall-cmd --remove-port=8080/tcp"
+          ],
+          "correctIndex": 1,
+          "explanation": "--permanent --add-port=8080/tcp survives reloads; without --permanent the rule is runtime-only, panic-on blocks all traffic, and remove-port deletes a port.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to activate the permanent rule now",
+          "options": [
+            "firewall-cmd --reload",
+            "systemctl stop firewalld",
+            "firewall-cmd --runtime-to-permanent",
+            "nft flush ruleset"
+          ],
+          "correctIndex": 0,
+          "explanation": "firewall-cmd --reload loads permanent rules into the running config; stopping firewalld disables filtering, runtime-to-permanent goes the other direction, and nft flush wipes all rules.",
+          "studyHint": null
+        }
+      ],
+      "summary": "The service listens fine; firewalld was blocking 8080, so add the port permanently and reload firewalld.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-011",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-012",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "System Management",
+      "sourceFormat": 2,
+      "title": "Intermittent Packet Loss Diagnosis",
+      "brief": "Mon01 reports flaky connectivity to a remote API. Interpret the diagnostic output to determine where loss begins and the best next tool.",
+      "exhibitTitle": "mon01:path-trace",
+      "exhibitText": "$ ping -c5 api.remote.net\n  3 packets transmitted, errors: 40% loss\n  $ traceroute api.remote.net\n  1  10.0.0.1   0.4ms\n  2  72.14.0.1  8 ms\n  3  * * *      (timeouts begin here)\n  4  api.remote.net  120ms",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Where does loss most likely originate",
+          "options": [
+            "The local NIC",
+            "Hop 1 (local gateway)",
+            "An upstream/ISP hop",
+            "The DNS server"
+          ],
+          "correctIndex": 2,
+          "explanation": "Stars at hop 3 (past the local gateway, before the destination) point to an upstream/ISP hop; the NIC and local gateway respond cleanly and DNS already resolved the name.",
+          "studyHint": "Read the hop where stars appear."
+        },
+        {
+          "id": "f2",
+          "label": "Tool to capture packets for deeper analysis",
+          "options": [
+            "tcpdump",
+            "useradd",
+            "crontab",
+            "lvscan"
+          ],
+          "correctIndex": 0,
+          "explanation": "tcpdump captures live packets to inspect retransmits and drops; useradd manages accounts, crontab schedules jobs, and lvscan scans LVM volumes.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "What 40% ICMP loss with a 120ms final hop suggests",
+          "options": [
+            "Total outage",
+            "Congestion/instability upstream, not a hard down",
+            "DNS misconfiguration",
+            "Local firewall block"
+          ],
+          "correctIndex": 1,
+          "explanation": "Partial loss with the destination still answering indicates upstream congestion or instability rather than a hard outage, DNS issue, or local firewall drop.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Traceroute shows loss starting at an upstream hop while the destination still replies, so the fault is ISP-side congestion; capture with tcpdump to confirm.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-012",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-013",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Security",
+      "sourceFormat": 3,
+      "title": "Set Octal Permissions on a Script",
+      "brief": "deploy.sh must be readable, writable, and executable by its owner, read+execute for the group, and nothing for others. Choose the correct chmod and verify.",
+      "exhibitTitle": "/opt/app/deploy.sh",
+      "exhibitText": "$ ls -l deploy.sh\n  -rw-r--r-- 1 deploy ops  deploy.sh\n\n# Target: owner rwx, group r-x, other ---\n# chmod ____ deploy.sh",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Octal mode for rwx / r-x / ---",
+          "options": [
+            "755",
+            "750",
+            "700",
+            "775"
+          ],
+          "correctIndex": 1,
+          "explanation": "750 gives owner 7 (rwx), group 5 (r-x), other 0 (---); 755 grants others r-x, 700 denies the group, and 775 grants others r-x plus group write.",
+          "studyHint": "Sum r=4 w=2 x=1 per triad."
+        },
+        {
+          "id": "f2",
+          "label": "Symbolic chmod that adds only owner execute",
+          "options": [
+            "chmod u+x",
+            "chmod a+x",
+            "chmod o+x",
+            "chmod g-x"
+          ],
+          "correctIndex": 0,
+          "explanation": "u+x adds execute for the user/owner only; a+x adds it for everyone, o+x targets others, and g-x removes group execute.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to confirm the resulting mode",
+          "options": [
+            "stat -c '%a' deploy.sh",
+            "chown deploy deploy.sh",
+            "umask",
+            "id deploy"
+          ],
+          "correctIndex": 0,
+          "explanation": "stat -c '%a' prints the numeric mode to verify; chown changes ownership, umask shows default masks, and id shows user identity.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Apply chmod 750 to grant owner rwx, group r-x, and others nothing, then confirm with stat -c '%a'.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-013",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-015",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Security",
+      "sourceFormat": 3,
+      "title": "Special Permission Bits",
+      "brief": "A shared /shared/team directory must keep new files owned by the team group and stop users from deleting each other's files. Identify the special bits.",
+      "exhibitTitle": "/shared/team",
+      "exhibitText": "$ ls -ld /shared/team\n  drwxrwxr-x 2 root team team\n\n# Need: new files inherit group 'team'  -> ____ bit\n# Need: only owners delete their files  -> ____ bit\n# chmod ____ /shared/team",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Bit that makes new files inherit the directory group",
+          "options": [
+            "SUID",
+            "SGID",
+            "sticky",
+            "umask"
+          ],
+          "correctIndex": 1,
+          "explanation": "SGID on a directory makes new files inherit its group; SUID applies to executables, the sticky bit governs deletion, and umask is a default-permission mask, not a bit on the dir.",
+          "studyHint": "Set-group-ID on a directory."
+        },
+        {
+          "id": "f2",
+          "label": "Bit that restricts deletion to file owners",
+          "options": [
+            "SUID",
+            "SGID",
+            "sticky",
+            "SELinux"
+          ],
+          "correctIndex": 2,
+          "explanation": "The sticky bit lets only a file's owner (or root) delete it in a shared dir; SUID/SGID affect execution and group inheritance, and SELinux is a separate MAC system.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Octal that sets SGID + sticky with rwxrwxr-x",
+          "options": [
+            "1775",
+            "3775",
+            "2755",
+            "0755"
+          ],
+          "correctIndex": 1,
+          "explanation": "3775 sets both SGID (2000) and sticky (1000) atop rwxrwxr-x; 1775 sets only sticky, 2755 only SGID, and 0755 sets neither special bit.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Apply SGID for group inheritance and the sticky bit to protect deletions, giving chmod 3775 on the shared directory.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-015",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-016",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Security",
+      "sourceFormat": 3,
+      "title": "Grant ACL Access to One User",
+      "brief": "User contractor needs read+write to report.csv without changing its group ownership. Add a file ACL and confirm it.",
+      "exhibitTitle": "/data/report.csv",
+      "exhibitText": "$ ls -l report.csv\n  -rw-r----- 1 finance finance report.csv\n\n# Give 'contractor' rw via ACL (not chmod):\n# ____ -m u:contractor:rw report.csv\n# ____ report.csv   (view ACLs)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Command to set the ACL entry",
+          "options": [
+            "getfacl",
+            "setfacl",
+            "chmod",
+            "chown"
+          ],
+          "correctIndex": 1,
+          "explanation": "setfacl -m adds or modifies an ACL entry; getfacl only reads ACLs, while chmod and chown change classic bits/ownership, not per-user ACLs.",
+          "studyHint": "Modify a file ACL."
+        },
+        {
+          "id": "f2",
+          "label": "Command to display current ACLs",
+          "options": [
+            "setfacl",
+            "getfacl",
+            "ls -Z",
+            "stat"
+          ],
+          "correctIndex": 1,
+          "explanation": "getfacl lists all ACL entries on the file; setfacl modifies them, ls -Z shows SELinux contexts, and stat shows generic metadata.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Symbol in ls -l that signals an ACL is present",
+          "options": [
+            "a leading d",
+            "a trailing + sign",
+            "a leading l",
+            "a trailing @"
+          ],
+          "correctIndex": 1,
+          "explanation": "A trailing + on the permission string indicates extended ACLs; a leading d means directory, leading l means symlink, and @ is a macOS xattr marker.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Use setfacl -m u:contractor:rw to grant the single user access, then verify with getfacl and the + marker in ls -l.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-016",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-017",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Security",
+      "sourceFormat": 3,
+      "title": "Correct a Restrictive umask",
+      "brief": "New files created by the backup service come out as 600, breaking group reads. Determine the umask that yields 664 for files and how to set it.",
+      "exhibitTitle": "backup-svc:umask",
+      "exhibitText": "$ umask\n  0077\n  $ touch t && stat -c '%a' t  -> 600\n\n# Want new files = 664 (base 666 minus umask)\n# umask ____",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "umask value that produces 664 files",
+          "options": [
+            "0002",
+            "0022",
+            "0077",
+            "0007"
+          ],
+          "correctIndex": 0,
+          "explanation": "666 - 002 = 664, so umask 0002 yields group-writable files; 0022 gives 644, 0077 gives 600, and 0007 gives 660.",
+          "studyHint": "666 minus the mask equals 664."
+        },
+        {
+          "id": "f2",
+          "label": "Default file mode before the mask is applied",
+          "options": [
+            "777",
+            "666",
+            "644",
+            "755"
+          ],
+          "correctIndex": 1,
+          "explanation": "Regular files start from 666 (no execute) before masking; 777 is the directory base, and 644/755 are already-masked results.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Where to set umask persistently for a login shell",
+          "options": [
+            "/etc/fstab",
+            "/etc/profile or a shell rc",
+            "/proc/umask",
+            "/etc/hosts"
+          ],
+          "correctIndex": 1,
+          "explanation": "umask is set in /etc/profile or a per-user shell rc file; fstab is for mounts, /proc/umask is not a real path, and /etc/hosts maps names.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Set umask 0002 (in /etc/profile or the service rc) so files are created 664 with group write restored.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-017",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-018",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Security",
+      "sourceFormat": 3,
+      "title": "Resolve an SELinux Denial",
+      "brief": "Apache returns 403 for files served from a non-standard /webdata path even though Unix permissions are correct. Read the audit log and pick the right SELinux fix.",
+      "exhibitTitle": "/var/log/audit/audit.log",
+      "exhibitText": "type=AVC denied { read } for comm=httpd\n    path=/webdata/index.html\n    scontext=...httpd_t tcontext=...default_t\n\n# Need context: httpd_sys_content_t on /webdata",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Command to apply the correct context to existing files",
+          "options": [
+            "restorecon -Rv /webdata",
+            "setenforce 0",
+            "systemctl restart httpd",
+            "chmod -R 755 /webdata"
+          ],
+          "correctIndex": 0,
+          "explanation": "restorecon -Rv relabels files to the policy default; setenforce 0 just disables enforcement, restarting httpd ignores the label, and chmod fixes Unix bits not contexts.",
+          "studyHint": "Re-label to match policy."
+        },
+        {
+          "id": "f2",
+          "label": "Command to make the context rule permanent first",
+          "options": [
+            "semanage fcontext -a -t httpd_sys_content_t '/webdata(/.*)?'",
+            "chcon -t default_t /webdata",
+            "setsebool -P httpd_anon_write on",
+            "audit2why < audit.log"
+          ],
+          "correctIndex": 0,
+          "explanation": "semanage fcontext adds a persistent label rule so restorecon applies the right type; chcon to default_t is wrong and non-persistent, the boolean is unrelated, and audit2why only explains denials.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Better long-term choice than disabling SELinux",
+          "options": [
+            "setenforce 0 permanently",
+            "Label the directory correctly",
+            "Delete the audit log",
+            "Run httpd as root"
+          ],
+          "correctIndex": 1,
+          "explanation": "Labeling the directory correctly keeps SELinux protecting the system; disabling enforcement, deleting logs, or running as root all weaken security.",
+          "studyHint": null
+        }
+      ],
+      "summary": "The files carry the wrong SELinux type; add a persistent rule with semanage fcontext, then restorecon -Rv /webdata to relabel.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-018",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-019",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Write a Hardened Service Unit",
+      "brief": "Create a systemd unit for a Node API that starts after the network is up, restarts on failure, and auto-starts at boot. Complete the directives.",
+      "exhibitTitle": "/etc/systemd/system/api.service",
+      "exhibitText": "[Unit]\n  Description=API service\n  After=____\n\n  [Service]\n  ExecStart=/usr/bin/node /opt/api/server.js\n  Restart=____\n\n  [Install]\n  WantedBy=____",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "After= target so it waits for networking",
+          "options": [
+            "network-online.target",
+            "graphical.target",
+            "sysinit.target",
+            "timers.target"
+          ],
+          "correctIndex": 0,
+          "explanation": "network-online.target delays start until the network is up; graphical.target is the GUI state, sysinit is early boot, and timers.target is for .timer units.",
+          "studyHint": "Standard network-ready target."
+        },
+        {
+          "id": "f2",
+          "label": "Restart= value to restart only on failure",
+          "options": [
+            "always",
+            "on-failure",
+            "no",
+            "on-success"
+          ],
+          "correctIndex": 1,
+          "explanation": "on-failure restarts only when the process exits non-zero; always restarts even on clean exits, no disables restart, and on-success is the opposite condition.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "WantedBy= for a normal boot-time service",
+          "options": [
+            "multi-user.target",
+            "rescue.target",
+            "shutdown.target",
+            "emergency.target"
+          ],
+          "correctIndex": 0,
+          "explanation": "multi-user.target enables the service for normal boot; rescue/emergency are single-user recovery modes, and shutdown.target runs during halt.",
+          "studyHint": null
+        },
+        {
+          "id": "f4",
+          "label": "Command to apply this new unit file",
+          "options": [
+            "systemctl daemon-reload",
+            "systemctl mask api",
+            "journalctl -f",
+            "systemctl isolate"
+          ],
+          "correctIndex": 0,
+          "explanation": "daemon-reload makes systemd re-read new unit files; mask blocks the unit, journalctl -f tails logs, and isolate switches the active target.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Wait on network-online.target, set Restart=on-failure, enable via multi-user.target, and run daemon-reload to load the unit.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-019",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-020",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Diagnose a Failed Service",
+      "brief": "The cleanup.service unit shows failed. Read the status and journal output to identify why it failed and the corrective action.",
+      "exhibitTitle": "systemctl status cleanup",
+      "exhibitText": "cleanup.service - Nightly cleanup\n   Loaded: loaded\n   Active: failed (Result: exit-code)\n  $ journalctl -u cleanup -n3\n   cleanup.sh: line 4: /usr/local/bin/purge: Permission denied\n   systemd: main process exited, code=exited, status=126",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "What exit status 126 indicates",
+          "options": [
+            "Command not found",
+            "Command found but not executable",
+            "Out of memory",
+            "Network timeout"
+          ],
+          "correctIndex": 1,
+          "explanation": "Exit 126 means the command was found but is not executable; 127 means not found, and OOM/network errors produce different codes/messages.",
+          "studyHint": "It is a shell convention."
+        },
+        {
+          "id": "f2",
+          "label": "Most likely fix for the purge script",
+          "options": [
+            "chmod +x /usr/local/bin/purge",
+            "systemctl mask cleanup",
+            "reboot the host",
+            "delete the unit file"
+          ],
+          "correctIndex": 0,
+          "explanation": "chmod +x makes the script executable, resolving the permission denied; masking, rebooting, or deleting the unit do not fix the missing exec bit.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to retry after fixing",
+          "options": [
+            "systemctl start cleanup",
+            "systemctl disable cleanup",
+            "journalctl --vacuum-time=1d",
+            "systemctl daemon-reexec"
+          ],
+          "correctIndex": 0,
+          "explanation": "systemctl start re-runs the service to confirm the fix; disable only stops auto-start, vacuum trims logs, and daemon-reexec restarts systemd itself.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Exit code 126 means the purge script lacked the execute bit; chmod +x it and restart the service.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-020",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-021",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Create a systemd Timer",
+      "brief": "Replace a cron job with a systemd timer that runs backup.service every day at 02:30. Complete the .timer unit and enable it.",
+      "exhibitTitle": "/etc/systemd/system/backup.timer",
+      "exhibitText": "[Unit]\n  Description=Daily backup timer\n\n  [Timer]\n  OnCalendar=____\n  Persistent=true\n  Unit=backup.service\n\n  [Install]\n  WantedBy=____",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "OnCalendar value for daily at 02:30",
+          "options": [
+            "*-*-* 02:30:00",
+            "daily 0230",
+            "@02:30",
+            "30 2 * * *"
+          ],
+          "correctIndex": 0,
+          "explanation": "*-*-* 02:30:00 is valid systemd calendar syntax for 02:30 daily; @02:30 and 'daily 0230' are not valid, and the last is crontab syntax, not OnCalendar.",
+          "studyHint": "OnCalendar uses HH:MM:SS."
+        },
+        {
+          "id": "f2",
+          "label": "What Persistent=true accomplishes",
+          "options": [
+            "Runs missed jobs after downtime",
+            "Keeps the timer in RAM",
+            "Prevents the service from stopping",
+            "Doubles the run frequency"
+          ],
+          "correctIndex": 0,
+          "explanation": "Persistent=true runs a missed job once the system is back up; it does not pin RAM, block stops, or change frequency.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "WantedBy= target to enable a timer at boot",
+          "options": [
+            "timers.target",
+            "multi-user.target",
+            "sockets.target",
+            "basic.target"
+          ],
+          "correctIndex": 0,
+          "explanation": "timers.target is the standard install target for .timer units; multi-user/basic are for services and sockets.target is for socket units.",
+          "studyHint": null
+        },
+        {
+          "id": "f4",
+          "label": "Command to activate the timer now",
+          "options": [
+            "systemctl enable --now backup.timer",
+            "systemctl mask backup.timer",
+            "crontab -e",
+            "systemctl reboot"
+          ],
+          "correctIndex": 0,
+          "explanation": "enable --now both enables at boot and starts the timer immediately; mask blocks it, crontab is the old mechanism, and reboot is unnecessary.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Set OnCalendar to *-*-* 02:30:00 with Persistent=true, install under timers.target, and run systemctl enable --now backup.timer.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-021",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-022",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Override a Unit with a Drop-in",
+      "brief": "You must raise the file-descriptor limit for sshd without editing its packaged unit. Use a systemd drop-in override and reload.",
+      "exhibitTitle": "systemd drop-in",
+      "exhibitText": "# Create override directory:\n  /etc/systemd/system/sshd.service.d/____\n\n  [Service]\n  LimitNOFILE=65536\n\n  # then:\n  # systemctl ____\n  # systemctl restart sshd",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Conventional drop-in filename",
+          "options": [
+            "override.conf",
+            "sshd.service",
+            "limits.conf",
+            "drop.ini"
+          ],
+          "correctIndex": 0,
+          "explanation": "override.conf is the conventional drop-in file under the .d directory; sshd.service is the main unit, limits.conf is PAM, and drop.ini is not used by systemd.",
+          "studyHint": "Numbered .conf snippet."
+        },
+        {
+          "id": "f2",
+          "label": "Why use a drop-in instead of editing the unit",
+          "options": [
+            "It is faster to type",
+            "It survives package updates",
+            "It disables the service",
+            "It bypasses systemd"
+          ],
+          "correctIndex": 1,
+          "explanation": "Drop-ins persist across package upgrades that would overwrite the shipped unit; they are not about speed, do not disable the service, and still go through systemd.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command needed before restart for the change to register",
+          "options": [
+            "systemctl daemon-reload",
+            "systemctl preset",
+            "systemctl link",
+            "udevadm trigger"
+          ],
+          "correctIndex": 0,
+          "explanation": "daemon-reload reparses unit files including drop-ins; preset applies vendor enable policy, link symlinks units, and udevadm is for device rules.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Add a LimitNOFILE override.conf under sshd.service.d, run daemon-reload, then restart sshd so the higher limit applies.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-022",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-023",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Manage Boot Behavior of a Service",
+      "brief": "A legacy telemetry unit keeps starting at boot and must be fully prevented from starting, even by dependencies, until further notice.",
+      "exhibitTitle": "systemctl: telemetry",
+      "exhibitText": "$ systemctl is-enabled telemetry  -> enabled\n  Requirement: block ALL start attempts, incl. deps\n\n# disable stops auto-start but deps can still pull it in\n# stronger action: ____ telemetry",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Command that blocks ALL start attempts",
+          "options": [
+            "systemctl disable telemetry",
+            "systemctl mask telemetry",
+            "systemctl stop telemetry",
+            "systemctl reset-failed telemetry"
+          ],
+          "correctIndex": 1,
+          "explanation": "mask symlinks the unit to /dev/null so nothing can start it, even dependencies; disable only removes boot wants, stop is one-time, and reset-failed just clears failed state.",
+          "studyHint": "Stronger than disable."
+        },
+        {
+          "id": "f2",
+          "label": "Difference between disable and mask",
+          "options": [
+            "No difference",
+            "mask also blocks manual and dependency starts",
+            "disable is permanent, mask is temporary",
+            "mask deletes the unit file"
+          ],
+          "correctIndex": 1,
+          "explanation": "mask additionally blocks manual and dependency-triggered starts; disable only prevents auto-start at boot, and mask neither deletes the file nor is merely temporary.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to reverse the strongest action later",
+          "options": [
+            "systemctl unmask telemetry",
+            "systemctl enable telemetry",
+            "systemctl daemon-reload",
+            "systemctl start telemetry"
+          ],
+          "correctIndex": 0,
+          "explanation": "unmask removes the /dev/null symlink so the unit can run again; enable/start alone fail while masked, and daemon-reload does not unmask.",
+          "studyHint": null
+        }
+      ],
+      "summary": "disable only blocks boot wants, so mask telemetry to forbid every start path, and unmask it later to reverse.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-023",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-024",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Services and User Management",
+      "sourceFormat": 4,
+      "title": "Trace a Service Stuck Activating",
+      "brief": "db.service hangs in 'activating (start)' and never reaches active. Read the unit and logs to find the cause and the correct directive fix.",
+      "exhibitTitle": "systemctl status db",
+      "exhibitText": "db.service - Database\n   Active: activating (start) since 90s ago\n  [Service]\n  Type=____\n  ExecStart=/usr/sbin/dbd --foreground\n  $ journalctl -u db: (daemon ready, but systemd still waiting)",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Type= value for a foreground daemon that never forks",
+          "options": [
+            "forking",
+            "simple",
+            "oneshot",
+            "notify"
+          ],
+          "correctIndex": 1,
+          "explanation": "Type=simple suits a process that stays in the foreground and is considered started immediately; forking expects a double-fork, oneshot expects exit, and notify needs sd_notify calls.",
+          "studyHint": "Process stays in the foreground."
+        },
+        {
+          "id": "f2",
+          "label": "Why Type=forking caused the hang",
+          "options": [
+            "It expected the process to fork and exit the parent",
+            "It disabled logging",
+            "It blocked the network",
+            "It ran as the wrong user"
+          ],
+          "correctIndex": 0,
+          "explanation": "With forking, systemd waits for the parent to exit after forking; a foreground daemon never does, so it waits forever. The hang is unrelated to logging, network, or user.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Command to apply the corrected unit",
+          "options": [
+            "systemctl daemon-reload && systemctl restart db",
+            "systemctl kill -9 db",
+            "journalctl --rotate",
+            "systemctl set-default db"
+          ],
+          "correctIndex": 0,
+          "explanation": "daemon-reload then restart applies the edited Type and re-runs the service; kill -9 is not valid systemctl syntax, log rotation is irrelevant, and set-default changes the boot target.",
+          "studyHint": null
+        }
+      ],
+      "summary": "A foreground daemon under Type=forking makes systemd wait forever; switch Type to simple, daemon-reload, and restart.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-024",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-025",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Guard a Script with a File Test",
+      "brief": "Complete a Bash script that aborts with an error if its config file is missing, otherwise sources it. Fill the shebang, test, and exit logic.",
+      "exhibitTitle": "/usr/local/bin/run.sh",
+      "exhibitText": "____ /usr/bin/env bash\n  CONF=/etc/app/app.conf\n  if [ ____ \"$CONF\" ]; then\n    echo 'missing config' >&2\n    exit ____\n  fi\n  source \"$CONF\"",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Correct shebang prefix",
+          "options": [
+            "#!",
+            "//",
+            "--",
+            "#%"
+          ],
+          "correctIndex": 0,
+          "explanation": "#! is the shebang that selects the interpreter; //, --, and #% are not recognized as interpreter directives.",
+          "studyHint": "Two characters that start an interpreter line."
+        },
+        {
+          "id": "f2",
+          "label": "Test that is true when the file does NOT exist",
+          "options": [
+            "-f",
+            "! -f",
+            "-d",
+            "-z"
+          ],
+          "correctIndex": 1,
+          "explanation": "! -f is true when the regular file is absent; -f alone is true when it exists, -d tests directories, and -z tests empty strings.",
+          "studyHint": "Negate the file-exists test."
+        },
+        {
+          "id": "f3",
+          "label": "Non-zero exit code to signal an error",
+          "options": [
+            "0",
+            "1",
+            "-1",
+            "true"
+          ],
+          "correctIndex": 1,
+          "explanation": "exit 1 signals a generic error; 0 means success, -1 is not a valid 0-255 status (wraps to 255), and true is a command not a code.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Start with #!/usr/bin/env bash, use [ ! -f \"$CONF\" ] to detect the missing file, and exit 1 on error before sourcing.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-025",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-026",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Loop Over Servers and Check Status",
+      "brief": "Finish a loop that iterates a list of hostnames and prints whether each is reachable, using command substitution and the exit-status variable.",
+      "exhibitTitle": "ping-check.sh",
+      "exhibitText": "HOSTS=\"web01 web02 db01\"\n  ____ host in $HOSTS; do\n    ping -c1 -W1 \"$host\" > /dev/null 2>&1\n    if [ ____ -eq 0 ]; then\n      echo \"$host up\"\n    else\n      echo \"$host down\"\n    fi\n  done",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Keyword to begin the iteration",
+          "options": [
+            "while",
+            "for",
+            "until",
+            "case"
+          ],
+          "correctIndex": 1,
+          "explanation": "for host in $HOSTS iterates each word; while/until are condition loops, and case is a branch statement, not an iterator.",
+          "studyHint": "Iterates a word list."
+        },
+        {
+          "id": "f2",
+          "label": "Expression holding the last command's exit status",
+          "options": [
+            "$!",
+            "$?",
+            "$#",
+            "$0"
+          ],
+          "correctIndex": 1,
+          "explanation": "$? holds the previous command's exit status; $! is the last background PID, $# is the argument count, and $0 is the script name.",
+          "studyHint": "A special parameter."
+        },
+        {
+          "id": "f3",
+          "label": "What 2>&1 does after > /dev/null",
+          "options": [
+            "Redirects stderr to where stdout currently points",
+            "Renames a file",
+            "Appends to a log",
+            "Runs in background"
+          ],
+          "correctIndex": 0,
+          "explanation": "2>&1 sends stderr to stdout's current target (here /dev/null), silencing errors too; it does not rename, append, or background.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Use a for loop over $HOSTS, test $? -eq 0 after each ping, and 2>&1 to discard both streams while reporting up or down.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-026",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-027",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Validate a Numeric Argument",
+      "brief": "A script must require exactly one numeric argument. Complete the argument-count check and the numeric comparison test.",
+      "exhibitTitle": "scale.sh",
+      "exhibitText": "if [ ____ -ne 1 ]; then\n    echo \"usage: scale.sh \" >&2\n    exit 1\n  fi\n  N=\"$1\"\n  if [[ \"$N\" ____ 0 ]]; then\n    echo \"count must be positive\" >&2\n    exit 1\n  fi\n  echo \"scaling to $N\"",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Parameter giving the number of arguments",
+          "options": [
+            "$@",
+            "$#",
+            "$*",
+            "$1"
+          ],
+          "correctIndex": 1,
+          "explanation": "$# expands to the argument count; $@ and $* expand to all arguments, and $1 is just the first argument.",
+          "studyHint": "Special positional count."
+        },
+        {
+          "id": "f2",
+          "label": "Integer comparison operator for 'less than or equal'",
+          "options": [
+            "<=",
+            "-le",
+            "==",
+            "=<"
+          ],
+          "correctIndex": 1,
+          "explanation": "-le is the numeric less-than-or-equal test operator; <= and =< are not valid in test, and == is string equality.",
+          "studyHint": "Inside [[ ]] for numbers."
+        },
+        {
+          "id": "f3",
+          "label": "Why use [[ ]] over [ ] here",
+          "options": [
+            "It is required for arithmetic",
+            "It avoids word-splitting and globbing on the value",
+            "It runs faster on disk",
+            "It changes the exit code"
+          ],
+          "correctIndex": 1,
+          "explanation": "[[ ]] prevents word-splitting and glob expansion of the operands; it is a Bash keyword, not about disk speed or altering exit semantics.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Check [ $# -ne 1 ] for argument count and use the -le operator inside [[ ]] to reject non-positive values.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-027",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-028",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Retry a Command Until It Succeeds",
+      "brief": "Write a polling loop that keeps trying to reach a service until it responds, sleeping between attempts. Complete the loop and redirection.",
+      "exhibitTitle": "wait-for.sh",
+      "exhibitText": "____ curl -sf http://localhost:8080/health > /dev/null; do\n    echo 'waiting for service...'\n    sleep 2\n  done\n  echo 'service ready'\n  # curl -sf returns ____ on success",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Loop keyword that runs WHILE the command keeps failing",
+          "options": [
+            "while",
+            "until",
+            "for",
+            "if"
+          ],
+          "correctIndex": 1,
+          "explanation": "until runs the body until the command exits 0, i.e. while it keeps failing; while would loop on success, for iterates a list, and if is not a loop.",
+          "studyHint": "Loops until the command succeeds."
+        },
+        {
+          "id": "f2",
+          "label": "Exit code curl returns on success",
+          "options": [
+            "0",
+            "1",
+            "22",
+            "200"
+          ],
+          "correctIndex": 0,
+          "explanation": "A successful command returns exit code 0; non-zero codes like 1/22 indicate curl errors, and 200 is an HTTP status, not a shell exit code.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Purpose of > /dev/null here",
+          "options": [
+            "Discard the command's stdout",
+            "Save output to a file",
+            "Append errors to a log",
+            "Background the curl"
+          ],
+          "correctIndex": 0,
+          "explanation": "> /dev/null discards stdout so only the exit status matters; it does not save to a real file, handle stderr, or background the process.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Use until curl -sf ...; do sleep; done so the loop polls until curl exits 0, discarding output to /dev/null.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-028",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-029",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Capture Command Output Safely",
+      "brief": "A script needs today's date in a variable and must quote it correctly when used. Complete the command substitution and quoting.",
+      "exhibitTitle": "report.sh",
+      "exhibitText": "TODAY=____date +%F____\n  LOG=\"/var/log/report-$TODAY.log\"\n  echo \"Report for $TODAY\" > \"$LOG\"\n  # filename example: /var/log/report-2026-06-29.log",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Modern command-substitution syntax",
+          "options": [
+            "$(  )",
+            "`  `",
+            "${  }",
+            "<(  )"
+          ],
+          "correctIndex": 0,
+          "explanation": "$( ) is the preferred, nestable command substitution; backticks are legacy and hard to nest, ${ } is parameter expansion, and <( ) is process substitution.",
+          "studyHint": "Preferred over backticks."
+        },
+        {
+          "id": "f2",
+          "label": "Why quote \"$LOG\" when redirecting",
+          "options": [
+            "To prevent word-splitting on spaces",
+            "To make it run faster",
+            "To convert to uppercase",
+            "To create the file as root"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quoting protects the path from word-splitting and globbing if it contains spaces; quoting does not affect speed, case, or ownership.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "What date +%F outputs",
+          "options": [
+            "Unix epoch seconds",
+            "ISO date YYYY-MM-DD",
+            "Day of week name",
+            "12-hour time"
+          ],
+          "correctIndex": 1,
+          "explanation": "%F yields an ISO-8601 date like 2026-06-29; epoch is %s, the weekday name is %A, and 12-hour time is %r.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Assign TODAY=$(date +%F) using modern substitution and always quote \"$LOG\" to keep the path intact.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-029",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    },
+    {
+      "id": "linuxplus-pbq-rizwan-pbq-030",
+      "kind": "multi-field-exhibit",
+      "track": "linuxplus",
+      "examCode": "XK0-006",
+      "domain": "Automation, Orchestration, and Scripting",
+      "sourceFormat": 5,
+      "title": "Branch on Command Success",
+      "brief": "Complete a script that backs up a directory and only deletes the source if the backup command succeeded, using proper conditional chaining.",
+      "exhibitTitle": "archive.sh",
+      "exhibitText": "SRC=/data/incoming\n  if tar czf /backup/incoming.tgz \"$SRC\"; then\n    echo 'backup ok'\n    rm -rf \"$SRC\"\n  ____\n    echo 'backup FAILED, source kept' >&2\n    exit 1\n  fi\n  # tar exit status drives the branch",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Keyword that completes the if/else block",
+          "options": [
+            "then",
+            "else",
+            "elif",
+            "fi"
+          ],
+          "correctIndex": 1,
+          "explanation": "else introduces the failure branch when tar returns non-zero; then opens the success branch already shown, elif adds another condition, and fi closes the block.",
+          "studyHint": "The alternate branch."
+        },
+        {
+          "id": "f2",
+          "label": "What the if directly evaluates here",
+          "options": [
+            "The string 'tar'",
+            "tar's exit status",
+            "the file size",
+            "the SRC variable"
+          ],
+          "correctIndex": 1,
+          "explanation": "if tests the exit status of the tar command itself; it is not evaluating a literal string, a size, or the variable's value.",
+          "studyHint": null
+        },
+        {
+          "id": "f3",
+          "label": "Safer alternative to rm -rf inside a script",
+          "options": [
+            "Quote the variable and verify it is non-empty first",
+            "Always run as root",
+            "Use rm without -r",
+            "Redirect rm to /dev/null"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quoting and checking the variable is set prevents catastrophic deletes from an empty path; running as root, dropping -r, or redirecting output do not make the delete safer.",
+          "studyHint": null
+        }
+      ],
+      "summary": "Use if tar ...; then rm; else exit 1; fi so the source is removed only when tar's exit status is zero.",
+      "studyOnly": true,
+      "reviewStatus": "external-unreviewed",
+      "sourceId": "PBQ-030",
+      "sourceAuthor": "Rizwan Virani",
+      "sourceRevision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "sourceURL": "https://github.com/prof-rizwan/linux-plus/blob/8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03/assets/js/quizEngine.js",
+      "sourceLicense": "CC-BY-NC-SA-4.0",
+      "sourceLicenseURL": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "localLicenseNotice": "docs/licenses/rizwan-linux-plus-CC-BY-NC-SA-4.0.txt",
+      "sourceChanges": "Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed."
+    }
+  ]
+}
