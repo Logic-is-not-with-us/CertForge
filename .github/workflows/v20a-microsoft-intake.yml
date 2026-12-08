@@ -1,0 +1,195 @@
+name: V20A targeted Microsoft source acquisition
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v20a-microsoft-intake.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Acquire pinned source material and record discovery
+        run: |
+          python - <<'PY'
+          import collections, concurrent.futures, hashlib, html, json, pathlib, re, subprocess, urllib.request
+          from html.parser import HTMLParser
+          P=pathlib.Path
+          batch="V20A"
+          assert not P("imports/V20A-MANIFEST.json").exists()
+          repo="AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator"
+          rev="940e955af6a1196ef8d8f151ad9684d8e40e55ea"
+          socre="pnj2k7/SC200-Azure-SOC-Academy"
+          socrev="c5cdb118323b14f6d92aa8645b5a3aa94c931863"
+          def fetch(url,limit=3_000_000):
+              req=urllib.request.Request(url,headers={"User-Agent":"CertForge nonprofit practice acquisition/1.0","Accept":"text/html,text/plain,application/json,*/*"})
+              with urllib.request.urlopen(req,timeout=40) as f:
+                  data=f.read(limit+1)
+                  assert len(data)<=limit
+                  return data.decode("utf-8"),f.geturl()
+          def raw(repo,rev,path):return fetch(f"https://raw.githubusercontent.com/{repo}/{rev}/{path}")[0]
+          def sha(s):return hashlib.sha256(s.encode()).hexdigest()
+          def write(p,o):
+              p=P(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(o,ensure_ascii=True,indent=2)+"\n",encoding="utf-8")
+          def norm(s):return re.sub(r"\s+"," ",s.strip()).lower()
+          def clean(s):
+              # Only remove paired Markdown emphasis; never strip command punctuation or shell wildcard.
+              return s.replace("**","").strip()
+          def optionsig(o):return tuple(sorted(norm(x) for x in o))
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify(box.window.BANKS));"""
+          banks=json.loads(subprocess.check_output(["node","-e",js],text=True))
+          assert len(banks)==74
+          baseline=sum(map(len,banks.values()))
+          assert baseline==24190
+          seen={norm(q["question"]) for a in banks.values() for q in a}
+          option_seen={optionsig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list) and all(isinstance(x,str) for x in q["options"])}
+          domain_names=["Prepare infrastructure for devices","Manage and maintain devices","Protect devices","Manage and secure applications","Optimize endpoint operations by using automation, monitoring, and reporting"]
+          fileset=[("01-prepare-infrastructure-questions.md",26),("02-manage-maintain-devices-questions.md",40),("03-protect-devices-questions.md",26),("04-manage-secure-applications-questions.md",24),("05-optimize-endpoint-operations-questions.md",26),("mock-exam.md",50)]
+          paths=["06-Practice-Questions/"+p for p,_ in fileset]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              data=list(pool.map(lambda p:raw(repo,rev,p),["README.md","LICENSE","06-Practice-Questions/README.md"]+paths))
+          readme,license_text,practice_readme=data[:3]
+          assert "October 27, 2026" in readme and "original practice questions" in readme and "192 original questions" in practice_readme and "MIT License" in license_text
+          notice="docs/licenses/azharbhad-md102-v20a-MIT.txt"
+          P(notice).write_text(license_text+"\nSource: https://github.com/"+repo+"/tree/"+rev+"\n",encoding="utf-8")
+          guide="https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102"
+          items=[];review=[];reports=[];raw_ids=set();source_answer_positions=collections.Counter()
+          for (short,expected),path,src in zip(fileset,paths,data[3:]):
+              rows=list(re.finditer(r"^### Q([1-5M]\.\d+)\s*\n([\s\S]*?)(?=^### Q[1-5M]\.\d+|\Z)",src,re.M))
+              assert len(rows)==expected,(path,len(rows),expected)
+              stat=collections.Counter()
+              for m in rows:
+                  sid="Q"+m[1];assert sid not in raw_ids;raw_ids.add(sid)
+                  block=m[2];url=f"https://github.com/{repo}/blob/{rev}/{path}#q"+m[1].replace(".","")
+                  objective=re.search(r"(?m)^\*\*Objective:\*\*\s*([^\n]+)",block)
+                  detail=re.search(r"<summary>Answer</summary>\s*([\s\S]*?)</details>",block)
+                  assert objective and detail,(path,sid)
+                  objectives=re.findall(r"[1-5]\.\d+\.\d+",objective[1])
+                  assert objectives and len({o[0] for o in objectives})==1
+                  domain=domain_names[int(objectives[0][0])-1]
+                  opts=list(re.finditer(r"(?m)^-\s+([A-H])\.\s+(.+)$",block[:objective.start()]))
+                  ans=re.match(r"\*\*([A-H](?:\s*(?:,|and)\s*[A-H])*)\.?\*\*\s*([\s\S]*)",detail[1].strip())
+                  if not opts or not ans:
+                      # Retain unsupported complete items, not flattened or counted.
+                      review.append({"sourceId":sid,"sourceURL":url,"sourceRevision":rev,"sourceAuthor":"AzharBhad","sourceLicense":"MIT","sourceObjective":objectives,"domain":domain,"sourceMarkdown":block.strip(),"reason":"Unsupported yes/no series or answer notation; review required"})
+                      stat["reviewOnly"]+=1;continue
+                  labels=[o[1] for o in opts]
+                  options=[clean(o[2]) for o in opts]
+                  answers=re.findall(r"\b[A-H]\b",ans[1])
+                  explanation=clean(ans[2])
+                  stem=clean(block[:opts[0].start()])
+                  if not(3<=len(options)<=8 and labels==list("ABCDEFGH")[:len(options)] and len(set(map(norm,options)))==len(options) and 0<len(answers)<len(options) and len(set(answers))==len(answers) and all(a in labels for a in answers) and len(stem)>20 and explanation):
+                      review.append({"sourceId":sid,"sourceURL":url,"sourceRevision":rev,"sourceAuthor":"AzharBhad","sourceLicense":"MIT","sourceObjective":objectives,"domain":domain,"sourceMarkdown":block.strip(),"reason":"Structural review required"})
+                      stat["reviewOnly"]+=1;continue
+                  source_answer_positions.update(answers)
+                  if norm(stem) in seen:stat["duplicateStem"]+=1;continue
+                  # Conservative option-set deduplication prevents repeated scenario families.
+                  if optionsig(options) in option_seen:stat["duplicateOptionSet"]+=1;continue
+                  keys=[options[labels.index(a)] for a in answers]
+                  items.append(dict(id="md102-ext-v20a-"+sid.lower().replace(".","-"),domain=domain,question=stem,options=options,answer=keys[0] if len(keys)==1 else keys,explanation=explanation,origin="licensed practice draft",reviewStatus="external-unreviewed",sourceAuthor="AzharBhad",sourceId=sid,sourceRevision=rev,sourceURL=url,sourceLicense="MIT",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Normalized Markdown and removed answer-revealing option emphasis; mapped letter keys to text; preserved source objective and source mock identity.",sourceObjective="; ".join(objectives),sourceSet=short,references=[guide,url],studyOnly=True,versionStatus="Study only: source targets October 27, 2026 outline; individual correctness and exam difficulty not independently verified."))
+                  seen.add(norm(stem));option_seen.add(optionsig(options));stat["accepted"]+=1
+              assert sum(stat.values())==expected
+              reports.append(dict(path=path,raw=expected,sha256=sha(src),**stat))
+          assert len(raw_ids)==192
+          assert len(items)>100
+          # Preserve constructed-response SC-200 training scenarios separately with original rubrics.
+          socpaths=[f"practice/PQ{i}.md" for i in range(1,19)]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              socdata=list(pool.map(lambda p:raw(socre,socrev,p),["README.md","LICENSE"]+socpaths))
+          assert "21 October 2026" in socdata[0] and "Nothing in this repository is an official Microsoft exam question" in socdata[0] and "MIT License" in socdata[1]
+          socnotice="docs/licenses/sc200-soc-academy-v20a-MIT.txt"
+          P(socnotice).write_text(socdata[1]+"\nSource: https://github.com/"+socre+"/tree/"+socrev+"\n",encoding="utf-8")
+          soc=[]
+          for i,(p,src) in enumerate(zip(socpaths,socdata[2:]),1):
+              match=re.search(r"(?ms)^# (.+?)\n\s*## Scenario\s*\n(.+?)\n\s*## Questions\s*\n(.+?)\n\s*## Answer guidance\s*\n(.+)",src)
+              assert match,(p,"missing sections")
+              prompts=re.findall(r"(?m)^\d+\.\s+(.+)$",match[3]);assert len(prompts)==3
+              soc.append(dict(id=f"sc200-v20a-scenario-{i:02}",kind="constructed-response-case",title=match[1],scenario=match[2].strip(),prompts=prompts,rubric=match[4].strip(),sourceURL=f"https://github.com/{socre}/blob/{socrev}/{p}",sourceRevision=socrev,sourceAuthor="SC200 Azure SOC Academy contributors",sourceLicense="MIT",sourceLicenseNotice=socnotice,reviewStatus="external-unreviewed",studyOnly=True,sha256=sha(src)))
+          assert len(soc)==18
+          review_files=["imports/review/V20A-md102-unsupported.json","imports/review/V20A-sc200-constructed-response.json"]
+          write(review_files[0],{"track":"md102","items":review,"activation":"review only; no runtime count"})
+          write(review_files[1],{"track":"sc200","items":soc,"activation":"review only; open-ended manual rubric, not timed MCQ or executable lab"})
+          # Public source availability probe, not repeated randomized-session scraping.
+          # Inspect only HTML already delivered by the ordinary public practice URL.
+          class Scripts(HTMLParser):
+              def __init__(self):super().__init__();self.active=False;self.attrs={};self.chunks=[];self.scripts=[]
+              def handle_starttag(self,t,a):
+                  if t=="script":self.active=True;self.attrs=dict(a);self.chunks=[]
+              def handle_data(self,d):
+                  if self.active:self.chunks.append(d)
+              def handle_endtag(self,t):
+                  if t=="script" and self.active:self.scripts.append((self.attrs,"".join(self.chunks)));self.active=False
+          probe=[]
+          for track,url,count in [("awsdevops","https://examlab.net/en/certs/aws/dop-c02/practice",692),("gcpdev","https://examlab.net/en/certs/gcp/pcd/practice",340),("gcpnet","https://examlab.net/en/certs/gcp/pcne/practice",340)]:
+              row={"track":track,"source":url,"advertised":count,"license":"CC-BY-NC-4.0","licenseEvidence":"https://examlab.net/en/about","status":"discovery only"}
+              try:
+                  body,final=fetch(url)
+                  parser=Scripts();parser.feed(body)
+                  row.update(http="ok",finalURL=final,sha256=sha(body),bytes=len(body.encode()),jsonScriptCount=sum(1 for a,s in parser.scripts if a.get("type")=="application/json"),externalScriptCount=sum(1 for a,s in parser.scripts if a.get("src")),inlineScriptCount=sum(1 for a,s in parser.scripts if s.strip()))
+                  row["note"]="Public entry route inspected without executing scripts. Request explicit bulk export or documented public data endpoint before ingestion; current question dataset not established."
+              except Exception as e:row.update(http="unavailable",error=type(e).__name__)
+              probe.append(row)
+          write("imports/V20A-DISCOVERY.json",{"examlab":probe,"other":[{"source":"https://certocean.com/terms","status":"personal-use-only; no redistribution","track":"pgmp"},{"source":"https://quiz.techclick.in/legal/terms.html","status":"no bulk answer-key scraping; no redistribution grant"},{"source":"https://masteryexamprep.com/books/","status":"handbook license applies to original handbook material; paid practice bank not licensed for copying"},{"source":"https://github.com/JJWren/appsec-ascent","revision":"9207ab136c4f7ec397f7a0df3e0fe43336a5ac46","status":"original CC-BY-NC-SA curriculum framework; actual question bank absent"}]})
+          # Pack and registry
+          packs=[]
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          for i in range(0,len(items),80):
+              f=f"questions-licensed-v20a-md102-{i//80+1}.js";packs.append(f)
+              P(f).write_text("/* MIT-licensed study drafts; see item provenance. */\n(function(){const packs="+json.dumps({"md102":items[i:i+80]},ensure_ascii=True,separators=(",",":"))+wrapper)
+          manifest=dict(batch=batch,baseline=baseline,staged=len(items),files=packs,tracks=[dict(track="md102",repo=repo,revision=rev,raw=192,accepted=len(items),reviewOnly=len(review),sources=reports,sourceAnswerPositionCounts=source_answer_positions,acceptedDomainCounts=collections.Counter(q["domain"] for q in items),multipleResponse=sum(isinstance(q["answer"],list) for q in items)),dict(track="sc200",repo=socre,revision=socrev,rawScenarios=18,reviewScenarios=18,prompts=54)],reviewFiles=review_files,discovery="imports/V20A-DISCOVERY.json",activation="MD-102 study-only; no timed eligibility claim. SC-200 constructed response cases excluded from runtime counts.")
+          write("imports/V20A-MANIFEST.json",manifest);write("v20a-report.json",manifest)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());d["batches"].append(dict(id=batch,manifest="imports/V20A-MANIFEST.json",staged=len(items),files=packs));write(str(reg),d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=20a"></script>' for f in packs)+anchor))
+          # Record authoritative profile details without inventing a question count or scaled-score equivalence.
+          cat=P("catalog.js");s=cat.read_text();assert s.startswith("window.CATALOG = [") and s.rstrip().endswith("];")
+          profiles=json.loads(s[s.index("["):s.rindex("]")+1]);p=next(x for x in profiles if x["id"]=="md102")
+          assert p["count"] is None
+          p.update(minutes=100,formatVerified="2026-12-08",blueprintSource=guide,versionNote="English skills measured October 27, 2026; official 100-minute assessment. Exact item count not disclosed.",weightRanges=dict(zip(domain_names,[[20,25],[25,30],[15,20],[15,20],[10,15]])),note="Official 100-minute assessment, may include interactive components; exact question count not disclosed. New licensed study drafts pending item-level review. No fixed-length official mock or scaled scoring claim.")
+          cat.write_text("window.CATALOG = "+json.dumps(profiles,indent=2,ensure_ascii=True)+";\n")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V20A Microsoft targeted intake\n\n{len(items)} MD-102 licensed study drafts (AzharBhad, MIT, pinned October 27 outline source); {len(review)} unsupported/structurally unresolved records preserved separately. 18 SC-200 original constructed-response cases with 54 prompts and rubrics retained as review-only (SC200 Azure SOC Academy contributors, MIT). No official items copied. ExamLab rights and public entry routes recorded without claiming access to the bulk dataset. See imports/V20A-MANIFEST.json and V20A-DISCOVERY.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Validate and reconcile
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v20a-coverage.json
+          python - <<'PY'
+          import json
+          m=json.load(open("imports/V20A-MANIFEST.json"))
+          c=json.load(open("v20a-coverage.json"))
+          assert c["total"]==m["baseline"]+m["staged"] and c["tracks"]==74
+          assert len(json.load(open("imports/review/V20A-sc200-constructed-response.json"))["items"])==18
+          print("V20A_RECONCILIATION",c["total"],m["staged"],c["examEligible"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v20a-reconciliation
+          path: |
+            v20a-report.json
+            v20a-coverage.json
+            imports/V20A-*.json
+            imports/review/V20A-*.json
+            questions-licensed-v20a-*.js
+            docs/licenses/*-v20a-MIT.txt
+      - name: Publish only validated files
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V20A-*.json imports/review/V20A-*.json docs/licenses/*-v20a-MIT.txt docs/SOURCES.md imports/BULK-REGISTRY.json index.html catalog.js questions-licensed-v20a-*.js
+          git commit -m "V20A: licensed MD-102 expansion and SC-200 scenario review assets"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
