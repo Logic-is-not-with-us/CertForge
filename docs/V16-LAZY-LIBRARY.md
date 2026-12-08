@@ -11,3 +11,11 @@ Known follow-up: test all 74 lazy routes, verify under throttled networks and re
 ## Verification hardening
 
 The generated manifest is content-versioned. Full bank responses are checked against the hash in their filenames on secure origins using Web Crypto, and then checked against index metadata. Distribution includes source and license notices. Offline cache names are scoped to the deployment path; existing legacy snapshots are recognized until replaced or removed. Exact all-bank content parity and altered-content rejection are covered by the expanded browser suite.
+
+## Production cutover
+
+The workflow `Publish optimized CertForge` builds from the authoritative source at each main commit, validates the library, generates the per-certification packs, runs lazy and UI regressions, and publishes only after they succeed. Deployment is restricted to main and uses the GitHub Pages environment with minimal deployment permissions.
+
+One-time repository configuration: open Settings > Pages > Build and deployment > Source and select GitHub Actions. If the source is already GitHub Actions, no change is necessary. Run the publishing workflow on main after the change, or push a validated main commit. Verify the public HTML references bank-index.js and bank-loader.js and contains no eager question script tags. Test a fresh browser session and start an exam; check for the selected bank request. Do not report the speed improvement as live before verifying the actual site.
+
+Rollback: select Deploy from a branch, main / (root), to restore the unchanged source-index deployment. Existing local learning storage uses the same keys in both modes. Old offline copies may require refreshing while connected.
