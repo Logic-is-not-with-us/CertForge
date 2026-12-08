@@ -1,0 +1,4533 @@
+{
+  "batch": "V21B",
+  "track": "ckad",
+  "repo": "TiPunchLabs/ckad-dojo",
+  "revision": "8555a97951858176773fd91da9fc69e4d41f7967",
+  "license": "CC-BY-NC-SA-4.0",
+  "licenseNotice": "docs/licenses/ckad-dojo-v21b-CC-BY-NC-SA-4.0.txt",
+  "official": {
+    "minTasks": 15,
+    "maxTasks": 20,
+    "minutes": 120,
+    "kubernetesVersion": "1.37",
+    "weights": {
+      "Application Design and Build": 20,
+      "Application Deployment": 20,
+      "Application Observability and Maintenance": 15,
+      "Application Environment, Configuration and Security": 25,
+      "Services and Networking": 20
+    },
+    "source": "https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/",
+    "formatSource": "https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad",
+    "verified": "2026-12-08"
+  },
+  "sourceCurriculumVersion": "1.35 (README badge); mismatch to current official environment requires review",
+  "sourceAdvertisedTasks": 398,
+  "sourceSets": 20,
+  "parsedTasks": 398,
+  "copiedSets": 6,
+  "copiedTasks": 121,
+  "copiedFiles": 111,
+  "linkedSets": 14,
+  "newRuntimeQuestions": 0,
+  "verifiedRunnableForms": 0,
+  "distinctScenarioFamilies": null,
+  "rows": [
+    {
+      "set": 1,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation1",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 21,
+      "parsedTasks": 21,
+      "parsedSolutions": 21,
+      "previewTasks": 1,
+      "sourceMinutes": 120,
+      "configuredPoints": 112,
+      "parsedPoints": 112,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": false,
+      "domainPoints": {
+        "Application Observability and Maintenance": 21,
+        "Application Deployment": 29,
+        "Application Design and Build": 24,
+        "Application Environment, Configuration and Security": 20,
+        "Services and Networking": 18
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "API Resources",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 1,
+          "solutionHeadingFound": true,
+          "taskSha256": "9d5d792de31e140b12ab4ac4453906612bd24f93d4574cd053353143bf7c9635"
+        },
+        {
+          "number": 2,
+          "title": "Deployment Recreate Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "13ad475be4bb09c1271340f821a89e6180558d4c72328f56ade64204b5b4516d"
+        },
+        {
+          "number": 3,
+          "title": "Job with Timeout",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "9e0a5341ea94eda20bec40e675656770b31ca61ce0238663eef15f9f5b045cbf"
+        },
+        {
+          "number": 4,
+          "title": "Helm Template Debug",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "689d2261e2313010fb7a5aa5ed9489684bf2d1712e5d7f4ab40e1ae059f5f3d4"
+        },
+        {
+          "number": 5,
+          "title": "Fix CrashLoopBackOff",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b83a30fdc6d79d3c49b3f190ff9d92082dedba87cd58fe386e9c62b90ace1fca"
+        },
+        {
+          "number": 6,
+          "title": "ConfigMap Items Mount",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e61bdc4ff73d1274f1af97975bf778f811d2c0c0f6a26be26b0bc89ad32a6e98"
+        },
+        {
+          "number": 7,
+          "title": "Secret from File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "9d74aedf6bcc2bd634b54c2ce12cf70032598cffdc82f8887944c38111d7263a"
+        },
+        {
+          "number": 8,
+          "title": "Headless Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "95ad984bccff5126d0038faf7c6c96d0d4cb2996592c16a2ae489c4f92ea2a7a"
+        },
+        {
+          "number": 9,
+          "title": "Canary Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "28b35e580c5e404984322bbde73792095878a2d381fa88a7b5a254f6c5a4dda4"
+        },
+        {
+          "number": 10,
+          "title": "Sidecar Data Processing",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "ccb17338c95a56aa887cc085d1ecf89ab22a95063da898e784ed275264b555f4"
+        },
+        {
+          "number": 11,
+          "title": "Cross-Namespace NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "2f70053d74c89f3cdcec05a5bd411d867169d35d34a4872e86aefe8e98afa351"
+        },
+        {
+          "number": 12,
+          "title": "Docker Build with ARG",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "49d6750cc1a26ce70ffc9102d2b455756f934305c698266d6301be937965f73d"
+        },
+        {
+          "number": 13,
+          "title": "Helm Values File",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3a4b1b4bee8b0d52b4f3969dcc55817e4d95a81db9874b882fa8151394876ebb"
+        },
+        {
+          "number": 14,
+          "title": "PostStart Lifecycle Hook",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "dbb6613d358e16a7f6ef5132459ca5e3042ce68ff2c5f64e731cc111a4fcb6d9"
+        },
+        {
+          "number": 15,
+          "title": "Guaranteed QoS Class",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "eb70e8eb0a0232cc03c175e20949124ed7522b42e1859dc233c4c948b06e2a0e"
+        },
+        {
+          "number": 16,
+          "title": "ServiceAccount Projected Token",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "5eca89f4c4b46bcef4c5cedb8deb36f8e3442bbe2e253bf1c3850600e51b51de"
+        },
+        {
+          "number": 17,
+          "title": "TCP Liveness Probe",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a99937457ffd07e330699428f82387406f96d5aaaae21cf4ca668256c692775e"
+        },
+        {
+          "number": 18,
+          "title": "Service with Named Ports",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "9ab59c3c9946d4df4b93761ed99a435de9546f15873fd8cf42f004bbb8bb1627"
+        },
+        {
+          "number": 19,
+          "title": "Topology Spread Constraints",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "2b92ac51f566cb7affa9ea91dd0fe5425a2315e3354241d48ec129b9e579125d"
+        },
+        {
+          "number": 20,
+          "title": "Field Selectors",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "a82d2afb367cc0d897a5d7a92d3e70b131c9b9d9f67d4ddfec20ffbf6c97fd2e"
+        },
+        {
+          "number": 21,
+          "title": "Node Drain",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "a917ad17c6bb7eb040ddc08f2fab537720e68fa19188495fef4f7da0683c59c0"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation1/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation1/exam.conf.review.txt",
+          "sha256": "b9c01ad4b6c9f3c981cf4ea3647f515e62c8d797fa7c42077534cce57976a973",
+          "bytes": 1276
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/namespaces.yaml",
+          "sha256": "eaf15e2e77c92f11d3e3c140d263b17e2375b4b7ec282081a326aeb4a1a97458",
+          "bytes": 1207
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q05-crashloop-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q05-crashloop-pod.yaml",
+          "sha256": "d77c2dd3912ed850817a2aa5bbb7fdf74cf7f9f8b23600d67b0cc043c918ad10",
+          "bytes": 511
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q06-configmap.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q06-configmap.yaml",
+          "sha256": "2b20e051fa7b5987adc28bd6b3933e5176b0504a01d6707719406376f316a367",
+          "bytes": 370
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q09-stable-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q09-stable-deployment.yaml",
+          "sha256": "1a72c66039d9d8b5681ead6b7abf2e30f0a55979d775c7e326b1d4aeabf09038",
+          "bytes": 661
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q11-backend-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q11-backend-pod.yaml",
+          "sha256": "0d797ddb7a95957f06212b4db99126f168853593ce799389cde479620cffdc72",
+          "bytes": 437
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q16-serviceaccount.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q16-serviceaccount.yaml",
+          "sha256": "e2d23ccd1dde4ea558f77e92cfac6c1c65ddad48373fcc9d6d2f34dd9d14d679",
+          "bytes": 210
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/manifests/setup/q18-web-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/manifests/setup/q18-web-deployment.yaml",
+          "sha256": "adff3eefdd5369b6b3b6c7e18b246acf68f9883495771fc3aec8777fba4b2131",
+          "bytes": 674
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation1/questions.md",
+          "sha256": "eab7ddfd58aa2db82f573f404696742f22a94d4f84457928943a5191c8bdbcfd",
+          "bytes": 16839
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation1/scoring-functions.sh.review.txt",
+          "sha256": "38b59e4fcef08c17990b2143671bd446048a34256d93d29ae0517a3f09800c2a",
+          "bytes": 37661
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation1/solutions.md",
+          "sha256": "c7b069ed947f7896962b8f073fe7c040ff9586fc1271d9175c7f265d98fbfed3",
+          "bytes": 15060
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q03-job.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q03-job.yaml",
+          "sha256": "b1ffb72f1d27c51bb73b03492a1a970d61a88aa05afa89fc6d04c7b9f32bec79",
+          "bytes": 419
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q09-canary.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q09-canary.yaml",
+          "sha256": "a4bee717b4aeb45cf27094ec619871838fdfca9a633bd9214d4bc8d90aa62947",
+          "bytes": 519
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q12-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q12-image/Dockerfile",
+          "sha256": "12a928a051a65800d64ebdf92e19bad097eaf130b3bf1f99c0d7b86e8f42b2a5",
+          "bytes": 113
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q12-image/index.html",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q12-image/index.html",
+          "sha256": "73508959c494ca57f96eb0ee071295cc8fba4375bf7ef8bb9e80fd333f9caba9",
+          "bytes": 166
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q13-values.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q13-values.yaml",
+          "sha256": "d1c6d3d83bcff756ffc97c96668e32ce4294f366cabfaa5bb2390592cffd13f5",
+          "bytes": 294
+        },
+        {
+          "sourcePath": "exams/ckad-simulation1/templates/q14-lifecycle.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation1/templates/q14-lifecycle.yaml",
+          "sha256": "5a7ddfb27e816dbb93413e7163c54fedfa9736cede179740652583133ff3f9ae",
+          "bytes": 470
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "source task count outside official published range",
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 2,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation2",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 106,
+      "parsedPoints": 106,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 40,
+        "Application Environment, Configuration and Security": 33,
+        "Services and Networking": 15,
+        "Application Deployment": 18
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Pod with Anti-Affinity (6%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a8f9692f32b710f0e40a60b0f6177d607bd6bc31535512f9d2ae2238eb2f2574"
+        },
+        {
+          "number": 2,
+          "title": "ConfigMap from Multiple Sources (5%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "4b9f1df48cff61750b3203c00a6fc2e9b26483646044ce5aab4fb2774eb655e4"
+        },
+        {
+          "number": 3,
+          "title": "ExternalName Service (4%)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "78c40ec9d1b49ac6b3b6cf0ddb75f369f057535901fe52091b804da92c5994f8"
+        },
+        {
+          "number": 4,
+          "title": "LimitRange Configuration (6%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c6901520d886274b230409518cf3d31117a95251ec9ec0b013617b3eb2057dd4"
+        },
+        {
+          "number": 5,
+          "title": "SecurityContext - Read-Only Root Filesystem (5%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e14143f853c12611b7749535e0a8198ede6dbfb4aef569daba3cd7daa3ef919b"
+        },
+        {
+          "number": 6,
+          "title": "Pod with Multiple Init Containers (6%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "2d37ab0abf33b268dd407bebaa063dd46edc331811ab08004a80b71aecf0ffb0"
+        },
+        {
+          "number": 7,
+          "title": "Deployment with Pause/Resume (5%)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "64f21ea7a4269f6dc6e6329a10bcf400b922aebb269b92a740e08ba94e388047"
+        },
+        {
+          "number": 8,
+          "title": "Ambassador Pattern - Sidecar Proxy (7%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "229b5afe5f0eee1be6e43c3f25f4e441c718a5db77157ef3474999c47a021c07"
+        },
+        {
+          "number": 9,
+          "title": "Job with Backoff Limit (5%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "61269f4cc23d4c13f136c031ee40b1dee027b922e80e9e1a9ed0d4db3a1e5084"
+        },
+        {
+          "number": 10,
+          "title": "Secret Types - Docker Registry (6%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "36703baecea92f7b1190cb577a4d3bab83fd9b810827efd88a014d6b5995b1e4"
+        },
+        {
+          "number": 11,
+          "title": "Adapter Pattern - Log Transformer (6%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b26e0b795353cef8ff259e679928ff67eaa4f5653199207b4c33cd8d6b587c60"
+        },
+        {
+          "number": 12,
+          "title": "Network Policy - Egress Rules (5%)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "5277032032d6cec48d1f0bdecbdd13a895e6bc74d9fb28916224c4f0fa09bff2"
+        },
+        {
+          "number": 13,
+          "title": "RBAC - Service Account Permissions (6%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "1a0e31ecbc3c6222abc2b93eddb93050a9a6d5800f3fd461c0c54fdaeb147670"
+        },
+        {
+          "number": 14,
+          "title": "Deployment Rolling Update Strategy (5%)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "a1039e53d5463bafa27246063466081f7467492c78d15aae4e82ccd62d3d610c"
+        },
+        {
+          "number": 15,
+          "title": "Ingress with Path-Based Routing (6%)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "190a672b493f86e7626fb435c825ce04a6ff3214071480975d4ed8d30403db10"
+        },
+        {
+          "number": 16,
+          "title": "Pod with Token Projection (5%)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "488363c194f49414d72b46d95e9f2dd4c8a26a2453468983f274852f7d4986fa"
+        },
+        {
+          "number": 17,
+          "title": "CronJob with Concurrency Policy (5%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "24bb603dcab1346e25fd6844b4861e8753214069f979ed7bca202a2cfa0f4cee"
+        },
+        {
+          "number": 18,
+          "title": "Pod Disruption Budget (4%)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "d343755c134381c06e23d052266736fc8a0110b3db6d03145b33e2d58c563372"
+        },
+        {
+          "number": 19,
+          "title": "Deployment with Annotations (4%)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "4fc572480e02ced8407c1ef2d3c1c36f30b64150e5a964b01c7a2f1c83486e41"
+        },
+        {
+          "number": 20,
+          "title": "Multi-Container Pod with Shared Process Namespace (5%)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "a82f2f21a0f2a17c628a23fb08ece68c22553c4ea53c53fc611c0e4317e6f798"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation2/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation2/exam.conf.review.txt",
+          "sha256": "3ca9a61f6f60063cb76322df6f1e2dd4f18bbe6b0805e47a418f674742448a18",
+          "bytes": 1151
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/manifests/setup/namespaces.yaml",
+          "sha256": "9907f95cf66965d5602547464b056e6d855e19d842116ef148ccde19f69960b3",
+          "bytes": 1227
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/manifests/setup/q07-battle-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/manifests/setup/q07-battle-app.yaml",
+          "sha256": "be1db3ababe545e43832508e47b43cce7a89478f25650c6ca6fa8f2be0864f1d",
+          "bytes": 393
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/manifests/setup/q15-ingress-services.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/manifests/setup/q15-ingress-services.yaml",
+          "sha256": "c8ab6d5990de8f28b518aff633dd4058655c09bcd483aedc8ebfa74ca89930f7",
+          "bytes": 414
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation2/questions.md",
+          "sha256": "1a07c9d75c0fb6dfb9be7786c94b74160dbe7f881fa9a18b5b8033faa9d6f931",
+          "bytes": 15226
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation2/scoring-functions.sh.review.txt",
+          "sha256": "af6354ebd561f1f017d73b593e2cab4f601bda4cd82d26d8c76c92e4c6d5ebb8",
+          "bytes": 26368
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation2/solutions.md",
+          "sha256": "b393f212636e49bd24354220ebd7e7b2059c0074bb346292bb87e2c8f8373274",
+          "bytes": 9954
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q03-job.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q03-job.yaml",
+          "sha256": "c0d6f7c19c401d565cc3991a5cf4c627c877fee29e0d729748644bb106f6d059",
+          "bytes": 459
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q09-canary.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q09-canary.yaml",
+          "sha256": "a4bee717b4aeb45cf27094ec619871838fdfca9a633bd9214d4bc8d90aa62947",
+          "bytes": 519
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q12-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q12-image/Dockerfile",
+          "sha256": "74a9fb3e868c1043f59e0566fa7eef6147b571d1c9598dc6d54f234fccb5a7a5",
+          "bytes": 273
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q12-image/index.html",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q12-image/index.html",
+          "sha256": "73508959c494ca57f96eb0ee071295cc8fba4375bf7ef8bb9e80fd333f9caba9",
+          "bytes": 166
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q13-values.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q13-values.yaml",
+          "sha256": "9894308925e0a024dcea51da47f1d2e8fbc7b4e3423e5fa7838c66ac383a0b39",
+          "bytes": 283
+        },
+        {
+          "sourcePath": "exams/ckad-simulation2/templates/q14-lifecycle.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation2/templates/q14-lifecycle.yaml",
+          "sha256": "5a7ddfb27e816dbb93413e7163c54fedfa9736cede179740652583133ff3f9ae",
+          "bytes": 470
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 3,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation3",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 1,
+      "sourceMinutes": 120,
+      "configuredPoints": 107,
+      "parsedPoints": 107,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Observability and Maintenance": 15,
+        "Application Design and Build": 29,
+        "Application Deployment": 17,
+        "Application Environment, Configuration and Security": 30,
+        "Services and Networking": 16
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "kubectl explain",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 2,
+          "solutionHeadingFound": true,
+          "taskSha256": "767c70d5475e61337b1c5ffbf6cc30f4232a81f1778cfa85159fdbce14708124"
+        },
+        {
+          "number": 2,
+          "title": "Pod Anti-Affinity",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "c0240ceab891b989736915475873ea9d0e314fef4b9e0552bd0d4b1a16de9d14"
+        },
+        {
+          "number": 3,
+          "title": "Blue-Green Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "e3e391dcf09a04118f653856a9108afe35e36eb22d12c80d994e392cd444489c"
+        },
+        {
+          "number": 4,
+          "title": "CronJob Advanced",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8173d8f00afdf9843dc6468b36a8cfe107f2b367560c76b77dd29428239d1096"
+        },
+        {
+          "number": 5,
+          "title": "Immutable ConfigMap",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "ac62151e095622f20077e93191640ee5887887fb27238d5d2d10b7c9b28ef7f2"
+        },
+        {
+          "number": 6,
+          "title": "Projected Volume",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e6f32a52e403ee7139fbaf3c6ceb7f88cd98e1154efefa4af8ab6ca8c98653e8"
+        },
+        {
+          "number": 7,
+          "title": "PodDisruptionBudget",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bc7fe0f27e4511ed65c3d430fef66c10f4fe65c04f39880488c6f8d3a002cd86"
+        },
+        {
+          "number": 8,
+          "title": "Service ExternalName",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "3e62a0fff4ddfb2c512991857eb95d233b714ea538f866dacb2c73050b350620"
+        },
+        {
+          "number": 9,
+          "title": "LimitRange",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "46808274ba049f6791cad1ed78f136cb1c0261d832eddc96178f7818b1251af3"
+        },
+        {
+          "number": 10,
+          "title": "Pod Security Context",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "8c65946a87102d4ca18e1388cbc66e1bc37b83a4b1c1d3ad59e18c4f5c32f7e0"
+        },
+        {
+          "number": 11,
+          "title": "Deployment Rollout Control",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "af938a2d7c29b439ac64ed735b5f1b130e2748516e5aea4cca4c7bac24317fb6"
+        },
+        {
+          "number": 12,
+          "title": "kubectl exec Troubleshooting",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "3dd1e26c4494771b9917a41d94b3bb097384215f1334b1f7503ca8ebc39ae056"
+        },
+        {
+          "number": 13,
+          "title": "Resource Metrics",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 3,
+          "solutionHeadingFound": true,
+          "taskSha256": "e87e4e991138ee0c328e28bbf34990110aa2d50f591dbf08fc2e4b3ac03cc147"
+        },
+        {
+          "number": 14,
+          "title": "Downward API",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "78b9b8418d5b2d5bfe56aa79224a04dd387d9d0304faafb00564bd1c0b6206cd"
+        },
+        {
+          "number": 15,
+          "title": "Job TTL",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "bc04aaa4d36b00c1f69cd2dcbe8faaf5693ce186bdb82784955af7951ecab8ef"
+        },
+        {
+          "number": 16,
+          "title": "Container Capabilities",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "934964c93fad43c50b75387b3bb81dd109c0851abdd48b63894a90f1745a245b"
+        },
+        {
+          "number": 17,
+          "title": "Service Session Affinity",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "6f11c6606897fd9ff1b98a4e7c671ea8ee8036c66111d704a936cd4218145d3b"
+        },
+        {
+          "number": 18,
+          "title": "Deployment Safe Rollout",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "2de1851eccbd54e02c8ce22ac2eadb7783ebd03f1d7b77264060f22691c18c19"
+        },
+        {
+          "number": 19,
+          "title": "Container Lifecycle Hook",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "a828e59d24fee781beea008e43fff75d07e87463ded8056c7b34b8ad8cb908ba"
+        },
+        {
+          "number": 20,
+          "title": "NetworkPolicy Default Deny",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "9cf5449de1c991954a7a61184a6fa0146b155eb2be0cd784569677b4f436f4c3"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation3/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation3/exam.conf.review.txt",
+          "sha256": "7fea319da63670cbe77bd6afac824a763bbd3df8af0a1b23cd0634a922825627",
+          "bytes": 1239
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/namespaces.yaml",
+          "sha256": "f9846178a66316eb759f66601f53e190d4cea92d1c5f6c4f8f4267f15064fdc1",
+          "bytes": 1244
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q03-blue-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q03-blue-deployment.yaml",
+          "sha256": "91b1cada36d2606d15edd90cf130da7f573fd4e8b347cf6ec643dbf374b4503b",
+          "bytes": 783
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q04-cronjob.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q04-cronjob.yaml",
+          "sha256": "fd0b0b2501752d40bcc943931f80b7b9cc2b9679cf620156bd842d62510a4052",
+          "bytes": 417
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q06-serviceaccount.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q06-serviceaccount.yaml",
+          "sha256": "43e23bdd0ab5ba01f272257b19dad8ad408f431a3a30fbd58e5c0afb79c767f2",
+          "bytes": 313
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q07-critical-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q07-critical-deployment.yaml",
+          "sha256": "d8d6120419592d6c8710ac5fccabffc82d27374743457247dad16c2ab43145f7",
+          "bytes": 693
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q11-rolling-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q11-rolling-deployment.yaml",
+          "sha256": "cee8d4892bd9f9183312f11963066e11c2daca2b326ea9b284b552e385a332b1",
+          "bytes": 697
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q12-config-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q12-config-pod.yaml",
+          "sha256": "23ed1b57798d70c22469df5f4d4988f5c721ef2a22cca880256d7ddb1864fa37",
+          "bytes": 1019
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q17-session-pods.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q17-session-pods.yaml",
+          "sha256": "794d809ad1bd4948a8f9e5d53d17e161d4b980c13b54bd238006d19f8cfa0ecb",
+          "bytes": 717
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/manifests/setup/q18-safe-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation3/manifests/setup/q18-safe-deployment.yaml",
+          "sha256": "6e5a432abbf91433de64ee4f9a28f59a75eb1527f14b96621f94cc2c235c3702",
+          "bytes": 703
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation3/questions.md",
+          "sha256": "c4514bc9f3521e7fd629d299c5cce26e2290032aa1bb86e50ec9b9c91a5ea252",
+          "bytes": 14377
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation3/scoring-functions.sh.review.txt",
+          "sha256": "5c7c76180b4ff562632a223d25371310fff0dea6f825699d40563369ade92e19",
+          "bytes": 37009
+        },
+        {
+          "sourcePath": "exams/ckad-simulation3/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation3/solutions.md",
+          "sha256": "001f01029926237e7ad34723714c1b64c6b64dbc14977cfcda1f15ae03d5bf84",
+          "bytes": 15406
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 4,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation4",
+      "sourceCredit": "aravind4799",
+      "configuredTasks": 17,
+      "parsedTasks": 17,
+      "parsedSolutions": 17,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 91,
+      "parsedPoints": 91,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Environment, Configuration and Security": 26,
+        "Application Design and Build": 19,
+        "Application Deployment": 16,
+        "Services and Networking": 22,
+        "Application Observability and Maintenance": 8
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Secret from Hardcoded Variables",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "408b29e514326a46296dd51280e6d93eeae71d21333384c88ace00816ed1e5a1"
+        },
+        {
+          "number": 2,
+          "title": "CronJob with Schedule and History Limits",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "032f9aad08c36fe28c11480f4c7221e0e9f467ee0abe835a4db532967b99c8b8"
+        },
+        {
+          "number": 3,
+          "title": "ServiceAccount, Role, and RoleBinding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "2b3aef479e43b0871c6e6a86343ea34e76adc7ecdfef774344f141668e634a12"
+        },
+        {
+          "number": 4,
+          "title": "Fix Broken Pod with Correct ServiceAccount",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "a19c34cff3056f54398bf43108d3cc2a5bf4cd62da3cc43b8da45e76dda1000c"
+        },
+        {
+          "number": 5,
+          "title": "Build Container Image and Save as Tarball",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "113ec047a2bfe2727433d400ef4208ff9823bd552c1654862a3fcd88e4ae22fb"
+        },
+        {
+          "number": 6,
+          "title": "Canary Deployment with Manual Traffic Split",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "7a782fcf2f4645119584b3a82307229d6edda1a6781cede6a4e6e7dfef81e947"
+        },
+        {
+          "number": 7,
+          "title": "Fix NetworkPolicy by Updating Pod Labels",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "78e0853b9f832d67f475e12759ac196564ed2cb499883afc8e9bf3223aeaa903"
+        },
+        {
+          "number": 8,
+          "title": "Fix Broken Deployment YAML",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "26188c4a6d29722feae0a1cedd9ae537fc40c30d5c56d880e12d05cdc9adfba5"
+        },
+        {
+          "number": 9,
+          "title": "Perform Rolling Update and Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "73ee83ee0303abde2f69f91ef28b7ee37641f4cf631504d26c69b6e00affa49c"
+        },
+        {
+          "number": 10,
+          "title": "Add Readiness Probe to Deployment",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "a9a6dd7b32bcdb326ca2bf92aa71f853be33b17441f319368da81d34799accbd"
+        },
+        {
+          "number": 11,
+          "title": "Configure Pod and Container Security Context",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e41008001bd909528cccfc76f586fbf421bc980a1a48985687c4ca2bfe1e37f0"
+        },
+        {
+          "number": 12,
+          "title": "Fix Service Selector",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 2,
+          "solutionHeadingFound": true,
+          "taskSha256": "c6c689ca36a2add8079424f547042f8df2d5b2d48b5b073a0759b7597d5b52a7"
+        },
+        {
+          "number": 13,
+          "title": "Create NodePort Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "651a96b5913f4378fcddf91b22c3cf50d94dcc693e870dd3d13a2b9e4cd7fce2"
+        },
+        {
+          "number": 14,
+          "title": "Create Ingress Resource",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "6b0ba37c13ddce7aa9954cf763bfb8b7e639b061788842edfa6ac4373d7de7fd"
+        },
+        {
+          "number": 15,
+          "title": "Fix Ingress PathType",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "4abe8b1c39499b50e0a7f88b9575f040d914c931be54738681b5f1e5a77263f0"
+        },
+        {
+          "number": 16,
+          "title": "Add Resource Requests and Limits to Pod",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "54d5934af95f04b6a0683b270be06c424328530692cc0f6b9e48d34e6a8b2918"
+        },
+        {
+          "number": 17,
+          "title": "Pod Topology Spread Constraints (Preview)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 3,
+          "solutionHeadingFound": true,
+          "taskSha256": "b6726ee5297e72d7c7fa4d5cf52ac4df3d3b1a0711e551ca59fcdd283ab4ce76"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 5,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation5",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 105,
+      "parsedPoints": 105,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Environment, Configuration and Security": 29,
+        "Application Deployment": 17,
+        "Application Design and Build": 29,
+        "Application Observability and Maintenance": 9,
+        "Services and Networking": 21
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "ResourceQuota",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "6eba8c1612819c756b4195fe0f00820f4f0d41d0d0a45caa941c2762d296cc24"
+        },
+        {
+          "number": 2,
+          "title": "HorizontalPodAutoscaler",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a48ec388b1f7412120cdfbba029eb2f1aced7a42f84639c03f26105223e21875"
+        },
+        {
+          "number": 3,
+          "title": "StatefulSet",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "d9daef8eb1832128908fa8d6f774794449e7b8f8df93d48854e8ef77b31d6230"
+        },
+        {
+          "number": 4,
+          "title": "DaemonSet",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "82b0b214c717fec9b8a88fc24fa4cf8f1f2596f4ba441b2ec188717c62097e97"
+        },
+        {
+          "number": 5,
+          "title": "PriorityClass",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "166bbec9f40f0281ecb03c49f9cd926f02ffb084fac36f7c22818d826a3d9fb9"
+        },
+        {
+          "number": 6,
+          "title": "startupProbe",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "43e1326894cd937421fc8a923aff35443e225c2786f1f4aa7f54cefa325aed23"
+        },
+        {
+          "number": 7,
+          "title": "Pod Affinity (Preferred)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "db9f28e417742b51ca1864fdb635760bc9e50e00b653e10bf3bafbf5eb60f462"
+        },
+        {
+          "number": 8,
+          "title": "Ingress with Path Routing",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e9286a8ae7052fa271092e7a8554e0979179ddf4c3a37fd5a79092d379e862c3"
+        },
+        {
+          "number": 9,
+          "title": "Job with Completions and Parallelism",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e8ebd0d5f79064ed1a3c4edc7f1fbd184d0efd448c00475e0df88dd22eddef74"
+        },
+        {
+          "number": 10,
+          "title": "kubectl debug",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "43075f7e8d11bb785d8ef0ed93de6046169c3eb64885ccd33608aaf8b31e4212"
+        },
+        {
+          "number": 11,
+          "title": "EndpointSlice",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 3,
+          "solutionHeadingFound": true,
+          "taskSha256": "7c73873c3474afd95bfd3832fe20e7b352e54dabb03583f4c539a3d8ff0c0cb4"
+        },
+        {
+          "number": 12,
+          "title": "Service internalTrafficPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "c1db927d7329443627c8a7035001521c9fde5c0d9d2349a04fc119b25d9eb8b4"
+        },
+        {
+          "number": 13,
+          "title": "EmptyDir with sizeLimit",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "76e06cd0e3de010b35dda02d71e871a2f6e592a30dbdbda55800dcf5edeaa33f"
+        },
+        {
+          "number": 14,
+          "title": "Secret with stringData",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "1c64d428a2c584ed1e857e2c31d1ff6f6290d3c18407c2407ef2643b09839013"
+        },
+        {
+          "number": 15,
+          "title": "kubectl patch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "f723194308d7659ddf4742eb660b2eca2df843e5928fb9ba395e4c6f2eb12026"
+        },
+        {
+          "number": 16,
+          "title": "NetworkPolicy with IPBlock",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "afac53a7e09730ed2317e24d5c4c1206a95126c035832fd8d743aeb71368daca"
+        },
+        {
+          "number": 17,
+          "title": "Pod with hostNetwork",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d5cca61c22803b52dad88701234e27ecae214141155bdf9e236992bc91792c76"
+        },
+        {
+          "number": 18,
+          "title": "ClusterRole and ClusterRoleBinding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "58b187265b532505c992100231e52b8a4c22d668f77b6c8e1eac45259d48e6c5"
+        },
+        {
+          "number": 19,
+          "title": "kubectl auth can-i",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "8d1c2239f472403b668037e393eaffb067617295f66321f47d99bed481467321"
+        },
+        {
+          "number": 20,
+          "title": "Multi-Container with Shared Volume",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a697ed51764ba996b8fdf85944d95e483aa99c7b5a2e090184b5cf3608683f8a"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation5/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation5/exam.conf.review.txt",
+          "sha256": "143fc7293f394a957515a290d683bf56ae8058e60b59fad84b83ee86ec9fc25a",
+          "bytes": 1031
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/namespaces.yaml",
+          "sha256": "cd1e327ffa2f76044627cd708da5b945b575ad12f69b1f756e1ef2fa44408130",
+          "bytes": 1192
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q02-hpa-target.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q02-hpa-target.yaml",
+          "sha256": "afd762bfb0a3dba6d4ebd2decf02a2a32c057c4fa7192ce47bd1c90f9f4ded7d",
+          "bytes": 546
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q08-ingress-backend.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q08-ingress-backend.yaml",
+          "sha256": "df3d37fd6b258cde622c6fd1e2fa83ce06fd2c6f8e5d90ac4503c685e40fc4aa",
+          "bytes": 1199
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q10-troubled-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q10-troubled-app.yaml",
+          "sha256": "85e822818672c662befc84d2d55da6c66d9ff209b8824f281615d4941de000d5",
+          "bytes": 553
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q11-backend-svc.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q11-backend-svc.yaml",
+          "sha256": "943a8aab1f37e75c656ad076af8adb993d2cb0590f4d9cd18bd37c6745e7995d",
+          "bytes": 911
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q12-local-svc.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q12-local-svc.yaml",
+          "sha256": "7c5cfe9eec06e9b7cc62b4561bb959d29477c931aa81fa97e807d7d6681f57d2",
+          "bytes": 904
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q15-patch-demo.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q15-patch-demo.yaml",
+          "sha256": "8d084a585d2fc433f1448a57aa5dfbee4c1aa4d5db5cc205fb17f7eda986e383",
+          "bytes": 685
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/manifests/setup/q19-app-deployer.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/manifests/setup/q19-app-deployer.yaml",
+          "sha256": "4445b3b9a5b9fdc04e2b3cd3c4df4eeb3d71796104b7a8fc62fc05fa3e1bd4de",
+          "bytes": 858
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation5/questions.md",
+          "sha256": "0dbb2ebcd514d11d16f8b87ce66638b6aaf18f0609be5546cdc090fd76d25979",
+          "bytes": 15516
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation5/scoring-functions.sh.review.txt",
+          "sha256": "a9ee2cfa9b1bb24466275d75cbb7301580b0adade523dee88456906d18c337e9",
+          "bytes": 19542
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation5/solutions.md",
+          "sha256": "1a9176c882fae1b3fe2148474e9f25fbe2f3040928aaa06edab229e331e0bd5b",
+          "bytes": 13651
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/.gitkeep",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/.gitkeep",
+          "sha256": "bd32858d3c16bbd3ffdaf141894f0819651e2b672d1def840ea7d2e19a2821a3",
+          "bytes": 102
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q01-sidecar.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q01-sidecar.yaml",
+          "sha256": "2e49ade12cb3161984a4d370ba9c6755404610174047f9451a60049605b1b234",
+          "bytes": 475
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q05-pv-pvc.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q05-pv-pvc.yaml",
+          "sha256": "37e26074c4d39e31631dd56efbdbd1111192d3125751d69fed19b8bf100dc0e3",
+          "bytes": 569
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q13-ingress.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q13-ingress.yaml",
+          "sha256": "dcb9d40c323f1f2fd8363a64e08783f4c06a05d04eaf5291d143761585767f37",
+          "bytes": 479
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q15-fix-ingress.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q15-fix-ingress.yaml",
+          "sha256": "21b6518964007c9b6f636f301202ded87e9fbddea99a9455e1af8271a441d218",
+          "bytes": 380
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q22-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q22-image/Dockerfile",
+          "sha256": "4cb02c1dad00fda46b3747c096a05ee8c8c3cfa075c6bcb17a2cb68fc9f8c2fc",
+          "bytes": 94
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q22-image/app.sh",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q22-image/app.sh.review.txt",
+          "sha256": "2d0d2d7c3ece7d7c867a1bffc1954656cba2ffcad02aa6b96681e38702a4ef98",
+          "bytes": 162
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q5-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q5-image/Dockerfile",
+          "sha256": "93c43f09c9dd317bd2db0896a8b316c355329c39d2e88835a35cf29edc1c5cf7",
+          "bytes": 131
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q5-image/index.html",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q5-image/index.html",
+          "sha256": "cf0b514130c48274179e95c4f6f27954ee4c4ac0369baad6a41284f41ed1b341",
+          "bytes": 161
+        },
+        {
+          "sourcePath": "exams/ckad-simulation5/templates/q8-broken-deploy.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation5/templates/q8-broken-deploy.yaml",
+          "sha256": "b807805d6a4bf867e3b24657456fd14aec56f794c4dafa179412c6ed31e57caf",
+          "bytes": 519
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 6,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation6",
+      "sourceCredit": "dgkanatsios",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 100,
+      "parsedPoints": 106,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 45,
+        "Application Environment, Configuration and Security": 40,
+        "Application Deployment": 10,
+        "Application Observability and Maintenance": 5,
+        "Services and Networking": 6
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Namespace and Pod Creation",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "db865b8a8ff5729b934f39e72c875815303598c2f43c41aeaaaa9d712d4ab07d"
+        },
+        {
+          "number": 2,
+          "title": "Pod with Environment Variables",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "bba4ec5e2c53af48f6c309706a632904b64c380291cb12e8495a700b2b5f3415"
+        },
+        {
+          "number": 3,
+          "title": "ResourceQuota",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "2cf9b549e17e6f0af0202256dab30de5160aa1cb707a6e9c8e0dbfc7833bef74"
+        },
+        {
+          "number": 4,
+          "title": "Labels and Selectors",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "9238b0a6a9c9a2f740be1c1fd821fe8b2d3a7fb57e936a1db6c24e7846431908"
+        },
+        {
+          "number": 5,
+          "title": "Deployment Creation",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "eeadf4695400b74832201c7a2e4872fba70d1c834ccc84ad460b7f9d3680dfe4"
+        },
+        {
+          "number": 6,
+          "title": "Deployment Rollout",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "1438c5a8bdaa2b4dfa976aa3e5eb04300c388bf04a946795869c20838ab56736"
+        },
+        {
+          "number": 7,
+          "title": "Deployment Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "02d70a97a0ab6193392528914ea96504acd3492fc156ee696e6df612358ee1f0"
+        },
+        {
+          "number": 8,
+          "title": "Job with Completions",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d1be215b5cd06e04030abed2597839822ee2c05fa60064bb27b22995f7c132cb"
+        },
+        {
+          "number": 9,
+          "title": "CronJob",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "7a5de94fa8a39db1b517b0dad2fca5f4956fe9a966a7cc6bb950b11cc9d2a28a"
+        },
+        {
+          "number": 10,
+          "title": "Multi-Container Pod",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7bbc51b05006e144c3c877eee476757cb4beea00ec3f62d7a383210643b84a3a"
+        },
+        {
+          "number": 11,
+          "title": "Init Container",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b578c8bc18593b68fd083638404d1a6e989cefa05a909487b746bba5d9548fcb"
+        },
+        {
+          "number": 12,
+          "title": "ConfigMap from Literals",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "da00b5bf7e3a6decd6b7640e6494ee7e8222010bbc854cad7f57cfbef4a9c2a8"
+        },
+        {
+          "number": 13,
+          "title": "ConfigMap as Environment Variable",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "de49fe06547a04c59e47182452bd27290e08ddf473cf139ec6b5d6e8cb4a5b70"
+        },
+        {
+          "number": 14,
+          "title": "ConfigMap as Volume",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "cd04a6ca0f4dbcb70f56de2d8796918ad48628c178fa71a0e9bbf9bc655a43e5"
+        },
+        {
+          "number": 15,
+          "title": "Secret Creation and Usage",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "466c9ee44e9c7e08910ea97a22ea882d2c6d10acdd10eccdb833bc4685a6af1c"
+        },
+        {
+          "number": 16,
+          "title": "SecurityContext",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "ff67b0b9c3b959490a13a863eb113db769ab2097719340e247792eb773809ffb"
+        },
+        {
+          "number": 17,
+          "title": "Resource Requests and Limits",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "1f23ac2eafd5facd45f8a993f544b8281f5824b7b3cc169205d250a789ff0b16"
+        },
+        {
+          "number": 18,
+          "title": "Liveness Probe",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "507375a2b5faface2bfb5118501e7c486384f4a7003e086c3f01dfbbf0048321"
+        },
+        {
+          "number": 19,
+          "title": "Service and NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f2f18fd457a96c7472244a7570e98b719cef79446c289aa206c733ca3913515d"
+        },
+        {
+          "number": 20,
+          "title": "PersistentVolume and PersistentVolumeClaim",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "0b40a3ab5da4d7b375ca4bca0489350780b13ab5c1e39d9690e363a7845d03f0"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "source points not reconciled",
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 7,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation7",
+      "sourceCredit": "dgkanatsios",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 100,
+      "parsedPoints": 100,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Services and Networking": 9,
+        "Application Observability and Maintenance": 14,
+        "Application Design and Build": 36,
+        "Application Deployment": 16,
+        "Application Environment, Configuration and Security": 25
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Pod with Exposed Port",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "0ea346fc775490e277756db9f4d9936fdc07fa5ead407ea438fd520099598d3e"
+        },
+        {
+          "number": 2,
+          "title": "Get Pod IP and Test Connectivity",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "57b64ac1adaacf29294024c17c7f76aae943a607c10f035d10ba8104c693b1e7"
+        },
+        {
+          "number": 3,
+          "title": "Pod Logs",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "7a0d26e1366fa52b736a08ef9557a35e6dfbe82780a35fec43f3c2fbb972c0b9"
+        },
+        {
+          "number": 4,
+          "title": "Debug Pod with Error",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "10c2926d1d0e81d5afcde8acc7e5d25664cd09f31b27bcd6096ce9e1eaa22eec"
+        },
+        {
+          "number": 5,
+          "title": "Pod with Node Selector",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "6820de98b77eb7e5948b5556237ca9a9241c1697275caf5e25ee09ad6583a338"
+        },
+        {
+          "number": 6,
+          "title": "Pod with Tolerations",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "3ef9b36279c226e0f84576b80980dc2379bf6d9c5174e84ebf37b52e88e56203"
+        },
+        {
+          "number": 7,
+          "title": "Deployment with Replicas",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "790c64910cc6e00fb97aab91902ac25cef7ea156f90b7fcf2d3ddbc8636e4120"
+        },
+        {
+          "number": 8,
+          "title": "Scale Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "fc2ebb16f5fe3e89785278809e61d96bdade755515947c7731d738af40bd6dd2"
+        },
+        {
+          "number": 9,
+          "title": "Horizontal Pod Autoscaler",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "394b96d71720d8e86585ace100d1074bd2e932c48e089c371cce08e0cfde3d0f"
+        },
+        {
+          "number": 10,
+          "title": "Deployment Rollout Pause and Resume",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bd3869aec8ba16af297af57417e5517fdabf801e1847e374c22557a6dc7ece5e"
+        },
+        {
+          "number": 11,
+          "title": "Job with Parallelism",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "768a9b09a608d4db6dcfe3b00f5083b453a1c0fbd9d691db31a77e411f59b58b"
+        },
+        {
+          "number": 12,
+          "title": "Job with Active Deadline",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "334af315dece90e8dcc6d03e7d2c4c19a6f43427bfad99beace12acc3ffa37b4"
+        },
+        {
+          "number": 13,
+          "title": "CronJob with Starting Deadline",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "2fe38473329c61c049d7078c77575a2ca07c72e2ef79692836972e41ef78b9a7"
+        },
+        {
+          "number": 14,
+          "title": "Create Job from CronJob",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "44df0a438c3f43354346a0ca9a7c7c87cc1c03e38106ced9bf3adf51d23b6702"
+        },
+        {
+          "number": 15,
+          "title": "ConfigMap from File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e08f69b34da0eceab9238f5a537da9c99df0d56f45ced2ccfbe72d292031e509"
+        },
+        {
+          "number": 16,
+          "title": "ConfigMap with envFrom",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d5cf767785a79d549dc66c1432d90fa6c880ebe667051c44d53b19e291cf4420"
+        },
+        {
+          "number": 17,
+          "title": "Secret from File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "2a344ebed12bf65d6e2e62eaf2a1a6aec144105b0ef8f8b60e51638b80c301a8"
+        },
+        {
+          "number": 18,
+          "title": "Secret as Environment Variable",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e6d72a4659ff9de13338528a97a90b72e9483870d24d020921bf7bb5cccccfe5"
+        },
+        {
+          "number": 19,
+          "title": "ServiceAccount and Pod",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "f41154356014157cdbad9ef257e82c5f1bc4d832898c1d4cecda30b50dc5a9d2"
+        },
+        {
+          "number": 20,
+          "title": "Copy File from Pod",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "4e937874c12e54e3269bbb44d6c717e5731c5b9bea5a45c91395b5cd7f44b30f"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 8,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation8",
+      "sourceCredit": "dgkanatsios",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 104,
+      "parsedPoints": 104,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Services and Networking": 27,
+        "Application Observability and Maintenance": 10,
+        "Application Environment, Configuration and Security": 28,
+        "Application Design and Build": 20,
+        "Application Deployment": 19
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Service ClusterIP and Endpoints",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "880f1a465865408f35c37cfbdadf3b5032359d4682ab41783e280736c4ed76bf"
+        },
+        {
+          "number": 2,
+          "title": "Convert Service to NodePort",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "1ec067b86c377af6a766bb5cb8532e690266561e580178f4a9eb325a78395d18"
+        },
+        {
+          "number": 3,
+          "title": "Deployment with Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "613882cd2c3e8dc22b89ce28861c3288f5f457d19e844d13bb6b57316f47bf18"
+        },
+        {
+          "number": 4,
+          "title": "Readiness Probe HTTP",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "bef0bac38d46c7a0df665b2c8594317b3bc6e04abb17bc0f3ba87fc6ac59aa45"
+        },
+        {
+          "number": 5,
+          "title": "Liveness Probe with Delay",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "96ec134ed03dc2354b98d09746d8d03ee47da06c398cd17b2078423444a0f83e"
+        },
+        {
+          "number": 6,
+          "title": "LimitRange for Namespace",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "9795707989a100095a135aa0bd84f86f9b64918c41049c4b32ab0bd11f98df41"
+        },
+        {
+          "number": 7,
+          "title": "ResourceQuota with Requests and Limits",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "478587373e087e78fa8f66ccf58c3ea2c691344b677c5cef342ffb6c60bf32d7"
+        },
+        {
+          "number": 8,
+          "title": "Pod within ResourceQuota",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "6bd39e83a56f7f5dcb05731112a7e1488cda885963e5b9c2f0ec90a852cbc0c7"
+        },
+        {
+          "number": 9,
+          "title": "Security Context with Capabilities",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "ec764d78397b1c9905cc74d76096e20ee1520685e45a0596e1b93b8a4b7ec0c1"
+        },
+        {
+          "number": 10,
+          "title": "Shared Volume Between Containers",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "993d30e8f5d7a9486022a42a2fa6c9af40d992259debc8e38c9b7cb72a1a12bd"
+        },
+        {
+          "number": 11,
+          "title": "Annotations",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "fb5b8225348c48d513a4ca7b32e33b4dc13d1056584426ade35fd6c2b14471a2"
+        },
+        {
+          "number": 12,
+          "title": "Labels Selection",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "579f755ccee004170b5d5b2900d8fe797fd1ed76661e5e6fa9a2e770eaae6c1c"
+        },
+        {
+          "number": 13,
+          "title": "Helm Add Repository",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "84e945f416b0a7575aae178992c436027835701c93f910c0c5b613bc9306fef7"
+        },
+        {
+          "number": 14,
+          "title": "Helm Show Values",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "7432247c5e1deaf521722c00546cd228fdafab2eba88807c278fe5e89033902d"
+        },
+        {
+          "number": 15,
+          "title": "Helm List Releases",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "93697640e59847ebe62acc5fe7ffaf92e440d7c138d57ecb911a83829425aae8"
+        },
+        {
+          "number": 16,
+          "title": "Canary Deployment Setup",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "75fd6ecd1255b1642897bd34b5997fbbb72c3d4998d528aa551557c966827717"
+        },
+        {
+          "number": 17,
+          "title": "emptyDir Volume for Data Sharing",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3da48f55b9d2384012cd782a2c27a8d24a98955cc4594992876ce64ba7af80ab"
+        },
+        {
+          "number": 18,
+          "title": "Pod DNS Resolution",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "8e9106e325eab0e1f0ff7d3b0b617f083480e73b8c517a205cb7860be0cc57e9"
+        },
+        {
+          "number": 19,
+          "title": "Network Policy Allow Specific Label",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c61d7106efe7e0a594c435839cd02a53e5c846e2f9f66b749f28caaa7db83feb"
+        },
+        {
+          "number": 20,
+          "title": "Generate API Token for ServiceAccount",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c43c33604277431d7a5c3ae8558ac5f8e9fea8d51cc47a397f1548f16bd13fc8"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 9,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation9",
+      "sourceCredit": "dgkanatsios",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 99,
+      "parsedPoints": 99,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Deployment": 31,
+        "Application Design and Build": 36,
+        "Application Observability and Maintenance": 27,
+        "Application Environment, Configuration and Security": 5
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Helm Create Chart",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e9fb611effc77b8c8adf8bde30960e1f19d69822d068dadde392ec8fa66e7af6"
+        },
+        {
+          "number": 2,
+          "title": "Helm Install with Custom Values",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "62e78ad8426866d02aebda8630e72c335b4dfe248e315a35897f179301bbf513"
+        },
+        {
+          "number": 3,
+          "title": "Helm Upgrade Release",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3924b792f50f02ba0446508af012f801e0c325d947e3229c51cb2aa7c07cf36c"
+        },
+        {
+          "number": 4,
+          "title": "Helm Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "5700026c900eda38c9f480633d1766d8419a801003162b3ddab4d5c48defcac9"
+        },
+        {
+          "number": 5,
+          "title": "PersistentVolume Creation",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "2bfd77f3f36c146b5eafe1696cd00ad2c0ba58d66f1ffdf60e83d85d02595bee"
+        },
+        {
+          "number": 6,
+          "title": "PersistentVolumeClaim",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "aa1e86fda702cb6f169eb6948651c410d7ee97a177aa2f0ecc59953e5a786c21"
+        },
+        {
+          "number": 7,
+          "title": "Pod with PVC",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "346949cbf7e61a31946b1bed9b0240c2c0d9e09f238e5456dc4f495433773611"
+        },
+        {
+          "number": 8,
+          "title": "Pod with nodeName",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d0653909a3cb55ec6cd03e0e906a684c1046c2c7aaae3045940eeb7141aacd10"
+        },
+        {
+          "number": 9,
+          "title": "Pod Lifecycle - Echo and Exit",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "4110bd6b927b50527e77b444f0f0588adea5e9c657531086d501efddf739cdad"
+        },
+        {
+          "number": 10,
+          "title": "Get Pod YAML",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "5aae52bf2582c44410dccbc690ccddabb4a35460d5b380d4c82228fdc944bc38"
+        },
+        {
+          "number": 11,
+          "title": "Describe Pod and Find Events",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "753dde8513c5f1fb7bc149271505a82f0bc7b30569f4e67db50befd13fc93959"
+        },
+        {
+          "number": 12,
+          "title": "Execute Command in Pod",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "db13448f1f06242a23245efda832b17465c56c7f9179876c84dc63b17d5a4dfd"
+        },
+        {
+          "number": 13,
+          "title": "Get Previous Container Logs",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "accf5e29126319309825e6aa60ad5702eec9a666ed63859417ae51f449884794"
+        },
+        {
+          "number": 14,
+          "title": "Top Nodes",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "eff8b2abb7984d9122d50a0a2568a462e7404694fc46be66c70349fa3ec1c941"
+        },
+        {
+          "number": 15,
+          "title": "ConfigMap from .env File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "9fc90a0d7c149d9ca0875c6d9d7f00c7e1a3ee15b3a0bdc4daea51f349cffeb1"
+        },
+        {
+          "number": 16,
+          "title": "Deployment Rollout to Specific Revision",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "397dcd8ddf92bbaa164f24c395e731e918b0eb641c2022c8c21452651335385c"
+        },
+        {
+          "number": 17,
+          "title": "Check Rollout History Details",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "a391fce0e4f929451b94f620903c6f26da6f8730f5e2458ca203a219ff94ae8c"
+        },
+        {
+          "number": 18,
+          "title": "Job with Perl Image",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "1c7ece595ea9010a464dc0b4659041e8fb1561543e5a9e6f1e1048f899698926"
+        },
+        {
+          "number": 19,
+          "title": "Multi-Container Pod with Shared Volume",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a539509ffdec4a0b8997c312492204ccb8bb130714c2da75cbc510950f628069"
+        },
+        {
+          "number": 20,
+          "title": "Resource Utilization of Pods",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "0fdbeda47aeecbda5349bae616400deef8b3cb7772d704e7eb9ce22aabfbbd02"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 10,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation10",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 102,
+      "parsedPoints": 102,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Environment, Configuration and Security": 32,
+        "Services and Networking": 25,
+        "Application Design and Build": 20,
+        "Application Deployment": 16,
+        "Application Observability and Maintenance": 9
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Secrets & Environment Variables",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "4012a1ca415cbdf4213981b8ea0dd094f52e4ba7e38d2ae364879201592bb07d"
+        },
+        {
+          "number": 2,
+          "title": "Fix a Broken Ingress",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "09134cbba5c9078abddd1c3d7e1592a5eeabf8b28ac7b29183010ea82e1cecaf"
+        },
+        {
+          "number": 3,
+          "title": "Create a New Ingress",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3f565c2d51d4f46699a65eee66c5f31ff3b1689787312ab6ca3192a9495e85c8"
+        },
+        {
+          "number": 4,
+          "title": "NetworkPolicy \u2014 Label Pods for Communication",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "3f30e42e6af45d899ea2a51fd1f18e9b1ce7acdc64ec5269da98ea98438471c8"
+        },
+        {
+          "number": 5,
+          "title": "Resource Requests and Limits",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "2916bccae3b36b6a1383bec4541a05e1589b42094fba199a9d1aff9e4bc3c62e"
+        },
+        {
+          "number": 6,
+          "title": "Fix ResourceQuota Issue",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "324716dfb53e243f1b5f318c7474e141198cf685b186472828af869691c78297"
+        },
+        {
+          "number": 7,
+          "title": "Docker Image Build and Save",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "36a24e6e9f3e950fbb9b66dd19109d0938199cbce41aad77ebd23c0c24d49cc7"
+        },
+        {
+          "number": 8,
+          "title": "Canary Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "3542ff118990cda48d7bae5d8bf581977409daa28a1528dcdf24937934ac988b"
+        },
+        {
+          "number": 9,
+          "title": "Fix Service Selector Mismatch",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "baf3fed2d3b521b8ff906ebe30e3d816f6d87d59afb7f887c744cde8793741ed"
+        },
+        {
+          "number": 10,
+          "title": "CronJob with Proper Exit",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "01f9f2c7f59894f363fb8bd8877aff6f72ba9c7c6031eba52c4dacfe5d68d0e2"
+        },
+        {
+          "number": 11,
+          "title": "SecurityContext \u2014 Merge Settings",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "07c41719538a4a8f30109cedc28eb49b5443e3f9cf8abeb69fda5e2afe83391d"
+        },
+        {
+          "number": 12,
+          "title": "RBAC \u2014 Fix Forbidden Error",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "9cd91fffa6891a144a73d94c4817597685d32f2502b37c1ada91cef54d371b4f"
+        },
+        {
+          "number": 13,
+          "title": "Deployment Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c59417557278a7b516d07a30e2f81d73e449f26233d931b82dfb8e0e675212f5"
+        },
+        {
+          "number": 14,
+          "title": "Fix Deprecated API Version",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "507c8295ca5c30bd557667d030e108f0415e3bbb4e70e3c682b9c3d6461ddad1"
+        },
+        {
+          "number": 15,
+          "title": "Troubleshoot Failing Deployment",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "dc4ce277bab78d76ffda936945927517999190182e2d487ec9e5c02a05e1e8b4"
+        },
+        {
+          "number": 16,
+          "title": "ConfigMap as Environment Variables",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "4b01ca19021004799ca3078e056b934367e0c8d716d27b6b0ab86f517b87f041"
+        },
+        {
+          "number": 17,
+          "title": "Create ClusterIP Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "23bb491ecba3b16bd67b18c4a782112ffcfce405c25cb692574debc03ef913ed"
+        },
+        {
+          "number": 18,
+          "title": "Job with Completions and Parallelism",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "52681ce3db09f1dc44876effcb2d31c45ff625b087a1452656384655c1968ffe"
+        },
+        {
+          "number": 19,
+          "title": "Deployment Rolling Update Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "8ff4d4926ef76951205c54ac15dcf4c26898d5177a51a97f88828453e10272d5"
+        },
+        {
+          "number": 20,
+          "title": "Multi-container Pod with Shared Volume",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c1418b77a2ae3a85b6059abcd044003150d67273efe5cd600a908be4cba2485f"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation10/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation10/exam.conf.review.txt",
+          "sha256": "7dae3158e03ed1a1c63a1a30fb2a90eb379c38a8cc6d98676ec5a5ede3d8bce8",
+          "bytes": 1148
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/namespaces.yaml",
+          "sha256": "26568a9104118ea4e3be794588227ffabef94eca857d5540c45ea3e2f0d6fbe4",
+          "bytes": 679
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q01-webapp-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q01-webapp-pod.yaml",
+          "sha256": "f11b9645edc68aab19cb3719f7be831e866b3e50e05a681686e3261c63470d48",
+          "bytes": 366
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q02-broken-ingress.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q02-broken-ingress.yaml",
+          "sha256": "740c59ae3b9cf72102e3f1c868c28d2407f13824c8cff9a63a115a25b7b476d6",
+          "bytes": 1037
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q03-api-server.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q03-api-server.yaml",
+          "sha256": "0a32a3330c1378ec92e1303313e9ee6918de7463daac43b68d943d0eadff1dde",
+          "bytes": 588
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q04-networkpolicy.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q04-networkpolicy.yaml",
+          "sha256": "123c749d9723f90d27826c22acaabb6416f76ead817ee4d362433d7a20138e7e",
+          "bytes": 1747
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q05-compute-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q05-compute-app.yaml",
+          "sha256": "008370b60839e4671f9f4b81237bd52148d7d66ba715928e601f538fcc208d47",
+          "bytes": 425
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q06-quota-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q06-quota-app.yaml",
+          "sha256": "d373a5d069474c1f03bf5920b64f49ebb6c9b02cc21c665f153f72580c07b4c0",
+          "bytes": 823
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q08-canary-base.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q08-canary-base.yaml",
+          "sha256": "6827918e45b5989d705037dbfac0e4cd9f2d7e2bd5f2096debad720f48722e7b",
+          "bytes": 603
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q09-service-mismatch.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q09-service-mismatch.yaml",
+          "sha256": "da7397f040d5daafa8d85cb759146095ead30d8e7b1627f2445f12feb6f81d58",
+          "bytes": 658
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q11-secure-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q11-secure-app.yaml",
+          "sha256": "2eeaa0ca230f2d42908ba418352fb1a84fdf3dcc2d8bd852f2f74aa6375e0c82",
+          "bytes": 858
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q12-rbac-setup.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q12-rbac-setup.yaml",
+          "sha256": "b8caa827b975745078ddda3c6fde7fc94b499ac25066304ddb0e6a07970ea19b",
+          "bytes": 761
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q13-web-server.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q13-web-server.yaml",
+          "sha256": "f2700e4f3fce2e835214d3d97d720425ddcc91caf0e109b9ad9cfb69b8844f28",
+          "bytes": 409
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q15-health-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q15-health-app.yaml",
+          "sha256": "24e0419fa8179a0227fb9accd80a9e2fdfb851fe9ca2805d5c076d71921ae7f6",
+          "bytes": 596
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q17-backend-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q17-backend-app.yaml",
+          "sha256": "a076bc32f075c98e21e9be3b63fbdb3f28bfca426ac3bc7040aefb43ab1cf0e6",
+          "bytes": 408
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/manifests/setup/q19-rolling-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/manifests/setup/q19-rolling-app.yaml",
+          "sha256": "5bfe29a7d33428382dc7bc0ec7b7af374a7870a822129195462db2e378a7eeb9",
+          "bytes": 429
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/post-setup.sh",
+          "localPath": "imports/review/V21B-ckad/simulation10/post-setup.sh.review.txt",
+          "sha256": "68da46f101cc72b45a340c825f8d893eb15cf7538b7845b58218ddbe6c3d27e2",
+          "bytes": 1280
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation10/questions.md",
+          "sha256": "5f407253993c753f5cb04c66a1e08e8bec74c8e7d9a2c640610512507b48bd6b",
+          "bytes": 14994
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation10/scoring-functions.sh.review.txt",
+          "sha256": "41737da010325877a5a9e70322b9c39ade1296f7b823c91c23d0f05915f6bbbf",
+          "bytes": 33730
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation10/solutions.md",
+          "sha256": "e8e84beeb987c58730866d26bfa65957f12f24d8eec6ec49273b403cc7409b91",
+          "bytes": 13623
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/templates/q07-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation10/templates/q07-image/Dockerfile",
+          "sha256": "f022fb719bd50e726ca920528045e6f38f049b6ca37732f604a31306ea56c7ae",
+          "bytes": 203
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/templates/q07-image/index.html",
+          "localPath": "imports/review/V21B-ckad/simulation10/templates/q07-image/index.html",
+          "sha256": "a6a732c545303619d95acce19402fc45d8eb41653cd37c6e66c1f91feb0493fa",
+          "bytes": 102
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/templates/q14-broken-deploy.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/templates/q14-broken-deploy.yaml",
+          "sha256": "463c067d29590ffdfc2d157cb6b2bc9aa8e36df3d67bc6801d1352ca3d7aaf0b",
+          "bytes": 438
+        },
+        {
+          "sourcePath": "exams/ckad-simulation10/templates/q20-sidecar-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation10/templates/q20-sidecar-pod.yaml",
+          "sha256": "ab56be4548c35b1c2daa0f911f4291062c4472a0a809e4df327dc02e28f759d0",
+          "bytes": 643
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 11,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation11",
+      "sourceCredit": "Repository author/contributors; no separate credit in roster",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 104,
+      "parsedPoints": 104,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 22,
+        "Application Deployment": 24,
+        "Application Observability and Maintenance": 14,
+        "Application Environment, Configuration and Security": 28,
+        "Services and Networking": 16
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Build Container Image and Save as Tarball (6 points)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "ad6511dc39bf3e613f3409318dc26b29d4c8a2787df3230d43f34edcd7ad2273"
+        },
+        {
+          "number": 2,
+          "title": "Create Deployment with Labels and Annotations (4 points)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "fb723ea7595579e464b77c10ad3acc3d8aca30ff0b98291ce1d936ae59587083"
+        },
+        {
+          "number": 3,
+          "title": "Sidecar Container with Shared Volume (6 points)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8254ac7c8e7fb917037ad8ec9dd569f3db1031c074b53743e1345f939d1e3b2f"
+        },
+        {
+          "number": 4,
+          "title": "Create PVC and Mount in Pod (6 points)",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "1ad685a163b90e46d8047d970abee26a66ee5c1c4e3cfefe971a3def45131495"
+        },
+        {
+          "number": 5,
+          "title": "Blue/Green Deployment (8 points)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "1736391bd7fcd6da842307a762d1f1bc4796ec268b1de2f20c02ee33bf53bf2e"
+        },
+        {
+          "number": 6,
+          "title": "Configure Rolling Update Strategy (6 points)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c9ae8dca546b45bfe94b410490f4f75fe79092437d295256a90a8d647c0dc2a9"
+        },
+        {
+          "number": 7,
+          "title": "Deploy with Kustomize (6 points)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "37002fd27a483714e10f84240f6eba641f7308dbb9b3723e242ac9b08e4faef5"
+        },
+        {
+          "number": 8,
+          "title": "Helm Upgrade with Custom Values (4 points)",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "8290ba9e4896f61e60bf9b7aef2906b95ee0a80891922ae824faa76edc6ef909"
+        },
+        {
+          "number": 9,
+          "title": "Add Startup Probe (4 points)",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "38bfe9abfbb8c53b109c1f89743f1a79442a1637791cdd74ec1d9d0854fecfe8"
+        },
+        {
+          "number": 10,
+          "title": "Troubleshoot Pending Pod (6 points)",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5a51c274fa9c863b342a742cdf7f27cca836f96bdff65fb90e30daaafd8b581b"
+        },
+        {
+          "number": 11,
+          "title": "Extract Logs from Multi-container Pod (4 points)",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "87f98ad0e163d7b39ce277c91244e29cfc199c5e85a53042fbd41866d2248b42"
+        },
+        {
+          "number": 12,
+          "title": "Discover and Use Custom Resource Definition (6 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4192915e4da3e6a41812a11e42f6606077ed23a6d42866bc71cfdecb585b8e72"
+        },
+        {
+          "number": 13,
+          "title": "Create TLS Secret (4 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "8a0bddbb9737410b18be66970db076082d53160e75b5f9d01274fab207d74fed"
+        },
+        {
+          "number": 14,
+          "title": "Harden Deployment with SecurityContext (4 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "48f48515f8fde98868c1df7948142e30d084c45483cb2b05511b9c8d71362695"
+        },
+        {
+          "number": 15,
+          "title": "ServiceAccount with RBAC and Verification (6 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c535f2414e87992b407a2e798e62309dbf678527f6e94aa1e3d2991abd1bebb7"
+        },
+        {
+          "number": 16,
+          "title": "ConfigMap from env-file (4 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "d39b1b3957a75567125fe6385409b01a5691546f4b3dffe0c928cf3edc6cc975"
+        },
+        {
+          "number": 17,
+          "title": "Create docker-registry Secret (4 points)",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "4562b2eac2903692c4a503357bb305973f1cd8ec6d08851ff80dfc26e1d15760"
+        },
+        {
+          "number": 18,
+          "title": "NetworkPolicy with ipBlock (6 points)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b276e8c64b1d27468756de24ea657bab4830cce387a80ba527e9b05a19851bee"
+        },
+        {
+          "number": 19,
+          "title": "Ingress with TLS Termination (6 points)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "39701265ed00e2da527f3c5bf76a38ae7f6b4668cc84179ea60dc462a516a30d"
+        },
+        {
+          "number": 20,
+          "title": "Fix Service and Verify DNS Resolution (4 points)",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "8f74a911d41eeae67d204e82f7630fdd03b5f6d6df10196344f68acee2b52df0"
+        }
+      ],
+      "files": [
+        {
+          "sourcePath": "exams/ckad-simulation11/exam.conf",
+          "localPath": "imports/review/V21B-ckad/simulation11/exam.conf.review.txt",
+          "sha256": "33e9df000c4c9f151f3203844a87e9f2a544a3212e3ad8f7af7c8f67a37a983f",
+          "bytes": 1168
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/namespaces.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/namespaces.yaml",
+          "sha256": "771ff0d2c0d08e9c90a856d11f16d93765b67a0ad5eb6d51132191cc09503e24",
+          "bytes": 673
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q10-stuck-pod.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q10-stuck-pod.yaml",
+          "sha256": "24faf70fda76e9e84a2711e9caa10b211954b85c7766dea879456068f1660963",
+          "bytes": 283
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q11-multi-logger.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q11-multi-logger.yaml",
+          "sha256": "08ee46fd20bc44d3ff1b953e9b2729d86cb4fa79153b6a20b464a7cef63ec41a",
+          "bytes": 567
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q12-crd.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q12-crd.yaml",
+          "sha256": "5b905e0a7db04394a96330e8781b3bf099ac634af9f966730e0f33809d498373",
+          "bytes": 724
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q14-hardened-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q14-hardened-app.yaml",
+          "sha256": "fcb2d271d324dc945e82d5ed7490cbbbd4c0bc5746b895399c4d8fc289188b6d",
+          "bytes": 438
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q18-api-pods.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q18-api-pods.yaml",
+          "sha256": "13d5647ca75e7793e1fd9270a063111cc0655aac1d80a6594f7f19f1f040bddf",
+          "bytes": 463
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q19-secure-web.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q19-secure-web.yaml",
+          "sha256": "602c346726ff7a886ed2c5c733302eed97bf59fb46a0d86070cf22967fc631a3",
+          "bytes": 623
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q20-dns-broken.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q20-dns-broken.yaml",
+          "sha256": "4b14660044d5f05e7f5f2f22a4d3a2461125f42a62f3fce6be8f91701f03a01f",
+          "bytes": 616
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q4-pv.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q4-pv.yaml",
+          "sha256": "38a23823ce6ab5c306a6b9b9b5ebd9a487c4191b47013406f48bb253ab812290",
+          "bytes": 297
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q5-blue-green.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q5-blue-green.yaml",
+          "sha256": "26c8e32fe8fb3faa31f1ad6ec071c8960f481be23dbf896ef15bf07809b5ecf0",
+          "bytes": 661
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q6-api-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q6-api-app.yaml",
+          "sha256": "de3dbc0d4db2b4bf04717622ded51ff11e0443246620bab17f9a1d2e782c77f2",
+          "bytes": 421
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/manifests/setup/q9-slow-app.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/manifests/setup/q9-slow-app.yaml",
+          "sha256": "467b35164c4adb9286c34f679118683904d78b5a203a7cd4a8049e9ddd79666c",
+          "bytes": 415
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/post-setup.sh",
+          "localPath": "imports/review/V21B-ckad/simulation11/post-setup.sh.review.txt",
+          "sha256": "f0c823b0edf32ea7aa38ab332b5c3f166b17fea1c3371a3d3a4d7460c571c30a",
+          "bytes": 2044
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/questions.md",
+          "localPath": "imports/review/V21B-ckad/simulation11/questions.md",
+          "sha256": "9a8c7e207348d3fa8706ac942adcfd5313b16b07ae4ce215666ed11a064f13ce",
+          "bytes": 19672
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/scoring-functions.sh",
+          "localPath": "imports/review/V21B-ckad/simulation11/scoring-functions.sh.review.txt",
+          "sha256": "db58265bebc1fe921cf8a44dcc3c124a7265d4bae81c81babfe34d73658cb9e2",
+          "bytes": 31377
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/solutions.md",
+          "localPath": "imports/review/V21B-ckad/simulation11/solutions.md",
+          "sha256": "2c5347386bedf93e1da305889be3cf0e1f97116e63b0d22c4927df711bf2060a",
+          "bytes": 12040
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/templates/q1-image/Dockerfile",
+          "localPath": "imports/review/V21B-ckad/simulation11/templates/q1-image/Dockerfile",
+          "sha256": "ea8744685c13855dc8f358dfdfccea36c9c696f428ceda4c53a9083d45edba50",
+          "bytes": 117
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/templates/q1-image/index.html",
+          "localPath": "imports/review/V21B-ckad/simulation11/templates/q1-image/index.html",
+          "sha256": "384f3bdc622650cedf853941e5bd620917247dc2dde4646a5297fdec1fa5c50e",
+          "bytes": 117
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/templates/q16-app.env",
+          "localPath": "imports/review/V21B-ckad/simulation11/templates/q16-app.env",
+          "sha256": "0dfb75832518de44f5a72f468ea36abdfac1c5c54d615d9e2b8b92ccba9e727c",
+          "bytes": 110
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/templates/q7-deployment.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/templates/q7-deployment.yaml",
+          "sha256": "56b5ca93afc8cfad747e4288adf7adc2a5311443c92c95695b59f78ac4857d60",
+          "bytes": 329
+        },
+        {
+          "sourcePath": "exams/ckad-simulation11/templates/q7-service.yaml",
+          "localPath": "imports/review/V21B-ckad/simulation11/templates/q7-service.yaml",
+          "sha256": "5c9c4a31503f50124a38095806b91f971a2114636d9dd6968d4db4580f2fac3f",
+          "bytes": 151
+        }
+      ],
+      "activation": "review-only snapshot; not executed; complete source set kept, current Kubernetes compatibility and grading require isolated tests",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 12,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation12",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 108,
+      "parsedPoints": 108,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 17,
+        "Application Environment, Configuration and Security": 32,
+        "Application Deployment": 21,
+        "Application Observability and Maintenance": 16,
+        "Services and Networking": 22
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Image Save and Load",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4b3224226aac442590e82b6141adff4fbdeebe0f4b193b920931214a8cf5afc3"
+        },
+        {
+          "number": 2,
+          "title": "ConfigMap Update Needs a Restart",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "abc08b1d2d6668e704493d1dc5490c8f4b5f8c0e2f89eb3890f9d52a832a886e"
+        },
+        {
+          "number": 3,
+          "title": "CronJob with Manual Trigger",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3b1ce1ea3da48a1184df9c7072653417a1be69f621b27b69d342f08b15292856"
+        },
+        {
+          "number": 4,
+          "title": "Log Streaming Sidecar",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "601defecb88d680829bbcfc940d965116aae9311136e99ab4f86abec37d817ee"
+        },
+        {
+          "number": 5,
+          "title": "Helm Release Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "da8c3c976dee8bcf1bd653b21a616a3368391ffcf665962ec52861e9a2866dbe"
+        },
+        {
+          "number": 6,
+          "title": "Rolling Update Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "f3adc29a25fee563b3f4163bdac6b8d1c53968aef23f4517c2e8a8f75a7d409c"
+        },
+        {
+          "number": 7,
+          "title": "Paused Rollout",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c00654059425de85607666f3dee8e08fa63367ff321e423291ce3b183f7b1c44"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize JSON Patch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "3a92938e1f3d62317258a2715c8921654b59289febb809031f55fd97ae78b234"
+        },
+        {
+          "number": 9,
+          "title": "Fix a Failing Pod",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "21c25ca7992e1c22983bc53a1c61965f926fd822bacdfe298e7deb0e9909eb64"
+        },
+        {
+          "number": 10,
+          "title": "Top CPU Consumer",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "75fc9c90275cfbfbe6a5ab3c61c1db9001396f7fbf071557f16a32c43d8a9ae0"
+        },
+        {
+          "number": 11,
+          "title": "Broken Deployment Manifest",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "58d42d63d5e2affe837f1627edbbaa1ce2d3de8d6d8652c5b79378a7a171b21c"
+        },
+        {
+          "number": 12,
+          "title": "Read a Mounted Secret",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8707e144cb63d3f7be3d39d4acc6d7b391cf2d8b7b811994db35ce6db22ee9ab"
+        },
+        {
+          "number": 13,
+          "title": "Container Capabilities",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "e6452e0cf7e930c21132e6263ae110e9384a0da1f0e17ce5af8925770836085b"
+        },
+        {
+          "number": 14,
+          "title": "Hardened Pod Security Context",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5e95a4e3c78a5f1a97435dcc06bbc332dd13e2ead43b02704562cc9cb86353b4"
+        },
+        {
+          "number": 15,
+          "title": "Rotate a Mounted Secret",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "31102a8682dd60240d644def7047ba11dd284a64613c5c7f4125bf1f1ceafcee"
+        },
+        {
+          "number": 16,
+          "title": "ResourceQuota",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "de3bd6900e3faef11bb23566b01c0a500b2440509a8171da8fe2caa3baf10248"
+        },
+        {
+          "number": 17,
+          "title": "Restrict Ingress with a NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "b9b7e7f40dc8b19b23bd870034e491b1cc9414c6572949204c5e92bb61bd626a"
+        },
+        {
+          "number": 18,
+          "title": "Path-Based Ingress",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "9926db2d87202bcf906b706b22f72ab7f053809dd18048ec37f8b8a88bd6f18b"
+        },
+        {
+          "number": 19,
+          "title": "ExternalName Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "7e9bbab0ff035f7eb596304a404306eb18663d3bd4fd3f781ee2ead2b9cf58eb"
+        },
+        {
+          "number": 20,
+          "title": "Canary Deployment",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "87b583b77ceaaff1f7d8cd299610cd4394d4ebccea4876e3fb9ec2d59f90c774"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 13,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation13",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 110,
+      "parsedPoints": 110,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 22,
+        "Application Deployment": 22,
+        "Application Observability and Maintenance": 16,
+        "Application Environment, Configuration and Security": 27,
+        "Services and Networking": 23
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Docker Image Build and Push",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "ed6b2cd2e6f788832eb8f38319a6afd64d913379fdc25e8c94a196d4c57abb4a"
+        },
+        {
+          "number": 2,
+          "title": "Sidecar Logging Container",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "640c76389bb939fa6530319805c3bb2ea7e6e4aa20919f72fb042c2fb1a31473"
+        },
+        {
+          "number": 3,
+          "title": "Batch Job Processing",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "ca53d984363c022949e767a13ff2c944f650c9cb914b2544040e0e72c369d27f"
+        },
+        {
+          "number": 4,
+          "title": "Fix Deployment CrashLoopBackOff",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "14688ad3ee1ef703daea02d4735ac36f1246fccc622a58f2fe4f55679ea671e1"
+        },
+        {
+          "number": 5,
+          "title": "Helm Release Upgrade",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "dab8cdd0ba575d94e349b0ff66209b4b07a80160a4e61d56750c71151ba41a78"
+        },
+        {
+          "number": 6,
+          "title": "Rolling Update Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e352d362a0959b4f191da2e2bbe945b6931ceeae370d67becbb9bb308b9553ee"
+        },
+        {
+          "number": 7,
+          "title": "Blue-Green Deployment Switch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7420fce06d74f30b6cfa583f9f24b1a89c00b3aa13f09b675c783b353b5e30d3"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Apply",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "cbbf21d0e154a445709439367de3d64ec63d20c6f3521be0fba887ad3d3e0925"
+        },
+        {
+          "number": 9,
+          "title": "OOMKilled Pod Troubleshooting",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c7514cb8f562fef6c0a828439dad335fda0e0a76a0a8fa11aca49bbadfee39a1"
+        },
+        {
+          "number": 10,
+          "title": "Top Memory-Consuming Pods",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "f40100637190ca1f3a90d2bc08164495035f753d856ff1787fc61d46b28d18c3"
+        },
+        {
+          "number": 11,
+          "title": "Liveness and Readiness Probes",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "ceec3b944676f629752c3eec0b939923480a04e8793750dec4400d369a472171"
+        },
+        {
+          "number": 12,
+          "title": "Secret from File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7a4f0edf91d653fe6a401b0d82e32fc34692347b26cf5f4cbd5122e0c06fddd5"
+        },
+        {
+          "number": 13,
+          "title": "Role and RoleBinding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "368a6e225ae93434bd3a135d03fe3cbe3c17e2c1f2e852e4a83946b0be89d9c5"
+        },
+        {
+          "number": 14,
+          "title": "Pod with Volume and SecurityContext",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "01a852e3eeb7ffcd81a2705e45a81aed51c91183df969fb3a8d1becaa8182199"
+        },
+        {
+          "number": 15,
+          "title": "LimitRange Configuration",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c75e9273fb97e02e3a6b7b0f5dc4da9395c0c268f65522a8ea99a3a6380690c2"
+        },
+        {
+          "number": 16,
+          "title": "Disable Default ServiceAccount Automount",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "768b7628996dfd641f7c9c8a397fd4105990ea8c6fafa35e1178ead00bff674d"
+        },
+        {
+          "number": 17,
+          "title": "Egress NetworkPolicy for DNS",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "20a55f5dc0bffddf1931398389f8015702e93af2b4dd4f5da07ed33bdc5cd152"
+        },
+        {
+          "number": 18,
+          "title": "Ingress with Path Routing",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7e5822a8639cb55809ddb8136c26c2fcae1c298979ef2d25ed38c52ce8f116cc"
+        },
+        {
+          "number": 19,
+          "title": "Headless Service for StatefulSet",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "cb917067bec667b80f152e3e10c1a16df60beb0a86c61286f7a2101ee28c2bee"
+        },
+        {
+          "number": 20,
+          "title": "Debug Service Connectivity",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bf17448cc86fd8d9ce0af68c374d2dd8c61953aba5ff8fad94751224ee8b1ab0"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 14,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation14",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 112,
+      "parsedPoints": 112,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 22,
+        "Application Deployment": 23,
+        "Application Observability and Maintenance": 17,
+        "Application Environment, Configuration and Security": 28,
+        "Services and Networking": 22
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Container Image with Healthcheck",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "764c2266b472a05d77850006dde3e4d7449a24435f6ddbd8e94a4c1b26dab69c"
+        },
+        {
+          "number": 2,
+          "title": "Sidecar Logging and Filtering",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "917a7d4b771f2fcae8f0c033c06875967fcc8242df36c6f63530705488236a42"
+        },
+        {
+          "number": 3,
+          "title": "Advanced CronJob",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c832c0f57082b664d69a813570c2a4fed96d77d93087a0d0171f6473f8c590fc"
+        },
+        {
+          "number": 4,
+          "title": "Init Container Dependency",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "dbbde7bd90b8d5f0d84e30d553e0f13d2328674882c0eb4c0018ede975a2f838"
+        },
+        {
+          "number": 5,
+          "title": "Helm Template Overrides",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "cbe4aa2e879e6d6a5387ea63cec8f91c75ab598c9c51198801ebb11a68ed94a9"
+        },
+        {
+          "number": 6,
+          "title": "Deployment Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "977f108ddb672ba00f8af0e1af73725154922c24185fbc97802bd2b94e5a5ed3"
+        },
+        {
+          "number": 7,
+          "title": "Canary Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "e2f40d2438b5c52495b843242b80777a4440d3875caf5fe9b0680f588f86c77f"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Strategic Merge Patch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "cb057a7f1b42e0432d2528c136cdf9d36c17467e858491f3cd4debd901ccac20"
+        },
+        {
+          "number": 9,
+          "title": "Troubleshoot CrashLoopBackOff",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "2018ac03b786dde2bf1c74bdaaaf766d697bb5d258d3830f63d640cb142d543f"
+        },
+        {
+          "number": 10,
+          "title": "Kubectl Events",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d51de30fcb221db2433563715b9f020eac2814b9a48b005814d466cac8f3e791"
+        },
+        {
+          "number": 11,
+          "title": "All Three Probes",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "dacb7e6be337699fcfe416753f189daaac06229f4d990be9f934a815b5be1df8"
+        },
+        {
+          "number": 12,
+          "title": "Downward API",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "5818242f233b60225309f0f1fc2009fb3b6c1022c923cfa2f67636c1713e203e"
+        },
+        {
+          "number": 13,
+          "title": "SecurityContext Capabilities",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "d285057e480e3d6473ce82e3e786148d8ba40047bc47da3cfd1fa3020baa4668"
+        },
+        {
+          "number": 14,
+          "title": "Secret with stringData",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "3ae88f474103257c5362ed2857c8b0034bb37d592e0c0bcb34b5e947d626c381"
+        },
+        {
+          "number": 15,
+          "title": "ConfigMap as Command Args",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "0d95fb7190ab389c49481a84759019c7ece71773ec437bbe94ad10c0e3bbdfb8"
+        },
+        {
+          "number": 16,
+          "title": "ClusterRole and Binding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "d989fdd5c87e097816e817ea1445e970e58b3dba00f4c890cb2da16f301452b7"
+        },
+        {
+          "number": 17,
+          "title": "NetworkPolicy AND Logic",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7a17739b4bebef6ff98050ec6f57a3e3d2ff29ca48c31ef6691bc3abcfa8f975"
+        },
+        {
+          "number": 18,
+          "title": "Ingress Default Backend",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "339f8bfe60dc8cc9e1c727704b9e0124da1b5c6e94c0d91fdc7b16cf9f90bf73"
+        },
+        {
+          "number": 19,
+          "title": "Service Session Affinity",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "9769ffc510d0592dd2635413f39e3b205ce20f44895a858a0b41611d96a937ad"
+        },
+        {
+          "number": 20,
+          "title": "Port Forwarding",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c4a328f5101b8f980aac6e3fd1e91b9ce9e7d8908e3736f6635dc313b3a20d7d"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 15,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation15",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 110,
+      "parsedPoints": 110,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 22,
+        "Application Deployment": 22,
+        "Application Observability and Maintenance": 16,
+        "Application Environment, Configuration and Security": 28,
+        "Services and Networking": 22
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Multi-Stage Dockerfile",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "53a37dc4dad6ca422b97bc36b35d582438e484dc161eb0ca3233c55559319eab"
+        },
+        {
+          "number": 2,
+          "title": "Ambassador Proxy Sidecar",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c599875cde7647dab76cdcaf53fab19df4ebe6dc39ead2ca48d160e722f5c272"
+        },
+        {
+          "number": 3,
+          "title": "CronJob with Concurrency Policy",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "9e85b2204a79a4d7c2df4e7593c2a902a481c614fd6a28482c6f5a56a027b3f0"
+        },
+        {
+          "number": 4,
+          "title": "Init Container File Dependency",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "439897de8a7778e673b4290fb73a613304515ec7bba7376eca4965e7351bd5e8"
+        },
+        {
+          "number": 5,
+          "title": "Helm Dry Run and Upgrade",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "5697fc641a294afede111fbd6837232de9a5e85353de327d246e89f843a48ad0"
+        },
+        {
+          "number": 6,
+          "title": "Deployment with maxSurge Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "824f007cba9896ad84851ca0b7540d7443ed1acd53f2caed0e05d71b9da14616"
+        },
+        {
+          "number": 7,
+          "title": "Deployment Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "54309931f411b058ff408a1b397ac0fac6586dd43e893b12d40a1669e8eddf4a"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Strategic Merge Patch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "2ea5e6a2f03c19d659a324f45c308bbf5b7c15805c815d4193aaa61280536fd0"
+        },
+        {
+          "number": 9,
+          "title": "Pending Pod Troubleshooting",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "a39ae9618afd53d4c07eaa6d8f79ecb0d35146631e3177f6315a588c2d11f229"
+        },
+        {
+          "number": 10,
+          "title": "Metrics API Raw Query",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "c10ed72d2647633cc2ce155f052749ce3fee17e901d3b42677b4a9c85c49f384"
+        },
+        {
+          "number": 11,
+          "title": "All Three Probes",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "690093db5375e18554cbd6d662d847f5272c0e37f62271d2f5a0dcb934208ae4"
+        },
+        {
+          "number": 12,
+          "title": "Projected Volume",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "0f50e1f9cae699fea36f4db216714131acfa7210e5c663432f1b577a85499612"
+        },
+        {
+          "number": 13,
+          "title": "Secret from Binary File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "b55863cb78c10e564a9ac731860ef1a01bdb86fc92db3d7fefa7b0f5b0863c4a"
+        },
+        {
+          "number": 14,
+          "title": "SELinux SecurityContext",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "3b331a8236642003bea7ab043a973ee361a90a1116e1fd87fd74f42ded433214"
+        },
+        {
+          "number": 15,
+          "title": "ServiceAccount Token Projection",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "08dcb7a753f92bd07414505d063831ddc5cf84a7c1ae5c948e266207595a0af4"
+        },
+        {
+          "number": 16,
+          "title": "NetworkPolicy Port Range",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f405282c02c7d61f498061aeb2c2637550cc3092b8797cbbf0a0c5c9e049515e"
+        },
+        {
+          "number": 17,
+          "title": "Egress NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f218d47fd37d12d15dcbceba725831912074bcb22bc842ecb021404e50c8483b"
+        },
+        {
+          "number": 18,
+          "title": "Multi-TLS Ingress",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "6ef90699ebc98eca1e60fd7b744f970acd00dee4ef2be58f33062b43cae2efd9"
+        },
+        {
+          "number": 19,
+          "title": "EndpointSlice Inspection",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d75ee77c0660d9f76e64295069f7e6edcb69cea942f1939a2970c4c010f8e2c6"
+        },
+        {
+          "number": 20,
+          "title": "Local Registry Deployment",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "0a95ceaa7806d070f32f72d78d7d9fec7a7001997fefe5f34543e62d4fde76b9"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 16,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation16",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 114,
+      "parsedPoints": 114,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 22,
+        "Application Deployment": 26,
+        "Application Observability and Maintenance": 17,
+        "Application Environment, Configuration and Security": 26,
+        "Services and Networking": 23
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Dockerfile ARG and LABEL",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "561127d379ba2d16167542bbd05ae97886701cf2f06831be13dba4fdad36e423"
+        },
+        {
+          "number": 2,
+          "title": "Adapter Sidecar Pattern",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8360ada1c65a373a7714e5f41529090ac5004ca5a71bc425f35950b2b4298f87"
+        },
+        {
+          "number": 3,
+          "title": "Parallel Job Execution",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "bf32c24840d9146dc178636ee3fb5a93928e828a0099e149351aa05018a3f46f"
+        },
+        {
+          "number": 4,
+          "title": "Init Container with ConfigMap",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "6dbc420749f4a952f65d22ecd16b6141df9ce26f58fe50fc1669ab0e90b9817a"
+        },
+        {
+          "number": 5,
+          "title": "Helm Values Override",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b149d562d4a5e8e83d6afeac5346d95d84655ae71705dac28951cd3487cbf028"
+        },
+        {
+          "number": 6,
+          "title": "Canary Deployment",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "0486396cfbd7f374690700fe3554ed9ebedecedcca1561b1c63e0f636fd25513"
+        },
+        {
+          "number": 7,
+          "title": "Deployment Rollback History",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d17fcc99f9e173b69027e3fc2b20b6bdf6dacd6f0f4ee884d5eb7f0ec0d751ce"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Overlay Patch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "c06eff06f7ff9d0d0955c054eb8a5ada74398de0753e8cb14101f8cca88f545a"
+        },
+        {
+          "number": 9,
+          "title": "ContainerCreating Pod Debug",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "8d90683add98f8c23a610e5366e6e580641e1df0da134f98cbcd52306e52d2b7"
+        },
+        {
+          "number": 10,
+          "title": "Metrics API Raw Query",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "6d9cb4809dc8eb1513e5d7214ce20c96eb81092e5fc1dd80f46979b68322098b"
+        },
+        {
+          "number": 11,
+          "title": "Liveness HTTP Probe",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f6e89257ca0cd3168c6811814dbb4c83e6e952c3cdf596efdb64d6c670d46a95"
+        },
+        {
+          "number": 12,
+          "title": "Projected Volume with ServiceAccount",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "1de938f837b4b842f04948e61ff83071386497d1bba0f8e0d57622954d773539"
+        },
+        {
+          "number": 13,
+          "title": "Secret from Binary File",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "29e3bc2e44840b94757d787a5f822fdccb54ed9a117c948aa344c3a513e5cec5"
+        },
+        {
+          "number": 14,
+          "title": "SELinux SecurityContext",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "4a48deb9a8b90fbcf2b9ee3a1115a0e1cf147c18b1929b849081d77d69b3000a"
+        },
+        {
+          "number": 15,
+          "title": "ServiceAccount with RBAC",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 4,
+          "solutionHeadingFound": true,
+          "taskSha256": "6673c58d57c9f4b9c9935c881c6ba8305c1dfae3bf3f8f2ab0bb9467629371a1"
+        },
+        {
+          "number": 16,
+          "title": "Port-Range NetworkPolicy",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "f5e06a86f42166f5384153be1cdd93185016f1d230fef242f16f2058743549bc"
+        },
+        {
+          "number": 17,
+          "title": "Egress External NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "daba32e4e8526bad5c0c9a3611b3eef06cb8f8b52c10bc3ba92476c0c455cc81"
+        },
+        {
+          "number": 18,
+          "title": "Multi-TLS Ingress",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b8954ebd55250c1b61d5c03ef143ec9dba32fdf9dd8d3d3387031661a13d0844"
+        },
+        {
+          "number": 19,
+          "title": "EndpointSlice Inspection",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "48715882de750b024d535c4b29974da0dbc507b8d85c4fe2dd1123a31f76cd29"
+        },
+        {
+          "number": 20,
+          "title": "Local Registry Deployment",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5b65f7c9717e3f4a8e0790ed3ff4c511d3e11fba7945c0634251c81af4af5f0d"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 17,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation17",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 119,
+      "parsedPoints": 119,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 23,
+        "Application Deployment": 23,
+        "Application Observability and Maintenance": 18,
+        "Application Environment, Configuration and Security": 29,
+        "Services and Networking": 26
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Pod Command and Args Override",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d030b74662b75ac2cc0ad3daee7028f6fbf20e7e644e7b1fc08ebec1a5f116bf"
+        },
+        {
+          "number": 2,
+          "title": "ConfigMap as Init Script Volume",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "5109dd92bbe6081930d844750d524599064088696ed065e13ead22b0944b15c6"
+        },
+        {
+          "number": 3,
+          "title": "CronJob Scheduled Report",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "19896b4b6098ac8951678cb6ac5ad741632d60ba1916f2120dac6f08f577768d"
+        },
+        {
+          "number": 4,
+          "title": "Sidecar Process Monitor",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 8,
+          "solutionHeadingFound": true,
+          "taskSha256": "0929e00031eb4e9240c79d211baf6f6eb6900796d1beee8432fd82be7746138d"
+        },
+        {
+          "number": 5,
+          "title": "Helm Release Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "e3ad25e1443ccd66a878ae5f348949f6969aaa0f71f22eb37d157d43f377dc32"
+        },
+        {
+          "number": 6,
+          "title": "Deployment with Recreate Strategy",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "70163d8fa5aa186862d933a513828c558e14d66c87a24d1207b637fd7fc02240"
+        },
+        {
+          "number": 7,
+          "title": "Blue-Green Service Switch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "d250e2c52cd595ab3d0edbb9f99ce389c0304ae05e256fcb0b4e14efcd7f9c49"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Base and Overlay",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8adf51979829d84316be5070399a45a755259cea5966c21af9286a26d71349b8"
+        },
+        {
+          "number": 9,
+          "title": "CrashLoopBackOff Pod Debug",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "01edf4b7e82398ab4223f042daf387694044fb8f5603a16bb6b9dafd5bb28c14"
+        },
+        {
+          "number": 10,
+          "title": "Ephemeral Debug Container",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "628bc2a381016e9c28d6e84de45708d12c30045b413c10c9dba9b5be47c99836"
+        },
+        {
+          "number": 11,
+          "title": "Pending Deployment Troubleshooting",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "5802d81b8b7372eb9f78c3acc5418c754fb266d1e3756e9916d1f1eeff93b92a"
+        },
+        {
+          "number": 12,
+          "title": "Pod Resource Limits and Requests",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "f2175a879336ed56108aff2a9580873d35c1404634ea090332016f34c3436490"
+        },
+        {
+          "number": 13,
+          "title": "ServiceAccount with ClusterRoleBinding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "076d9a761d6ce72cf93cc4990219321af08dff0e713712e59e9080af97cd81b0"
+        },
+        {
+          "number": 14,
+          "title": "Pod with SecurityContext Capabilities",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "14188d03b60643ab13e6a60985b144c77e3725e3b2a0b8ecc3e8117eaea1c4f9"
+        },
+        {
+          "number": 15,
+          "title": "Secret Volume and Env Injection",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "fc7875a064393165c783c4e72330eb681ee1121e4a6e7e94439971b24135e9d5"
+        },
+        {
+          "number": 16,
+          "title": "LimitRange Default CPU",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "06f8c9c082ad7a74677fc967c4da88bbe23307e0facfe425d47221ef6a6cb84f"
+        },
+        {
+          "number": 17,
+          "title": "Ingress NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "ffd0ffe073c3550985b4ad8d94d2c703500ce0f58716dbad05b1f49b5eaa2e00"
+        },
+        {
+          "number": 18,
+          "title": "Ingress Rewrite Rule",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "663af11abf80a148e625081212c8c7e9fc4d211b936f6a0d537e58c8924f8d28"
+        },
+        {
+          "number": 19,
+          "title": "ExternalName Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7c3978a366d62565a208fe1a873fdfe8ebd993e37402c197a7f74567da0a2b32"
+        },
+        {
+          "number": 20,
+          "title": "CoreDNS ConfigMap Inspection",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "f7c44612e9e4e0abd2daa1d768bf2cf9e78c0ed4463295ef4e9be5c0dca052ee"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 18,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation18",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 118,
+      "parsedPoints": 118,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 23,
+        "Application Deployment": 24,
+        "Application Observability and Maintenance": 17,
+        "Application Environment, Configuration and Security": 31,
+        "Services and Networking": 23
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Multi-Stage Dockerfile Build",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5191770f90f51f0c8c4b5bcb1ada704d46bfc40f570c5563ed6875e2977cfa49"
+        },
+        {
+          "number": 2,
+          "title": "Adapter Pattern Sidecar",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "091d4b1a6bc5b94a159e2ba59298a704b52f339665bb0c7b5d414938f3acaa30"
+        },
+        {
+          "number": 3,
+          "title": "Parallel Job with Completions",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "d6c4fe600b9b7cef8f0b1902250b3ae686dedcf97fba90d2451f0ebb8fb8ee58"
+        },
+        {
+          "number": 4,
+          "title": "Pod Lifecycle PreStop Hook",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e7b48c181270095d3a066bfa049fb25eebbeb45e1c45370992805b8f5f4898b6"
+        },
+        {
+          "number": 5,
+          "title": "Helm Release Values Override",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "64f727452a633664f1cdebb7d97e1ed951691749cfd0edeeef94933be32773e3"
+        },
+        {
+          "number": 6,
+          "title": "Deployment Canary Split",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "074daefeeba6ef5eb8d952ce141585d5dd2c23230059990b4aea023f28a63c7d"
+        },
+        {
+          "number": 7,
+          "title": "Deployment Rollback",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5e2cb82dc7b8d5d161682bb957a84d6ab81c62448479b214ae99f50d37e97959"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize ConfigMap Generator",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4812e1b20637c14cf7e8a9263db27c4e970af51465f914f3adc1e251aa0444fa"
+        },
+        {
+          "number": 9,
+          "title": "Init Container Failure Debug",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "3cec7d944d2ec1875bc287d944a312845b2f6a357efa4101fdfafebc33685e74"
+        },
+        {
+          "number": 10,
+          "title": "Namespace Events Export",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "da8dd4e3fabce0ffea0da68c536c75dbf794d764379d94e5b50990bcabe4e6de"
+        },
+        {
+          "number": 11,
+          "title": "Service Internal Traffic Policy",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "a5d52adcdcabca3b2111f07fe205606990a73bc13f3cd5ec203670a64bd70894"
+        },
+        {
+          "number": 12,
+          "title": "Projected ServiceAccount Token",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "fd552630cc5c1c1000d9539fab5568512b4af858aab78bafb95c806dd6a79df0"
+        },
+        {
+          "number": 13,
+          "title": "Secret stringData Entry",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "b449b3ac713fae96a3d0dcf6bd6eff2ae078391b540d7ee5344eec0ec65c0053"
+        },
+        {
+          "number": 14,
+          "title": "Pod with ReadOnlyRootFilesystem",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "928a8cca056ee189068cec62e7155395571ea28423f0df46b0326ff8c82dfb39"
+        },
+        {
+          "number": 15,
+          "title": "ClusterRole and ClusterRoleBinding",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "0392941204751258a9d91f5a57515d6202bb5efeee6fbcf2e7d57e2af1daa89b"
+        },
+        {
+          "number": 16,
+          "title": "ResourceQuota for Namespace",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "923a1b900682989caeae3d83af28fb797869e38a48f386890b7436a4a06e049d"
+        },
+        {
+          "number": 17,
+          "title": "NetworkPolicy Named Port",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "caa5303970a8d8e5a728a6a89ef31f23afe707b2f9809de60554af0a2a99bbb6"
+        },
+        {
+          "number": 18,
+          "title": "Ingress Default Backend",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 5,
+          "solutionHeadingFound": true,
+          "taskSha256": "69506716100964dad2c4ee2307e4c918fbe60f3780d6eae14549f0586f715d92"
+        },
+        {
+          "number": 19,
+          "title": "Service Endpoint Inspection",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7e51c497a0010ca3c9d829da5fe9de7d4a5bbbe8ba1997b52853529731a55ee6"
+        },
+        {
+          "number": 20,
+          "title": "Namespace Isolation NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "913caece35411a4c1207b18483a2720c60a01f6acd3af969d2c876796c926a28"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 19,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation19",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 120,
+      "parsedPoints": 120,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 24,
+        "Application Deployment": 24,
+        "Application Observability and Maintenance": 18,
+        "Application Environment, Configuration and Security": 30,
+        "Services and Networking": 24
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Multi-Stage Dockerfile Optimization",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "1d064bc531e33334de4a8bc381ae4b62d4396b84bd5b6366a27457c624196c8c"
+        },
+        {
+          "number": 2,
+          "title": "Sidecar Logging with Shared Volume",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "fc7d370e6755b0222312e84a712c430638020764e2ee6dde00a9c0d767dfd7fe"
+        },
+        {
+          "number": 3,
+          "title": "CronJob with History Limits",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "dda7f5d81e1926bb363425936fc203ec98abf37d977e341d31df2641a927db16"
+        },
+        {
+          "number": 4,
+          "title": "Init Container Chain",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bf9a330cd1db76336af2e73f3326a42cc92e8bab973c8446092a6a9c3fce1972"
+        },
+        {
+          "number": 5,
+          "title": "Helm Release Inspection",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4ea798aaaab651b484a8280fb098291645cb5af584a360bb2718992462819411"
+        },
+        {
+          "number": 6,
+          "title": "HPA-Managed Deployment Rollout",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7cf1a5f776b10bfa85f6110184727b51b40c931749affb0bad23d71eb5cdfe84"
+        },
+        {
+          "number": 7,
+          "title": "Deployment with minReadySeconds",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5113019649a754692aa0401ed7e0d4341b5719058fa9fbf74570479eba9f20b2"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize Patches",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4c61cbf968f7017907db9cfaf3e6399d70d1ee29acc090a9262c6c9a26a78ffc"
+        },
+        {
+          "number": 9,
+          "title": "Failing Deployment Troubleshooting",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "0694b91ef630efc8e5a5f4d2f3deb30b50cc4ee3ff1308abec2b63d82f643e00"
+        },
+        {
+          "number": 10,
+          "title": "Top CPU Pod by Label",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f32b3d5dd0b0d7dbe30cd7304f378d4e55f987bd03c41916a586156e2527c0c0"
+        },
+        {
+          "number": 11,
+          "title": "Comprehensive Probes Setup",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "e5e2996cf6d979241fd0c6424b3ae2bce9d62ecbb68e9c69d5efc53efcbf77b3"
+        },
+        {
+          "number": 12,
+          "title": "ConfigMap Multiline and Volume",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "47b0dbe19061ee6a3c0d82243700aecdf8d4a2f73a7a0654898019250688655f"
+        },
+        {
+          "number": 13,
+          "title": "ServiceAccount with Token Secret",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "9cb93360b940254584e9dc1abc7c2d7b0953d32dc93923362d69dd6cadd2d96f"
+        },
+        {
+          "number": 14,
+          "title": "Pod SecurityContext RunAsNonRoot",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "6efa24d236f42afc5c050abe5cf1df665c21f08b3cfad59a3f57616466dc915f"
+        },
+        {
+          "number": 15,
+          "title": "Role and RoleBinding Setup",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bd911e2b250695319102947775f78895c95f93795216ddea44f3ffbf5b157e2b"
+        },
+        {
+          "number": 16,
+          "title": "PodSecurity Admission Label",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "581bd59edc85904f8aad5332b8baa120078681ef986f36865b7c88bbf72eb913"
+        },
+        {
+          "number": 17,
+          "title": "Ingress and Egress NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "88ce685f796b14c09bf36c5ffd3d6f74318987b8af0632ee4c80fdcc4490a01a"
+        },
+        {
+          "number": 18,
+          "title": "Ingress with Regex Path",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "8fe18f4a5d56ceaaa49e9d10d4578ffe156a06755ebac39f2f4b1e60428314b0"
+        },
+        {
+          "number": 19,
+          "title": "Service with Topology Hints",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "77bb513ec6cb481b2694ac6981716d993058c2720ecb9e1e4faa7fb4d5aa5226"
+        },
+        {
+          "number": 20,
+          "title": "Strict Deny NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "4e6d87bc5e91a259f83a5b43f23e47ebc650103528b90c410cb5f579d919b5dc"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    },
+    {
+      "set": 20,
+      "sourceURL": "https://github.com/TiPunchLabs/ckad-dojo/tree/8555a97951858176773fd91da9fc69e4d41f7967/exams/ckad-simulation20",
+      "sourceCredit": "Sai7Teja",
+      "configuredTasks": 20,
+      "parsedTasks": 20,
+      "parsedSolutions": 20,
+      "previewTasks": 0,
+      "sourceMinutes": 120,
+      "configuredPoints": 122,
+      "parsedPoints": 122,
+      "missingPoints": [],
+      "uniqueTaskNumbers": true,
+      "solutionNumberCoverage": true,
+      "officialRange15to20": true,
+      "domainPoints": {
+        "Application Design and Build": 24,
+        "Application Deployment": 24,
+        "Application Observability and Maintenance": 18,
+        "Application Environment, Configuration and Security": 30,
+        "Services and Networking": 26
+      },
+      "unmappedDomains": {},
+      "taskMetadata": [
+        {
+          "number": 1,
+          "title": "Multi-Stage Go Dockerfile",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "f74e9083a7325d3d75d0a068bce7369c813d79ba70168eced85e1fd19c75eedf"
+        },
+        {
+          "number": 2,
+          "title": "Three-Container Pod Pattern",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bac528b447e50965e3b24bc004a09f2639c5ca3db01a267ff9fa26d5644599d7"
+        },
+        {
+          "number": 3,
+          "title": "Job with ActiveDeadlineSeconds",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "ce28807490662db1f24ba897ed84c0442d7a00bd863a4075bedd5ac5e8e06b60"
+        },
+        {
+          "number": 4,
+          "title": "CronJob with Timezone",
+          "sourceDomain": "Application Design and Build",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "6122690e8e073997cbde5ce06873dbd0b2c623210cc8b00e4c7d2ebd91984ff7"
+        },
+        {
+          "number": 5,
+          "title": "Helm Chart from Scratch",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "c1ea2830ea6900a32da8302f723e109969796770022cb06ac154c6ff1a8a2a6c"
+        },
+        {
+          "number": 6,
+          "title": "Deployment with Pause and Resume",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "0a0241fb82e962729b2a4c004f8fe79329d792e25980654963d840a02d57d417"
+        },
+        {
+          "number": 7,
+          "title": "Canary Deployment with Labels",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "5e9df5ff8831198923e96fe71b8e725cc3eedd9e6a9ea570851f146363682b07"
+        },
+        {
+          "number": 8,
+          "title": "Kustomize with Multiple Patches",
+          "sourceDomain": "Application Deployment",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "586cd698b632f1b522eaeac4d565d69a3e0923c397c59628a83f3bc1276e85a5"
+        },
+        {
+          "number": 9,
+          "title": "Multiple Broken Pods Debug",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "b19f96d337072c545979293f69f1eeab5eb98a1d920ee134c36c3589bd5a40aa"
+        },
+        {
+          "number": 10,
+          "title": "Log Extraction and Filter",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "472103af56a4855d9126d3bbfb0143dccda4a66ec4cee471fc6f1d69bb493cba"
+        },
+        {
+          "number": 11,
+          "title": "Ephemeral Container Debugging",
+          "sourceDomain": "Application Observability and Maintenance",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7caf4ce529fe3d2751e5867d273efa3bd45738928c3f80684f9800137f3c989a"
+        },
+        {
+          "number": 12,
+          "title": "Pod with All SecurityContext Fields",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "bb57dac840724c22088025ea10d3618c4b72e3979b36a394aba29c3b66039856"
+        },
+        {
+          "number": 13,
+          "title": "ServiceAccount Token Projection",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "fd1e1d66bb06e8913939a9b2bb79661e5d97eec48c5d9299257d5d80205ca391"
+        },
+        {
+          "number": 14,
+          "title": "ConfigMap Env and Volume",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "1d2ce17f3da10676ac778cc154d31b1e5af98571dc7c3addfefe2cec5d6ccb22"
+        },
+        {
+          "number": 15,
+          "title": "LimitRange CPU Defaults",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "7b17219bd0fb4814c4dc7702143810f94ef314981064c565172ce7bdaa40d813"
+        },
+        {
+          "number": 16,
+          "title": "PersistentVolume hostPath",
+          "sourceDomain": "Application Environment, Configuration and Security",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "62fa524e19d3e45cd8c1708985c9f84e72317906c415bcf62fa9aad222f075be"
+        },
+        {
+          "number": 17,
+          "title": "Default Deny NetworkPolicy",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "de599cdfaabcc6fcdee648195b637016123e0835efd64ea6d155020e1c3cf9f0"
+        },
+        {
+          "number": 18,
+          "title": "Ingress with Annotations",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 7,
+          "solutionHeadingFound": true,
+          "taskSha256": "fd3dcb3dab1be8f378314f92bd791514c1d70cf6502a039eaa14abb10c62d2c4"
+        },
+        {
+          "number": 19,
+          "title": "NodePort Service",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "74e4fba0f6b0be5fb37db1fb2fe1ea4df575f19ca95d4d4d1ce23549ba1439e6"
+        },
+        {
+          "number": 20,
+          "title": "DNS SRV Record Lookup",
+          "sourceDomain": "Services and Networking",
+          "sourcePoints": 6,
+          "solutionHeadingFound": true,
+          "taskSha256": "133365305766e491968258d3914148159e1da5053a4cc4030728fde4c34eb48c"
+        }
+      ],
+      "files": [],
+      "activation": "source-linked inventory only; credited adaptations require upstream rights reconciliation",
+      "structuralIssues": [
+        "disable hints for timed exam",
+        "review timer pause for exam mode"
+      ]
+    }
+  ]
+}

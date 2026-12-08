@@ -1,0 +1,59 @@
+# CKAD Simulation 3 - Exam Configuration
+# This file defines the exam parameters for the CKAD Simulator
+
+# Exam metadata
+EXAM_NAME="CKAD Simulation 3"
+EXAM_ID="ckad-simulation3"
+EXAM_VERSION="1.0"
+
+# Dojo identity (Shishin - Four Celestial Guardians)
+DOJO_NAME="Dojo Genbu"
+DOJO_EMOJI="🐢"
+DOJO_TITLE="Tortue Noire du Nord"
+DOJO_QUOTE="The turtle carries the world. Patience is the key to success."
+
+# Timer settings (in minutes)
+EXAM_DURATION=120
+EXAM_WARNING_TIME=15
+ALLOW_TIMER_PAUSE=true
+ALLOW_HINTS=true
+
+# Scoring settings
+TOTAL_QUESTIONS=20
+PREVIEW_QUESTIONS=1
+TOTAL_POINTS=107
+PASSING_PERCENTAGE=66
+
+# Namespaces required for this exam (tiger/predator theme)
+EXAM_NAMESPACES=(
+    "tiger"
+    "claw"
+    "stripe"
+    "prowl"
+    "hunt"
+    "jungle"
+    "fang"
+    "pounce"
+    "stalker"
+    "predator"
+)
+
+# Helm releases for this exam
+HELM_NAMESPACE="jungle"
+HELM_RELEASES=()
+
+# Registry configuration
+REGISTRY_HOST="localhost"
+REGISTRY_PORT="5000"
+REGISTRY_NAME="registry"
+
+# Directory mappings
+# Exam path -> Local path (relative to exam directory)
+EXAM_PATH_PREFIX="/opt/course"
+LOCAL_PATH_PREFIX="exam/course"
+
+# Questions file
+QUESTIONS_FILE="questions.md"
+
+# Scoring functions file
+SCORING_FUNCTIONS="scoring-functions.sh"

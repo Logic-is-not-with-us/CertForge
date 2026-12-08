@@ -215,3 +215,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V21A Nex Arc Learning acquisition
 
 268 normalized study-only questions across 27 tracks from the original CC BY-NC 4.0 free question repository (Nex Arc Learning). All source option rationales, citations and exam identifiers retained. Superseded/out-of-scope exams excluded; no paid bank content retrieved. See imports/V21A-MANIFEST.json and imports/V21A-DISCOVERY.json.
+
+## V21B CKAD practical source inventory
+
+TiPunchLabs/ckad-dojo by Xavier Guéret and contributors, CC BY-NC-SA 4.0, pinned 8555a97951858176773fd91da9fc69e4d41f7967: 398 parsed task headings across 20 source sets; 121 tasks across six complete source snapshots retained in review namespace with solutions, setup/templates, and static scoring assets. Fourteen credited adapted sets are source-linked only until upstream rights reconciled. Source v1.35 differs from current official v1.37. No upstream commands executed, no verified runnable forms or runtime question additions. See imports/V21B-CKAD-MANIFEST.json.
