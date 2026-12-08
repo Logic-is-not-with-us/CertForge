@@ -408,6 +408,153 @@
         "questions-licensed-v15a-cks-2.js",
         "questions-licensed-v15a-cks-3.js"
       ]
+    },
+    {
+      "id": "V15C",
+      "manifest": "imports/V15C-MANIFEST.json",
+      "staged": 2721,
+      "files": [
+        "questions-licensed-v15c-itil-1.js",
+        "questions-licensed-v15c-itil-2.js",
+        "questions-licensed-v15c-itil-3.js",
+        "questions-licensed-v15c-prince2f-1.js",
+        "questions-licensed-v15c-prince2f-2.js",
+        "questions-licensed-v15c-prince2f-3.js",
+        "questions-licensed-v15c-pmp-1.js",
+        "questions-licensed-v15c-pmp-2.js",
+        "questions-licensed-v15c-pmp-3.js",
+        "questions-licensed-v15c-capm-1.js",
+        "questions-licensed-v15c-capm-2.js",
+        "questions-licensed-v15c-capm-3.js",
+        "questions-licensed-v15c-awsassoc-1.js",
+        "questions-licensed-v15c-awsassoc-2.js",
+        "questions-licensed-v15c-network-1.js",
+        "questions-licensed-v15c-network-2.js",
+        "questions-licensed-v15c-ccna-1.js",
+        "questions-licensed-v15c-ccna-2.js",
+        "questions-licensed-v15c-cissp-1.js",
+        "questions-licensed-v15c-cissp-2.js",
+        "questions-licensed-v15c-cissp-3.js",
+        "questions-licensed-v15c-az104-1.js",
+        "questions-licensed-v15c-az104-2.js",
+        "questions-licensed-v15c-az900-1.js",
+        "questions-licensed-v15c-az900-2.js",
+        "questions-licensed-v15c-az305-1.js",
+        "questions-licensed-v15c-az305-2.js",
+        "questions-licensed-v15c-gcpeng-1.js",
+        "questions-licensed-v15c-gcpeng-2.js",
+        "questions-licensed-v15c-gcpca-1.js",
+        "questions-licensed-v15c-gcpca-2.js"
+      ]
+    },
+    {
+      "id": "V16A",
+      "manifest": "imports/V16A-MANIFEST.json",
+      "staged": 1477,
+      "files": [
+        "questions-licensed-v16a-cisa-1.js",
+        "questions-licensed-v16a-cisa-2.js",
+        "questions-licensed-v16a-cisa-3.js",
+        "questions-licensed-v16a-cisa-4.js",
+        "questions-licensed-v16a-cisa-5.js",
+        "questions-licensed-v16a-cism-1.js",
+        "questions-licensed-v16a-cism-2.js",
+        "questions-licensed-v16a-cism-3.js",
+        "questions-licensed-v16a-cism-4.js",
+        "questions-licensed-v16a-ccsp-1.js",
+        "questions-licensed-v16a-ccsp-2.js",
+        "questions-licensed-v16a-ccsp-3.js",
+        "questions-licensed-v16a-ccsp-4.js",
+        "questions-licensed-v16a-ccsp-5.js",
+        "questions-licensed-v16a-ccsp-6.js"
+      ]
+    },
+    {
+      "id": "V16B",
+      "manifest": "imports/V16B-MANIFEST.json",
+      "staged": 2188,
+      "files": [
+        "questions-licensed-v16b-crisc-1.js",
+        "questions-licensed-v16b-crisc-2.js",
+        "questions-licensed-v16b-crisc-3.js",
+        "questions-licensed-v16b-crisc-4.js",
+        "questions-licensed-v16b-cysa-1.js",
+        "questions-licensed-v16b-cysa-2.js",
+        "questions-licensed-v16b-cysa-3.js",
+        "questions-licensed-v16b-cysa-4.js",
+        "questions-licensed-v16b-pentest-1.js",
+        "questions-licensed-v16b-pentest-2.js",
+        "questions-licensed-v16b-pentest-3.js",
+        "questions-licensed-v16b-pentest-4.js",
+        "questions-licensed-v16b-pentest-5.js",
+        "questions-licensed-v16b-linuxplus-1.js",
+        "questions-licensed-v16b-linuxplus-2.js",
+        "questions-licensed-v16b-linuxplus-3.js",
+        "questions-licensed-v16b-linuxplus-4.js",
+        "questions-licensed-v16b-linuxplus-5.js",
+        "questions-licensed-v16b-network-1.js",
+        "questions-licensed-v16b-network-2.js",
+        "questions-licensed-v16b-network-3.js",
+        "questions-licensed-v16b-network-4.js",
+        "questions-licensed-v16b-network-5.js"
+      ]
+    },
+    {
+      "id": "V16C",
+      "manifest": "imports/V16C-MANIFEST.json",
+      "staged": 44,
+      "files": [
+        "questions-licensed-v16c-prince2-1.js",
+        "questions-licensed-v16c-pgmp-1.js"
+      ]
+    },
+    {
+      "id": "V17B",
+      "manifest": "imports/V17B-MANIFEST.json",
+      "staged": 127,
+      "files": [
+        "questions-licensed-v17b-togaf-1.js",
+        "questions-licensed-v17b-togaf-2.js"
+      ]
+    },
+    {
+      "id": "V17C",
+      "manifest": "imports/V17C-MANIFEST.json",
+      "staged": 243,
+      "files": [
+        "questions-licensed-v17c-awspro-1.js",
+        "questions-licensed-v17c-awspro-2.js",
+        "questions-licensed-v17c-ccnp-1.js",
+        "questions-licensed-v17c-pmp-1.js"
+      ]
+    },
+    {
+      "id": "V20A",
+      "manifest": "imports/V20A-MANIFEST.json",
+      "staged": 157,
+      "files": [
+        "questions-licensed-v20a-md102-1.js",
+        "questions-licensed-v20a-md102-2.js"
+      ]
+    },
+    {
+      "id": "V21A",
+      "manifest": "imports/V21A-MANIFEST.json",
+      "staged": 268,
+      "files": [
+        "questions-licensed-v21a-nexarc-1.js",
+        "questions-licensed-v21a-nexarc-2.js",
+        "questions-licensed-v21a-nexarc-3.js",
+        "questions-licensed-v21a-nexarc-4.js"
+      ]
+    },
+    {
+      "id": "V23A",
+      "manifest": "imports/V23A-MANIFEST.json",
+      "staged": 76,
+      "files": [
+        "questions-licensed-v23a-toktas.js"
+      ]
     }
   ]
 }

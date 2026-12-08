@@ -1,0 +1,60 @@
+{
+  "id": "lab-47-documentation",
+  "title": "RHCSA 10 Lab 47: Local Documentation",
+  "description": "Locate and use local documentation",
+  "objective_tags": [
+    "essential-tools"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 15,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": false
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, write the first usage summary for useradd to /root/rhcsa10-man.txt using local documentation."
+      ],
+      "hints": [
+        "Use man useradd.",
+        "Use grep to find SYNOPSIS."
+      ],
+      "checks": [
+        "test -s /root/rhcsa10-man.txt && grep -Eqi 'SYNOPSIS|Usage:.*useradd' /root/rhcsa10-man.txt"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Write the first usage summary for useradd to /root/rhcsa10-man.txt"
+      ],
+      "task_points": [
+        10
+      ],
+      "solution_commands": [
+        [
+          "if man useradd 2>/dev/null | col -b | awk 'BEGIN{found=0} /^SYNOPSIS/{found=1} found{print; count++} count>=2{exit}' > /root/rhcsa10-man.txt && test -s /root/rhcsa10-man.txt; then :; else useradd --help | grep -m1 -A1 '^Usage' > /root/rhcsa10-man.txt; fi",
+          "cat /root/rhcsa10-man.txt"
+        ]
+      ],
+      "task_targets": [
+        "client"
+      ],
+      "solution_targets": [
+        "client"
+      ],
+      "check_targets": [
+        "client"
+      ]
+    }
+  },
+  "vm_scripts": null,
+  "scope": "client"
+}

@@ -1,0 +1,115 @@
+{
+  "batch": "V23A",
+  "baseline": 24615,
+  "staged": 76,
+  "files": [
+    "questions-licensed-v23a-toktas.js"
+  ],
+  "tracks": [
+    {
+      "track": "cisa",
+      "path": "questions/domain-1-audit-process.md",
+      "sourceRevision": "690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",
+      "sha256": "08f1f769681caad1dc92dc943fb61b69a211ff15961541766618a8ec6ca53ced",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "cisa",
+      "path": "questions/domain-2-governance.md",
+      "sourceRevision": "690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",
+      "sha256": "87f8df4642a3ad605e2c32b4efc6fa39f70a13a50a094540babccc615e837e75",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "cisa",
+      "path": "questions/domain-3-acquisition-development.md",
+      "sourceRevision": "690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",
+      "sha256": "027550049273ea98383f760dc1d560f090422e9db3b6454e4fb6a104dd417605",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "cisa",
+      "path": "questions/domain-4-operations-resilience.md",
+      "sourceRevision": "690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",
+      "sha256": "cffb8c70d3704bbee02226c56efeb3084113dcb3ad1efed87b980318529b61ae",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "cisa",
+      "path": "questions/domain-5-protection.md",
+      "sourceRevision": "690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",
+      "sha256": "e02b846ffadf0aaf333d6108da903c02a6c8e3226c60aa9aea9902e0778bb343",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "pmp",
+      "path": "questions/people.md",
+      "sourceRevision": "a50e23037cc71f030030d5285d45fc24bb8037b4",
+      "sha256": "8f4c934b18e75a75d2e8609d3bb8b5adaaac8283d5b74927d8818c9ade8b2a6e",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "pmp",
+      "path": "questions/process.md",
+      "sourceRevision": "a50e23037cc71f030030d5285d45fc24bb8037b4",
+      "sha256": "10b54b7983e92f3b0f7420e1337b4cf16d9a83e9735b2582a23f26a3a7eac433",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "pmp",
+      "path": "questions/business-environment.md",
+      "sourceRevision": "a50e23037cc71f030030d5285d45fc24bb8037b4",
+      "sha256": "6881ef541418573926c268c5b6d09a8ba5229b735f7eef842ed3872f5f992b82",
+      "raw": 10,
+      "accepted": 10
+    }
+  ],
+  "reviewFiles": [
+    "imports/review/V23A-pgmp-workbook.json",
+    "imports/review/V23A-markdown-unresolved.json"
+  ],
+  "pgmpWorkbookGroups": 44,
+  "pgmpWorkbookSheetCounts": [
+    {
+      "sheet": "Quiz 1",
+      "groups": 5
+    },
+    {
+      "sheet": "Quiz 2",
+      "groups": 6
+    },
+    {
+      "sheet": "Quiz 3",
+      "groups": 6
+    },
+    {
+      "sheet": "Quiz 4",
+      "groups": 5
+    },
+    {
+      "sheet": "Quiz 5",
+      "groups": 5
+    },
+    {
+      "sheet": "Quiz 6",
+      "groups": 17
+    }
+  ],
+  "licenseNotices": [
+    "docs/licenses/musa-toktas-cisa-v23a-CC-BY-4.0.txt",
+    "docs/licenses/musa-toktas-pmp-v23a-CC-BY-4.0.txt",
+    "docs/licenses/packt-pgmp-v23a-MIT.txt"
+  ],
+  "activation": "CISA/PMP study-only; publisher PgMP workbook review-only"
+}

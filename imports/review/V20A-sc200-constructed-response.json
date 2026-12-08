@@ -1,0 +1,366 @@
+{
+  "track": "sc200",
+  "items": [
+    {
+      "id": "sc200-v20a-scenario-01",
+      "kind": "constructed-response-case",
+      "title": "Practice 1: Open the SOC",
+      "scenario": "The hospital CFO approves a small security pilot. Establish identities, scope, and a spending trail before any telemetry flows.",
+      "prompts": [
+        "Does a subscription budget stop a runaway ingestion pipeline?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. It warns, and billing data can lag. Limit data sources, monitor usage, and stop chargeable resources yourself. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ1.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "2608edc62f8cca16dc7d598b6b8bea5629d246b8b0bfba1beec198f4d3f5abe3"
+    },
+    {
+      "id": "sc200-v20a-scenario-02",
+      "kind": "constructed-response-case",
+      "title": "Practice 2: Build the evidence room",
+      "scenario": "Create the Sentinel workspace and capture the first harmless cloud control-plane change.",
+      "prompts": [
+        "The tag changed but the query returns nothing. What do you check before widening collection?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Confirm subscription diagnostics, destination workspace, UTC time window, ingestion delay and caller permissions. Inspect connector health before assuming an attack hid the event. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ2.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "842bbde7270f5d2ff36b2b60f46bedf960783839fe9da1f1db1c8efdc7eb1c51"
+    },
+    {
+      "id": "sc200-v20a-scenario-03",
+      "kind": "constructed-response-case",
+      "title": "Practice 3: Windows tells its story",
+      "scenario": "A reception workstation reports repeated failed logons. Collect useful Windows evidence without collecting everything.",
+      "prompts": [
+        "Heartbeat is present but SecurityEvent is empty. Is AMA proven broken?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. The VM can send heartbeat while Security auditing, event selection, workspace mapping or channel collection is wrong. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ3.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "d30e06804fac522ec53267058fa4a8494bfbcbfeac36a0364fcb1d8d295e21d8"
+    },
+    {
+      "id": "sc200-v20a-scenario-04",
+      "kind": "constructed-response-case",
+      "title": "Practice 4: The missing telemetry",
+      "scenario": "A partner gateway and hospital application use different log formats. Bring both into the investigation with a traceable schema.",
+      "prompts": [
+        "Why can a successful HTTP ingestion response coexist with an empty investigation result?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Delivery is asynchronous; the query can target the wrong table/window, or transformations can filter rows. Check the DCR, stream, timestamps and ingestion errors. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ4.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "84a984f571604ae9be59ac0984992fbcf4dbed08a0600b9448921fd416b24a55"
+    },
+    {
+      "id": "sc200-v20a-scenario-05",
+      "kind": "constructed-response-case",
+      "title": "Practice 5: Protect the reception desk",
+      "scenario": "Prepare endpoint controls and safe automation settings before the first endpoint case.",
+      "prompts": [
+        "Should an ASR rule be put into block mode across the hospital on first use?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Pilot in audit mode on a scoped group, review operational impact and exceptions, then deploy under change control with rollback. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ5.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "a7bfc0a70f92e5e16bea937f8a5300075ac94386187d5aff1ef8a08c660c337b"
+    },
+    {
+      "id": "sc200-v20a-scenario-06",
+      "kind": "constructed-response-case",
+      "title": "Practice 6: Investigate the workstation",
+      "scenario": "A benign simulation triggers a device alert. Build a timeline and contain the right entity.",
+      "prompts": [
+        "Why is an isolation action marked submitted insufficient to close the case?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Submitted is not completed. Check the action outcome, device reachability/last seen, residual identity risk and recovery before closure. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ6.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "1f93337cd606ade1e98cdd7240c98a107f8b7d6d15b0c5ab48b0f77c60e4c75f"
+    },
+    {
+      "id": "sc200-v20a-scenario-07",
+      "kind": "constructed-response-case",
+      "title": "Practice 7: Engineer a reliable detection",
+      "scenario": "Turn the recurring failed-sign-in pattern into a tested signal, without flooding the SOC.",
+      "prompts": [
+        "Why must XDR custom detection output preserve source event identifiers?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "The detection service needs to associate results with real events and affected entities; a summarized query without required identifiers can be ineligible. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ7.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "4ad4f11094d6c1ab56170457910d060026a11634f8c624aab452c787b4e5c5b5"
+    },
+    {
+      "id": "sc200-v20a-scenario-08",
+      "kind": "constructed-response-case",
+      "title": "Practice 8: Automate with a brake",
+      "scenario": "Tag and assign lab incidents automatically; make a reversible playbook visible in run history.",
+      "prompts": [
+        "The Sentinel rule ran but the playbook action failed with 403. Is Contributor on the analyst enough?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. Check the Sentinel service permission to run the playbook, the workflow connection and the identity permission for the specific action. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ8.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "bbd7a60a7cd567233943cdb2dc2ab4d53aba181586668d9db367d654a9215693"
+    },
+    {
+      "id": "sc200-v20a-scenario-09",
+      "kind": "constructed-response-case",
+      "title": "Practice 9: The suspicious invoice",
+      "scenario": "A fake supplier invoice reaches a fictional employee. Follow email evidence into the cross-product incident.",
+      "prompts": [
+        "Does delivery of a suspicious message prove the recipient is compromised?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. Correlate click, authentication and endpoint activity; record what is known and what remains unproven. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ9.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "1c0e21d3a9248090e92593ab44dfb79c201b9efa49a70d655d9a621782bbd237"
+    },
+    {
+      "id": "sc200-v20a-scenario-10",
+      "kind": "constructed-response-case",
+      "title": "Practice 10: Identity crosses the perimeter",
+      "scenario": "A receptionist account appears in a SaaS alert and an identity alert. Decide what to revoke and why.",
+      "prompts": [
+        "Why does resetting a password alone leave an incomplete SaaS response?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Investigate existing sessions, authentication methods, OAuth grants and app permissions. Some access can persist independently of the old password. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ10.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "608f9a4e9625c3c4f7decb26592bf2275529e7df370089cd48f3a2f0f6398b03"
+    },
+    {
+      "id": "sc200-v20a-scenario-11",
+      "kind": "constructed-response-case",
+      "title": "Practice 11: Find the data trail",
+      "scenario": "A fictional export might contain patient identifiers. Investigate audit, content, Graph and Purview signals without touching real records.",
+      "prompts": [
+        "A content search finds a sensitive marker. What additional evidence supports an exfiltration claim?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "A relevant access/download/share event tied to the actor and file, corroborating session/app context and an authorized interpretation of the event. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ11.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "3b9e3982f415399b55cafdbddb8e25c163f5514310c66c74cefa1eab9bf62268"
+    },
+    {
+      "id": "sc200-v20a-scenario-12",
+      "kind": "constructed-response-case",
+      "title": "Practice 12: Defend the cloud workload",
+      "scenario": "A workload protection alert points to the application server. Separate a posture weakness from an active incident.",
+      "prompts": [
+        "Can a higher secure score prove that yesterday\u2019s workload incident is remediated?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. Verify the incident actions and residual compromise independently; secure score measures posture recommendations. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ12.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "f08546ec51d0b270aeae8cdf105dbf3f80f4fe65bb399f319a2ba2142beb2e10"
+    },
+    {
+      "id": "sc200-v20a-scenario-13",
+      "kind": "constructed-response-case",
+      "title": "Practice 13: Run the incident bridge",
+      "scenario": "Join the invoice, identity, endpoint and data signals into a case the hospital can act on.",
+      "prompts": [
+        "Two alerts share an IP. Is that enough to declare lateral movement?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. NAT/proxies and shared infrastructure create coincidences. Seek host, identity, process/session and time evidence supporting the movement. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ13.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "3062b4d21fc58c2f70b2881afc3e8b6c8c83d086b5828597d258266d137c5328"
+    },
+    {
+      "id": "sc200-v20a-scenario-14",
+      "kind": "constructed-response-case",
+      "title": "Practice 14: Make the SOC observable",
+      "scenario": "The CFO asks whether detection is working and what the data costs. Build an honest dashboard.",
+      "prompts": [
+        "A source volume chart is flat. What additional panel helps decide if this is healthy?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Last event/ingestion time, connector health and expected source activity, alongside detection execution and incident outcomes. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ14.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "fca7ce9274058450ff224c9b8d24d9877a0b44561d97c7de817fc7e458d7eb3d"
+    },
+    {
+      "id": "sc200-v20a-scenario-15",
+      "kind": "constructed-response-case",
+      "title": "Practice 15: Hunt beyond the alert",
+      "scenario": "There is no new alert, but the threat report suggests a suspicious process and a reused identity.",
+      "prompts": [
+        "A hunt returns zero rows. What does it prove?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Only that the query found no matches in its data/window/scope. Verify coverage and query assumptions before claiming the behavior never occurred. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ15.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "65dc1fa303b12333dba976c82f4d8d130edfc1a4af9fd3b3dd690a0042440c46"
+    },
+    {
+      "id": "sc200-v20a-scenario-16",
+      "kind": "constructed-response-case",
+      "title": "Practice 16: Follow the historical trail",
+      "scenario": "The same identity may have appeared weeks earlier. Compare graphs, historical jobs and summary tables.",
+      "prompts": [
+        "Why can a summary table make an investigation impossible even while reducing query costs?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "Aggregation can discard entity IDs and fine-grained timestamps. Preserve the investigation dimensions or maintain access to raw evidence. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ16.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "ac8f51e432faeae7397a2f2ccb5a7a8ac0d783c935515238b25b06b080ffd621"
+    },
+    {
+      "id": "sc200-v20a-scenario-17",
+      "kind": "constructed-response-case",
+      "title": "Practice 17: Use AI with evidence",
+      "scenario": "The incident lead wants help from Copilot and notebooks. Validate every generated claim and keep tool access bounded.",
+      "prompts": [
+        "Can a fluent Copilot narrative replace original event references in the incident report?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "No. Verify entity/time/action claims against original records, preserve uncertainty and obtain the required human approval for consequential actions. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ17.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "96e6d963202cc00ae1c87e8966ea018c716e0efd44beabe37d4dd0ab717047f7"
+    },
+    {
+      "id": "sc200-v20a-scenario-18",
+      "kind": "constructed-response-case",
+      "title": "Practice 18: The hospital incident exercise",
+      "scenario": "An independent analyst must reconstruct the full case and defend a proportionate response before the pilot closes.",
+      "prompts": [
+        "When is the capstone ready for sign-off?",
+        "Which exact evidence would support your conclusion, and which alternative explanation should be tested?",
+        "What access, cost or business impact must the incident lead consider?"
+      ],
+      "rubric": "When findings are reproducible, response outcomes and recovery are verified, uncertainty and access gaps are explicit, and costs/resources have been checked after cleanup. Strong answers cite an appropriate source/event ID, scope and UTC interval, distinguish observation from inference and explain one uncertainty. Award 2 marks for the core explanation, 2 for suitable evidence and 1 for a proportionate operational decision. These are original learning questions, not exam dumps.",
+      "sourceURL": "https://github.com/pnj2k7/SC200-Azure-SOC-Academy/blob/c5cdb118323b14f6d92aa8645b5a3aa94c931863/practice/PQ18.md",
+      "sourceRevision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "sourceAuthor": "SC200 Azure SOC Academy contributors",
+      "sourceLicense": "MIT",
+      "sourceLicenseNotice": "docs/licenses/sc200-soc-academy-v20a-MIT.txt",
+      "reviewStatus": "external-unreviewed",
+      "studyOnly": true,
+      "sha256": "d8ecbc40ac229615d3cf70e49af00928a4dc1a8935c3283ea0cdec10854020cd"
+    }
+  ],
+  "activation": "review only; open-ended manual rubric, not timed MCQ or executable lab"
+}

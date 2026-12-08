@@ -1,0 +1,515 @@
+{
+  "source": "PacktPublishing/Program-Management-Professional-PgMP-Exam-Prep-Course",
+  "revision": "c5e0bd832711c071fe6bb0972c8b725c4c5634b1",
+  "license": "MIT",
+  "licenseCopyright": "Packt 2022",
+  "workbookSha256": "90355f14ed093caef272afab6489026d56c613ca3a2a25ef66628cf21d476493",
+  "workbookBytes": 226245,
+  "sheets": [
+    {
+      "name": "Quiz 1",
+      "nonemptyRows": 31,
+      "columnCount": 2,
+      "columnOccupancy": {
+        "A": 11,
+        "B": 21
+      },
+      "headerCandidates": [
+        {
+          "row": "1",
+          "labels": {
+            "A": "Questions",
+            "B": "Options"
+          }
+        },
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "9",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 1,
+      "rowShapes": [
+        {
+          "row": "1",
+          "cells": {
+            "A": {
+              "length": 9,
+              "type": "text"
+            },
+            "B": {
+              "length": 7,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 63,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "4",
+          "cells": {
+            "B": {
+              "length": 29,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "B": {
+              "length": 47,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "6",
+          "cells": {
+            "B": {
+              "length": 63,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quiz 2",
+      "nonemptyRows": 37,
+      "columnCount": 1,
+      "columnOccupancy": {
+        "A": 37
+      },
+      "headerCandidates": [
+        {
+          "row": "1",
+          "labels": {
+            "A": "Questions"
+          }
+        },
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "14",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 5,
+      "rowShapes": [
+        {
+          "row": "1",
+          "cells": {
+            "A": {
+              "length": 9,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 360,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "A": {
+              "length": 15,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "7",
+          "cells": {
+            "A": {
+              "length": 15,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "9",
+          "cells": {
+            "A": {
+              "length": 15,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quiz 3",
+      "nonemptyRows": 37,
+      "columnCount": 1,
+      "columnOccupancy": {
+        "A": 37
+      },
+      "headerCandidates": [
+        {
+          "row": "1",
+          "labels": {
+            "A": "Questions"
+          }
+        },
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "14",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 1,
+      "rowShapes": [
+        {
+          "row": "1",
+          "cells": {
+            "A": {
+              "length": 9,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 446,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "A": {
+              "length": 60,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "7",
+          "cells": {
+            "A": {
+              "length": 29,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "9",
+          "cells": {
+            "A": {
+              "length": 34,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quiz 4",
+      "nonemptyRows": 30,
+      "columnCount": 1,
+      "columnOccupancy": {
+        "A": 30
+      },
+      "headerCandidates": [
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "14",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 2,
+      "rowShapes": [
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 367,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "A": {
+              "length": 32,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "7",
+          "cells": {
+            "A": {
+              "length": 44,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "9",
+          "cells": {
+            "A": {
+              "length": 72,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "11",
+          "cells": {
+            "A": {
+              "length": 91,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quiz 5",
+      "nonemptyRows": 30,
+      "columnCount": 1,
+      "columnOccupancy": {
+        "A": 30
+      },
+      "headerCandidates": [
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "15",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 1,
+      "rowShapes": [
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 213,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "A": {
+              "length": 55,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "7",
+          "cells": {
+            "A": {
+              "length": 53,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "9",
+          "cells": {
+            "A": {
+              "length": 20,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "11",
+          "cells": {
+            "A": {
+              "length": 41,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quiz 6",
+      "nonemptyRows": 102,
+      "columnCount": 1,
+      "columnOccupancy": {
+        "A": 102
+      },
+      "headerCandidates": [
+        {
+          "row": "2",
+          "labels": {
+            "A": "Question 1:"
+          }
+        },
+        {
+          "row": "14",
+          "labels": {
+            "A": "Question 2:"
+          }
+        }
+      ],
+      "formulaCount": 0,
+      "questionMarkRows": 6,
+      "rowShapes": [
+        {
+          "row": "2",
+          "cells": {
+            "A": {
+              "length": 11,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "3",
+          "cells": {
+            "A": {
+              "length": 233,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "5",
+          "cells": {
+            "A": {
+              "length": 15,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "7",
+          "cells": {
+            "A": {
+              "length": 39,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "9",
+          "cells": {
+            "A": {
+              "length": 17,
+              "type": "text"
+            }
+          }
+        },
+        {
+          "row": "11",
+          "cells": {
+            "A": {
+              "length": 17,
+              "type": "text"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "disposition": "Schema discovery only; confirm item provenance, source version, correct answer and explanation fields before importing; no workbook cells executed."
+}

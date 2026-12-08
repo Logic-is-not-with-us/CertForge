@@ -179,3 +179,51 @@ The previously completed V13 corpus and UI release were verified against the mai
 ## V15B external mock source discovery (2026-12-08)
 
 See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised items linked from corresponding profiles. Noncommercial redistribution only; no questions copied pending licensing decision. Content and difficulty not independently established. Prior-version CISM, CCSP, CC and Security+ banks excluded. Eight Microsoft links use the provider's November 30 assessment directory; official assessments are external. CAPM published 150-item, 180-minute profile recorded. No change to internal question counts.
+
+## V15C PassPup noncommercial source
+
+2721 structurally screened original practice drafts (1726 eligible for timed practice sampling; 995 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V15C-MANIFEST.json.
+
+## V16A depth acquisition
+
+1477 normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16A-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.
+
+## V16B depth acquisition
+
+2188 normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16B-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.
+
+## V16C targeted source gap acquisition
+
+44 distinct Certilum foundation-export study candidates; not counted as timed practice. See imports/V16C-MANIFEST.json.
+
+## V17B pinned JSON acquisition
+
+127 normalized TOGAF Foundation study-only drafts by Chaouki Sahli (MIT). 881 source records retained in non-runtime review files: AI-generated SSCP/CCSP and gradient-scored TOGAF Practitioner variants. No timed eligibility or distinct Practitioner form claim. See imports/V17B-MANIFEST.json and original license notices.
+
+## V17C gap-focused intake
+
+243 additional study-only drafts from previously unused CertSherpa PMP/SAP banks and CC BY 4.0 ENCOR bank. Pinned revisions, author attribution, notices and source references retained. MD-102 lab quiz inventory and rejected/permission-required search findings recorded without copying restricted text. See imports/V17C-MANIFEST.json and imports/V17C-DISCOVERY.json.
+
+## V17D practical acquisition
+
+209 complete CC BY-NC-SA 4.0 multi-field exhibit scenarios (697 fields) retained in standalone review datasets; existing 1,367 V16B MCQs reconciled structurally. No upstream code executed; no runtime activation or extra question count. See imports/V17D-MANIFEST.json. Multi-field renderer and grading require implementation with UI/UX workstream.
+
+## V20A Microsoft targeted intake
+
+157 MD-102 licensed study drafts (AzharBhad, MIT, pinned October 27 outline source); 35 unsupported/structurally unresolved records preserved separately. 18 SC-200 original constructed-response cases with 54 prompts and rubrics retained as review-only (SC200 Azure SOC Academy contributors, MIT). No official items copied. ExamLab rights and public entry routes recorded without claiming access to the bulk dataset. See imports/V20A-MANIFEST.json and V20A-DISCOVERY.json.
+
+## V21A Nex Arc Learning acquisition
+
+268 normalized study-only questions across 27 tracks from the original CC BY-NC 4.0 free question repository (Nex Arc Learning). All source option rationales, citations and exam identifiers retained. Superseded/out-of-scope exams excluded; no paid bank content retrieved. See imports/V21A-MANIFEST.json and imports/V21A-DISCOVERY.json.
+
+## V21B CKAD practical source inventory
+
+TiPunchLabs/ckad-dojo by Xavier Guéret and contributors, CC BY-NC-SA 4.0, pinned 8555a97951858176773fd91da9fc69e4d41f7967: 398 parsed task headings across 20 source sets; 121 tasks across six complete source snapshots retained in review namespace with solutions, setup/templates, and static scoring assets. Fourteen credited adapted sets are source-linked only until upstream rights reconciled. Source v1.35 differs from current official v1.37. No upstream commands executed, no verified runnable forms or runtime question additions. See imports/V21B-CKAD-MANIFEST.json.
+
+## V22A RHCSA practical acquisition
+
+Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f97d09c5a: eight current RHEL 10 mock sets and 48 labs, 305 total task slots (283 exact distinct task texts), with source instructions, check and solution metadata, and setup assets preserved in a static review namespace. RHEL 9 indexed separately. Source claims successful live replay, not independently reproduced by CertForge. No commands executed or MCQs added. See imports/V22A-RHCSA-MANIFEST.json.
+
+## V23A original management practice and publisher workbook
+
+76 CISA/PMP study-only drafts from Musa Toktas (CC BY 4.0); 44 grouped PgMP publisher workbook records (Packt, MIT, 2022) preserved as inert review-only data. No inferred keys or current-version claims for workbook. See imports/V23A-MANIFEST.json.

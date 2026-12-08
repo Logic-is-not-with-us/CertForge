@@ -1,0 +1,135 @@
+name: V16 licensed depth acquisition
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v16-depth.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Normalize pinned licensed banks
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, subprocess, tempfile, hashlib, html, collections
+          from html.parser import HTMLParser
+          root=pathlib.Path.cwd()
+          batch="V16A"
+          sources=[
+            ("crisc","crisc","f7e47a4906990dacf04e299a2c7b5e1275a18471",400,["Governance","Assessment","Response","Technology"],True,"CRISC 2025 domain weights"),
+            ("cisa","cisa","7d0dfb566efb19b8407baa5b5a519b8eb2c7080b",500,["Audit process","Governance","Systems acquisition","Operations","Protection"],True,"CISA August 2024"),
+            ("cism","cism","e6d1fa4bbf8c687fdb127553ed05168fc47440ab",400,["Governance","Risk","Programme","Incident"],False,"2022 outline; November 2026 revision pending"),
+            ("ccsp","ccsp","f99d4b229c01aee9c6cdabee15fe170febda32dd",600,["Cloud Concepts, Architecture and Design","Cloud Data Security","Cloud Platform and Infrastructure Security","Cloud Application Security","Cloud Security Operations","Legal, Risk and Compliance"],False,"source uses prior domain weights; August 2026 alignment pending"),
+            ("cysa","cysa-plus","e3c22929f3e05fa9950e725d597e4b0908fbac6d",400,["Security Operations","Vulnerability Management","Incident Response and Management","Reporting and Communication"],True,"CS0-004"),
+            ("pentest","pentest-plus","a7439bca9f08e3b3231251bf945904af947395d5",500,[],False,"PT0-003; domain mapping pending"),
+            ("linuxplus","linux-plus","8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",500,[],False,"XK0-006; domain mapping pending"),
+            ("network","network-plus","be5b6cb1c60c558541e555e3c5ca1c64aa1f7d23",500,["Networking Concepts","Network Implementation","Network Operations","Network Security","Network Troubleshooting"],True,"N10-009"),
+          ]
+          norm=lambda s:re.sub(r"\s+"," ",s.strip()).casefold()
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box);console.log(JSON.stringify(box.window.BANKS));"""
+          existing=json.loads(subprocess.check_output(["node","-e",js],text=True))
+          seen={norm(q["question"]) for bank in existing.values() for q in bank}
+          opts_seen=set()
+          files=[]; report=[]; errors=[]; notices=[]
+          class Plain(HTMLParser):
+              def __init__(self):super().__init__(convert_charrefs=True);self.parts=[]
+              def handle_data(self,d):self.parts.append(d)
+          def clean(s):
+              p=Plain();p.feed(s);return re.sub(r"\s+"," "," ".join(p.parts)).strip()
+          decoder=json.JSONDecoder()
+          for track,repo,sha,expected,domains,eligible,version in sources:
+              try:
+                  with tempfile.TemporaryDirectory() as td:
+                      path=pathlib.Path(td)
+                      subprocess.run(["git","init","-q",td],check=True)
+                      subprocess.run(["git","-C",td,"fetch","--depth=1","https://github.com/prof-rizwan/"+repo+".git",sha],check=True,timeout=100,stdout=subprocess.DEVNULL)
+                      subprocess.run(["git","-C",td,"checkout","--detach","FETCH_HEAD"],check=True,stdout=subprocess.DEVNULL)
+                      assert subprocess.check_output(["git","-C",td,"rev-parse","HEAD"],text=True).strip()==sha
+                      license_text=(path/"LICENSE").read_text()
+                      readme=(path/"README.md").read_text()
+                      assert "CC BY-NC-SA 4.0" in readme and "question banks" in readme and "original" in readme.lower()
+                      assert ("NonCommercial-ShareAlike" in license_text or "BY-NC-SA" in license_text)
+                      rows=[]; localids=set()
+                      for f in sorted(path.rglob("*.js")):
+                          if ".git" in f.parts or f.stat().st_size>12_000_000:continue
+                          src=f.read_text(errors="strict")
+                          # Parse literal data only; never execute source code.
+                          for m in re.finditer(r"\[\s*\{\s*\"(?:id|domain|q)\"\s*:",src):
+                              try: arr,_=decoder.raw_decode(src[m.start():])
+                              except ValueError:continue
+                              if not isinstance(arr,list) or not arr or not all(isinstance(q,dict) and {"id","domain","q","options","answer","explain"}<=q.keys() for q in arr):continue
+                              for q in arr:
+                                  if q["id"] in localids:raise ValueError("duplicate source ID "+str(q["id"]))
+                                  localids.add(q["id"]);rows.append((q,f.relative_to(path).as_posix()))
+                      assert len(rows)==expected, f"Expected {expected} source questions, parsed {len(rows)}; source layout requires review"
+                      notice=f"docs/licenses/rizwan-{repo}-CC-BY-NC-SA-4.0.txt"
+                      (root/notice).write_text(license_text+"\n\nSource: https://github.com/prof-rizwan/"+repo+"/tree/"+sha+"\nAdapted questions remain CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/\nAdaptation: HTML rationale converted to plain text, source domain labels mapped where verified, numeric answer keys converted to option text.\n")
+                      notices.append(notice)
+                      items=[]; stat=collections.Counter()
+                      for q,sourcepath in rows:
+                          question=q["q"].strip(); options=q["options"]; a=q["answer"]; explanation=clean(q["explain"])
+                          if not isinstance(options,list) or not 3<=len(options)<=8 or not all(isinstance(o,str) and o.strip() for o in options) or len(set(map(norm,options)))!=len(options) or type(a) is not int or not 0<=a<len(options) or len(explanation)<40 or len(question)<20:
+                              stat["invalid"]+=1;continue
+                          key=norm(question); signature=tuple(sorted(map(norm,options)))
+                          if key in seen:stat["duplicate"]+=1;continue
+                          if signature in opts_seen:stat["repeated_option_set"]+=1;continue
+                          d=q["domain"]
+                          if type(d) is not int or d<1 or (domains and d>len(domains)):stat["invalid_domain"]+=1;continue
+                          if re.search(r"refer to (the )?(exhibit|diagram|figure)|shown in (the )?(exhibit|diagram|figure)",question,re.I):stat["missing_context"]+=1;continue
+                          domain=domains[d-1] if domains else "Source domain "+str(d)
+                          sourceurl=f"https://github.com/prof-rizwan/{repo}/blob/{sha}/{sourcepath}"
+                          item=dict(id=f"{track}-ext-rizwan-{q['id'].lower()}",domain=domain,question=question,options=options,answer=options[a],explanation=explanation,origin="licensed practice draft",reviewStatus="external-unreviewed",sourceAuthor="Rizwan Virani",sourceId=q["id"],sourceRevision=sha,sourceURL=sourceurl,sourceLicense="CC-BY-NC-SA-4.0",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Converted source JSON data and HTML rationale to plain text, mapped source domains when verified, converted answer index to option text.",references=[sourceurl,"https://creativecommons.org/licenses/by-nc-sa/4.0/"],sourceObjective=q.get("obj"),difficulty=q.get("diff"),studyOnly=not eligible,versionStatus=("Source "+version+"; independent technical review pending" if eligible else "Study only: "+version+"; independent review pending"))
+                          items.append(item);seen.add(key);opts_seen.add(signature);stat["accepted"]+=1
+                      assert sum(stat.values())==expected
+                      for i in range(0,len(items),100):
+                          file=f"questions-licensed-v16a-{track}-{i//100+1}.js";files.append(file)
+                          payload=json.dumps({track:items[i:i+100]},ensure_ascii=True,separators=(",",":"))
+                          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+                          (root/file).write_text("/* Rizwan Virani, CC BY-NC-SA 4.0, see "+notice+". */\n(function(){const packs="+payload+wrapper)
+                      report.append(dict(track=track,repo=repo,revision=sha,raw=expected,studyOnly=not eligible,**stat))
+                      print("V16_BANK",json.dumps(report[-1]),flush=True)
+              except Exception as e:
+                  errors.append(dict(track=track,error=str(e)));print("V16_SKIPPED",track,str(e),flush=True)
+          staged=sum(t.get("accepted",0) for t in report)
+          manifest=dict(batch=batch,staged=staged,files=files,tracks=report,errors=errors,license="CC-BY-NC-SA-4.0",activation="Independent practice drafts; not official exam questions. Technical and difficulty review pending.")
+          pathlib.Path("v16-report.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          assert staged>0
+          p=pathlib.Path("imports/V16A-MANIFEST.json");p.write_text(json.dumps(manifest,indent=2)+"\n")
+          reg=pathlib.Path("imports/BULK-REGISTRY.json");data=json.loads(reg.read_text());assert not any(b["id"]==batch for b in data["batches"]);data["batches"].append(dict(id=batch,manifest=str(p),staged=staged,files=files));reg.write_text(json.dumps(data,indent=2)+"\n")
+          idx=pathlib.Path("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=16a"></script>' for f in files)+anchor))
+          for fname in ["tests/validate.cjs","tests/bulk-acquisition.cjs"]:
+              p=pathlib.Path(fname);s=p.read_text();assert "'CC-BY-NC-4.0'" in s;s=s.replace("'CC-BY-NC-4.0']", "'CC-BY-NC-4.0','CC-BY-NC-SA-4.0']");p.write_text(s)
+          with pathlib.Path("docs/SOURCES.md").open("a") as f:f.write(f"\n## V16A depth acquisition\n\n{staged} normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16A-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.\n")
+          with pathlib.Path("docs/BULK-ACQUISITION.md").open("a") as f:f.write("\nCC BY-NC-SA 4.0 is supported for separately licensed noncommercial content packs with full attribution and adaptation notices. ShareAlike applies to the adapted question content, not unrelated software.\n")
+          PY
+      - name: Validate and audit
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v16-coverage.json
+      - name: Preserve reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v16-depth-reconciliation
+          path: |
+            v16-report.json
+            v16-coverage.json
+      - name: Commit validated content to candidate branch
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add questions-licensed-v16a-*.js imports/V16A-MANIFEST.json imports/BULK-REGISTRY.json index.html docs/SOURCES.md docs/BULK-ACQUISITION.md docs/licenses/rizwan-*.txt tests/validate.cjs tests/bulk-acquisition.cjs
+          git commit -m "V16A: acquire licensed question packs and retain provenance"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

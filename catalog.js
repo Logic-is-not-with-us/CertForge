@@ -403,17 +403,28 @@ window.CATALOG = [
   },
   {
     "id": "cysa",
-    "name": "CySA+",
+    "name": "CySA+ (CS0-004)",
     "provider": "CompTIA",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 85,
+    "minutes": 165,
     "pass": null,
     "source": "https://www.comptia.org/certifications/cybersecurity-analyst",
-    "note": "Performance tasks not yet simulated",
+    "note": "Official maximum 85 items, 165 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
     "practice": null,
     "format": "mixed",
-    "versionNote": null
+    "versionNote": "CS0-004; objectives document 2.0 inspected on 2026-12-08.",
+    "maxQuestions": 85,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://assets.ctfassets.net/82ripq7fjls2/7Jv57l5txHwf8jLAOsJLJy/fbd613435dca8013df644cc765d8f212/CompTIA_CySA__CS0-004_Exam_Objectives_2.0.pdf",
+    "blueprintSource": "https://assets.ctfassets.net/82ripq7fjls2/7Jv57l5txHwf8jLAOsJLJy/fbd613435dca8013df644cc765d8f212/CompTIA_CySA__CS0-004_Exam_Objectives_2.0.pdf",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "Security Operations": 34,
+      "Vulnerability Management": 26,
+      "Incident Response and Management": 24,
+      "Reporting and Communication": 16
+    }
   },
   {
     "id": "securityx",
@@ -563,7 +574,7 @@ window.CATALOG = [
     "source": "https://www.pmi.org/certifications/certified-associate-capm",
     "format": "mixed",
     "practice": "https://www.pmi.org/shop/p-/elearning/certified-associate-in-project-management-capm-practice-exam/el107",
-    "note": "Published 150 questions in 180 minutes. Current bank is diagnostic until sufficient distinct items and blueprint coverage are available; advanced item formats and official scoring not reproduced.",
+    "note": "150 questions, 180 minutes; published domain weighting. Practice scoring is not PMI scoring; advanced item formats are not reproduced.",
     "externalMocks": [
       {
         "url": "https://passpup.com/exams/capm/",
@@ -573,7 +584,16 @@ window.CATALOG = [
     ],
     "practiceKind": "Official CAPM practice exam (paid)",
     "formatVerified": "2026-12-08",
-    "formatSource": "https://www.pmi.org/certifications/certified-associate-capm"
+    "formatSource": "https://www.pmi.org/certifications/certified-associate-capm",
+    "weights": {
+      "Project Management Fundamentals and Core Concepts": 36,
+      "Predictive, Plan-Based Methodologies": 17,
+      "Agile Frameworks and Methodologies": 20,
+      "Business Analysis Frameworks": 27
+    },
+    "blueprintSource": "https://www.pmi.org/certifications/certified-associate-capm",
+    "blueprintVerified": "2026-12-08",
+    "pretest": 15
   },
   {
     "id": "acp",
@@ -723,7 +743,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",
@@ -821,16 +841,29 @@ window.CATALOG = [
   },
   {
     "id": "pentest",
-    "name": "PenTest+",
+    "name": "PenTest+ (PT0-003)",
     "provider": "CompTIA",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 165,
     "pass": null,
     "source": "https://www.comptia.org/certifications/pentest",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official maximum 90 items, 165 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-pentest-pt0-003-exam-objectives-(3-0).pdf",
+    "blueprintSource": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-pentest-pt0-003-exam-objectives-(3-0).pdf",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "Engagement Management": 13,
+      "Reconnaissance and Enumeration": 21,
+      "Vulnerability Discovery and Analysis": 17,
+      "Attacks and Exploits": 35,
+      "Post-exploitation and Lateral Movement": 14
+    },
+    "versionNote": "PT0-003; objectives document 3.0 inspected on 2026-12-08."
   },
   {
     "id": "network",
@@ -867,16 +900,29 @@ window.CATALOG = [
   },
   {
     "id": "linuxplus",
-    "name": "Linux+",
+    "name": "Linux+ (XK0-006)",
     "provider": "CompTIA",
     "category": "Infrastructure",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 90,
     "pass": null,
     "source": "https://www.comptia.org/certifications/linux",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official maximum 90 items, 90 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21",
+    "blueprintSource": "https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "System Management": 23,
+      "Services and User Management": 20,
+      "Security": 18,
+      "Automation, Orchestration, and Scripting": 17,
+      "Troubleshooting": 22
+    },
+    "versionNote": "XK0-006; objectives document 5.0 inspected on 2026-12-08."
   },
   {
     "id": "ccna",
@@ -1161,13 +1207,38 @@ window.CATALOG = [
     "provider": "Microsoft",
     "category": "Infrastructure",
     "count": null,
-    "minutes": null,
+    "minutes": 100,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
     "format": "mixed",
     "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-57e330bf940c3190307c3cf3ac748b36ab3f679ffbaf34ba8b4d121fe28d5c3f",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Official current practice assessment (free, sign-in)"
+    "note": "Official 100-minute assessment, may include interactive components; exact question count not disclosed. New licensed study drafts pending item-level review. No fixed-length official mock or scaled scoring claim.",
+    "practiceKind": "Official current practice assessment (free, sign-in)",
+    "formatVerified": "2026-12-08",
+    "blueprintSource": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+    "versionNote": "English skills measured October 27, 2026; official 100-minute assessment. Exact item count not disclosed.",
+    "weightRanges": {
+      "Prepare infrastructure for devices": [
+        20,
+        25
+      ],
+      "Manage and maintain devices": [
+        25,
+        30
+      ],
+      "Protect devices": [
+        15,
+        20
+      ],
+      "Manage and secure applications": [
+        15,
+        20
+      ],
+      "Optimize endpoint operations by using automation, monitoring, and reporting": [
+        10,
+        15
+      ]
+    }
   },
   {
     "id": "ms102",

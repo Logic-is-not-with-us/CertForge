@@ -1,0 +1,88 @@
+{
+  "batch": "V20A",
+  "baseline": 24190,
+  "staged": 157,
+  "files": [
+    "questions-licensed-v20a-md102-1.js",
+    "questions-licensed-v20a-md102-2.js"
+  ],
+  "tracks": [
+    {
+      "track": "md102",
+      "repo": "AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator",
+      "revision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "raw": 192,
+      "accepted": 157,
+      "reviewOnly": 35,
+      "sources": [
+        {
+          "path": "06-Practice-Questions/01-prepare-infrastructure-questions.md",
+          "raw": 26,
+          "sha256": "6f25d6c5c3802a6797f4f6ccd39115f2653609428637a9d7271930db1ef43ec4",
+          "accepted": 22,
+          "reviewOnly": 4
+        },
+        {
+          "path": "06-Practice-Questions/02-manage-maintain-devices-questions.md",
+          "raw": 40,
+          "sha256": "cf58780557eb95d05534c3bfdef85518cb238caea4798846ce044004a544ebf0",
+          "accepted": 23,
+          "reviewOnly": 17
+        },
+        {
+          "path": "06-Practice-Questions/03-protect-devices-questions.md",
+          "raw": 26,
+          "sha256": "072b79357bbd2cccc7f597ae05580f2359580fa50ae236466b1138e3cd26204f",
+          "accepted": 12,
+          "reviewOnly": 14
+        },
+        {
+          "path": "06-Practice-Questions/04-manage-secure-applications-questions.md",
+          "raw": 24,
+          "sha256": "81eef517d2367a4ca8598821f3b310c3882b4cb929275a03f1c652f3abcae31d",
+          "accepted": 24
+        },
+        {
+          "path": "06-Practice-Questions/05-optimize-endpoint-operations-questions.md",
+          "raw": 26,
+          "sha256": "13885a4a00e14cb6768111d1164ef22607062a0b2d6742df10e54fd06eaf00d4",
+          "accepted": 26
+        },
+        {
+          "path": "06-Practice-Questions/mock-exam.md",
+          "raw": 50,
+          "sha256": "287cb8f9f3b00fc4fe5905db89910be0d28c870f4562398356b1eb4f87515a0f",
+          "accepted": 50
+        }
+      ],
+      "sourceAnswerPositionCounts": {
+        "B": 129,
+        "A": 13,
+        "C": 21,
+        "D": 3
+      },
+      "acceptedDomainCounts": {
+        "Prepare infrastructure for devices": 33,
+        "Manage and maintain devices": 37,
+        "Protect devices": 21,
+        "Manage and secure applications": 33,
+        "Optimize endpoint operations by using automation, monitoring, and reporting": 33
+      },
+      "multipleResponse": 8
+    },
+    {
+      "track": "sc200",
+      "repo": "pnj2k7/SC200-Azure-SOC-Academy",
+      "revision": "c5cdb118323b14f6d92aa8645b5a3aa94c931863",
+      "rawScenarios": 18,
+      "reviewScenarios": 18,
+      "prompts": 54
+    }
+  ],
+  "reviewFiles": [
+    "imports/review/V20A-md102-unsupported.json",
+    "imports/review/V20A-sc200-constructed-response.json"
+  ],
+  "discovery": "imports/V20A-DISCOVERY.json",
+  "activation": "MD-102 study-only; no timed eligibility claim. SC-200 constructed response cases excluded from runtime counts."
+}

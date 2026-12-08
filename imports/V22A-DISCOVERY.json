@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "source": "https://github.com/Othmane-zarai/cka-killercoda-prep",
+      "revision": "c5a9edde04a1e0307ca66be7555e5e51661475ae",
+      "scenarios": 16,
+      "status": "permission pending",
+      "reason": "LICENSE is abbreviated MIT label without standard copyright and permission notice; retain links pending clarification"
+    },
+    {
+      "source": "https://github.com/bmuschko/cka-crash-course",
+      "revision": "03caf7543debb61c69c170878f255dd83a18abfa",
+      "status": "link only",
+      "reason": "No license found in pinned tree"
+    },
+    {
+      "source": "https://github.com/bmuschko/cks-crash-course",
+      "revision": "c859ddaa76bd5b1ce943d23241033060dd2c1bbd",
+      "status": "link only",
+      "reason": "No license found in pinned tree"
+    },
+    {
+      "source": "https://github.com/victorbrca/rhce-practice-exam",
+      "revision": "d08e80bc470cd8139a85bd9b800427ff5a6ee8e7",
+      "status": "legacy candidate",
+      "reason": "MIT; RHEL 8 material; current EX294 includes Git, VS Code and Ansible development container tasks; third-party role rights must be respected"
+    },
+    {
+      "source": "https://github.com/NaumanMunir9/k8s-cert-lab",
+      "revision": "f20e88ee6ca48af005726a32fcd051f46aed26f5",
+      "status": "candidate",
+      "reason": "Apache-2.0 with NOTICE; one actual scenario currently; useful guard design, not substantial bank"
+    }
+  ]
+}

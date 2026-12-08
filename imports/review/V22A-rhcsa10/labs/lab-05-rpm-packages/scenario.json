@@ -1,0 +1,84 @@
+{
+  "id": "lab-05-rpm-packages",
+  "title": "RHCSA 10 Lab 05: RPM Packages",
+  "description": "Install and remove RPM software",
+  "objective_tags": [
+    "software-management"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 20,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": true
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, install the lsof package.",
+        "On client, remove the tcpdump package if it is installed.",
+        "On server, install the lsof package."
+      ],
+      "hints": [
+        "Use dnf for package changes.",
+        "Use rpm -q for final verification."
+      ],
+      "checks": [
+        "rpm -q lsof >/dev/null",
+        "! rpm -q tcpdump >/dev/null 2>&1",
+        "# server rpm -q lsof >/dev/null"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Install the lsof package",
+        "Remove the tcpdump package if it is installed",
+        "Install the lsof package"
+      ],
+      "task_points": [
+        10,
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "dnf install -y lsof"
+        ],
+        [
+          "dnf remove -y tcpdump",
+          "rpm -q tcpdump || true"
+        ],
+        [
+          "# On server",
+          "dnf install -y lsof"
+        ]
+      ],
+      "task_targets": [
+        "client",
+        "client",
+        "server"
+      ],
+      "solution_targets": [
+        "client",
+        "client",
+        "server"
+      ],
+      "check_targets": [
+        "client",
+        "client",
+        "server"
+      ]
+    }
+  },
+  "vm_scripts": {
+    "client": "scripts/client.sh",
+    "server": "scripts/server.sh"
+  },
+  "scope": "client-server"
+}

@@ -1,0 +1,97 @@
+name: V22B PgMP workbook discovery and updated coverage
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v22b-workbook-discovery.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inspect publisher workbook as inert data
+        run: |
+          python - <<'PY'
+          import hashlib, io, json, pathlib, re, urllib.request, zipfile
+          from xml.etree import ElementTree as ET
+          P=pathlib.Path
+          repo="PacktPublishing/Program-Management-Professional-PgMP-Exam-Prep-Course"
+          rev="c5e0bd832711c071fe6bb0972c8b725c4c5634b1"
+          def fetch(path):
+              u=f"https://raw.githubusercontent.com/{repo}/{rev}/{path}"
+              with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"CertForge licensed source inventory"}),timeout=45) as f:b=f.read(4_000_001)
+              assert len(b)<=4_000_000
+              return b
+          license=fetch("LICENSE").decode()
+          assert "Copyright (c) 2022 Packt" in license and "Permission is hereby granted" in license
+          raw=fetch("Course%20Quiz.xlsx")
+          ns={"m":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              assert sum(i.file_size for i in z.infolist())<40_000_000
+              assert not any("vbaProject" in n or "externalLink" in n for n in z.namelist())
+              def xml(n):return ET.fromstring(z.read(n))
+              strings=["".join(t.text or "" for t in s.findall(".//m:t",ns)) for s in xml("xl/sharedStrings.xml").findall("m:si",ns)] if "xl/sharedStrings.xml" in z.namelist() else []
+              sheets=[]
+              wb=xml("xl/workbook.xml")
+              rels={a.attrib["Id"]:a.attrib["Target"] for a in xml("xl/_rels/workbook.xml.rels")}
+              for s in wb.findall("m:sheets/m:sheet",ns):
+                  rel=s.attrib["{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"]
+                  target=rels[rel]
+                  path=target.lstrip("/") if target.startswith("/") else "xl/"+target
+                  assert path.startswith("xl/worksheets/") and ".." not in path
+                  table=[];formula_count=0
+                  for row in xml(path).findall("m:sheetData/m:row",ns):
+                      cells={}
+                      for c in row.findall("m:c",ns):
+                          col=re.match(r"[A-Z]+",c.attrib["r"])[0]
+                          if c.find("m:f",ns) is not None:formula_count+=1
+                          v=c.findtext("m:v",None,ns)
+                          if c.attrib.get("t")=="s" and v is not None:v=strings[int(v)]
+                          elif c.attrib.get("t")=="inlineStr":v="".join(t.text or "" for t in c.findall(".//m:t",ns))
+                          if v is not None and v.strip():cells[col]=v
+                      if cells:table.append((row.attrib["r"],cells))
+                  headers=[]
+                  for number,cells in table[:12]:
+                      # Only schema-like short labels in the first twelve rows; avoid reproducing question bodies.
+                      fields={k:v for k,v in cells.items() if len(v)<=55 and re.search(r"question|answer|option|explanation|feedback|domain|correct|choice|quiz|section|topic|type|score|rationale",v,re.I) and not re.search(r"[?]",v)}
+                      if fields:headers.append({"row":number,"labels":fields})
+                  columns=sorted({k for _,c in table for k in c})
+                  sheets.append({"name":s.attrib["name"],"nonemptyRows":len(table),"columnCount":len(columns),"columnOccupancy":{k:sum(k in c for _,c in table) for k in columns},"headerCandidates":headers,"formulaCount":formula_count,"questionMarkRows":sum(any("?" in v for v in c.values()) for _,c in table),"rowShapes":[{"row":r,"cells":{k:{"length":len(v),"type":"number" if re.fullmatch(r"\d+(?:\.\d+)?",v) else "text"} for k,v in c.items()}} for r,c in table[:6]]})
+          report={"source":repo,"revision":rev,"license":"MIT","licenseCopyright":"Packt 2022","workbookSha256":hashlib.sha256(raw).hexdigest(),"workbookBytes":len(raw),"sheets":sheets,"disposition":"Schema discovery only; confirm item provenance, source version, correct answer and explanation fields before importing; no workbook cells executed."}
+          P("imports/V22B-PGMP-WORKBOOK-INVENTORY.json").write_text(json.dumps(report,indent=2,ensure_ascii=True)+"\n")
+          print(json.dumps(report,indent=2,ensure_ascii=True))
+          PY
+      - name: Validate current inventory and update deficits
+        run: |
+          node tests/validate.cjs
+          node tests/v22b-depth.cjs > docs/acquisition/V22B-depth.json
+          node -e "const {rows,...summary}=require('./docs/acquisition/V22B-depth.json');console.log(JSON.stringify(summary));console.log(rows.slice(0,15).map(r=>[r.track,r.code,r.inventoryGap3x,r.timedGap3x]))"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v22b-inventory
+          path: |
+            imports/V22B-PGMP-WORKBOOK-INVENTORY.json
+            docs/acquisition/V22B-depth.json
+      - name: Publish verified discovery and coverage
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V22B-PGMP-WORKBOOK-INVENTORY.json docs/acquisition/V22B-depth.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "V22B: inventory publisher PgMP workbook and refresh 75-variant deficits"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

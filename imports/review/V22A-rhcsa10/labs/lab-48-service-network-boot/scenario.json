@@ -1,0 +1,88 @@
+{
+  "id": "lab-48-service-network-boot",
+  "title": "RHCSA 10 Lab 48: Network Service Boot",
+  "description": "Configure network services to start at boot",
+  "objective_tags": [
+    "networking-and-firewall"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 20,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "vm_scripts": {
+    "client": "scripts/client.sh",
+    "server": "scripts/server.sh"
+  },
+  "flags": {
+    "password_recovery": false,
+    "requires_server": true
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On server, create /var/www/html/rhcsa10-boot.html containing BOOT10.",
+        "On server, enable httpd and allow the http service permanently in firewalld.",
+        "On client, save the server web page output to /root/rhcsa10-boot-check.txt."
+      ],
+      "hints": [
+        "Use systemctl enable --now.",
+        "Use firewall-cmd --permanent and reload."
+      ],
+      "checks": [
+        "# server test \"$(cat /var/www/html/rhcsa10-boot.html 2>/dev/null)\" = BOOT10",
+        "# server systemctl is-enabled httpd | grep -qx enabled && systemctl is-active httpd | grep -qx active && firewall-cmd --permanent --query-service=http && firewall-cmd --query-service=http",
+        "grep -Fxq BOOT10 /root/rhcsa10-boot-check.txt"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Create /var/www/html/rhcsa10-boot.html containing BOOT10",
+        "Enable httpd and allow the http service permanently in firewalld",
+        "Save the server web page output to /root/rhcsa10-boot-check.txt"
+      ],
+      "task_points": [
+        10,
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "# On server:",
+          "mkdir -p /var/www/html",
+          "echo BOOT10 > /var/www/html/rhcsa10-boot.html",
+          "restorecon -v /var/www/html/rhcsa10-boot.html || true"
+        ],
+        [
+          "# On server:",
+          "systemctl enable --now httpd",
+          "firewall-cmd --permanent --add-service=http",
+          "firewall-cmd --reload"
+        ],
+        [
+          "curl -fsS http://server/rhcsa10-boot.html > /root/rhcsa10-boot-check.txt"
+        ]
+      ],
+      "task_targets": [
+        "server",
+        "server",
+        "client"
+      ],
+      "solution_targets": [
+        "server",
+        "server",
+        "client"
+      ],
+      "check_targets": [
+        "server",
+        "server",
+        "client"
+      ]
+    }
+  },
+  "scope": "client-server"
+}

@@ -1,0 +1,44 @@
+{
+  "batch": "V16C",
+  "staged": 44,
+  "files": [
+    "questions-licensed-v16c-prince2-1.js",
+    "questions-licensed-v16c-pgmp-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "prince2",
+      "raw": 30,
+      "accepted": 28,
+      "repeat_options": 2
+    },
+    {
+      "track": "pgmp",
+      "raw": 30,
+      "duplicate": 14,
+      "accepted": 16
+    },
+    {
+      "track": "acp",
+      "raw": 30,
+      "duplicate": 21,
+      "repeat_options": 9
+    },
+    {
+      "track": "cgrc",
+      "raw": 30,
+      "duplicate": 23,
+      "repeat_options": 7
+    },
+    {
+      "track": "sscp",
+      "raw": 30,
+      "duplicate": 23,
+      "repeat_options": 7
+    }
+  ],
+  "source": "Certilum/free-certification-practice-questions",
+  "revision": "30aa4df6fb7c10b9d36080e7f3db48725f94bab7",
+  "license": "MIT",
+  "activation": "Study only, not timed exam capacity."
+}

@@ -1,0 +1,74 @@
+{
+  "batch": "V16A",
+  "staged": 1477,
+  "files": [
+    "questions-licensed-v16a-cisa-1.js",
+    "questions-licensed-v16a-cisa-2.js",
+    "questions-licensed-v16a-cisa-3.js",
+    "questions-licensed-v16a-cisa-4.js",
+    "questions-licensed-v16a-cisa-5.js",
+    "questions-licensed-v16a-cism-1.js",
+    "questions-licensed-v16a-cism-2.js",
+    "questions-licensed-v16a-cism-3.js",
+    "questions-licensed-v16a-cism-4.js",
+    "questions-licensed-v16a-ccsp-1.js",
+    "questions-licensed-v16a-ccsp-2.js",
+    "questions-licensed-v16a-ccsp-3.js",
+    "questions-licensed-v16a-ccsp-4.js",
+    "questions-licensed-v16a-ccsp-5.js",
+    "questions-licensed-v16a-ccsp-6.js"
+  ],
+  "tracks": [
+    {
+      "track": "cisa",
+      "repo": "cisa",
+      "revision": "7d0dfb566efb19b8407baa5b5a519b8eb2c7080b",
+      "raw": 500,
+      "studyOnly": false,
+      "accepted": 498,
+      "repeated_option_set": 2
+    },
+    {
+      "track": "cism",
+      "repo": "cism",
+      "revision": "e6d1fa4bbf8c687fdb127553ed05168fc47440ab",
+      "raw": 400,
+      "studyOnly": true,
+      "accepted": 391,
+      "repeated_option_set": 9
+    },
+    {
+      "track": "ccsp",
+      "repo": "ccsp",
+      "revision": "f99d4b229c01aee9c6cdabee15fe170febda32dd",
+      "raw": 600,
+      "studyOnly": true,
+      "accepted": 588,
+      "repeated_option_set": 12
+    }
+  ],
+  "errors": [
+    {
+      "track": "crisc",
+      "error": "Expected 400 source questions, parsed 200; source layout requires review"
+    },
+    {
+      "track": "cysa",
+      "error": "Expected 400 source questions, parsed 0; source layout requires review"
+    },
+    {
+      "track": "pentest",
+      "error": "Expected 500 source questions, parsed 0; source layout requires review"
+    },
+    {
+      "track": "linuxplus",
+      "error": "Expected 500 source questions, parsed 0; source layout requires review"
+    },
+    {
+      "track": "network",
+      "error": "Expected 500 source questions, parsed 0; source layout requires review"
+    }
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "activation": "Independent practice drafts; not official exam questions. Technical and difficulty review pending."
+}

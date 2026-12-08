@@ -1,0 +1,84 @@
+{
+  "id": "lab-42-autofs",
+  "title": "RHCSA 10 Lab 42: Autofs",
+  "description": "Configure automount for NFS exports",
+  "objective_tags": [
+    "filesystems-and-autofs"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 35,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "vm_scripts": {
+    "client": "scripts/client.sh",
+    "server": "scripts/server.sh"
+  },
+  "flags": {
+    "password_recovery": false,
+    "requires_server": true
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, create the autofs parent mount point /remote10.",
+        "On client, configure /remote10/projects to automount server:/exports/autofs/projects.",
+        "On client, enable and start autofs."
+      ],
+      "hints": [
+        "Use a direct map or an indirect map.",
+        "Access the path once to trigger mounting."
+      ],
+      "checks": [
+        "test -d /remote10",
+        "grep -Eq '^/remote10[[:space:]]+/etc/auto.remote10' /etc/auto.master.d/rhcsa10.autofs",
+        "systemctl is-enabled autofs | grep -qx enabled && systemctl is-active autofs | grep -qx active"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Create the autofs parent mount point /remote10",
+        "Configure NFS export and mount",
+        "Enable and start autofs"
+      ],
+      "task_points": [
+        10,
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "mkdir -p /remote10"
+        ],
+        [
+          "echo '/remote10 /etc/auto.remote10' > /etc/auto.master.d/rhcsa10.autofs",
+          "echo 'projects -ro server:/exports/autofs/projects' > /etc/auto.remote10"
+        ],
+        [
+          "systemctl enable --now autofs",
+          "ls /remote10/projects || true"
+        ]
+      ],
+      "task_targets": [
+        "client",
+        "both",
+        "client"
+      ],
+      "solution_targets": [
+        "client",
+        "both",
+        "client"
+      ],
+      "check_targets": [
+        "client",
+        "client",
+        "client"
+      ]
+    }
+  },
+  "scope": "client-server"
+}

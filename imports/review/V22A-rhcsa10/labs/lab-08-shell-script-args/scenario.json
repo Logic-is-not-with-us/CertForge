@@ -1,0 +1,70 @@
+{
+  "id": "lab-08-shell-script-args",
+  "title": "RHCSA 10 Lab 08: Script Arguments",
+  "description": "Create a shell script that processes command-line arguments",
+  "objective_tags": [
+    "shell-scripting"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 25,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": false
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, create /usr/local/bin/rhcsa10-user-report with the required argument handling.",
+        "On client, make the script executable and confirm it prints a supplied user's primary group."
+      ],
+      "hints": [
+        "Use id -gn USER.",
+        "Test for an empty first positional parameter."
+      ],
+      "checks": [
+        "test -f /usr/local/bin/rhcsa10-user-report",
+        "test -x /usr/local/bin/rhcsa10-user-report && /usr/local/bin/rhcsa10-user-report 2>&1 | grep -qx 'usage: rhcsa10-user-report USER' && /usr/local/bin/rhcsa10-user-report root | grep -qx root"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Create user lookup script",
+        "Make the script executable and confirm it prints a supplied user's"
+      ],
+      "task_points": [
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "cat > /usr/local/bin/rhcsa10-user-report <<'EOF'\n#!/bin/bash\nif [ -z \"${1:-}\" ]; then\n  echo 'usage: rhcsa10-user-report USER' >&2\n  exit 2\nfi\nid -gn \"$1\"\nEOF"
+        ],
+        [
+          "chmod +x /usr/local/bin/rhcsa10-user-report",
+          "/usr/local/bin/rhcsa10-user-report root"
+        ]
+      ],
+      "task_targets": [
+        "client",
+        "client"
+      ],
+      "solution_targets": [
+        "client",
+        "client"
+      ],
+      "check_targets": [
+        "client",
+        "client"
+      ]
+    }
+  },
+  "vm_scripts": null,
+  "scope": "client"
+}

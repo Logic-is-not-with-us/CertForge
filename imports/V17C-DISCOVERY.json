@@ -1,0 +1,431 @@
+[
+  {
+    "source": "https://github.com/v3153/sc200-practice-quiz",
+    "revision": "f3cb76ede22a0ee288f0aafab450064206aeebe1",
+    "track": "sc200",
+    "advertised": 260,
+    "status": "permission-required",
+    "reason": "README allows personal study forks; no clear public redistribution grant."
+  },
+  {
+    "source": "https://github.com/ozmvege/md-102-study-guide",
+    "revision": "96eec34e33e2e25f6ba30eff5f365b7251571d76",
+    "track": "md102",
+    "status": "notice-required",
+    "reason": "README declares MIT but no separate copyright/license text. Also July outline predates October revision.",
+    "labFiles": [
+      {
+        "path": "content/labs/00-before-you-begin.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": true
+      },
+      {
+        "path": "content/labs/01-tenant-and-licensing.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": true
+      },
+      {
+        "path": "content/labs/02-hyperv-lab-build.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": true
+      },
+      {
+        "path": "content/labs/03-personas-and-groups.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": true
+      },
+      {
+        "path": "content/labs/04-breakglass-and-admin-tiering.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": true
+      },
+      {
+        "path": "content/labs/05-device-identity.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/06-groups-for-devices.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/07-intune-rbac.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/08-scope-tags-and-aus.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/09-multi-admin-approval.mjs",
+        "quizCandidates": 3,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/10-enrollment-settings.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/11-enrollment-restrictions.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/12-windows-enrollment-paths.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/13-android-enterprise.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/14-apple-and-oem-enrollment.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/15-troubleshoot-enrollment.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/16-deployment-method-decision.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/17-autopilot-user-driven.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/18-autopilot-preprovision-selfdeploy.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/19-autopilot-device-preparation.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/20-windows-upgrades-and-backup.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/21-windows-365-cloud-pc.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/22-settings-catalog.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/23-admx-and-gpo-analytics.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/24-filters-and-enrollment-time-grouping.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/25-android-configuration-profiles.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/26-apple-and-specialty-profiles.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/27-certificates-and-network.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/28-whfb-laps-local-groups.mjs",
+        "quizCandidates": 3,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/29-compliance-policies.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/30-custom-compliance.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/31-conditional-access.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/32-store-and-lob-apps.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/33-win32-packaging.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/34-microsoft-365-apps.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/35-mobile-apps-and-quiet-time.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/36-app-protection-policies.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/37-app-configuration-policies.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/38-troubleshoot-app-deployment.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/39-security-baselines.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/40-antivirus-policies.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/41-firewall-policies.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/42-attack-surface-reduction.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/43-disk-encryption.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/44-defender-for-endpoint.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/45-app-control-for-business.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/46-update-rings.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/47-autopatch-and-hotpatch.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/48-android-updates-and-monitoring.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/49-apple-update-policies.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/50-remote-actions.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/51-device-query-and-diagnostics.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/52-graph-automation.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/53-proactive-remediations.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/54-endpoint-analytics.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/55-intune-reporting.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/56-tenant-health-and-alerts.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/57-security-copilot-agents.mjs",
+        "quizCandidates": 2,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/58-endpoint-privilege-management.mjs",
+        "quizCandidates": 3,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/59-intune-suite-capabilities.mjs",
+        "quizCandidates": 3,
+        "parseError": null,
+        "nonExam": false
+      },
+      {
+        "path": "content/labs/60-capstone.mjs",
+        "quizCandidates": 1,
+        "parseError": null,
+        "nonExam": true
+      }
+    ],
+    "parsedQuizCandidates": 107
+  },
+  {
+    "source": "https://github.com/certbasepro/giac-certification-questions",
+    "revision": "937727e3929e1dc3c71e0eaf5af6b076059d9e3c",
+    "tracks": [
+      "gsec",
+      "gcih",
+      "gcfa"
+    ],
+    "advertised": 274,
+    "status": "excluded",
+    "reason": "README is a link directory, says content sourced from real exam discussions; no clear reusable original dataset."
+  },
+  {
+    "source": "https://github.com/quizplay-io/quiz-player-quizzes-sc-300-question-set-1",
+    "track": "sc300",
+    "advertised": 36,
+    "status": "excluded-current-policy",
+    "reason": "AI-generated; AGPL-3.0 not supported by current content license allowlist."
+  },
+  {
+    "source": "https://github.com/sbravo15/SC300",
+    "revision": "57aeb71a2745e09d32ef7780c884c33664554f11",
+    "track": "sc300",
+    "status": "excluded",
+    "reason": "Placeholder question files and TODO license."
+  },
+  {
+    "source": "https://certicab.com/study/gsec/practice-exams",
+    "track": "gsec",
+    "advertised": 200,
+    "status": "permission-required",
+    "reason": "Original practice advertised, redistribution not verified."
+  },
+  {
+    "source": "https://certicab.com/study/gcih/practice-exams",
+    "track": "gcih",
+    "status": "permission-required",
+    "reason": "Original practice advertised, redistribution not verified."
+  },
+  {
+    "source": "https://vectametric.com/vectaitexams/peoplecert/itil-service-v5-practice",
+    "track": "itilservice",
+    "status": "permission-required",
+    "reason": "Original practice advertised; reuse rights unverified."
+  }
+]

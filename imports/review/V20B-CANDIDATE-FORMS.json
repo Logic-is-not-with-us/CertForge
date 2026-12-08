@@ -1,0 +1,5094 @@
+{
+  "batch": "V20B",
+  "tracks": 3,
+  "forms": 9,
+  "slots": 795,
+  "newRuntimeItems": 0,
+  "policy": {
+    "pbqsPerForm": 3,
+    "pbqMix": "local simulator convention; official number undisclosed",
+    "length": "published maximum exam length",
+    "difficulty": "source labels balanced within domains; not calibrated",
+    "distinctness": "unique IDs, stems, and exact full option sets; semantic family review still pending",
+    "activation": "review-only; never used as live exam form without independent technical and difficulty acceptance"
+  },
+  "reports": [
+    {
+      "track": "cysa",
+      "code": "CySA+ (CS0-004)",
+      "maximumLength": 85,
+      "minutes": 165,
+      "formCount": 3,
+      "pbqsPerForm": 3,
+      "sourceMcq": 379,
+      "uniqueMcqAfterOptionScreen": 379,
+      "sourcePbq": 30,
+      "uniquePbq": 30,
+      "domainInventory": {
+        "Security Operations": {
+          "mcq": 98,
+          "pbq": 12,
+          "quota": 29
+        },
+        "Vulnerability Management": {
+          "mcq": 89,
+          "pbq": 6,
+          "quota": 22
+        },
+        "Incident Response and Management": {
+          "mcq": 93,
+          "pbq": 12,
+          "quota": 20
+        },
+        "Reporting and Communication": {
+          "mcq": 99,
+          "pbq": 0,
+          "quota": 14
+        }
+      },
+      "forms": [
+        {
+          "id": "cysa-review-form-1",
+          "items": [
+            {
+              "id": "cysa-ext-rizwan-d1-048",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-030",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-007",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-041",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-074",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-082",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-035",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-065",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-050",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-096",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-052",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-089",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-055",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-028",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-018",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-094",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-043",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-013",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-005",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-097",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-013",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-045",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-056",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-073",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-018",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-061",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-100",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-093",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-083",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-088",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-022",
+              "kind": "multi-field-exhibit",
+              "domain": "Security Operations",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-026",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-094",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-056",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-043",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-023",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-071",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-037",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-085",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-075",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-100",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-035",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-057",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-049",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-086",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-068",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-085",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-073",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-053",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-095",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-011",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-012",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-047",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-021",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-061",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-054",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-011",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-007",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-054",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-033",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-009",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-059",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-057",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-029",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-023",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-020",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-072",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-026",
+              "kind": "multi-field-exhibit",
+              "domain": "Incident Response and Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-038",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-049",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-098",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-091",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-001",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-016",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-078",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-032",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-017",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-072",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-004",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-072",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-003",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-050",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-046",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-074",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-080",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            }
+          ],
+          "domainCounts": {
+            "Security Operations": 29,
+            "Vulnerability Management": 22,
+            "Incident Response and Management": 20,
+            "Reporting and Communication": 14
+          },
+          "sourceDifficulty": {
+            "easy": 19,
+            "medium": 37,
+            "hard": 26
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 85,
+          "releaseEligible": false
+        },
+        {
+          "id": "cysa-review-form-2",
+          "items": [
+            {
+              "id": "cysa-ext-rizwan-d4-019",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-022",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-010",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-070",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-027",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-092",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-010",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-026",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-077",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-067",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-059",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-048",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-024",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-031",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-097",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-097",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-065",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-088",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-019",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-012",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-007",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-038",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-029",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-099",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-002",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-001",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-077",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-034",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-052",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-017",
+              "kind": "multi-field-exhibit",
+              "domain": "Incident Response and Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-082",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-044",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-063",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-026",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-024",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-029",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-067",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-055",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-021",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-095",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-046",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-027",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-073",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-022",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-066",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-024",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-014",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-041",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-068",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-042",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-075",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-010",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-070",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-096",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-089",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-095",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-075",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-079",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-059",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-081",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-027",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-087",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-049",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-057",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-056",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-089",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-015",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-012",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-060",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-009",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-060",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-092",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-047",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-041",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-068",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-006",
+              "kind": "multi-field-exhibit",
+              "domain": "Security Operations",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-048",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-076",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-056",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-076",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-003",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-074",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-084",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-020",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-085",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            }
+          ],
+          "domainCounts": {
+            "Security Operations": 29,
+            "Vulnerability Management": 22,
+            "Incident Response and Management": 20,
+            "Reporting and Communication": 14
+          },
+          "sourceDifficulty": {
+            "easy": 19,
+            "medium": 37,
+            "hard": 26
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 85,
+          "releaseEligible": false
+        },
+        {
+          "id": "cysa-review-form-3",
+          "items": [
+            {
+              "id": "cysa-ext-rizwan-d2-070",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-044",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-031",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-069",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-099",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-038",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-055",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-079",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-086",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-035",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-080",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-072",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-033",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-040",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-016",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-054",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-071",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-008",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-012",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-063",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-002",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-042",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-036",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-019",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-017",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-068",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-008",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-045",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-028",
+              "kind": "multi-field-exhibit",
+              "domain": "Incident Response and Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-081",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-097",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-088",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-021",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-039",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-083",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-031",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-079",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-047",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-007",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Management",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-076",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-004",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-032",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-009",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-046",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-060",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-002",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-043",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-094",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-091",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-025",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-090",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-003",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-061",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-036",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-063",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-003",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-099",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-079",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-066",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-020",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-025",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-021",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-012",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-064",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-080",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-052",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-038",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-040",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-050",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-069",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-078",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d4-059",
+              "kind": "single-response",
+              "domain": "Reporting and Communication",
+              "file": "questions-licensed-v16b-cysa-4.js"
+            },
+            {
+              "id": "cysa-pbq-rizwan-pbq-004",
+              "kind": "multi-field-exhibit",
+              "domain": "Security Operations",
+              "file": "imports/review/V17D-cysa-pbq.json"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-037",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-029",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-006",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-077",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-014",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-028",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d2-014",
+              "kind": "single-response",
+              "domain": "Vulnerability Management",
+              "file": "questions-licensed-v16b-cysa-2.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-051",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-043",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-086",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d1-007",
+              "kind": "single-response",
+              "domain": "Security Operations",
+              "file": "questions-licensed-v16b-cysa-1.js"
+            },
+            {
+              "id": "cysa-ext-rizwan-d3-053",
+              "kind": "single-response",
+              "domain": "Incident Response and Management",
+              "file": "questions-licensed-v16b-cysa-3.js"
+            }
+          ],
+          "domainCounts": {
+            "Security Operations": 29,
+            "Vulnerability Management": 22,
+            "Incident Response and Management": 20,
+            "Reporting and Communication": 14
+          },
+          "sourceDifficulty": {
+            "easy": 19,
+            "medium": 37,
+            "hard": 26
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 85,
+          "releaseEligible": false
+        }
+      ],
+      "releaseEligible": false
+    },
+    {
+      "track": "pentest",
+      "code": "PenTest+ (PT0-003)",
+      "maximumLength": 90,
+      "minutes": 165,
+      "formCount": 3,
+      "pbqsPerForm": 3,
+      "sourceMcq": 493,
+      "uniqueMcqAfterOptionScreen": 493,
+      "sourcePbq": 150,
+      "uniquePbq": 150,
+      "domainInventory": {
+        "Engagement Management": {
+          "mcq": 96,
+          "pbq": 30,
+          "quota": 12
+        },
+        "Reconnaissance and Enumeration": {
+          "mcq": 99,
+          "pbq": 30,
+          "quota": 19
+        },
+        "Vulnerability Discovery and Analysis": {
+          "mcq": 99,
+          "pbq": 30,
+          "quota": 15
+        },
+        "Attacks and Exploits": {
+          "mcq": 99,
+          "pbq": 30,
+          "quota": 31
+        },
+        "Post-exploitation and Lateral Movement": {
+          "mcq": 100,
+          "pbq": 30,
+          "quota": 13
+        }
+      },
+      "forms": [
+        {
+          "id": "pentest-review-form-1",
+          "items": [
+            {
+              "id": "pentest-ext-rizwan-d5-038",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-037",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-039",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-041",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-017",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-004",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-023",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-040",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-061",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-057",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-072",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-091",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-088",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-082",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-063",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-072",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-084",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-006",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-032",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-003",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-050",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-031",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-091",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-052",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-004",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-011",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-008",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-056",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-094",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-009",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-094",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-042",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-065",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-062",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-100",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-053",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-036",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-088",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-071",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-022",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-038",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-086",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-018",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-087",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-008",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-061",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-035",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-029",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-052",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-058",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-044",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-082",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-078",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-074",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-093",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-002",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-070",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-079",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-018",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-085",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-041",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-027",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-077",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-053",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-048",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-066",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-040",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-072",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-028",
+              "kind": "multi-field-exhibit",
+              "domain": "Engagement Management",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-058",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-070",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-050",
+              "kind": "multi-field-exhibit",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-025",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-040",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-073",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-033",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-081",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-012",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-090",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-028",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-073",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-086",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-030",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-092",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-029",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-020",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-064",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-060",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-063",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-058",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            }
+          ],
+          "domainCounts": {
+            "Engagement Management": 12,
+            "Reconnaissance and Enumeration": 19,
+            "Vulnerability Discovery and Analysis": 15,
+            "Attacks and Exploits": 31,
+            "Post-exploitation and Lateral Movement": 13
+          },
+          "sourceDifficulty": {
+            "easy": 22,
+            "medium": 43,
+            "hard": 22
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 90,
+          "releaseEligible": false
+        },
+        {
+          "id": "pentest-review-form-2",
+          "items": [
+            {
+              "id": "pentest-ext-rizwan-d4-080",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-055",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-085",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-038",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-037",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-067",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-090",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-096",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-067",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-066",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-075",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-014",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-098",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-007",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-087",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-058",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-076",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-006",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-042",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-007",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-086",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-020",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-082",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-026",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-055",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-048",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-083",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-043",
+              "kind": "multi-field-exhibit",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-031",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-036",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-001",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-044",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-021",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-096",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-008",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-056",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-087",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-080",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-068",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-088",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-051",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-038",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-033",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-039",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-080",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-081",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-057",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-013",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-051",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-082",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-083",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-032",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-024",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-099",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-039",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-005",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-069",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-032",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-015",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-089",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-069",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-040",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-005",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-024",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-097",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-058",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-025",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-064",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-079",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-026",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-016",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-001",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-026",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-026",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-011",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-075",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-046",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-098",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-097",
+              "kind": "multi-field-exhibit",
+              "domain": "Attacks and Exploits",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-054",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-053",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-043",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-071",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-055",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-095",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-097",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-062",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-033",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-061",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-068",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            }
+          ],
+          "domainCounts": {
+            "Engagement Management": 12,
+            "Reconnaissance and Enumeration": 19,
+            "Vulnerability Discovery and Analysis": 15,
+            "Attacks and Exploits": 31,
+            "Post-exploitation and Lateral Movement": 13
+          },
+          "sourceDifficulty": {
+            "easy": 22,
+            "medium": 43,
+            "hard": 22
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 90,
+          "releaseEligible": false
+        },
+        {
+          "id": "pentest-review-form-3",
+          "items": [
+            {
+              "id": "pentest-ext-rizwan-d1-056",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-078",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-013",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-029",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-089",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-043",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-099",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-010",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-020",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-019",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-059",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-051",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-068",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-016",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-012",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-061",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-053",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-010",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-021",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-004",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-047",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-018",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-023",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-009",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-030",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-073",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-004",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-015",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-065",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-020",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-100",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-051",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-068",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-046",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-027",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-056",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-097",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-011",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-017",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-092",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-141",
+              "kind": "multi-field-exhibit",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-070",
+              "kind": "multi-field-exhibit",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-049",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-027",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-028",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-002",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-084",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-062",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-007",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-095",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-048",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-094",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-059",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-098",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-034",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-034",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-097",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-092",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-089",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-067",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-010",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-045",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-025",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-027",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-008",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-010",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-092",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-052",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-005",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-090",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-060",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-013",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-086",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d5-010",
+              "kind": "single-response",
+              "domain": "Post-exploitation and Lateral Movement",
+              "file": "questions-licensed-v16b-pentest-5.js"
+            },
+            {
+              "id": "pentest-pbq-rizwan-pbq-101",
+              "kind": "multi-field-exhibit",
+              "domain": "Attacks and Exploits",
+              "file": "imports/review/V17D-pentest-pbq.json"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-047",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-014",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-053",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-014",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-076",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-085",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d3-041",
+              "kind": "single-response",
+              "domain": "Vulnerability Discovery and Analysis",
+              "file": "questions-licensed-v16b-pentest-3.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-044",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-064",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-022",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-057",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d2-071",
+              "kind": "single-response",
+              "domain": "Reconnaissance and Enumeration",
+              "file": "questions-licensed-v16b-pentest-2.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-042",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d1-046",
+              "kind": "single-response",
+              "domain": "Engagement Management",
+              "file": "questions-licensed-v16b-pentest-1.js"
+            },
+            {
+              "id": "pentest-ext-rizwan-d4-081",
+              "kind": "single-response",
+              "domain": "Attacks and Exploits",
+              "file": "questions-licensed-v16b-pentest-4.js"
+            }
+          ],
+          "domainCounts": {
+            "Engagement Management": 12,
+            "Reconnaissance and Enumeration": 19,
+            "Vulnerability Discovery and Analysis": 15,
+            "Attacks and Exploits": 31,
+            "Post-exploitation and Lateral Movement": 13
+          },
+          "sourceDifficulty": {
+            "easy": 22,
+            "medium": 42,
+            "hard": 23
+          },
+          "pbqCount": 3,
+          "minutes": 165,
+          "length": 90,
+          "releaseEligible": false
+        }
+      ],
+      "releaseEligible": false
+    },
+    {
+      "track": "linuxplus",
+      "code": "Linux+ (XK0-006)",
+      "maximumLength": 90,
+      "minutes": 90,
+      "formCount": 3,
+      "pbqsPerForm": 3,
+      "sourceMcq": 495,
+      "uniqueMcqAfterOptionScreen": 495,
+      "sourcePbq": 29,
+      "uniquePbq": 29,
+      "domainInventory": {
+        "System Management": {
+          "mcq": 100,
+          "pbq": 12,
+          "quota": 21
+        },
+        "Services and User Management": {
+          "mcq": 97,
+          "pbq": 6,
+          "quota": 18
+        },
+        "Security": {
+          "mcq": 100,
+          "pbq": 5,
+          "quota": 16
+        },
+        "Automation, Orchestration, and Scripting": {
+          "mcq": 98,
+          "pbq": 6,
+          "quota": 15
+        },
+        "Troubleshooting": {
+          "mcq": 100,
+          "pbq": 0,
+          "quota": 20
+        }
+      },
+      "forms": [
+        {
+          "id": "linuxplus-review-form-1",
+          "items": [
+            {
+              "id": "linuxplus-ext-rizwan-d3-006",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-084",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-052",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-010",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-037",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-051",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-041",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-060",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-008",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-065",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-056",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-076",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-076",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-089",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-054",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-043",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-066",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-032",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-028",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-041",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-079",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-054",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-048",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-020",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-010",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-082",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-084",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-063",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-050",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-015",
+              "kind": "multi-field-exhibit",
+              "domain": "Security",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-009",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-035",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-026",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-006",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-020",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-039",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-089",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-029",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-043",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-096",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-021",
+              "kind": "multi-field-exhibit",
+              "domain": "Services and User Management",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-071",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-012",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-015",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-003",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-083",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-019",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-060",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-009",
+              "kind": "multi-field-exhibit",
+              "domain": "System Management",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-095",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-001",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-052",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-082",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-090",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-045",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-052",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-077",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-050",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-062",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-009",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-045",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-014",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-023",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-073",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-088",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-004",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-013",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-082",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-030",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-027",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-054",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-094",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-032",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-056",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-001",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-067",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-036",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-089",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-084",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-048",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-020",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-094",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-048",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-080",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-061",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-094",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-070",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-064",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-071",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-025",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            }
+          ],
+          "domainCounts": {
+            "System Management": 21,
+            "Services and User Management": 18,
+            "Security": 16,
+            "Automation, Orchestration, and Scripting": 15,
+            "Troubleshooting": 20
+          },
+          "sourceDifficulty": {
+            "easy": 10,
+            "medium": 61,
+            "hard": 16
+          },
+          "pbqCount": 3,
+          "minutes": 90,
+          "length": 90,
+          "releaseEligible": false
+        },
+        {
+          "id": "linuxplus-review-form-2",
+          "items": [
+            {
+              "id": "linuxplus-ext-rizwan-d2-067",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-058",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-062",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-059",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-044",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-017",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-013",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-023",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-050",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-016",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-089",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-001",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-048",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-054",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-097",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-034",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-046",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-080",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-075",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-058",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-065",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-019",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-079",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-068",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-038",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-096",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-092",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-033",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-067",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-034",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-030",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-036",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-093",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-087",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-047",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-057",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-099",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-056",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-004",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-093",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-054",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-066",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-074",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-036",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-078",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-092",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-100",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-066",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-062",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-035",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-017",
+              "kind": "multi-field-exhibit",
+              "domain": "Security",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-085",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-098",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-086",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-092",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-044",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-071",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-028",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-043",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-002",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-059",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-016",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-029",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-075",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-073",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-026",
+              "kind": "multi-field-exhibit",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-038",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-076",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-023",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-025",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-003",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-040",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-072",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-048",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-085",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-001",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-021",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-007",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-047",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-069",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-022",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-033",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-063",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-085",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-086",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-023",
+              "kind": "multi-field-exhibit",
+              "domain": "Services and User Management",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-081",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-051",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-073",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-004",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            }
+          ],
+          "domainCounts": {
+            "System Management": 21,
+            "Services and User Management": 18,
+            "Security": 16,
+            "Automation, Orchestration, and Scripting": 15,
+            "Troubleshooting": 20
+          },
+          "sourceDifficulty": {
+            "easy": 9,
+            "medium": 61,
+            "hard": 17
+          },
+          "pbqCount": 3,
+          "minutes": 90,
+          "length": 90,
+          "releaseEligible": false
+        },
+        {
+          "id": "linuxplus-review-form-3",
+          "items": [
+            {
+              "id": "linuxplus-ext-rizwan-d5-069",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-026",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-042",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-031",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-087",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-097",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-041",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-024",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-065",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-017",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-024",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-077",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-071",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-021",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-034",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-023",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-058",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-037",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-016",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-070",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-083",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-016",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-061",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-022",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-056",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-028",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-100",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-020",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-021",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-038",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-098",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-034",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-015",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-057",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-099",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-022",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-098",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-002",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-039",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-027",
+              "kind": "multi-field-exhibit",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-035",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-066",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-063",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-038",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-081",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-005",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-059",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-079",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-026",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-049",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-051",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-005",
+              "kind": "multi-field-exhibit",
+              "domain": "System Management",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-040",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-026",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-045",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-pbq-rizwan-pbq-013",
+              "kind": "multi-field-exhibit",
+              "domain": "Security",
+              "file": "imports/review/V17D-linuxplus-pbq.json"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-053",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-070",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-014",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-083",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-003",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-010",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-031",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-089",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-005",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-025",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-073",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-068",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-093",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-019",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-009",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-013",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-096",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-037",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-097",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-088",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-039",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-099",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-027",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-057",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-018",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-021",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-017",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-082",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d4-091",
+              "kind": "single-response",
+              "domain": "Automation, Orchestration, and Scripting",
+              "file": "questions-licensed-v16b-linuxplus-4.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d5-061",
+              "kind": "single-response",
+              "domain": "Troubleshooting",
+              "file": "questions-licensed-v16b-linuxplus-5.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d3-094",
+              "kind": "single-response",
+              "domain": "Security",
+              "file": "questions-licensed-v16b-linuxplus-3.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d2-003",
+              "kind": "single-response",
+              "domain": "Services and User Management",
+              "file": "questions-licensed-v16b-linuxplus-2.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-100",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            },
+            {
+              "id": "linuxplus-ext-rizwan-d1-092",
+              "kind": "single-response",
+              "domain": "System Management",
+              "file": "questions-licensed-v16b-linuxplus-1.js"
+            }
+          ],
+          "domainCounts": {
+            "System Management": 21,
+            "Services and User Management": 18,
+            "Security": 16,
+            "Automation, Orchestration, and Scripting": 15,
+            "Troubleshooting": 20
+          },
+          "sourceDifficulty": {
+            "easy": 9,
+            "medium": 62,
+            "hard": 16
+          },
+          "pbqCount": 3,
+          "minutes": 90,
+          "length": 90,
+          "releaseEligible": false
+        }
+      ],
+      "releaseEligible": false
+    }
+  ]
+}

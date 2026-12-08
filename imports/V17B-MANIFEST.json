@@ -1,0 +1,58 @@
+{
+  "batch": "V17B",
+  "baseline": 23820,
+  "staged": 127,
+  "files": [
+    "questions-licensed-v17b-togaf-1.js",
+    "questions-licensed-v17b-togaf-2.js"
+  ],
+  "tracks": [
+    {
+      "track": "togaf",
+      "source": "https://github.com/csahli/TOGAF_EA_10_Prep/blob/a522c14d80d30673f4f49cbc7d2e4be2bc8684fd/data/questions_level1.json",
+      "revision": "a522c14d80d30673f4f49cbc7d2e4be2bc8684fd",
+      "sha256": "e8676be3b93c3b11d7b01c826225f02481ad742c425710667fecb7ecb023b1b2",
+      "raw": 128,
+      "mode": "foundation-study",
+      "accepted": 127,
+      "repeated_option_set": 1
+    },
+    {
+      "track": "togaf",
+      "source": "https://github.com/csahli/TOGAF_EA_10_Prep/blob/a522c14d80d30673f4f49cbc7d2e4be2bc8684fd/data/questions_level2.json",
+      "revision": "a522c14d80d30673f4f49cbc7d2e4be2bc8684fd",
+      "sha256": "72d9be7e3e50a50f1c005ac3aee041c23b441833f1b9622cc5bcbe8133dbd77a",
+      "raw": 128,
+      "mode": "gradient-quarantine",
+      "quarantined": 128,
+      "distinctOptionSignatures": 16,
+      "advertisedDistinctTemplates": 16
+    },
+    {
+      "track": "sscp",
+      "source": "https://github.com/larrypeseckis/cert-quiz/blob/78c060340cae8e8fc484c04ed2fe8b0dae6ceb6d/sscp/questions.json",
+      "revision": "78c060340cae8e8fc484c04ed2fe8b0dae6ceb6d",
+      "sha256": "a5a0e4f4399c1b9fa85d9514f6ac785eabf43d9830e2995b473f45eee0ffe253",
+      "raw": 500,
+      "mode": "ai-quarantine",
+      "quarantined": 500
+    },
+    {
+      "track": "ccsp",
+      "source": "https://github.com/larrypeseckis/cert-quiz/blob/78c060340cae8e8fc484c04ed2fe8b0dae6ceb6d/ccsp/questions.json",
+      "revision": "78c060340cae8e8fc484c04ed2fe8b0dae6ceb6d",
+      "sha256": "2e40837ec02071dee7c9fee4ca06f300d9df122d7895ac4659572669e24f7f90",
+      "raw": 253,
+      "mode": "ai-quarantine",
+      "quarantined": 253
+    }
+  ],
+  "reviewFiles": [
+    "imports/review/V17B-togaf-gradient-quarantine.json",
+    "imports/review/V17B-sscp-ai-quarantine.json",
+    "imports/review/V17B-ccsp-ai-quarantine.json"
+  ],
+  "quarantined": 881,
+  "license": "MIT",
+  "activation": "Foundation study-only; AI and gradient items excluded from runtime"
+}

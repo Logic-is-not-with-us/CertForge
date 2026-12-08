@@ -1,0 +1,122 @@
+name: V16C gap-first source acquisition and coverage
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v16c-gap-first.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Acquire remaining eligible Certilum sets
+        run: |
+          python - <<'PY'
+          import pathlib, json, re, subprocess, tempfile, collections, urllib.parse
+          source="Certilum/free-certification-practice-questions"
+          rev="30aa4df6fb7c10b9d36080e7f3db48725f94bab7"
+          paths={
+            "prince2":"PeopleCert/PRINCE2 Project Management Practitioner (Version 7)",
+            "pgmp":"Project Management Institute/Program Management Professional",
+            "acp":"Project Management Institute/PMI Agile Certified Practitioner",
+            "cgrc":"ISC2/ISC2 CGRC",
+            "sscp":"ISC2/ISC2 SSCP",
+          }
+          norm=lambda s:re.sub(r"\s+"," ",s.strip()).casefold()
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box);console.log(JSON.stringify(box.window.BANKS));"""
+          banks=json.loads(subprocess.check_output(["node","-e",js],text=True))
+          stems={norm(q["question"]) for bank in banks.values() for q in bank}
+          options_seen={tuple(sorted(map(norm,q["options"]))) for bank in banks.values() for q in bank if isinstance(q.get("options"),list) and all(isinstance(o,str) for o in q["options"])}
+          files=[]; reports=[]
+          with tempfile.TemporaryDirectory() as td:
+              src=pathlib.Path(td)
+              subprocess.run(["git","init","-q",td],check=True)
+              subprocess.run(["git","-C",td,"fetch","--depth=1","https://github.com/"+source+".git",rev],check=True,timeout=120)
+              subprocess.run(["git","-C",td,"checkout","--detach","FETCH_HEAD"],check=True)
+              assert subprocess.check_output(["git","-C",td,"rev-parse","HEAD"],text=True).strip()==rev
+              license=(src/"LICENSE").read_text()
+              readme=(src/"README.md").read_text()
+              assert "MIT License" in license and "Question content is available for educational use" in readme and "Original practice material" in readme
+              notice="docs/licenses/certilum-v16c-MIT.txt"
+              pathlib.Path(notice).write_text(license+"\nSource: https://github.com/"+source+"/tree/"+rev+"\nOriginal question content permitted for educational use per upstream README.\n")
+              for track,folder in paths.items():
+                  rel="certifications/"+folder+"/foundation.md"
+                  md=(src/rel).read_text()
+                  heads=list(re.finditer(r"^###\s+(?:\*\*)?(\d+)\.\s+(.+)$",md,re.M))
+                  assert len(heads)==30, (track,len(heads))
+                  rows=[]; stats=collections.Counter()
+                  for i,h in enumerate(heads):
+                      body=md[h.end():heads[i+1].start() if i+1<len(heads) else len(md)]
+                      question=h[2].strip().removesuffix("**")
+                      op=re.findall(r"^- \[[ xX]\]\s+\*\*([A-H])\)\*\*\s+(.+)$",body,re.M)
+                      answer=re.search(r"Correct Answer[s]?:\s*([A-H](?:\s*,\s*[A-H])*)",body)
+                      exp=re.search(r"\*\*Explanation\*\*[ \t]*\n([\s\S]*?)</details>",body)
+                      if not answer or not exp or len(op)<3 or len(op)>8:
+                          stats["unsupported"]+=1;continue
+                      opts=dict(op); keys=re.findall(r"[A-H]",answer[1])
+                      explanation=" ".join(x.lstrip("> ").strip() for x in exp[1].splitlines() if x.strip()).strip()
+                      options=list(opts.values())
+                      if not keys or not all(k in opts for k in keys) or len(keys)>=len(options) or len(set(keys))!=len(keys) or len(set(map(norm,options)))!=len(options) or len(explanation)<20:
+                          stats["invalid"]+=1;continue
+                      key=norm(question); signature=tuple(sorted(map(norm,options)))
+                      if key in stems:stats["duplicate"]+=1;continue
+                      if signature in options_seen:stats["repeat_options"]+=1;continue
+                      domains=re.findall(r"^### \*\*([^*\n]+)\*\*\s*$",md[:h.start()],re.M)
+                      domain=domains[-1] if domains else "Unmapped source domain"
+                      url="https://github.com/"+source+"/blob/"+rev+"/"+urllib.parse.quote(rel)
+                      # Source exports are foundation-level; never count as practitioner-level timed items.
+                      row=dict(id=track+"-ext-certilum-v16c-"+h[1],sourceId=h[1],domain=domain,question=question,options=options,answer=opts[keys[0]] if len(keys)==1 else [opts[k] for k in keys],explanation=explanation,origin="licensed practice draft",reviewStatus="external-unreviewed",sourceAuthor="Certilum",sourceURL=url,sourceRevision=rev,sourceLicense="MIT",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Markdown normalized to data schema; source domain preserved",references=[url],studyOnly=True,versionStatus="Study only: foundation export; current blueprint and difficulty review pending")
+                      rows.append(row);stems.add(key);options_seen.add(signature);stats["accepted"]+=1
+                  assert sum(stats.values())==30
+                  # MIT supplemental support is explicit, with original provenance retained.
+                  if rows:
+                      f=f"questions-licensed-v16c-{track}-1.js"
+                      payload=json.dumps({track:rows},ensure_ascii=True,separators=(",",":"))
+                      pathlib.Path(f).write_text("/* Certilum, MIT; see "+notice+". */\n(function(){const packs="+payload+";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n")
+                      files.append(f)
+                  reports.append(dict(track=track,raw=30,**stats))
+          staged=sum(x.get("accepted",0) for x in reports)
+          p=pathlib.Path("imports/V16C-MANIFEST.json")
+          p.write_text(json.dumps(dict(batch="V16C",staged=staged,files=files,tracks=reports,source=source,revision=rev,license="MIT",activation="Study only, not timed exam capacity."),indent=2)+"\n")
+          if staged:
+              reg=pathlib.Path("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());assert not any(b["id"]=="V16C" for b in d["batches"]);d["batches"].append(dict(id="V16C",manifest=str(p),staged=staged,files=files));reg.write_text(json.dumps(d,indent=2)+"\n")
+              idx=pathlib.Path("index.html");h=idx.read_text();anchor='<script src="labs.js?v=11">';assert h.count(anchor)==1;idx.write_text(h.replace(anchor,"".join(f'<script src="{f}?v=16c"></script>' for f in files)+anchor))
+              # MIT is already a supported source license; allow it in the supplemental tier too.
+              t=pathlib.Path("tests/validate.cjs");s=t.read_text();old="assert(['CC-BY-SA-4.0','CC-BY-NC-4.0','CC-BY-NC-SA-4.0'].includes(q.sourceLicense));";assert old in s;t.write_text(s.replace(old,"assert(['MIT','CC-BY-SA-4.0','CC-BY-NC-4.0','CC-BY-NC-SA-4.0'].includes(q.sourceLicense));"))
+              with pathlib.Path("docs/SOURCES.md").open("a") as f:f.write(f"\n## V16C targeted source gap acquisition\n\n{staged} distinct Certilum foundation-export study candidates; not counted as timed practice. See imports/V16C-MANIFEST.json.\n")
+          print("V16C",json.dumps(reports),flush=True)
+          PY
+      - name: Validate and capture per-track depth
+        run: |
+          node tests/validate.cjs
+          mkdir -p docs/acquisition
+          node tests/coverage-report.cjs > docs/acquisition/V16C-coverage-5x10x.json
+          node - <<'JS'
+          const fs=require('fs'),p='docs/acquisition/V16C-coverage-5x10x.json',r=JSON.parse(fs.readFileSync(p));
+          const rows=r.fidelity.rows.map(x=>({...x,minimumTarget2x:x.configuredLength===null?null:x.configuredLength*2,preferredTarget3x:x.configuredLength===null?null:x.configuredLength*3,minimumRawGap2x:x.configuredLength===null?null:Math.max(0,x.configuredLength*2-x.examEligibleItems),preferredRawGap3x:x.configuredLength===null?null:Math.max(0,x.configuredLength*3-x.examEligibleItems),minimum2x:x.disjointFormCapacityEstimate!==null&&x.disjointFormCapacityEstimate>=2,preferred3x:x.disjointFormCapacityEstimate!==null&&x.disjointFormCapacityEstimate>=3,domainDepth2x3x:x.domainDepth?.map(d=>({domain:d.domain,needed:d.needed,available:d.available,gap2x:Math.max(0,d.needed*2-d.available),gap3x:Math.max(0,d.needed*3-d.available)}))||null}));
+          const out={total:r.total,examEligible:r.examEligible,studyOnly:r.studyOnly,tracks:rows.length,minimum2x:rows.filter(x=>x.minimum2x).length,preferred3x:rows.filter(x=>x.preferred3x).length,unassessed:rows.filter(x=>x.configuredLength===null).length,rows};
+          fs.writeFileSync('docs/acquisition/V16C-coverage-2x3x.json',JSON.stringify(out,null,2)+'\n');console.log('DEPTH_MILESTONES',JSON.stringify({...out,rows:undefined}));
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v16c-gap-first-reconciliation
+          path: |
+            imports/V16C-MANIFEST.json
+            docs/acquisition/V16C-coverage-*.json
+      - name: Preserve validated checkpoint
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- imports docs index.html tests/validate.cjs
+          git add -- 'questions-licensed-v16c-*.js' || true
+          git commit -m "V16C: reconcile targeted source candidates and 2x/3x depth milestones"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

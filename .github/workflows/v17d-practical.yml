@@ -1,0 +1,173 @@
+name: V17D practical scenario acquisition and MCQ depth audit
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v17d-practical.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-v17d
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install json5==0.12.1
+      - name: Acquire complete PBQ scenarios and audit existing MCQs
+        run: |
+          python - <<'PY'
+          import collections, concurrent.futures, hashlib, json, pathlib, re, urllib.request
+          from html.parser import HTMLParser
+          import json5
+          P=pathlib.Path
+          assert not P("imports/V17D-MANIFEST.json").exists()
+          sources=[
+           ("cysa","cysa-plus","e3c22929f3e05fa9950e725d597e4b0908fbac6d","CS0-004",30,379,85,["Security Operations","Vulnerability Management","Incident Response and Management","Reporting and Communication"],[34,26,24,16]),
+           ("pentest","pentest-plus","a7439bca9f08e3b3231251bf945904af947395d5","PT0-003",150,493,90,["Engagement Management","Reconnaissance and Enumeration","Vulnerability Discovery and Analysis","Attacks and Exploits","Post-exploitation and Lateral Movement"],[13,21,17,35,14]),
+           ("linuxplus","linux-plus","8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03","XK0-006",30,495,90,["System Management","Services and User Management","Security","Automation, Orchestration, and Scripting","Troubleshooting"],[23,20,18,17,22])
+          ]
+          def fetch(repo,rev,path):
+              url=f"https://raw.githubusercontent.com/prof-rizwan/{repo}/{rev}/{path}"
+              with urllib.request.urlopen(url,timeout=60) as response:
+                  data=response.read(4_000_001)
+              assert len(data)<=4_000_000
+              return data.decode("utf-8")
+          def get(s):
+              repo,rev=s[1:3]
+              return (fetch(repo,rev,"assets/js/quizEngine.js"),fetch(repo,rev,"LICENSE"),fetch(repo,rev,"README.md"))
+          def norm(s):return re.sub(r"\s+"," ",s.strip()).casefold()
+          def write(p,data):
+              p=P(p);p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps(data,indent=2,ensure_ascii=True)+"\n",encoding="utf-8")
+          class Plain(HTMLParser):
+              def __init__(self):super().__init__(convert_charrefs=True);self.parts=[]
+              def handle_data(self,d):self.parts.append(d)
+              def handle_starttag(self,t,a):
+                  if t in ("br","p","div","li"):self.parts.append("\n")
+              def handle_endtag(self,t):
+                  if t in ("p","div","li"):self.parts.append("\n")
+          def clean(s):
+              p=Plain();p.feed(s);p.close();return "".join(p.parts).strip()
+          tokens=re.compile(r'"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|//[^\n]*|/\*[\s\S]*?\*/|[{}]')
+          starts=re.compile(r'\{\s*(?:"id"|\'id\'|id)\s*:\s*["\']PBQ-\d+["\']')
+          def objects(src):
+              for m in starts.finditer(src):
+                  depth=0;end=None
+                  for t in tokens.finditer(src,m.start()):
+                      if t.group()=="{":depth+=1
+                      elif t.group()=="}":
+                          depth-=1
+                          if depth==0:end=t.end();break
+                  assert end is not None
+                  yield json5.loads(src[m.start():end],allow_duplicate_keys=False)
+          def quotas(n,w):
+              base=[n*x//100 for x in w];order=sorted(range(len(w)),key=lambda i:(-(n*w[i]%100),i))
+              for i in order[:n-sum(base)]:base[i]+=1
+              return base
+          def nonempty(v):return isinstance(v,str) and bool(v.strip())
+          reports=[];files=[];seen=set()
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              fetched=list(pool.map(get,sources))
+          for s,(src,license_text,readme) in zip(sources,fetched):
+              track,repo,rev,code,expected,mcqs,n,domains,w=s
+              assert code in readme and "original" in readme.lower() and "CC BY-NC-SA 4.0" in readme
+              assert "lab scenarios" in license_text and "practice question banks" in license_text and "NonCommercial-ShareAlike" in license_text
+              license_file=f"docs/licenses/rizwan-{repo}-CC-BY-NC-SA-4.0.txt"
+              assert P(license_file).exists()
+              source_url=f"https://github.com/prof-rizwan/{repo}/blob/{rev}/assets/js/quizEngine.js"
+              raw=list(objects(src));assert len(raw)==expected,(track,len(raw),expected)
+              accepted=[];errors=[];formats=collections.Counter();domain_count=collections.Counter();field_count=0;local=set()
+              for q in raw:
+                  sid=q.get("id")
+                  assert sid not in local;local.add(sid)
+                  try:
+                      assert re.fullmatch(r"PBQ-\d+",sid)
+                      assert type(q["format"]) is int and 1<=q["format"]<=5
+                      assert type(q["domain"]) is int and 1<=q["domain"]<=len(domains)
+                      assert all(nonempty(q[k]) for k in ("title","brief","exhibitTitle","exhibit","summary"))
+                      assert isinstance(q["fields"],list) and len(q["fields"])>=2
+                      fields=[];labels=set()
+                      for i,f in enumerate(q["fields"]):
+                          assert nonempty(f["label"]) and norm(f["label"]) not in labels
+                          labels.add(norm(f["label"]))
+                          opts=f["options"];a=f["answer"]
+                          assert isinstance(opts,list) and 2<=len(opts)<=12 and all(nonempty(o) for o in opts)
+                          assert len(set(map(norm,opts)))==len(opts)
+                          assert type(a) is int and 0<=a<len(opts)
+                          assert nonempty(f["explain"])
+                          fields.append(dict(id=f"f{i+1}",label=f["label"],options=opts,correctIndex=a,explanation=clean(f["explain"]),studyHint=f.get("hint")))
+                      exhibit=clean(q["exhibit"]);assert exhibit
+                      key=norm(q["brief"]+"\n"+exhibit)
+                      if key in seen:errors.append(dict(id=sid,reason="duplicate scenario/exhibit"));continue
+                      seen.add(key)
+                      item=dict(id=f"{track}-pbq-rizwan-{sid.lower()}",kind="multi-field-exhibit",track=track,examCode=code,domain=domains[q["domain"]-1],sourceFormat=q["format"],title=q["title"],brief=q["brief"],exhibitTitle=q["exhibitTitle"],exhibitText=exhibit,fields=fields,summary=clean(q["summary"]),studyOnly=True,reviewStatus="external-unreviewed",sourceId=sid,sourceAuthor="Rizwan Virani",sourceRevision=rev,sourceURL=source_url,sourceLicense="CC-BY-NC-SA-4.0",sourceLicenseURL="https://creativecommons.org/licenses/by-nc-sa/4.0/",localLicenseNotice=license_file,sourceChanges="Converted HTML exhibits and explanations to plain text; kept each complete scenario and individual field answer indices; no upstream code executed.")
+                      accepted.append(item);formats[str(q["format"])]+=1;domain_count[item["domain"]]+=1;field_count+=len(fields)
+                  except (AssertionError,KeyError,TypeError,ValueError) as e:
+                      errors.append(dict(id=sid,reason="structural validation failed",detail=str(e)))
+              assert len(accepted)+len(errors)==expected
+              # Reconcile all existing V16B packs without connector truncation.
+              existing=[]
+              for p in sorted(P(".").glob(f"questions-licensed-v16b-{track}-*.js")):
+                  m=re.search(r"const packs=([\s\S]*?);const normalize=",p.read_text())
+                  assert m
+                  existing.extend(json.loads(m[1])[track])
+              assert len(existing)==mcqs
+              assert len({q["id"] for q in existing})==mcqs
+              assert all(q["studyOnly"] is True and q["answer"] in q["options"] and nonempty(q["explanation"]) for q in existing)
+              distribution=collections.Counter(q["domain"] for q in existing)
+              objective=collections.Counter(str(q.get("sourceObjective")) for q in existing)
+              difficulty=collections.Counter(str(q.get("difficulty")) for q in existing)
+              quota=quotas(n,w)
+              depth=min(distribution[d]//k for d,k in zip(domains,quota) if k)
+              file=f"imports/review/V17D-{track}-pbq.json"
+              write(file,dict(track=track,source=source_url,sourceSha256=hashlib.sha256(src.encode()).hexdigest(),licenseNotice=license_file,activation="none; standalone review dataset, not loaded or counted in timed practice",items=accepted))
+              files.append(file)
+              reports.append(dict(track=track,code=code,raw=expected,accepted=len(accepted),rejected=errors,fields=field_count,formats=formats,pbqDomains=domain_count,mcqCount=mcqs,mcqDomains=distribution,objectives=objective,difficulty=difficulty,maximumLength=n,domainQuotas=dict(zip(domains,quota)),theoreticalMcqOnlyForms=depth,verifiedMixedForms=0))
+              print("V17D_TRACK",json.dumps(reports[-1]),flush=True)
+          assert sum(r["raw"] for r in reports)==210
+          assert sum(r["mcqCount"] for r in reports)==1367
+          assert sum(r["accepted"] for r in reports)>0
+          manifest=dict(batch="V17D",sourceCandidates=210,acceptedReviewScenarios=sum(r["accepted"] for r in reports),gradedFields=sum(r["fields"] for r in reports),existingMcqsAudited=1367,newRuntimeItems=0,files=files,tracks=reports,activation="Review-only. One PBQ scenario is one potential exam item, regardless of field count. No technical review, mixed-exam fidelity or runnable lab claim.")
+          write("imports/V17D-MANIFEST.json",manifest)
+          write("v17d-report.json",manifest)
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V17D practical acquisition\n\n{manifest['acceptedReviewScenarios']} complete CC BY-NC-SA 4.0 multi-field exhibit scenarios ({manifest['gradedFields']} fields) retained in standalone review datasets; existing 1,367 V16B MCQs reconciled structurally. No upstream code executed; no runtime activation or extra question count. See imports/V17D-MANIFEST.json. Multi-field renderer and grading require implementation with UI/UX workstream.\n")
+          PY
+      - name: Validate runtime remains unchanged
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v17d-coverage.json
+          python - <<'PY'
+          import json
+          c=json.load(open("v17d-coverage.json"))
+          m=json.load(open("imports/V17D-MANIFEST.json"))
+          assert c["total"]==24190 and c["tracks"]==74 and m["newRuntimeItems"]==0
+          assert sum(len(json.load(open(p))["items"]) for p in m["files"])==m["acceptedReviewScenarios"]
+          print("V17D_RECONCILIATION",m["acceptedReviewScenarios"],m["gradedFields"],c["total"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v17d-practical-reconciliation
+          path: |
+            v17d-report.json
+            v17d-coverage.json
+            imports/V17D-MANIFEST.json
+            imports/review/V17D-*-pbq.json
+      - name: Commit validated review assets
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V17D-MANIFEST.json imports/review/V17D-*-pbq.json docs/SOURCES.md
+          git commit -m "V17D: preserve complete licensed PBQ scenarios and audited source depth"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

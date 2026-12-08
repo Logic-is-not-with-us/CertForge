@@ -1,0 +1,240 @@
+{
+  "batch": "V21A",
+  "baseline": 24347,
+  "staged": 268,
+  "files": [
+    "questions-licensed-v21a-nexarc-1.js",
+    "questions-licensed-v21a-nexarc-2.js",
+    "questions-licensed-v21a-nexarc-3.js",
+    "questions-licensed-v21a-nexarc-4.js"
+  ],
+  "source": "nex-arc-learning/free-practice-questions",
+  "revision": "72ff6fa17b4f68f1e6af18e0e172e90c02867908",
+  "license": "CC-BY-NC-4.0",
+  "licenseNotice": "docs/licenses/nex-arc-v21a-CC-BY-NC-4.0.txt",
+  "tracks": [
+    {
+      "track": "awspro",
+      "path": "aws/sap-c03/questions.json",
+      "sourceExam": "SAP-C03",
+      "sha256": "be01035ae5e061594a4476c690621ef1c7f9fc721edd4a383aed444b1792a348",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "awsdevops",
+      "path": "aws/dop-c02/questions.json",
+      "sourceExam": "DOP-C02",
+      "sha256": "d1fbfc2478a00da3fcc05ad82ecad4de13670a541477c39038413184555b536e",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "awssec",
+      "path": "aws/scs-c03/questions.json",
+      "sourceExam": "SCS-C03",
+      "sha256": "bbc2cc1bb5591405089d4969e165933bf681944c396ff4e954a1ee63edd279bb",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "awsassoc",
+      "path": "aws/saa-c03/questions.json",
+      "sourceExam": "SAA-C03",
+      "sha256": "839328093c2711b040bb52f0ab7fccb971d72e7b9493b2935fffe8d7003be83f",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpdev",
+      "path": "gcp/pcd/questions.json",
+      "sourceExam": "PCD",
+      "sha256": "5bd1d8585af8bb767fc1907d53a1da71ba85737f28b311fd6a2db3ebb019dd2c",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpnet",
+      "path": "gcp/pcne/questions.json",
+      "sourceExam": "PCNE",
+      "sha256": "54ac36e72ef0bcc56614c0f22530a2a4d83cc07e889fe79b4daa620c0480b6cd",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpops",
+      "path": "gcp/psoe/questions.json",
+      "sourceExam": "PSOE",
+      "sha256": "a03a3b676e743296e135311af4d61e465456585542648c52545e9e4038473faa",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpca",
+      "path": "gcp/pca/questions.json",
+      "sourceExam": "PCA",
+      "sha256": "a53965e85303dc5bbfbde61f2dd107ca8f9d412f3d319e5521a7aaf1d3609cbb",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpeng",
+      "path": "gcp/ace/questions.json",
+      "sourceExam": "ACE",
+      "sha256": "63a259e9471cb4d07e2a0cc135f3c47429c42eb63f6b27abc212c3be3aaaf543",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "gcpsec",
+      "path": "gcp/pcse/questions.json",
+      "sourceExam": "PCSE",
+      "sha256": "4af85eb0c2e9c06fd701ae651ee5264292a872b0d492d4de5ef5b786220dccf9",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "sc100",
+      "path": "microsoft/sc-100/questions.json",
+      "sourceExam": "SC-100",
+      "sha256": "e9863c99fedca022eaabe280a25a4d74beb9ada3d4c6ec5f8dc0e84e713a64ae",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "sc200",
+      "path": "microsoft/sc-200/questions.json",
+      "sourceExam": "SC-200",
+      "sha256": "a22bc8e99879368b936c9f1ca2b3b6c7f6780776a3a240de27907d5b1c4d6193",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "sc300",
+      "path": "microsoft/sc-300/questions.json",
+      "sourceExam": "SC-300",
+      "sha256": "09798ac03044b33db83af0c651f282b4d5d26b4b123515f4df5210c53ed08989",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "securityx",
+      "path": "comptia/cas-005/questions.json",
+      "sourceExam": "CAS-005",
+      "sha256": "6cab999c0f783ab4a3a34707a4c3021290dd58c85249d3bf71278461316d56c1",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "cysa",
+      "path": "comptia/cs0-004/questions.json",
+      "sourceExam": "CS0-004",
+      "sha256": "68e6f87003245e5e10a29dc96fbcd80ecd01ea8496b9443d740971ae8563dc88",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "pentest",
+      "path": "comptia/pt0-003/questions.json",
+      "sourceExam": "PT0-003",
+      "sha256": "9ced0b2b6fe26ba530e0fffd2940c7d7b97a2bd783ff5c32d522e0c297aab264",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "linuxplus",
+      "path": "comptia/xk0-006/questions.json",
+      "sourceExam": "XK0-006",
+      "sha256": "cd10ecd911938dbb76281af741fb03200c9424f466817d21b66af16c147ac077",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "network",
+      "path": "comptia/n10-009/questions.json",
+      "sourceExam": "N10-009",
+      "sha256": "015b14af774a0adcf81c552d0dcc820a76d58f140737ea320787066d4dcf201a",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "ccnp",
+      "path": "cisco/350-401/questions.json",
+      "sourceExam": "350-401",
+      "sha256": "da64b13469d8e4c991cce9022f02d36f64ae07f5744548207222da0d141bcbbb",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "ccnpsec",
+      "path": "cisco/350-701/questions.json",
+      "sourceExam": "350-701",
+      "sha256": "6d0a2c574338165f4b55c9fff64200f581f268ef43196a6d9bb8796a1f8b1719",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "ccna",
+      "path": "cisco/200-301/questions.json",
+      "sourceExam": "200-301",
+      "sha256": "4c7a3fd8b5fa247fe1ba19b966c9f10adf606aea02cf4082d1a7c7c55362a6b8",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "az104",
+      "path": "azure/az-104/questions.json",
+      "sourceExam": "AZ-104",
+      "sha256": "821bd37e7e51ab1b83b862f50c26e506387011df807ecbcfa17ac6caf45732fd",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "az305",
+      "path": "azure/az-305/questions.json",
+      "sourceExam": "AZ-305",
+      "sha256": "c8031240c5a514647abc4ef9a1896ea0b1b3b106ded6face5697a11017112e00",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "az400",
+      "path": "azure/az-400/questions.json",
+      "sourceExam": "AZ-400",
+      "sha256": "34d052c25dc9ebea0e71189d8ec03f80f828af64d32d22247dfcac02df1a8fd2",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "az900",
+      "path": "azure/az-900/questions.json",
+      "sourceExam": "AZ-900",
+      "sha256": "68c402f189ab286734336e1b80c781b9db0b36fb19c83bde93ad08309ad0520e",
+      "raw": 10,
+      "accepted": 10
+    },
+    {
+      "track": "itil",
+      "path": "peoplecert/itilfnd-v5/questions.json",
+      "sourceExam": "ITILFND-V5",
+      "sha256": "d0a75c8867cd9704bbe0048311732ef353ca53142fc2b85e8e7aae41ad3ccff1",
+      "raw": 10,
+      "accepted": 9,
+      "duplicateOptionSet": 1
+    },
+    {
+      "track": "pmp",
+      "path": "pmi/pmp/questions.json",
+      "sourceExam": "PMP",
+      "sha256": "fe85a73c5e1fb7e6d14158b43de5d9337de8b0d913f8166d986ecf4a50b4b796",
+      "raw": 10,
+      "accepted": 10
+    }
+  ],
+  "reviewFiles": [
+    "imports/review/V21A-nexarc-structural.json"
+  ],
+  "discovery": "imports/V21A-DISCOVERY.json",
+  "activation": "Study only; source rationales and references retained, independent review required."
+}

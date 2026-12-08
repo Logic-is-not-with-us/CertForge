@@ -1,0 +1,72 @@
+{
+  "examlab": [
+    {
+      "track": "awsdevops",
+      "source": "https://examlab.net/en/certs/aws/dop-c02/practice",
+      "advertised": 692,
+      "license": "CC-BY-NC-4.0",
+      "licenseEvidence": "https://examlab.net/en/about",
+      "status": "discovery only",
+      "http": "ok",
+      "finalURL": "https://examlab.net/en/certs/aws/dop-c02/practice",
+      "sha256": "c1e0478c99c1929117b53c0dd17d257519d9ae72db60a64e5312df4d6ddb9560",
+      "bytes": 17364,
+      "jsonScriptCount": 0,
+      "externalScriptCount": 2,
+      "inlineScriptCount": 6,
+      "note": "Public entry route inspected without executing scripts. Request explicit bulk export or documented public data endpoint before ingestion; current question dataset not established."
+    },
+    {
+      "track": "gcpdev",
+      "source": "https://examlab.net/en/certs/gcp/pcd/practice",
+      "advertised": 340,
+      "license": "CC-BY-NC-4.0",
+      "licenseEvidence": "https://examlab.net/en/about",
+      "status": "discovery only",
+      "http": "ok",
+      "finalURL": "https://examlab.net/en/certs/gcp/pcd/practice",
+      "sha256": "745aea9c252bb8b230c879e5edbd6f8f7c4ce1a12e081d54eb0a3fed2cadf92c",
+      "bytes": 17230,
+      "jsonScriptCount": 0,
+      "externalScriptCount": 2,
+      "inlineScriptCount": 6,
+      "note": "Public entry route inspected without executing scripts. Request explicit bulk export or documented public data endpoint before ingestion; current question dataset not established."
+    },
+    {
+      "track": "gcpnet",
+      "source": "https://examlab.net/en/certs/gcp/pcne/practice",
+      "advertised": 340,
+      "license": "CC-BY-NC-4.0",
+      "licenseEvidence": "https://examlab.net/en/about",
+      "status": "discovery only",
+      "http": "ok",
+      "finalURL": "https://examlab.net/en/certs/gcp/pcne/practice",
+      "sha256": "25cbb740cad619abcb47a5fef97b2d3e97cc5b0fef4d920b702a2f32c366a2f2",
+      "bytes": 17341,
+      "jsonScriptCount": 0,
+      "externalScriptCount": 2,
+      "inlineScriptCount": 6,
+      "note": "Public entry route inspected without executing scripts. Request explicit bulk export or documented public data endpoint before ingestion; current question dataset not established."
+    }
+  ],
+  "other": [
+    {
+      "source": "https://certocean.com/terms",
+      "status": "personal-use-only; no redistribution",
+      "track": "pgmp"
+    },
+    {
+      "source": "https://quiz.techclick.in/legal/terms.html",
+      "status": "no bulk answer-key scraping; no redistribution grant"
+    },
+    {
+      "source": "https://masteryexamprep.com/books/",
+      "status": "handbook license applies to original handbook material; paid practice bank not licensed for copying"
+    },
+    {
+      "source": "https://github.com/JJWren/appsec-ascent",
+      "revision": "9207ab136c4f7ec397f7a0df3e0fe43336a5ac46",
+      "status": "original CC-BY-NC-SA curriculum framework; actual question bank absent"
+    }
+  ]
+}

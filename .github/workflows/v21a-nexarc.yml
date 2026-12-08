@@ -1,0 +1,163 @@
+name: V21A multi-track licensed JSON acquisition
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v21a-nexarc.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve and normalize pinned JSON banks
+        run: |
+          python - <<'PY'
+          import collections,concurrent.futures,hashlib,json,pathlib,re,subprocess,urllib.request
+          P=pathlib.Path
+          batch="V21A"
+          repo="nex-arc-learning/free-practice-questions"
+          rev="72ff6fa17b4f68f1e6af18e0e172e90c02867908"
+          assert not P("imports/V21A-MANIFEST.json").exists()
+          mapping=[
+          ("awspro","aws/sap-c03"),("awsdevops","aws/dop-c02"),("awssec","aws/scs-c03"),("awsassoc","aws/saa-c03"),
+          ("gcpdev","gcp/pcd"),("gcpnet","gcp/pcne"),("gcpops","gcp/psoe"),("gcpca","gcp/pca"),("gcpeng","gcp/ace"),("gcpsec","gcp/pcse"),
+          ("sc100","microsoft/sc-100"),("sc200","microsoft/sc-200"),("sc300","microsoft/sc-300"),
+          ("securityx","comptia/cas-005"),("cysa","comptia/cs0-004"),("pentest","comptia/pt0-003"),("linuxplus","comptia/xk0-006"),("network","comptia/n10-009"),
+          ("ccnp","cisco/350-401"),("ccnpsec","cisco/350-701"),("ccna","cisco/200-301"),
+          ("az104","azure/az-104"),("az305","azure/az-305"),("az400","azure/az-400"),("az900","azure/az-900"),
+          ("itil","peoplecert/itilfnd-v5"),("pmp","pmi/pmp")
+          ]
+          def fetch(path):
+              req=urllib.request.Request(f"https://raw.githubusercontent.com/{repo}/{rev}/{path}",headers={"User-Agent":"CertForge licensed-content acquisition"})
+              with urllib.request.urlopen(req,timeout=45) as f:
+                  s=f.read(2_000_001)
+              assert len(s)<=2_000_000
+              return s.decode("utf8")
+          def write(p,v):
+              P(p).write_text(json.dumps(v,indent=2,ensure_ascii=True)+"\n",encoding="utf8")
+          def norm(s):return re.sub(r"\s+"," ",s.strip()).lower()
+          def sig(o):return tuple(sorted(map(norm,o)))
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify({banks:box.window.BANKS,catalog:box.window.CATALOG}));"""
+          state=json.loads(subprocess.check_output(["node","-e",js],text=True))
+          banks=state["banks"];catalog={q["id"]:q for q in state["catalog"]}
+          baseline=sum(map(len,banks.values()));assert baseline==24347 and len(banks)==74
+          seen={norm(q["question"]) for a in banks.values() for q in a}
+          optseen={sig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list) and all(isinstance(x,str) for x in q["options"])}
+          seenids={q["id"] for a in banks.values() for q in a}
+          paths=[p+"/questions.json" for _,p in mapping]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              data=list(pool.map(fetch,["README.md","LICENSE"]+paths))
+          readme,license_text=data[:2]
+          assert "1,080 free, original practice questions" in readme and "You can share and adapt these questions for non-commercial purposes with credit." in readme and "not real exam questions" in readme
+          assert "Attribution-NonCommercial 4.0 International" in license_text
+          notice="docs/licenses/nex-arc-v21a-CC-BY-NC-4.0.txt"
+          P(notice).write_text(license_text+"\nCredit: Nex Arc Learning (https://nex-arc-learning.com)\nSource: https://github.com/"+repo+"/tree/"+rev+"\nLicense: https://creativecommons.org/licenses/by-nc/4.0/\nAdaptation: normalized data fields; preserved source option rationales and references; study-only until reviewed.\n",encoding="utf8")
+          reports=[];packs={};reviews=[];sourcekeys=set()
+          for (track,folder),path,src in zip(mapping,paths,data[2:]):
+              doc=json.loads(src)
+              provider,exam=folder.split("/")
+              assert doc["provider"].lower()==provider and doc["exam"].lower()==exam
+              assert doc["license"]=="CC BY-NC 4.0" and len(doc["questions"])==10
+              stat=collections.Counter()
+              url=f"https://github.com/{repo}/blob/{rev}/{path}"
+              for q in doc["questions"]:
+                  sid=str(q["id"]);key=folder+"/"+sid
+                  assert key not in sourcekeys;sourcekeys.add(key)
+                  opts=q.get("options",[]);stem=q.get("question");domain=q.get("domain")
+                  try:
+                      assert isinstance(stem,str) and len(stem.strip())>=20
+                      assert isinstance(domain,str) and domain.strip()
+                      assert isinstance(opts,list) and 3<=len(opts)<=8
+                      letters=[o["letter"] for o in opts];texts=[o["text"].strip() for o in opts]
+                      assert letters==list("ABCDEFGH")[:len(opts)]
+                      assert all(texts) and len(set(map(norm,texts)))==len(texts)
+                      assert all(type(o["correct"]) is bool and isinstance(o["explanation"],str) and len(o["explanation"].strip())>=20 for o in opts)
+                      keys=q["correct"]
+                      assert isinstance(keys,list) and 0<len(keys)<len(opts) and len(set(keys))==len(keys)
+                      assert set(keys)=={o["letter"] for o in opts if o["correct"]}
+                      assert not re.search(r"(refer to|shown in|as illustrated in) (the )?(exhibit|diagram|figure|image|screenshot)",stem,re.I)
+                      explanation="\n\n".join(o["text"].strip()+" — "+o["explanation"].strip() for o in opts)
+                      refs=list(dict.fromkeys(re.findall(r'https://[^\s<>"\]]+',explanation)))
+                      refs=[v.rstrip(".,;)") for v in refs]
+                  except (AssertionError,KeyError,TypeError,ValueError,AttributeError) as e:
+                      reviews.append(dict(track=track,sourceURL=url,sourceRevision=rev,sourceAuthor="Nex Arc Learning",sourceLicense="CC-BY-NC-4.0",item=q,reason="Unresolved structure, key, explanation or exhibit"));stat["reviewOnly"]+=1;continue
+                  if norm(stem) in seen:stat["duplicateStem"]+=1;continue
+                  if sig(texts) in optseen:stat["duplicateOptionSet"]+=1;continue
+                  qid=track+"-ext-v21a-nexarc-"+hashlib.sha256(key.encode()).hexdigest()[:16]
+                  assert qid not in seenids
+                  # Only exact source label match; no inferred domain/eligibility.
+                  source_domain=domain
+                  weights=catalog[track].get("weights") or {}
+                  canonical=next((x for x in weights if norm(x)==norm(domain)),domain)
+                  answers=[texts[letters.index(k)] for k in keys]
+                  item=dict(id=qid,domain=canonical,question=stem.strip(),options=texts,answer=answers[0] if len(answers)==1 else answers,explanation=explanation,optionRationales=[{"option":o["text"].strip(),"explanation":o["explanation"].strip(),"correct":o["correct"]} for o in opts],origin="licensed practice draft",reviewStatus="external-unreviewed",sourceAuthor="Nex Arc Learning",sourceId=sid,sourceRevision=rev,sourceURL=url,sourceLicense="CC-BY-NC-4.0",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Converted JSON letter keys to option text; retained every option rationale, source domain and documentation links; no official exam reproduction claim.",sourceObjective=source_domain,sourceExam=doc["exam"],references=list(dict.fromkeys([url,"https://nex-arc-learning.com"]+refs)),studyOnly=True,versionStatus="Study only: source exam code "+doc["exam"]+"; item-level technical accuracy, current syllabus and difficulty require review.")
+                  packs.setdefault(track,[]).append(item);seen.add(norm(stem));optseen.add(sig(texts));seenids.add(qid);stat["accepted"]+=1
+              assert sum(stat.values())==10
+              reports.append(dict(track=track,path=path,sourceExam=doc["exam"],sha256=hashlib.sha256(src.encode()).hexdigest(),raw=10,**stat))
+          assert len(reports)==27 and sum(x["raw"] for x in reports)==270
+          files=[]
+          # Batch by up to 70 total items, not one script per exam, to reduce startup overhead.
+          pairs=[(track,q) for track,items in packs.items() for q in items]
+          assert len(pairs)>100
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          for i in range(0,len(pairs),70):
+              pack={}
+              for t,q in pairs[i:i+70]:pack.setdefault(t,[]).append(q)
+              f=f"questions-licensed-v21a-nexarc-{i//70+1}.js";files.append(f)
+              P(f).write_text("/* Nex Arc Learning, CC BY-NC 4.0. See individual source metadata. */\n(function(){const packs="+json.dumps(pack,ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+          review_file="imports/review/V21A-nexarc-structural.json"
+          write(review_file,{"source":repo,"revision":rev,"licenseNotice":notice,"items":reviews,"activation":"none"})
+          discovery="imports/V21A-DISCOVERY.json"
+          write(discovery,{"accepted":{"source":repo,"revision":rev,"advertisedQuestions":1080,"selectedTracks":27,"selectedCandidates":270,"license":"CC-BY-NC-4.0","excludedScope":"Other certifications outside existing catalog; SY0-701 superseded by configured SY0-801."},"screened":[{"source":"https://github.com/CertRamp/free-certification-practice-questions","revision":"39d7e51b5ca9569f656ef2e474004be7878be5c4","advertised":1314,"status":"link-only","reason":"README explicitly prohibits republication; personal study only."},{"source":"https://github.com/GKastner87/prince2-practitioner-practice","revision":"ea439f2e74718b7a72de2833f4422e75f5747826","status":"permission pending","reason":"Two original 70-mark Practitioner forms advertised, redistribution grant not established; supplied Foundation provenance separate."},{"source":"https://github.com/Arunkumarpanchanana/ITIL-V5-Mastery","revision":"a80289b55170d7b30cdf41fdcea19b31c028e4c8","status":"permission pending","reason":"Free course; no explicit reuse license established."},{"source":"https://github.com/SatenderKumar3024/SSCP-Exam-Preparation---My-Progress-and-Practice-Test","revision":"6f2ba19a8eb1c58a7232d87fc3e24f2604b38916","status":"excluded","reason":"README advertises real exam questions; originality and rights not established."}]})
+          manifest={"batch":batch,"baseline":baseline,"staged":len(pairs),"files":files,"source":repo,"revision":rev,"license":"CC-BY-NC-4.0","licenseNotice":notice,"tracks":reports,"reviewFiles":[review_file],"discovery":discovery,"activation":"Study only; source rationales and references retained, independent review required."}
+          write("imports/V21A-MANIFEST.json",manifest);write("v21a-report.json",manifest)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());assert not any(x["id"]==batch for x in d["batches"]);d["batches"].append(dict(id=batch,manifest="imports/V21A-MANIFEST.json",staged=len(pairs),files=files));write(str(reg),d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=21a"></script>' for f in files)+anchor),encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V21A Nex Arc Learning acquisition\n\n{len(pairs)} normalized study-only questions across {len(packs)} tracks from the original CC BY-NC 4.0 free question repository (Nex Arc Learning). All source option rationales, citations and exam identifiers retained. Superseded/out-of-scope exams excluded; no paid bank content retrieved. See imports/V21A-MANIFEST.json and imports/V21A-DISCOVERY.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Validate and reconcile
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v21a-coverage.json
+          python - <<'PY'
+          import json
+          m=json.load(open("imports/V21A-MANIFEST.json"))
+          c=json.load(open("v21a-coverage.json"))
+          assert c["total"]==m["baseline"]+m["staged"] and c["tracks"]==74
+          assert sum(t["raw"] for t in m["tracks"])==270
+          assert sum(t.get("accepted",0) for t in m["tracks"])==m["staged"]
+          print("V21A_RECONCILIATION",c["total"],m["staged"],c["examEligible"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v21a-reconciliation
+          path: |
+            v21a-report.json
+            v21a-coverage.json
+            imports/V21A-*.json
+            imports/review/V21A-*.json
+            docs/licenses/nex-arc-v21a-CC-BY-NC-4.0.txt
+            questions-licensed-v21a-*.js
+      - name: Publish validated content
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V21A-*.json imports/review/V21A-*.json imports/BULK-REGISTRY.json docs/licenses/nex-arc-v21a-CC-BY-NC-4.0.txt docs/SOURCES.md index.html questions-licensed-v21a-*.js
+          git commit -m "V21A: add licensed multi-track Nex Arc question banks"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
