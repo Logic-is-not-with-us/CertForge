@@ -178,6 +178,9 @@ jobs:
             v17c-report.json
             v17c-coverage.json
             imports/V17C-DISCOVERY.json
+            imports/V17C-MANIFEST.json
+            questions-licensed-v17c-*.js
+            docs/licenses/*-v17c-*.txt
       - name: Commit validated acquisition
         run: |
           git config user.name "CertForge acquisition"
