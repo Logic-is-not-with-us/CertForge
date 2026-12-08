@@ -507,6 +507,15 @@
         "questions-licensed-v16c-prince2-1.js",
         "questions-licensed-v16c-pgmp-1.js"
       ]
+    },
+    {
+      "id": "V17B",
+      "manifest": "imports/V17B-MANIFEST.json",
+      "staged": 127,
+      "files": [
+        "questions-licensed-v17b-togaf-1.js",
+        "questions-licensed-v17b-togaf-2.js"
+      ]
     }
   ]
 }

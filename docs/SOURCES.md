@@ -195,3 +195,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V16C targeted source gap acquisition
 
 44 distinct Certilum foundation-export study candidates; not counted as timed practice. See imports/V16C-MANIFEST.json.
+
+## V17B pinned JSON acquisition
+
+127 normalized TOGAF Foundation study-only drafts by Chaouki Sahli (MIT). 881 source records retained in non-runtime review files: AI-generated SSCP/CCSP and gradient-scored TOGAF Practitioner variants. No timed eligibility or distinct Practitioner form claim. See imports/V17B-MANIFEST.json and original license notices.
