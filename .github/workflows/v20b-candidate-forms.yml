@@ -1,0 +1,42 @@
+name: V20B concrete mixed-format candidate exams
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v20b-candidate-forms.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  forms:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build concrete candidate forms
+        run: |
+          node tests/v20b-candidate-forms-test.cjs
+          node tests/practical-adapter-test.cjs
+          node tests/v20b-candidate-forms.cjs > imports/review/V20B-CANDIDATE-FORMS.json
+          node -e "const r=require('./imports/review/V20B-CANDIDATE-FORMS.json');console.log(JSON.stringify({forms:r.forms,slots:r.slots,tracks:r.reports.map(x=>({track:x.track,forms:x.formCount,uniqueMcq:x.uniqueMcqAfterOptionScreen,blocked:x.blocked,domains:x.domainInventory,difficulty:x.forms?.map(f=>f.sourceDifficulty)}))}))"
+          node tests/validate.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v20b-review-forms
+          path: imports/review/V20B-CANDIDATE-FORMS.json
+      - name: Publish review forms
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/review/V20B-CANDIDATE-FORMS.json
+          if git diff --cached --quiet; then echo "Already current"; exit 0; fi
+          git commit -m "V20B: record concrete repeat-free CompTIA candidate form manifests"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
