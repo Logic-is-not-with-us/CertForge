@@ -1,0 +1,38 @@
+{
+  "batch": "V22B",
+  "sources": [
+    {
+      "source": "https://github.com/PacktPublishing/Program-Management-Professional-PgMP-Exam-Prep-Course",
+      "revision": "c5e0bd832711c071fe6bb0972c8b725c4c5634b1",
+      "status": "workbook inventory",
+      "notes": "MIT copyright 2022 Packt; inspect actual question structure and version before acquisition."
+    },
+    {
+      "source": "https://github.com/Amansingh0807/gcp-playbook",
+      "revision": "9258c9a15beadf8493c7f706e4fa7c0b858bb529",
+      "status": "excluded pending source separation",
+      "notes": "README expressly says mock 01 contains actual exam recall questions. Do not import mixed-provenance bank."
+    },
+    {
+      "source": "https://github.com/amohanonamission/AZ-104-AzureAdministrator-Study-Guide",
+      "revision": "c3518ac9056c5cf1b96f025d7294f1a572bb1b95",
+      "status": "not imported",
+      "notes": "100 explicitly ChatGPT-assisted questions; current user prefers vetted independent content. Original notes license does not cover third-party training."
+    },
+    {
+      "source": "https://www.hopeforafrica.education/terms/",
+      "status": "link only",
+      "notes": "Free preparation; written permission required for copying/reuse. No bulk extraction."
+    },
+    {
+      "source": "https://app.foyl.io/certs/",
+      "status": "link only",
+      "notes": "Five samples per certification; CC BY-SA notice refers to OWASP content, not blanket reuse permission for Foyl bank."
+    },
+    {
+      "source": "https://adnankhalidprep.site/",
+      "status": "link only",
+      "notes": "Free full-length mocks with account; separate paid sets. No redistribution grant verified."
+    }
+  ]
+}
