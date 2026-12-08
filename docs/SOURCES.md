@@ -223,3 +223,7 @@ TiPunchLabs/ckad-dojo by Xavier Guéret and contributors, CC BY-NC-SA 4.0, pinne
 ## V22A RHCSA practical acquisition
 
 Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f97d09c5a: eight current RHEL 10 mock sets and 48 labs, 305 total task slots (283 exact distinct task texts), with source instructions, check and solution metadata, and setup assets preserved in a static review namespace. RHEL 9 indexed separately. Source claims successful live replay, not independently reproduced by CertForge. No commands executed or MCQs added. See imports/V22A-RHCSA-MANIFEST.json.
+
+## V23A original management practice and publisher workbook
+
+76 CISA/PMP study-only drafts from Musa Toktas (CC BY 4.0); 44 grouped PgMP publisher workbook records (Packt, MIT, 2022) preserved as inert review-only data. No inferred keys or current-version claims for workbook. See imports/V23A-MANIFEST.json.

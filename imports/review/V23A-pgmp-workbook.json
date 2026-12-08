@@ -1,0 +1,3167 @@
+{
+  "source": "PacktPublishing/Program-Management-Professional-PgMP-Exam-Prep-Course",
+  "revision": "c5e0bd832711c071fe6bb0972c8b725c4c5634b1",
+  "sourceLicense": "MIT",
+  "sourceLicenseNotice": "docs/licenses/packt-pgmp-v23a-MIT.txt",
+  "sourceYear": 2022,
+  "reviewStatus": "external-unreviewed",
+  "questionGroups": 44,
+  "sets": [
+    {
+      "sheet": "Quiz 1",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "A Program can best be described in which of the following ways?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "4",
+              "cells": [
+                {
+                  "cell": "B4",
+                  "text": "A very large, complex project",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "B5",
+                  "text": "A collection of sub-projects with a common goal",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "6",
+              "cells": [
+                {
+                  "cell": "B6",
+                  "text": "A collection of projects structured to provide efficiency gains",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "B7",
+                  "text": "A collection of subprojects with a common customer",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "Question 2:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "10",
+              "cells": [
+                {
+                  "cell": "A10",
+                  "text": "All of the following characteristics flow from Portfolio to Program except",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "B11",
+                  "text": "Strategy and Priorities",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "12",
+              "cells": [
+                {
+                  "cell": "B12",
+                  "text": "Progressive elaboration",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "13",
+              "cells": [
+                {
+                  "cell": "B13",
+                  "text": "Governance",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "14",
+              "cells": [
+                {
+                  "cell": "B14",
+                  "text": "Tactical priorities",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "17",
+              "cells": [
+                {
+                  "cell": "A17",
+                  "text": "Question 3:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "18",
+              "cells": [
+                {
+                  "cell": "A18",
+                  "text": "Business Value creation is the combination of tangible and Intangible assets. Which one is an intangible asset",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "19",
+              "cells": [
+                {
+                  "cell": "B19",
+                  "text": "Monetary assets",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "20",
+              "cells": [
+                {
+                  "cell": "B20",
+                  "text": "Stakeholder equity",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "21",
+              "cells": [
+                {
+                  "cell": "B21",
+                  "text": "Utility",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "22",
+              "cells": [
+                {
+                  "cell": "B22",
+                  "text": "Brand recognition",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "25",
+              "cells": [
+                {
+                  "cell": "A25",
+                  "text": "Question 4:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "26",
+              "cells": [
+                {
+                  "cell": "A26",
+                  "text": "If the relationship among the components is one of only with a shared client, Seller, Technology, or Resource, it should be managed as",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "B27",
+                  "text": "Program",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "28",
+              "cells": [
+                {
+                  "cell": "B28",
+                  "text": "Portfolio",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "29",
+              "cells": [
+                {
+                  "cell": "B29",
+                  "text": "Operation",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "30",
+              "cells": [
+                {
+                  "cell": "B30",
+                  "text": "Project",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "33",
+              "cells": [
+                {
+                  "cell": "A33",
+                  "text": "Question 5:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "34",
+              "cells": [
+                {
+                  "cell": "A34",
+                  "text": "Compliance Programs is initiated as a result of",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "35",
+              "cells": [
+                {
+                  "cell": "B35",
+                  "text": "Process Improvement Initiatives",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "36",
+              "cells": [
+                {
+                  "cell": "B36",
+                  "text": "New Product introduction due to market demand",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "37",
+              "cells": [
+                {
+                  "cell": "B37",
+                  "text": "Data Privacy and security requirements",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "38",
+              "cells": [
+                {
+                  "cell": "B38",
+                  "text": "New Service launch to cater to traffic congestion",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Quiz 2",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "You are a program manager for a software services company. This new software will bring your company into Cloud computing. It also will replace your company's legacy finance and accounting systems. You are to complete your program in two years. Your sponsor has asked you to develop metrics for program success. This is done as part of the development of the -",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "A5",
+                  "text": "Program charter",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "A7",
+                  "text": "Program roadmap",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "Program mandate",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "A11",
+                  "text": "Program management plan",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "14",
+              "cells": [
+                {
+                  "cell": "A14",
+                  "text": "Question 2:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "15",
+              "cells": [
+                {
+                  "cell": "A15",
+                  "text": "You are a functional manager in your organization, the head of the Department of Engineering and a member of the Selection Committee for new programs. At the committee meetings, you review potential programs. One key factor that you consider as to whether to approve a program is -",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "17",
+              "cells": [
+                {
+                  "cell": "A17",
+                  "text": "Who will be the program manager?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "19",
+              "cells": [
+                {
+                  "cell": "A19",
+                  "text": "What are the funding requirements?",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "21",
+              "cells": [
+                {
+                  "cell": "A21",
+                  "text": "What is the source of program funding?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "23",
+              "cells": [
+                {
+                  "cell": "A23",
+                  "text": "What are the next steps to get the program started?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "26",
+              "cells": [
+                {
+                  "cell": "A26",
+                  "text": "Question 3:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "A27",
+                  "text": "John is the Program Manager for a new Emergent program which is expected to bring process improvements across the organization. His sponsor asks him to create a Program charter for this new program. Which of the following, his Program Charter must contain :",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "29",
+              "cells": [
+                {
+                  "cell": "A29",
+                  "text": "Values, goals & objectives",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "31",
+              "cells": [
+                {
+                  "cell": "A31",
+                  "text": "Strategies, benefit realization plan",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "33",
+              "cells": [
+                {
+                  "cell": "A33",
+                  "text": "Benefits realization plan, objectives",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "35",
+              "cells": [
+                {
+                  "cell": "A35",
+                  "text": "Vision, Justification and Strategic fit",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "39",
+              "cells": [
+                {
+                  "cell": "A39",
+                  "text": "Question 4:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "40",
+              "cells": [
+                {
+                  "cell": "A40",
+                  "text": "Nancy is in the process of creating Business Case to justify the necessity to initiate the Program ABC. This program is anticipated to Increase the market share for most of the products which are produced by your Organization in future. Which of the following, Nancy will consider least for creating her Business Case in this Program?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "42",
+              "cells": [
+                {
+                  "cell": "A42",
+                  "text": "Net Present Value",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "44",
+              "cells": [
+                {
+                  "cell": "A44",
+                  "text": "IRR",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "46",
+              "cells": [
+                {
+                  "cell": "A46",
+                  "text": "Earned Value",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "48",
+              "cells": [
+                {
+                  "cell": "A48",
+                  "text": "Cost Benefit analysis",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "51",
+              "cells": [
+                {
+                  "cell": "A51",
+                  "text": "Question 5:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "52",
+              "cells": [
+                {
+                  "cell": "A52",
+                  "text": "Assume you are working to change the culture of your organization to one that views its programs and projects as strategic assets and critical to overall success. You have been working on a team to define the long term objectives of the organization and to set forth vision and mission statements for employees that are meaningful and informative. In your efforts you recognize and your team has agreed that one of the indicators of the organization's risk tolerance is found in its -",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "54",
+              "cells": [
+                {
+                  "cell": "A54",
+                  "text": "Program management office",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "56",
+              "cells": [
+                {
+                  "cell": "A56",
+                  "text": "Portfolio",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "58",
+              "cells": [
+                {
+                  "cell": "A58",
+                  "text": "Strategic plan",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "60",
+              "cells": [
+                {
+                  "cell": "A60",
+                  "text": "Program charter",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 6,
+          "rows": [
+            {
+              "row": "64",
+              "cells": [
+                {
+                  "cell": "A64",
+                  "text": "Question 6:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "65",
+              "cells": [
+                {
+                  "cell": "A65",
+                  "text": "Assume you are working to change the culture of your organization to one that views its programs and projects as strategic assets and critical to overall success. You have been working on a team to define the long-term objectives of the organization and to set forth vision and mission statements for employees that are meaningful and informative. In your efforts you recognize and your team has agreed that one of the truest measures of an organization's intent, direction, and progress is found in its:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "67",
+              "cells": [
+                {
+                  "cell": "A67",
+                  "text": "PMO-Program Management Office",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "69",
+              "cells": [
+                {
+                  "cell": "A69",
+                  "text": "Portfolio Office Charter",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "71",
+              "cells": [
+                {
+                  "cell": "A71",
+                  "text": "Program Charter",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "73",
+              "cells": [
+                {
+                  "cell": "A73",
+                  "text": "None of the above",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Quiz 3",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "Stella is managing a program to develop a new product to protect all workers from air/water borne diseases at the workplace to assure everyone that the workplace is clean. They will not have to unduly worry in the future if a co-worker has communicable disease. However, you have just learned that there was a failure to adhere to a major element in the work breakdown structure (WBS) of one of the key projects. The solution to this problem is :",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "A5",
+                  "text": "Interactions and realignment of this project must be managed",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "A7",
+                  "text": "Re-baselining may be required",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "A change request has been approved",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "A11",
+                  "text": "New metrics are required",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "14",
+              "cells": [
+                {
+                  "cell": "A14",
+                  "text": "Question 2:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "15",
+              "cells": [
+                {
+                  "cell": "A15",
+                  "text": "As the manager of a new program to develop the next generation heating, ventilation and air-conditioning (HVAC) system, you have three projects in your program. This is the first year and you expect the program to last at least three years and are hopeful of PMO support. You also are sure more projects will be added as the program ensues. Therefore, you establish a process to monitor your program benefits. Following the standard benefits management life cycle, you develop this process during the -",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "17",
+              "cells": [
+                {
+                  "cell": "A17",
+                  "text": "Benefits identification",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "19",
+              "cells": [
+                {
+                  "cell": "A19",
+                  "text": "Benefits analysis and planning",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "21",
+              "cells": [
+                {
+                  "cell": "A21",
+                  "text": "Benefits realization",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "23",
+              "cells": [
+                {
+                  "cell": "A23",
+                  "text": "Benefits delivery",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "26",
+              "cells": [
+                {
+                  "cell": "A26",
+                  "text": "Question 3:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "A27",
+                  "text": "You are the program manager for the development of a new slot machine for the Sand Dunes casino in Macau. Your company is using program management more frequently as it realizes the benefits associated with it but operate with a balanced matrix structure. You meet regularly with members of your Governance Board for periodic health checks, which provide the Board an opportunity to",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "29",
+              "cells": [
+                {
+                  "cell": "A29",
+                  "text": "Formally review program performance",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "31",
+              "cells": [
+                {
+                  "cell": "A31",
+                  "text": "Assess progress toward benefit realization and sustainment",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "33",
+              "cells": [
+                {
+                  "cell": "A33",
+                  "text": "Focus on the phase that was just completed to determine whether the next phase should begin",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "35",
+              "cells": [
+                {
+                  "cell": "A35",
+                  "text": "Review and approve required program changes",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "38",
+              "cells": [
+                {
+                  "cell": "A38",
+                  "text": "Question 4:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "39",
+              "cells": [
+                {
+                  "cell": "A39",
+                  "text": "You are a program manager for your organization. Your program will include seventeen projects over the life of the program. You may create a component project at any time in a program except for during what time of the program?",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "41",
+              "cells": [
+                {
+                  "cell": "A41",
+                  "text": "Initiating",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "43",
+              "cells": [
+                {
+                  "cell": "A43",
+                  "text": "Closing",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "45",
+              "cells": [
+                {
+                  "cell": "A45",
+                  "text": "Monitoring and controlling",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "47",
+              "cells": [
+                {
+                  "cell": "A47",
+                  "text": "Planning",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "50",
+              "cells": [
+                {
+                  "cell": "A50",
+                  "text": "Question 5:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "51",
+              "cells": [
+                {
+                  "cell": "A51",
+                  "text": "As the program manager for a new pipeline system that has its goal no potential incidents of any type, you have a major challenge as your company in the past has had a poor safety record. This program is complex and this goal will be difficult to achieve. However, after working to plan the program for three years, your Steering Committee met and approved your program management plan. As you move to approve components to be part of your program, you need to review the",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "53",
+              "cells": [
+                {
+                  "cell": "A53",
+                  "text": "Component Charter",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "55",
+              "cells": [
+                {
+                  "cell": "A55",
+                  "text": "Change Control",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "57",
+              "cells": [
+                {
+                  "cell": "A57",
+                  "text": "Business Plan",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "59",
+              "cells": [
+                {
+                  "cell": "A59",
+                  "text": "Program Management plan",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 6,
+          "rows": [
+            {
+              "row": "63",
+              "cells": [
+                {
+                  "cell": "A63",
+                  "text": "Question 6:",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "64",
+              "cells": [
+                {
+                  "cell": "A64",
+                  "text": "Program management processes are",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "66",
+              "cells": [
+                {
+                  "cell": "A66",
+                  "text": "Standard",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "68",
+              "cells": [
+                {
+                  "cell": "A68",
+                  "text": "Overlapping",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "70",
+              "cells": [
+                {
+                  "cell": "A70",
+                  "text": "Iterative",
+                  "style": "9",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "72",
+              "cells": [
+                {
+                  "cell": "A72",
+                  "text": "Mutually Exclusive",
+                  "style": "7",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Quiz 4",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "You will be appointed as a Program Manager for a city Metro transport system. Metro is going to bring big relief to traffic congestions in the city and change the way, the people live. Finally, your program charter was approved and you were officially named as the program manager. You were fortunate to work with your sponsor in developing the charter and you also -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "A5",
+                  "text": "Used input from all stakeholders",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "A7",
+                  "text": "Relied extensively on historical information",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "Convened a panel to assist in its preparation using the Delphi technique",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "A11",
+                  "text": "Sent a draft of the charter to the proposed members of the Governance Board for their input",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "14",
+              "cells": [
+                {
+                  "cell": "A14",
+                  "text": "Question 2:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "15",
+              "cells": [
+                {
+                  "cell": "A15",
+                  "text": "It is the first time you are managing a program. You have successfully managed several projects and you are on a career path that now leads to program management. On your program, you want to apply some of the successful best practices for your projects, recognizing the differences between programs and projects and their greater complexity. However, since you have been in project management for long now in this company, therefore",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "17",
+              "cells": [
+                {
+                  "cell": "A17",
+                  "text": "You need to prepare a comprehensive WBS for the program that includes the work of the projects",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "19",
+              "cells": [
+                {
+                  "cell": "A19",
+                  "text": "You want to build your program schedule only after all the project schedules are complete",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "21",
+              "cells": [
+                {
+                  "cell": "A21",
+                  "text": "You recognize the importance of qualifying and quantifying all possible risks",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "23",
+              "cells": [
+                {
+                  "cell": "A23",
+                  "text": "You realize project stakeholders are also program stakeholders",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "26",
+              "cells": [
+                {
+                  "cell": "A26",
+                  "text": "Question 3:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "A27",
+                  "text": "You are appointed as a Program Manager for the 2 Billion USD Program for an Engineering Company. Within your program, there are lots of procurements planned and those procurements will be reviewed by Purchasing team which needs budget approval by Finance team and later, the end product will be marketed by Marketing Department. You are planning to issue a RFP for some of the procurements which are planned. At this point in time, which of the below stakeholders will you focus more during this process?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "29",
+              "cells": [
+                {
+                  "cell": "A29",
+                  "text": "Purchasing department who will process the RFP",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "31",
+              "cells": [
+                {
+                  "cell": "A31",
+                  "text": "Marketing department who will market the product",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "33",
+              "cells": [
+                {
+                  "cell": "A33",
+                  "text": "The stakeholder from whom you expect a response for the RFP",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "35",
+              "cells": [
+                {
+                  "cell": "A35",
+                  "text": "Finance department who will fund the RFP",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "38",
+              "cells": [
+                {
+                  "cell": "A38",
+                  "text": "Question 4:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "39",
+              "cells": [
+                {
+                  "cell": "A39",
+                  "text": "Your program team is ready to fly to Europe as a part of Program implementation. At the last moment, you notice that the finance team has not approved the cost of their fares. Hence the tour had to be cancelled since the Finance team was not aware that such a travel has been scheduled. What would have been the probable cause of this issue?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "41",
+              "cells": [
+                {
+                  "cell": "A41",
+                  "text": "Finance team was not identified as a stakeholder & not updated in stakeholder management plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "43",
+              "cells": [
+                {
+                  "cell": "A43",
+                  "text": "Finance team was not identified as a stakeholder & not updated in program management plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "45",
+              "cells": [
+                {
+                  "cell": "A45",
+                  "text": "Travel information should have been communicated to finance department and necessary approvals should have been received well in advance",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "47",
+              "cells": [
+                {
+                  "cell": "A47",
+                  "text": "Finance team was not identified as a stakeholder & not updated in Communication management plan",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "51",
+              "cells": [
+                {
+                  "cell": "A51",
+                  "text": "Question 5:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "52",
+              "cells": [
+                {
+                  "cell": "A52",
+                  "text": "You are a program manager for a city transport corporation. The program has a number of projects under way to upgrade the existing infrastructure to new technologies and also to implement a process improvement program. The transit authority's chief financial officer has left the organisation to assume a position in a different city and a new person has been appointed. You should -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "54",
+              "cells": [
+                {
+                  "cell": "A54",
+                  "text": "Update your stakeholder inventory",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "56",
+              "cells": [
+                {
+                  "cell": "A56",
+                  "text": "Appoint one of your core team members to interact with the new CFO",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "58",
+              "cells": [
+                {
+                  "cell": "A58",
+                  "text": "Update the stakeholder register",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "60",
+              "cells": [
+                {
+                  "cell": "A60",
+                  "text": "Meet with the new CFO to explain the importance of the program",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Quiz 5",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "As a risk expert, you have been requested by the program Governance Board to perform a risk assessment for their important program, which includes more than 25 projects. The focus of your assessment should be on -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "A5",
+                  "text": "Analysing response mechanisms for individual components",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "A7",
+                  "text": "Ensuring that each project has a risk mitigation plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "Inter projects risks",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "A11",
+                  "text": "Stakeholder risk tolerance and thresholds",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "15",
+              "cells": [
+                {
+                  "cell": "A15",
+                  "text": "Question 2:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "16",
+              "cells": [
+                {
+                  "cell": "A16",
+                  "text": "Within the Era steel, management uses the terms project management and program management interchangeably and there is no consistency across programs. Furthermore, there is no executive support to facilitate issue resolution, no direction or leadership provided to program teams and little control over work initiatives. As an external consultant, you have been asked to provide recommendations for improvement. You prepare a report with a prioritized list of actions for Era Steel. On top of the list is",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "18",
+              "cells": [
+                {
+                  "cell": "A18",
+                  "text": "A portfolio management information system",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "20",
+              "cells": [
+                {
+                  "cell": "A20",
+                  "text": "Enterprise project management across all divisions",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "22",
+              "cells": [
+                {
+                  "cell": "A22",
+                  "text": "A program governance model",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "24",
+              "cells": [
+                {
+                  "cell": "A24",
+                  "text": "A program delivery model is responsible for supporting competencies",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "A27",
+                  "text": "Question 3:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "28",
+              "cells": [
+                {
+                  "cell": "A28",
+                  "text": "An organization that program governance, adherence to standards, developing and institutionalizing processes, procedures and templates is",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "30",
+              "cells": [
+                {
+                  "cell": "A30",
+                  "text": "Quality Assurance",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "32",
+              "cells": [
+                {
+                  "cell": "A32",
+                  "text": "Program Management Office",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "34",
+              "cells": [
+                {
+                  "cell": "A34",
+                  "text": "Governance Boards",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "36",
+              "cells": [
+                {
+                  "cell": "A36",
+                  "text": "Steering Committee",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "39",
+              "cells": [
+                {
+                  "cell": "A39",
+                  "text": "Question 4:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "40",
+              "cells": [
+                {
+                  "cell": "A40",
+                  "text": "Which stakeholder in an organization assigns responsibility to the project manager of a project within a program?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "42",
+              "cells": [
+                {
+                  "cell": "A42",
+                  "text": "Program director",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "44",
+              "cells": [
+                {
+                  "cell": "A44",
+                  "text": "Program customer",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "46",
+              "cells": [
+                {
+                  "cell": "A46",
+                  "text": "Program sponsor",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "48",
+              "cells": [
+                {
+                  "cell": "A48",
+                  "text": "Program manager",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "52",
+              "cells": [
+                {
+                  "cell": "A52",
+                  "text": "Question 5:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "53",
+              "cells": [
+                {
+                  "cell": "A53",
+                  "text": "Members of your program governance board are complaining about performance information from your program. They claim that your reports are too detailed, are too many in number, and are produced on a shifting schedule. You met with each person on the board early in the program and thought you were meeting their information requirements. You then asked your organization's Enterprise PMO for assistance. The Enterprise PMO Director recommends the development and use of",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "55",
+              "cells": [
+                {
+                  "cell": "A55",
+                  "text": "Dashboard",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "57",
+              "cells": [
+                {
+                  "cell": "A57",
+                  "text": "Industry Metrics",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "59",
+              "cells": [
+                {
+                  "cell": "A59",
+                  "text": "Executive Summary",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "61",
+              "cells": [
+                {
+                  "cell": "A61",
+                  "text": "Interview and Face to face meeting",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "Quiz 6",
+      "groups": [
+        {
+          "questionNumber": 1,
+          "rows": [
+            {
+              "row": "2",
+              "cells": [
+                {
+                  "cell": "A2",
+                  "text": "Question 1:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "3",
+              "cells": [
+                {
+                  "cell": "A3",
+                  "text": "As Nancy works on an emergency response program for the city, It is recognized that one will need a number of different types of supplies and services to support the program and its component projects. One common approach is to use -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "5",
+              "cells": [
+                {
+                  "cell": "A5",
+                  "text": "Expert judgment",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "7",
+              "cells": [
+                {
+                  "cell": "A7",
+                  "text": "Formalized proposal evaluation criteria",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "9",
+              "cells": [
+                {
+                  "cell": "A9",
+                  "text": "Screening systems",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "11",
+              "cells": [
+                {
+                  "cell": "A11",
+                  "text": "Screening systems",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 2,
+          "rows": [
+            {
+              "row": "14",
+              "cells": [
+                {
+                  "cell": "A14",
+                  "text": "Question 2:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "15",
+              "cells": [
+                {
+                  "cell": "A15",
+                  "text": "As a program manager on a multiyear, multimillion dollar transportation program for the provincial government. Funding for your program is allocated on a fiscal year basis, yet your program will continue for multiple years. This arrangement will affect how your costs are -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "17",
+              "cells": [
+                {
+                  "cell": "A17",
+                  "text": "Estimated",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "19",
+              "cells": [
+                {
+                  "cell": "A19",
+                  "text": "Obligated",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "21",
+              "cells": [
+                {
+                  "cell": "A21",
+                  "text": "Committed",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "23",
+              "cells": [
+                {
+                  "cell": "A23",
+                  "text": "Budgeted",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 3,
+          "rows": [
+            {
+              "row": "26",
+              "cells": [
+                {
+                  "cell": "A26",
+                  "text": "Question 3:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "27",
+              "cells": [
+                {
+                  "cell": "A27",
+                  "text": "You establish a program support function to provide ongoing product support for the heating, ventilating and air-conditioning program for the new class of amphibious warfare vehicles. Prior to transitioning your program's work to this group, you need to ensure -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "29",
+              "cells": [
+                {
+                  "cell": "A29",
+                  "text": "Successful, on-time product delivery",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "31",
+              "cells": [
+                {
+                  "cell": "A31",
+                  "text": "That the Program is accepted and closed",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "33",
+              "cells": [
+                {
+                  "cell": "A33",
+                  "text": "That attention is paid to benefits sustainment",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "35",
+              "cells": [
+                {
+                  "cell": "A35",
+                  "text": "That all documented benefits are realized as planned and Governance board is consulted",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 4,
+          "rows": [
+            {
+              "row": "39",
+              "cells": [
+                {
+                  "cell": "A39",
+                  "text": "Question 4:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "40",
+              "cells": [
+                {
+                  "cell": "A40",
+                  "text": "You have been managing a program to deliver a new tractor that will use 75% less fuel. The program is ready for closure and to sustain the benefits, activities will be transitioned to the product support group. During this transition, you need to make sure that the",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "42",
+              "cells": [
+                {
+                  "cell": "A42",
+                  "text": "Program is perceived as successful",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "44",
+              "cells": [
+                {
+                  "cell": "A44",
+                  "text": "Final Estimation of the cost to sustain the benefits are completed",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "46",
+              "cells": [
+                {
+                  "cell": "A46",
+                  "text": "Program is accepted and formally closed",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "48",
+              "cells": [
+                {
+                  "cell": "A48",
+                  "text": "Component transition requests have been submitted.",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 5,
+          "rows": [
+            {
+              "row": "52",
+              "cells": [
+                {
+                  "cell": "A52",
+                  "text": "Question 5:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "53",
+              "cells": [
+                {
+                  "cell": "A53",
+                  "text": "As a program manager of an international program that banks on contractors for approximately 80% of its work. Some of the contracts apply to a specific project, but 4 contracts span 7 of the projects. There is one basic ordering agreement, which enables the Program Manager to obtain temporary resources as required for this complex program. In terms of Program Procurement Administration, one should review the -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "55",
+              "cells": [
+                {
+                  "cell": "A55",
+                  "text": "Program reports",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "57",
+              "cells": [
+                {
+                  "cell": "A57",
+                  "text": "Procurement register",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "59",
+              "cells": [
+                {
+                  "cell": "A59",
+                  "text": "Contract management plan",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "61",
+              "cells": [
+                {
+                  "cell": "A61",
+                  "text": "Change requests",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 6,
+          "rows": [
+            {
+              "row": "65",
+              "cells": [
+                {
+                  "cell": "A65",
+                  "text": "Question 6:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "66",
+              "cells": [
+                {
+                  "cell": "A66",
+                  "text": "You are a program manager for an ERP software services company. This new software will bring your company into ERP Cloud computing. It also will replace your company's legacy finance and accounting systems. To formalize scope, you should use the -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "68",
+              "cells": [
+                {
+                  "cell": "A68",
+                  "text": "PWBS",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "70",
+              "cells": [
+                {
+                  "cell": "A70",
+                  "text": "Program Charter",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "72",
+              "cells": [
+                {
+                  "cell": "A72",
+                  "text": "Business case",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "74",
+              "cells": [
+                {
+                  "cell": "A74",
+                  "text": "Financial framework",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 7,
+          "rows": [
+            {
+              "row": "76",
+              "cells": [
+                {
+                  "cell": "A76",
+                  "text": "Question 7:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "77",
+              "cells": [
+                {
+                  "cell": "A77",
+                  "text": "It is important to control the scope changes on programs to ensure successful program completion. These scope changes can originate from many sources including -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "79",
+              "cells": [
+                {
+                  "cell": "A79",
+                  "text": "Risks",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "81",
+              "cells": [
+                {
+                  "cell": "A81",
+                  "text": "Architecture issues",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "83",
+              "cells": [
+                {
+                  "cell": "A83",
+                  "text": "Missed milestones",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "85",
+              "cells": [
+                {
+                  "cell": "A85",
+                  "text": "Resources reallocations",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 8,
+          "rows": [
+            {
+              "row": "89",
+              "cells": [
+                {
+                  "cell": "A89",
+                  "text": "Question 8:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "90",
+              "cells": [
+                {
+                  "cell": "A90",
+                  "text": "You have been selected to head all of eLearning and have been told to launch a program to develop new media for delivering your company's content. The program has a number of stakeholders, some of whom are supportive and some of who are sceptical and you anticipate many debates concerning the program's objectives. As the program manager, you recognize that you need to rely on -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "92",
+              "cells": [
+                {
+                  "cell": "A92",
+                  "text": "Leadership skills",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "94",
+              "cells": [
+                {
+                  "cell": "A94",
+                  "text": "Conflict resolution skills",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "96",
+              "cells": [
+                {
+                  "cell": "A96",
+                  "text": "Diplomatic Skills",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "98",
+              "cells": [
+                {
+                  "cell": "A98",
+                  "text": "Environment awareness skills",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 9,
+          "rows": [
+            {
+              "row": "102",
+              "cells": [
+                {
+                  "cell": "A102",
+                  "text": "Question 9:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "103",
+              "cells": [
+                {
+                  "cell": "A103",
+                  "text": "Working on your program to improve the economic growth of your country, you know from the business case there are many risks and issues. However, the business case only presented a high-level view of them. You then held a risk planning meeting with your stakeholders to help prepare a risk management plan and you have set up a process to track issues. Now, you and your core program team are working to identify risks that could affect your program team are working to identify risks that could affect your program building on those in the business case. You and your team are clarifying the definition of each risk and grouping them by cause. This means you are using which of the following techniques?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "105",
+              "cells": [
+                {
+                  "cell": "A105",
+                  "text": "Flowcharts",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "107",
+              "cells": [
+                {
+                  "cell": "A107",
+                  "text": "Influence diagrams",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "109",
+              "cells": [
+                {
+                  "cell": "A109",
+                  "text": "Root cause identification",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "111",
+              "cells": [
+                {
+                  "cell": "A111",
+                  "text": "SWOT analysis",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 10,
+          "rows": [
+            {
+              "row": "114",
+              "cells": [
+                {
+                  "cell": "A114",
+                  "text": "Question 10:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "115",
+              "cells": [
+                {
+                  "cell": "A115",
+                  "text": "You are enjoying your work as the program manager for the new ice cream program in MNC, which is so well known around the world for its cereal products. All resources are being provided internally and everyone on the team is signing a confidentiality agreement so competitors are not aware of this new program. However, already resources are scarce in the organization working on cereal products. You have prepared your schedule and in doing had assumed that the needed resources would be available. However, in a meeting with your Governance Board, you now realize you will need to do a lot of negotiation for resources. Fortunately, you have been successful and as a result, three experienced project managers got assigned and who are now supporting the three projects in the program. It is important that now since these Project Managers are assigned that you evaluate their performance according to the -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "117",
+              "cells": [
+                {
+                  "cell": "A117",
+                  "text": "Resource Plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "119",
+              "cells": [
+                {
+                  "cell": "A119",
+                  "text": "Program management plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "121",
+              "cells": [
+                {
+                  "cell": "A121",
+                  "text": "Benefits realization plan",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "123",
+              "cells": [
+                {
+                  "cell": "A123",
+                  "text": "Project Plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 11,
+          "rows": [
+            {
+              "row": "126",
+              "cells": [
+                {
+                  "cell": "A126",
+                  "text": "Question 11:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "127",
+              "cells": [
+                {
+                  "cell": "A127",
+                  "text": "As the program manager for a new course curriculum of training products, one will need to work with numerous divisions within the company, many of which are located in other countries. Additionally, other projects and programs in the organization are linked to your program at various levels. Because you realize the importance of gate reviews and health checks, you need to develop a (n) -",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "129",
+              "cells": [
+                {
+                  "cell": "A129",
+                  "text": "Interface management plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "131",
+              "cells": [
+                {
+                  "cell": "A131",
+                  "text": "Integration plan",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "133",
+              "cells": [
+                {
+                  "cell": "A133",
+                  "text": "Governance plan",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "135",
+              "cells": [
+                {
+                  "cell": "A135",
+                  "text": "Program roadmap",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 12,
+          "rows": [
+            {
+              "row": "138",
+              "cells": [
+                {
+                  "cell": "A138",
+                  "text": "Question 12:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "139",
+              "cells": [
+                {
+                  "cell": "A139",
+                  "text": "A private college in Delhi is planning to upgrade its operating system to Windows 8 . The key benefit is improved employee performance, better dashboards, touch screen capabilities. There are several conflicts especially between IT and the Counsellor's wing. The Governance Board is more concerned about Funding and the Top Management being kept happy. Budget cuts are likely to be certain. Training for each of the department is on the critical path. Governance Board has put this as a High Risk since any delay in training can impact the Program Timelines and budget and at the same time low quality of training impedes the attainment of Program Objective. You come with a plan of Online training course in addition to combined in class training. You have found a vendor from Brazil who will develop training materials at a low cost. This is an example of",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "141",
+              "cells": [
+                {
+                  "cell": "A141",
+                  "text": "Risk Mitigation: Reducing Probability of delays as well as the impact",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "143",
+              "cells": [
+                {
+                  "cell": "A143",
+                  "text": "Risk Avoidance strategy",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "145",
+              "cells": [
+                {
+                  "cell": "A145",
+                  "text": "Risk Acceptance Strategy",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "147",
+              "cells": [
+                {
+                  "cell": "A147",
+                  "text": "Insurance",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 13,
+          "rows": [
+            {
+              "row": "150",
+              "cells": [
+                {
+                  "cell": "A150",
+                  "text": "Question 13:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "151",
+              "cells": [
+                {
+                  "cell": "A151",
+                  "text": "Energy saving program has a return 1Million /year for 3 years. What is the NPV if it costs $2.3 Million today at 10%?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "153",
+              "cells": [
+                {
+                  "cell": "A153",
+                  "text": "$0.32 Million",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "155",
+              "cells": [
+                {
+                  "cell": "A155",
+                  "text": "$-0.26 Million",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "157",
+              "cells": [
+                {
+                  "cell": "A157",
+                  "text": "+$0.28 Million",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "159",
+              "cells": [
+                {
+                  "cell": "A159",
+                  "text": "+0.19 Million",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 14,
+          "rows": [
+            {
+              "row": "165",
+              "cells": [
+                {
+                  "cell": "A165",
+                  "text": "Question 14:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "166",
+              "cells": [
+                {
+                  "cell": "A166",
+                  "text": "A Program has 75 Stakeholders this week. Next week another 25 more are getting added. How many channels more will get increased next week from communication perspectives?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "168",
+              "cells": [
+                {
+                  "cell": "A168",
+                  "text": "175",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "170",
+              "cells": [
+                {
+                  "cell": "A170",
+                  "text": "4950",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "172",
+              "cells": [
+                {
+                  "cell": "A172",
+                  "text": "2175",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "174",
+              "cells": [
+                {
+                  "cell": "A174",
+                  "text": "2775",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 15,
+          "rows": [
+            {
+              "row": "178",
+              "cells": [
+                {
+                  "cell": "A178",
+                  "text": "Question 15:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "179",
+              "cells": [
+                {
+                  "cell": "A179",
+                  "text": "Your program exceeded cost due to underestimation of resource costs, while arriving at cost baseline. PV= $150000, EV = $100000, AC = $140000. You expect the underestimation to impact in the future as well. If the value of balance work (BAC-EV) is $120000, then what would be the EAC (Estimate at Completion)?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "181",
+              "cells": [
+                {
+                  "cell": "A181",
+                  "text": "$3,08,000",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "183",
+              "cells": [
+                {
+                  "cell": "A183",
+                  "text": "$2,60,000",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "185",
+              "cells": [
+                {
+                  "cell": "A185",
+                  "text": "$1,68,000",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "187",
+              "cells": [
+                {
+                  "cell": "A187",
+                  "text": "$3,00,000",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 16,
+          "rows": [
+            {
+              "row": "191",
+              "cells": [
+                {
+                  "cell": "A191",
+                  "text": "Question 16:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "192",
+              "cells": [
+                {
+                  "cell": "A192",
+                  "text": "Most of the projects in our program have reached the closing stage. What is the order that should be followed to close our Program & the projects finally, within the Program?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "194",
+              "cells": [
+                {
+                  "cell": "A194",
+                  "text": "Close project, close program, close program contract",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "196",
+              "cells": [
+                {
+                  "cell": "A196",
+                  "text": "Close project, Close program contract, close program",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "198",
+              "cells": [
+                {
+                  "cell": "A198",
+                  "text": "Close program, close project, close program contract",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "200",
+              "cells": [
+                {
+                  "cell": "A200",
+                  "text": "Close project, close project contract, close program contract",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "questionNumber": 17,
+          "rows": [
+            {
+              "row": "205",
+              "cells": [
+                {
+                  "cell": "A205",
+                  "text": "Question 17:",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "206",
+              "cells": [
+                {
+                  "cell": "A206",
+                  "text": "Nancy is managing a Program \u201cHealth Care\u201d for the Government which requires them to procure certain chemicals in bulk. The Government policies are very strict in terms of managing procurements. She has requested RFI, feasibility studies, trade studies and market analysis. Sponsor calls for a meeting and asks her about the process she is currently performing in her program. What process is she in?",
+                  "style": "1",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "208",
+              "cells": [
+                {
+                  "cell": "A208",
+                  "text": "Draft Contract",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "210",
+              "cells": [
+                {
+                  "cell": "A210",
+                  "text": "Program Procurement Planning",
+                  "style": "4",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "212",
+              "cells": [
+                {
+                  "cell": "A212",
+                  "text": "Select Sellers",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            },
+            {
+              "row": "214",
+              "cells": [
+                {
+                  "cell": "A214",
+                  "text": "Program Communication Planning",
+                  "style": "3",
+                  "formulaPresent": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stylesXml": "<ns0:styleSheet xmlns:ns0=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:ns1=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:ns2=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac\" xmlns:ns3=\"http://schemas.microsoft.com/office/spreadsheetml/2009/9/main\" xmlns:ns4=\"http://schemas.microsoft.com/office/spreadsheetml/2010/11/main\" ns1:Ignorable=\"x14ac x16r2 xr\"><ns0:fonts count=\"7\" ns2:knownFonts=\"1\"><ns0:font><ns0:sz val=\"11\" /><ns0:color theme=\"1\" /><ns0:name val=\"Calibri\" /><ns0:family val=\"2\" /><ns0:scheme val=\"minor\" /></ns0:font><ns0:font><ns0:b /><ns0:sz val=\"11\" /><ns0:color theme=\"1\" /><ns0:name val=\"Calibri\" /><ns0:family val=\"2\" /><ns0:scheme val=\"minor\" /></ns0:font><ns0:font><ns0:sz val=\"10\" /><ns0:color rgb=\"FF1C1D1F\" /><ns0:name val=\"Roboto\" /></ns0:font><ns0:font><ns0:b /><ns0:sz val=\"10\" /><ns0:color rgb=\"FF1C1D1F\" /><ns0:name val=\"Roboto\" /></ns0:font><ns0:font><ns0:b /><ns0:sz val=\"10\" /><ns0:color theme=\"9\" /><ns0:name val=\"Roboto\" /></ns0:font><ns0:font><ns0:sz val=\"11\" /><ns0:color rgb=\"FF1C1D1F\" /><ns0:name val=\"Calibri\" /><ns0:family val=\"2\" /><ns0:scheme val=\"minor\" /></ns0:font><ns0:font><ns0:sz val=\"11\" /><ns0:color theme=\"9\" /><ns0:name val=\"Calibri\" /><ns0:family val=\"2\" /><ns0:scheme val=\"minor\" /></ns0:font></ns0:fonts><ns0:fills count=\"2\"><ns0:fill><ns0:patternFill patternType=\"none\" /></ns0:fill><ns0:fill><ns0:patternFill patternType=\"gray125\" /></ns0:fill></ns0:fills><ns0:borders count=\"1\"><ns0:border><ns0:left /><ns0:right /><ns0:top /><ns0:bottom /><ns0:diagonal /></ns0:border></ns0:borders><ns0:cellStyleXfs count=\"1\"><ns0:xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" /></ns0:cellStyleXfs><ns0:cellXfs count=\"11\"><ns0:xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" /><ns0:xf numFmtId=\"0\" fontId=\"2\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"2\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment horizontal=\"left\" vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"3\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"4\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"1\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\" /><ns0:xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\" /><ns0:xf numFmtId=\"0\" fontId=\"5\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"5\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment horizontal=\"left\" vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"6\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" applyAlignment=\"1\"><ns0:alignment vertical=\"center\" /></ns0:xf><ns0:xf numFmtId=\"0\" fontId=\"0\" fillId=\"0\" borderId=\"0\" xfId=\"0\" applyFont=\"1\" /></ns0:cellXfs><ns0:cellStyles count=\"1\"><ns0:cellStyle name=\"Normal\" xfId=\"0\" builtinId=\"0\" /></ns0:cellStyles><ns0:dxfs count=\"0\" /><ns0:tableStyles count=\"0\" defaultTableStyle=\"TableStyleMedium2\" defaultPivotStyle=\"PivotStyleLight16\" /><ns0:extLst><ns0:ext uri=\"{EB79DEF2-80B8-43e5-95BD-54CBDDF9020C}\"><ns3:slicerStyles defaultSlicerStyle=\"SlicerStyleLight1\" /></ns0:ext><ns0:ext uri=\"{9260A510-F301-46a8-8635-F512D64BE5F5}\"><ns4:timelineStyles defaultTimelineStyle=\"TimeSlicerStyleLight1\" /></ns0:ext></ns0:extLst></ns0:styleSheet>",
+  "activation": "Review only; inspect answer key, workbook drawings and technical accuracy; no answer inference or runtime addition."
+}
