@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "scopeTracks": 74,
   "minimumDisjointForms": 2,
   "preferredDisjointForms": 3,
@@ -96,10 +96,24 @@
           "minutes": 120,
           "adaptive": true,
           "types": [
-            "multiple choice",
-            "advanced item types"
+            "single-response",
+            "advanced-item"
           ],
-          "source": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline"
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+          "weights": {
+            "Security Concepts and Practices": 16,
+            "Access Controls": 15,
+            "Risk Identification, Monitoring and Analysis": 15,
+            "Incident Response and Recovery": 14,
+            "Cryptography": 9,
+            "Network and Communications Security": 16,
+            "Systems and Application Security": 15
+          },
+          "version": "Effective October 2025",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
         }
       ]
     },
@@ -139,6 +153,252 @@
           ],
           "openBook": true,
           "source": "https://help.opengroup.org/hc/en-us/articles/32158246401042-What-Is-the-Exam-Plan-for-the-OGEA-102-TOGAF-Enterprise-Architecture-Part-2-Exam"
+        }
+      ]
+    },
+    "gsec": {
+      "variants": [
+        {
+          "code": "GSEC",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 72,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/security-essentials-gsec",
+          "effective": "2026-04-06",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ]
+    },
+    "gcih": {
+      "variants": [
+        {
+          "code": "GCIH",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 69,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-incident-handler-gcih",
+          "effective": "2025-05-10",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ]
+    },
+    "gcfa": {
+      "variants": [
+        {
+          "code": "GCFA",
+          "count": 82,
+          "minutes": 180,
+          "passPercent": 71,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa",
+          "effective": "2023-03-18",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ]
+    },
+    "gcia": {
+      "variants": [
+        {
+          "code": "GCIA",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 67,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia",
+          "effective": "2023-01-21",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ]
+    },
+    "acp": {
+      "variants": [
+        {
+          "code": "PMI-ACP",
+          "count": 120,
+          "minutes": 180,
+          "scored": 100,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf",
+          "weights": {
+            "Mindset": 28,
+            "Leadership": 25,
+            "Product": 19,
+            "Delivery": 28
+          },
+          "types": [
+            "single-response",
+            "multiple-response",
+            "drag-and-drop",
+            "exhibit"
+          ],
+          "breaks": [
+            {
+              "after": 60,
+              "minutes": 10,
+              "lockPrevious": true
+            }
+          ],
+          "version": "March 2026 outline",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ]
+    },
+    "pgmp": {
+      "variants": [
+        {
+          "code": "PgMP",
+          "count": 170,
+          "minutes": 240,
+          "scored": 150,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/program-management-professional-handbook.pdf",
+          "weights": {
+            "Strategic Program Management": 15,
+            "Program Life Cycle": 44,
+            "Benefits Management": 11,
+            "Stakeholder Management": 16,
+            "Governance": 14
+          },
+          "types": [
+            "multiple-choice"
+          ],
+          "breaks": [],
+          "version": "Handbook revised 2024-03-11; length confirmed on current certification page",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ]
+    },
+    "pfmp": {
+      "variants": [
+        {
+          "code": "PfMP",
+          "count": 170,
+          "minutes": 240,
+          "scored": 150,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/portfolio-management-professional-exam-outline.pdf",
+          "weights": {
+            "Strategic Alignment": 25,
+            "Governance": 20,
+            "Portfolio Performance": 25,
+            "Portfolio Risk Management": 15,
+            "Communications Management": 15
+          },
+          "types": [
+            "multiple-choice"
+          ],
+          "breaks": null,
+          "version": "Published ECO; current certification page confirms length and time",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ]
+    },
+    "cissp": {
+      "variants": [
+        {
+          "code": "CISSP",
+          "min": 100,
+          "max": 150,
+          "minutes": 180,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+          "weights": {
+            "Security and Risk Management": 16,
+            "Asset Security": 10,
+            "Security Architecture and Engineering": 13,
+            "Communication and Network Security": 13,
+            "Identity and Access Management (IAM)": 13,
+            "Security Assessment and Testing": 12,
+            "Security Operations": 13,
+            "Software Development Security": 10
+          },
+          "version": "Current before April 2027 revision",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
+        }
+      ]
+    },
+    "ccsp": {
+      "variants": [
+        {
+          "code": "CCSP",
+          "min": 100,
+          "max": 150,
+          "minutes": 180,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+          "weights": {
+            "Cloud Concepts, Architecture and Design": 17,
+            "Cloud Data Security": 20,
+            "Cloud Platform & Infrastructure Security": 17,
+            "Cloud Application Security": 16,
+            "Cloud Security Operations": 17,
+            "Legal, Risk and Compliance": 13
+          },
+          "version": "Effective August 2026",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
+        }
+      ]
+    },
+    "cc": {
+      "variants": [
+        {
+          "code": "CC",
+          "min": 100,
+          "max": 125,
+          "minutes": 120,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+          "weights": {
+            "Security Principles": 24,
+            "Security Governance": 17.3,
+            "Identity And Access Management (IAM) Concepts": 20,
+            "Networking and Cloud Security Concepts": 21.3,
+            "Security Operations and Incident Response": 17.3
+          },
+          "version": "Effective September 2026; published rounded weights sum to 99.9",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
         }
       ]
     }

@@ -1,0 +1,40 @@
+name: V19 exam-specific readiness and practical grading
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v19-readiness.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify practical grading and preserve review queue
+        run: |
+          node tests/practical-adapter-test.cjs
+          node tests/strict-forms-test.cjs
+          node tests/validate.cjs
+          node tests/v19-review-queue.cjs > imports/review/V19-REVIEW-QUEUE.json
+          node tests/v19-depth.cjs > docs/acquisition/V19-depth.json
+          node -e "const r=require('./docs/acquisition/V19-depth.json');const {rows,...summary}=r;console.log(JSON.stringify(summary))"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v19-readiness
+          path: |
+            imports/review/V19-REVIEW-QUEUE.json
+            docs/acquisition/V19-depth.json
+      - run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/review/V19-REVIEW-QUEUE.json docs/acquisition/V19-depth.json
+          git commit -m "V19: preserve detailed depth report and item review queue"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
