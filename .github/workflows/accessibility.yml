@@ -1,0 +1,26 @@
+name: V19 browser and accessibility audit
+on:
+  push:
+    branches: [feature/mobile-first-ui]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: node tests/accessibility.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certforge-accessibility-audit
+          path: qa-audit/
+          if-no-files-found: warn

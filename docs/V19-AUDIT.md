@@ -1,0 +1,3 @@
+# V19 audit candidate
+
+The optimized build is exercised in Chromium, Firefox and WebKit at 1280, 390 and 320 px. The audit checks catalog availability, theme switching, study answer feedback, overflow and saved attempt resume. Automated axe findings are reported per screen and retained as an artifact; they are not silently treated as passing accessibility conformance. Manual screen-reader, physical-device, keyboard and WCAG evaluation remain required. Browser smoke failures fail the job. The V18 revision shortcut now uses question IDs from the current result rather than depending on saved mistake records, and opens an explicitly filtered study mode.

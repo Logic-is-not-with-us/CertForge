@@ -108,7 +108,7 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('.resultmetrics').isVisible());
    assert(await page.locator('.resultinsights').isVisible());
    await capture(page,'result',viewport);
-   await page.locator('#reviewWrong').click();assert.equal(await page.locator('#reviewWrong').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#reviews details').count(),state.items.length-1);await page.locator('#reviewAll').click();assert.equal(await page.locator('#reviews details').count(),state.items.length);assert(await page.locator('#retryMistakes').isVisible());
+   await page.locator('#reviewWrong').click();assert.equal(await page.locator('#reviewWrong').getAttribute('aria-pressed'),'true');const needsRevision=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2.history'))[0].review.filter(({q,a})=>!window.CFEngine.correct(q,a)).length);assert.equal(await page.locator('#reviews details').count(),needsRevision);await page.locator('#reviewAll').click();assert.equal(await page.locator('#reviews details').count(),state.items.length);assert.equal(await page.locator('#retryMistakes').isVisible(),needsRevision>0);
    assert((await page.locator('.resultinsights').innerText()).includes('Confidence and accuracy'));
    await page.locator('#reviewStatus').selectOption('incomplete');
    assert.equal(await page.locator('#reviews details').count(),state.items.length-1);
@@ -123,6 +123,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('#reviewSearch').fill('no question could match this unique sentinel 79343');
    assert.equal(await page.locator('#reviews details').count(),0);
    await page.locator('#reviewSearch').clear();
+   if(needsRevision){await page.locator('#retryMistakes').click();assert(await page.locator('#revisionOnly').isChecked());assert(await page.locator('input[value=study]').isChecked());assert.equal(await page.locator('#length option').last().getAttribute('value'),String(needsRevision));await page.goBack();await page.locator('#reviewAll').waitFor();}
    await page.locator('#back').click();
    await page.evaluate(id=>{const key='certforge.v2.recall',data=JSON.parse(localStorage.getItem(key));data[id].due=Date.now()-1000;localStorage.setItem(key,JSON.stringify(data))},id);
    await page.locator(await page.locator('#history').isVisible()?'#history':'#progressNav').click();
