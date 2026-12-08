@@ -542,3 +542,6 @@ h2{font-size:20px;letter-spacing:-.02em}h3{font-size:17px}
 
 /* V17 section review and scheduled breaks */
 #sectionReview{width:min(560px,94vw);max-height:86dvh;overflow:auto;padding:20px}#sectionReview .submitquestions{max-height:36dvh;overflow:auto;margin:10px 0}#sectionReview .actions{margin-top:14px}.break-panel{max-width:520px;margin:auto;text-align:center}.break-panel .actions{justify-content:center;flex-wrap:wrap}.break-panel .score{font-variant-numeric:tabular-nums}@media(max-width:780px){#sectionReview{padding:14px}#sectionReview .actions{display:grid;grid-template-columns:1fr}.break-panel .actions{display:grid;grid-template-columns:1fr}}
+
+/* V18: compact result actions, accessible quick review filters. */
+.review-jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.review-jump button{min-height:44px;font-size:13px;padding:8px 13px}.review-jump button[aria-pressed=true]{background:var(--soft);border-color:var(--accent);color:var(--accent)}#answerReview{scroll-margin-top:90px}#app:focus{outline:none}.result-actions #retryMistakes{border-color:var(--accent)}@media(max-width:780px){.review-jump button{flex:1 1 auto;font-size:12px;padding:8px 6px}.result-actions #retryMistakes{grid-column:1/-1}.review-jump{gap:5px}}

@@ -1,0 +1,5 @@
+# V18 delivery and review
+
+Production publication is triggered only by a successful Validate CertForge run for main, checking out that exact validated commit. Lazy-build and UI gates run concurrently, and both must pass before deployment. The deploy job rejects a stale main SHA. This avoids duplicate validation and a duplicate main UI regression while retaining existing named development checks and acquisition pipelines. To republish main, dispatch Validate CertForge. Pages configuration remains GitHub Actions. Workflow-run triggers require the updated workflow on the default branch, and the first rollout must be verified before declaring the optimized delivery pipeline operational.
+
+The result workspace now includes direct all/needs-revision/flagged filters, a shortcut to practice saved mistakes, and precomputed response status. The skip link focuses the main landmark without changing the route; hash navigation attempts a save before leaving an active session. Existing question sources and storage schemas remain untouched.

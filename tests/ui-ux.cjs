@@ -44,6 +44,7 @@ const server=http.createServer((req,res)=>{
    await page.locator('[data-favorite="itil"]').click();
    assert.equal(await page.locator('[data-favorite="itil"]').getAttribute('aria-pressed'),'true');
    await page.locator('#savedNav').click();
+   const routeBeforeSkip=await page.evaluate(()=>location.hash);await page.locator('.skip').focus();await page.locator('.skip').press('Enter');assert.equal(await page.evaluate(()=>location.hash),routeBeforeSkip);assert.equal(await page.evaluate(()=>document.activeElement.id),'app');
    assert.equal(await page.locator('#pageTitle').innerText(),'Saved');
    assert.equal(await page.locator('#savedCards [data-cert]').count(),1);
    assert.equal(await page.locator('#savedNav').getAttribute('aria-current'),'page');
@@ -107,6 +108,7 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('.resultmetrics').isVisible());
    assert(await page.locator('.resultinsights').isVisible());
    await capture(page,'result',viewport);
+   await page.locator('#reviewWrong').click();assert.equal(await page.locator('#reviewWrong').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#reviews details').count(),state.items.length-1);await page.locator('#reviewAll').click();assert.equal(await page.locator('#reviews details').count(),state.items.length);assert(await page.locator('#retryMistakes').isVisible());
    assert((await page.locator('.resultinsights').innerText()).includes('Confidence and accuracy'));
    await page.locator('#reviewStatus').selectOption('incomplete');
    assert.equal(await page.locator('#reviews details').count(),state.items.length-1);
