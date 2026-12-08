@@ -1,0 +1,187 @@
+name: V17C parallel gap-first acquisition
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v17c-gap-first.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-v17c
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install json5==0.12.1 PyYAML==6.0.2
+      - name: Parallel pinned retrieval and safe parsing
+        run: |
+          python - <<'PY'
+          import collections, concurrent.futures, hashlib, json, pathlib, re, subprocess, tempfile
+          import json5, yaml
+          P=pathlib.Path
+          batch="V17C"
+          manifest_path=f"imports/{batch}-MANIFEST.json"
+          assert not P(manifest_path).exists()
+          sources=[
+           ("sherpa","ThanhNguyxnOrg/awesome-cert-sherpa","80ca48c3d330bf820181d8b7e00722ba792a573e","MIT"),
+           ("cloud","PatrickWiloak/cloud-zero-to-hero","337dac1d159b78a21f6a07163cf6f66f9b9b7272","CC-BY-4.0"),
+           ("md102","ozmvege/md-102-study-guide","96eec34e33e2e25f6ba30eff5f365b7251571d76","MIT")
+          ]
+          def checkout(s,base):
+              key,repo,rev,license=s
+              p=base/key;p.mkdir()
+              subprocess.run(["git","init","-q",str(p)],check=True)
+              subprocess.run(["git","-C",str(p),"fetch","--depth=1","https://github.com/"+repo+".git",rev],check=True,timeout=120,stdout=subprocess.DEVNULL)
+              subprocess.run(["git","-C",str(p),"checkout","--detach","FETCH_HEAD"],check=True,stdout=subprocess.DEVNULL)
+              assert subprocess.check_output(["git","-C",str(p),"rev-parse","HEAD"],text=True).strip()==rev
+              return key,p
+          def norm(s):return re.sub(r"\s+"," ",s.strip()).casefold()
+          def sig(opts):return tuple(sorted(map(norm,opts)))
+          def dump(path,obj):P(path).write_text(json.dumps(obj,indent=2,ensure_ascii=True)+"\n",encoding="utf-8")
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify(box.window.BANKS));"""
+          banks=json.loads(subprocess.check_output(["node","-e",js],text=True))
+          assert len(banks)==74
+          before=sum(map(len,banks.values()))
+          seen={norm(q["question"]) for rows in banks.values() for q in rows}
+          optseen={sig(q["options"]) for rows in banks.values() for q in rows if isinstance(q.get("options"),list) and all(isinstance(o,str) for o in q["options"])}
+          ids={q["id"] for rows in banks.values() for q in rows}
+          packs=collections.defaultdict(list);report=[];notices=[];lab_index=[]
+          def add(track,key,sourcepath,rows,author,version):
+              source=next(s for s in sources if s[0]==key)
+              _,repo,rev,license=source
+              notice=f"docs/licenses/{key}-v17c-{license}.txt"
+              sourceurl=f"https://github.com/{repo}/blob/{rev}/{sourcepath}"
+              stat=collections.Counter()
+              for q in rows:
+                  if not q:stat["invalid"]+=1;continue
+                  stem=q.get("question");opts=q.get("options");a=q.get("answer");ex=q.get("explanation")
+                  if not isinstance(stem,str) or len(stem.strip())<20 or not isinstance(opts,list) or not 3<=len(opts)<=8 or not all(isinstance(o,str) and o.strip() for o in opts) or len(set(map(norm,opts)))!=len(opts) or type(a) is not int or not 0<=a<len(opts) or not isinstance(ex,str) or len(ex.strip())<25:
+                      stat["invalid"]+=1;continue
+                  if re.search(r"refer to (the )?(exhibit|diagram|figure)|shown in (the )?(exhibit|diagram|figure)",stem,re.I):
+                      stat["missing_context"]+=1;continue
+                  if norm(stem) in seen:stat["duplicate"]+=1;continue
+                  if sig(opts) in optseen:stat["repeated_option_set"]+=1;continue
+                  sid=str(q["id"]);qid=f"{track}-ext-v17c-{key}-{hashlib.sha256((sourcepath+':'+sid).encode()).hexdigest()[:16]}"
+                  assert qid not in ids
+                  item=dict(id=qid,domain=q.get("domain") or "Unmapped source objective",question=stem,options=opts,answer=opts[a],explanation=ex,origin="licensed practice draft",reviewStatus="external-unreviewed",sourceAuthor=q.get("author") or author,sourceId=sid,sourceRevision=rev,sourceURL=sourceurl,sourceLicense=license,sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Converted source literal data/Markdown to CertForge schema; answer index converted to option text; source objective labels retained; no verified exam-domain mapping.",references=[sourceurl]+[v for v in q.get("refs",[]) if isinstance(v,str) and v.startswith("https://")],studyOnly=True,versionStatus="Study only: "+version,sourceObjective=q.get("objective"),difficulty=q.get("difficulty"))
+                  packs[track].append(item);seen.add(norm(stem));optseen.add(sig(opts));ids.add(qid);stat["accepted"]+=1
+              assert sum(stat.values())==len(rows)
+              report.append(dict(track=track,repo=repo,revision=rev,path=sourcepath,raw=len(rows),**stat))
+          def notice(key,text):
+              source=next(s for s in sources if s[0]==key)
+              _,repo,rev,license=source
+              name=f"docs/licenses/{key}-v17c-{license}.txt"
+              P(name).write_text(text+"\nSource: https://github.com/"+repo+"/tree/"+rev+"\n",encoding="utf-8")
+              notices.append(name)
+          with tempfile.TemporaryDirectory() as td:
+              with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+                  paths=dict(pool.map(lambda s:checkout(s,P(td)),sources))
+              sh=paths["sherpa"];readme=(sh/"README.md").read_text();lic=(sh/"LICENSE").read_text()
+              assert "Every question is original" in readme and "Anti-Dump Policy" in readme and "MIT License" in lic
+              notice("sherpa",lic)
+              for track,path,version in [("pmp","bank/pm-itsm/pmp.yml","PMP outline mapping to July 2026 pending"),("awspro","bank/cloud/aws-sap.yml","AWS SAP source version mapping to SAP-C03 pending")]:
+                  data=yaml.safe_load((sh/path).read_text())
+                  rows=[]
+                  for q in data["questions"]:
+                      rows.append(dict(id=q["id"],question=q["question"],options=[re.sub(r"^[A-H][.)]\s*","",x) for x in q["choices"]],answer=q["answerIndex"],explanation=q["explanation"],domain="Unmapped source objective",objective=q.get("tags"),difficulty=q.get("difficulty"),refs=q.get("refs",[]),author=q.get("author") or "Awesome CertSherpa contributors"))
+                  assert len(rows)>=100
+                  add(track,"sherpa",path,rows,"Awesome CertSherpa contributors",version)
+              cl=paths["cloud"];lic=(cl/"LICENSE").read_text();readme=(cl/"README.md").read_text()
+              assert "Attribution 4.0 International" in lic and "CC BY 4.0" in readme
+              notice("cloud",lic+"\nAdapted under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/")
+              path="resources/practice-questions/cisco-ccnp-encor-350-401.md";src=(cl/path).read_text()
+              rows=[]
+              for m in re.finditer(r"^### Question (\d+)[^\n]*\n([\s\S]*?)(?=^### Question \d+|\Z)",src,re.M):
+                  body=m[2];opts=re.findall(r"^([A-H])\.\s+(.+)$",body,re.M);a=re.search(r"\*\*Correct:\s*([A-H])\*\*",body);why=re.search(r"\*\*Why:\*\*\s*([\s\S]*?)</details>",body);first=re.search(r"^A\.\s+",body,re.M)
+                  if not(first and a and why and len(opts)==4 and [o[0] for o in opts]==list("ABCD")):
+                      rows.append(None);continue
+                  stem=re.sub(r"^\*\*Scenario:\*\*\s*","",body[:first.start()].strip())
+                  rows.append(dict(id=m[1],question=stem,options=[o[1] for o in opts],answer=ord(a[1])-65,explanation=why[1].strip(),domain="Unmapped ENCOR objective"))
+              assert len(rows)==30
+              add("ccnp","cloud",path,rows,"Patrick Wiloak and contributors","ENCOR 350-401; current outline and technical review pending")
+              md=paths["md102"];readme=(md/"README.md").read_text()
+              assert re.search(r"(?m)^## Licence\s*\n\s*MIT\.\s*$",readme)
+              # Source explicitly declares MIT but lacks a separate copyright/license notice.
+              # Do not redistribute the quiz or lab text until the full notice is resolved.
+              # Record source paths, safe data counts and prerequisites only.
+              pattern=re.compile(r'"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|//[^\n]*|/\*[\s\S]*?\*/|[\[\]]')
+              for p in sorted((md/"content/labs").glob("*.mjs")):
+                  s=p.read_text();m=re.search(r"(?m)^\s*quiz:\s*\[",s)
+                  count=None;error=None
+                  if m:
+                      start=m.end()-1;depth=0;end=None
+                      for t in pattern.finditer(s,start):
+                          if t.group()=="[":depth+=1
+                          elif t.group()=="]":
+                              depth-=1
+                              if depth==0:end=t.end();break
+                      try:
+                          data=json5.loads(s[start:end],allow_duplicate_keys=False)
+                          assert isinstance(data,list)
+                          count=len(data)
+                      except Exception as e:error=type(e).__name__
+                  lab_index.append(dict(path=p.relative_to(md).as_posix(),quizCandidates=count,parseError=error,nonExam=bool(re.search(r"(?m)^\s*nonExam:\s*true",s))))
+              assert len(lab_index)==61
+          files=[]
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          for track,items in sorted(packs.items()):
+              for i in range(0,len(items),100):
+                  f=f"questions-licensed-v17c-{track}-{i//100+1}.js";files.append(f)
+                  P(f).write_text("/* Licensed study drafts; see item provenance. */\n(function(){const packs="+json.dumps({track:items[i:i+100]},ensure_ascii=True,separators=(",",":"))+wrapper)
+          staged=sum(map(len,packs.values()))
+          assert staged>0
+          discovery=[
+           {"source":"https://github.com/v3153/sc200-practice-quiz","revision":"f3cb76ede22a0ee288f0aafab450064206aeebe1","track":"sc200","advertised":260,"status":"permission-required","reason":"README allows personal study forks; no clear public redistribution grant."},
+           {"source":"https://github.com/ozmvege/md-102-study-guide","revision":"96eec34e33e2e25f6ba30eff5f365b7251571d76","track":"md102","status":"notice-required","reason":"README declares MIT but no separate copyright/license text. Also July outline predates October revision.","labFiles":lab_index,"parsedQuizCandidates":sum(x["quizCandidates"] or 0 for x in lab_index if not x["nonExam"])},
+           {"source":"https://github.com/certbasepro/giac-certification-questions","revision":"937727e3929e1dc3c71e0eaf5af6b076059d9e3c","tracks":["gsec","gcih","gcfa"],"advertised":274,"status":"excluded","reason":"README is a link directory, says content sourced from real exam discussions; no clear reusable original dataset."},
+           {"source":"https://github.com/quizplay-io/quiz-player-quizzes-sc-300-question-set-1","track":"sc300","advertised":36,"status":"excluded-current-policy","reason":"AI-generated; AGPL-3.0 not supported by current content license allowlist."},
+           {"source":"https://github.com/sbravo15/SC300","revision":"57aeb71a2745e09d32ef7780c884c33664554f11","track":"sc300","status":"excluded","reason":"Placeholder question files and TODO license."},
+           {"source":"https://certicab.com/study/gsec/practice-exams","track":"gsec","advertised":200,"status":"permission-required","reason":"Original practice advertised, redistribution not verified."},
+           {"source":"https://certicab.com/study/gcih/practice-exams","track":"gcih","status":"permission-required","reason":"Original practice advertised, redistribution not verified."},
+           {"source":"https://vectametric.com/vectaitexams/peoplecert/itil-service-v5-practice","track":"itilservice","status":"permission-required","reason":"Original practice advertised; reuse rights unverified."}
+          ]
+          dump("imports/V17C-DISCOVERY.json",discovery)
+          manifest=dict(batch=batch,baseline=before,staged=staged,files=files,tracks=report,licenseNotices=notices,activation="Study only; version, technical and item-type review pending",discovery="imports/V17C-DISCOVERY.json")
+          dump(manifest_path,manifest);dump("v17c-report.json",manifest)
+          reg=P("imports/BULK-REGISTRY.json");data=json.loads(reg.read_text());assert not any(b["id"]==batch for b in data["batches"]);data["batches"].append(dict(id=batch,manifest=manifest_path,staged=staged,files=files));dump(str(reg),data)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=17c"></script>' for f in files)+anchor))
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V17C gap-focused intake\n\n{staged} additional study-only drafts from previously unused CertSherpa PMP/SAP banks and CC BY 4.0 ENCOR bank. Pinned revisions, author attribution, notices and source references retained. MD-102 lab quiz inventory and rejected/permission-required search findings recorded without copying restricted text. See {manifest_path} and imports/V17C-DISCOVERY.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Validate and reconcile
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v17c-coverage.json
+          python - <<'PY'
+          import json
+          m=json.load(open("imports/V17C-MANIFEST.json"))
+          c=json.load(open("v17c-coverage.json"))
+          assert c["total"]==m["baseline"]+m["staged"] and c["tracks"]==74
+          print("V17C_RECONCILIATION",c["total"],m["staged"],c["examEligible"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v17c-reconciliation
+          path: |
+            v17c-report.json
+            v17c-coverage.json
+            imports/V17C-DISCOVERY.json
+      - name: Commit validated acquisition
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V17C-MANIFEST.json imports/V17C-DISCOVERY.json imports/BULK-REGISTRY.json index.html docs/SOURCES.md docs/licenses/*-v17c-*.txt questions-licensed-v17c-*.js
+          git commit -m "V17C: acquire unused licensed banks and preserve source screening results"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
