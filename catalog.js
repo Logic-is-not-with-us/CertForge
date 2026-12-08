@@ -403,17 +403,28 @@ window.CATALOG = [
   },
   {
     "id": "cysa",
-    "name": "CySA+",
+    "name": "CySA+ (CS0-004)",
     "provider": "CompTIA",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 85,
+    "minutes": 165,
     "pass": null,
     "source": "https://www.comptia.org/certifications/cybersecurity-analyst",
-    "note": "Performance tasks not yet simulated",
+    "note": "Official maximum 85 items, 165 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
     "practice": null,
     "format": "mixed",
-    "versionNote": null
+    "versionNote": "CS0-004; objectives document 2.0 inspected on 2026-12-08.",
+    "maxQuestions": 85,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://assets.ctfassets.net/82ripq7fjls2/7Jv57l5txHwf8jLAOsJLJy/fbd613435dca8013df644cc765d8f212/CompTIA_CySA__CS0-004_Exam_Objectives_2.0.pdf",
+    "blueprintSource": "https://assets.ctfassets.net/82ripq7fjls2/7Jv57l5txHwf8jLAOsJLJy/fbd613435dca8013df644cc765d8f212/CompTIA_CySA__CS0-004_Exam_Objectives_2.0.pdf",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "Security Operations": 34,
+      "Vulnerability Management": 26,
+      "Incident Response and Management": 24,
+      "Reporting and Communication": 16
+    }
   },
   {
     "id": "securityx",
@@ -732,7 +743,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",
@@ -830,16 +841,29 @@ window.CATALOG = [
   },
   {
     "id": "pentest",
-    "name": "PenTest+",
+    "name": "PenTest+ (PT0-003)",
     "provider": "CompTIA",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 165,
     "pass": null,
     "source": "https://www.comptia.org/certifications/pentest",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official maximum 90 items, 165 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-pentest-pt0-003-exam-objectives-(3-0).pdf",
+    "blueprintSource": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-pentest-pt0-003-exam-objectives-(3-0).pdf",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "Engagement Management": 13,
+      "Reconnaissance and Enumeration": 21,
+      "Vulnerability Discovery and Analysis": 17,
+      "Attacks and Exploits": 35,
+      "Post-exploitation and Lateral Movement": 14
+    },
+    "versionNote": "PT0-003; objectives document 3.0 inspected on 2026-12-08."
   },
   {
     "id": "network",
@@ -876,16 +900,29 @@ window.CATALOG = [
   },
   {
     "id": "linuxplus",
-    "name": "Linux+",
+    "name": "Linux+ (XK0-006)",
     "provider": "CompTIA",
     "category": "Infrastructure",
-    "count": null,
-    "minutes": null,
+    "count": 90,
+    "minutes": 90,
     "pass": null,
     "source": "https://www.comptia.org/certifications/linux",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official maximum 90 items, 90 minutes; multiple-choice and performance-based. Maximum-length practice convention only. V16B questions remain study-only pending item-level review. PBQ simulation and proprietary scaled scoring are not established.",
+    "maxQuestions": 90,
+    "formatVerified": "2026-12-08",
+    "formatSource": "https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21",
+    "blueprintSource": "https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21",
+    "blueprintVerified": "2026-12-08",
+    "weights": {
+      "System Management": 23,
+      "Services and User Management": 20,
+      "Security": 18,
+      "Automation, Orchestration, and Scripting": 17,
+      "Troubleshooting": 22
+    },
+    "versionNote": "XK0-006; objectives document 5.0 inspected on 2026-12-08."
   },
   {
     "id": "ccna",
