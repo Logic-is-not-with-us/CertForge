@@ -8,13 +8,15 @@ async function prepare(progress=()=>{}){
  const html=await response.clone().text(),urls=new Set([ENTRY]);
  for(const m of html.matchAll(/<(?:script|link)\b[^>]*?\b(?:src|href)="([^"]+)"[^>]*>/gi)){if(scoped(m[1]))urls.add(new URL(m[1],ENTRY).href)}
  if(![...urls].some(u=>/\/app-v2\.js\?/.test(u))||![...urls].some(u=>/\/catalog\.js\?/.test(u)))throw Error('Application assets were not found.');
+ const bankManifestLink=html.match(/<link rel="certforge-bank-manifest" href="([^"]+)">/);let bankManifestResponse=null,bankManifestURL=null;
+ if(bankManifestLink){bankManifestURL=new URL(bankManifestLink[1],ENTRY).href;if(!scoped(bankManifestURL))throw Error('Invalid bank manifest location.');bankManifestResponse=await fetch(bankManifestURL,{cache:'no-store'});if(!bankManifestResponse.ok)throw Error('Question manifest unavailable.');const manifest=await bankManifestResponse.clone().json();if(manifest.version!==1||!Array.isArray(manifest.files)||!manifest.files.length||manifest.files.some(p=>typeof p!=='string'||!/^banks\/[a-z0-9-]+\.[a-f0-9]{16}\.json$/.test(p)))throw Error('Invalid offline question manifest.');for(const file of manifest.files)urls.add(new URL(file,ENTRY).href);urls.add(bankManifestURL)}
  const manifestURL=new URL('manifest.webmanifest',ENTRY).href,manifestResponse=await fetch(manifestURL,{cache:'no-store'});if(!manifestResponse.ok)throw Error('Manifest unavailable.');
  const manifest=await manifestResponse.clone().json();for(const icon of manifest.icons||[]){if(scoped(icon.src))urls.add(new URL(icon.src,manifestURL).href)}
  urls.add(manifestURL);
  const name=PREFIX+'snapshot-'+crypto.randomUUID(),cache=await caches.open(name);
  try{
-  await cache.put(ENTRY,response);await cache.put(manifestURL,manifestResponse);
-  const pending=[...urls].filter(url=>url!==ENTRY&&url!==manifestURL);let next=0,completed=2,failure=null;
+  await cache.put(ENTRY,response);await cache.put(manifestURL,manifestResponse);if(bankManifestResponse)await cache.put(bankManifestURL,bankManifestResponse);
+  const pending=[...urls].filter(url=>url!==ENTRY&&url!==manifestURL&&url!==bankManifestURL);let next=0,completed=bankManifestResponse?3:2,failure=null;
   progress({completed,total:urls.size});
   async function download(){while(!failure&&next<pending.length){const url=pending[next++];try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('Unable to cache '+new URL(url).pathname);await cache.put(url,r);completed++;if(completed%5===0||completed===urls.size)progress({completed,total:urls.size})}catch(err){failure=err}}}
   // All workers settle before cleanup, so a failed download cannot repopulate a deleted staging cache.
