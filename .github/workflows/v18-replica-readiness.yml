@@ -1,0 +1,34 @@
+name: V18 replica readiness audit
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v18-replica-readiness.yml', 'tests/strict-forms.cjs', 'tests/strict-forms-test.cjs', 'tests/replica-readiness.cjs', 'imports/REPLICA-ACCEPTANCE.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          node tests/strict-forms-test.cjs
+          node tests/validate.cjs
+          node tests/replica-readiness.cjs > docs/acquisition/V18-replica-readiness.json
+          node -e "const r=require('./docs/acquisition/V18-replica-readiness.json');if(r.tracks!==74||r.total!==24190)throw Error('Unexpected baseline');console.log(JSON.stringify({tracks:r.tracks,total:r.total,estimated2x:r.estimated2x,estimated3x:r.estimated3x,replicaReady:r.replicaReady,unassessed:r.unassessed,knownRawGap2x:r.knownRawGap2x,knownRawGap3x:r.knownRawGap3x}))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v18-replica-readiness
+          path: docs/acquisition/V18-replica-readiness.json
+      - run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/acquisition/V18-replica-readiness.json
+          git commit -m "V18: record replica readiness and two/three-form deficits"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth

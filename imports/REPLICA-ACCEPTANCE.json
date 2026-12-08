@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "scopeTracks": 74,
+  "minimumDisjointForms": 2,
+  "preferredDisjointForms": 3,
+  "stretchForms": [
+    5,
+    10
+  ],
+  "review": {
+    "required": [
+      "technical",
+      "version",
+      "objective",
+      "distractor",
+      "distinctness",
+      "cognitiveDemand"
+    ],
+    "difficultyLevels": [
+      "recall",
+      "application",
+      "analysis"
+    ],
+    "empiricalCalibrationRequiredForEquivalentDifficulty": true
+  },
+  "rules": {
+    "noOutOfDomainSubstitution": true,
+    "noScenarioVariantInflation": true,
+    "noUnverifiedOfficialParameters": true,
+    "noClaimOfExactVendorDifficultyWithoutEvidence": true,
+    "keepDiagnosticSeparate": true
+  },
+  "profiles": {
+    "awsdevops": {
+      "variants": [
+        {
+          "code": "DOP-C02",
+          "count": 75,
+          "minutes": 180,
+          "types": [
+            "single-response",
+            "multiple-response"
+          ],
+          "source": "https://aws.amazon.com/certification/certified-devops-engineer-professional/"
+        }
+      ]
+    },
+    "gcpdev": {
+      "variants": [
+        {
+          "code": "Professional Cloud Developer",
+          "min": 50,
+          "max": 60,
+          "minutes": 120,
+          "types": [
+            "multiple choice"
+          ],
+          "source": "https://cloud.google.com/learn/certification/cloud-developer"
+        }
+      ]
+    },
+    "gcpnet": {
+      "variants": [
+        {
+          "code": "Professional Cloud Network Engineer",
+          "min": 50,
+          "max": 60,
+          "minutes": 120,
+          "types": [
+            "multiple choice"
+          ],
+          "source": "https://cloud.google.com/learn/certification/cloud-network-engineer"
+        }
+      ]
+    },
+    "gcpops": {
+      "variants": [
+        {
+          "code": "Professional Security Operations Engineer",
+          "min": 50,
+          "max": 60,
+          "minutes": 120,
+          "types": [
+            "multiple choice"
+          ],
+          "source": "https://cloud.google.com/learn/certification/security-operations-engineer"
+        }
+      ]
+    },
+    "sscp": {
+      "variants": [
+        {
+          "code": "SSCP",
+          "min": 100,
+          "max": 125,
+          "minutes": 120,
+          "adaptive": true,
+          "types": [
+            "multiple choice",
+            "advanced item types"
+          ],
+          "source": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline"
+        }
+      ]
+    },
+    "togaf": {
+      "variants": [
+        {
+          "code": "OGEA-101",
+          "count": 40,
+          "minutes": 60,
+          "passPercent": 60,
+          "types": [
+            "single-response"
+          ],
+          "quotas": {
+            "Concepts": 8,
+            "Introduction to the ADM": 14,
+            "Introduction to the ADM Techniques": 6,
+            "Introduction to Applying the ADM": 4,
+            "Introduction to Architecture Governance": 3,
+            "Architecture Content": 5
+          },
+          "source": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam"
+        },
+        {
+          "code": "OGEA-102",
+          "count": 8,
+          "minutes": 90,
+          "passPercent": 60,
+          "types": [
+            "gradient-scenario"
+          ],
+          "gradient": [
+            5,
+            3,
+            1,
+            0
+          ],
+          "openBook": true,
+          "source": "https://help.opengroup.org/hc/en-us/articles/32158246401042-What-Is-the-Exam-Plan-for-the-OGEA-102-TOGAF-Enterprise-Architecture-Part-2-Exam"
+        }
+      ]
+    }
+  },
+  "verified": "2026-12-08"
+}
