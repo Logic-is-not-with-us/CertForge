@@ -7,3 +7,7 @@ The generated catalog includes IDs, domains and study-only flags for counts, cov
 The dedicated browser test records eager versus lazy startup request counts, decoded resource bytes and elapsed time on fresh local browser contexts; local timing is not a mobile network benchmark. It checks no full-bank requests at startup, retry after a failed bank fetch, saved attempt resume, backup restoration and offline session start. Existing eager browser suites remain required. Production Pages still serves the original source unless explicitly migrated to an artifact-based deployment. The output must be regenerated for each content release.
 
 Known follow-up: test all 74 lazy routes, verify under throttled networks and real devices, review deployment permissions and rollback, and audit storage quota behavior with large banks.
+
+## Verification hardening
+
+The generated manifest is content-versioned. Full bank responses are checked against the hash in their filenames on secure origins using Web Crypto, and then checked against index metadata. Distribution includes source and license notices. Offline cache names are scoped to the deployment path; existing legacy snapshots are recognized until replaced or removed. Exact all-bank content parity and altered-content rejection are covered by the expanded browser suite.

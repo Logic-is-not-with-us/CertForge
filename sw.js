@@ -1,9 +1,10 @@
 'use strict';
-const PREFIX='certforge-offline-',META=PREFIX+'meta-v1',ENTRY=new URL('index.html',self.registration.scope).href,KEY=new URL('__offline_metadata__',self.registration.scope).href;
+const LEGACY='certforge-offline-',PREFIX=LEGACY+encodeURIComponent(self.registration.scope)+'-',META=PREFIX+'meta-v1',ENTRY=new URL('index.html',self.registration.scope).href,KEY=new URL('__offline_metadata__',self.registration.scope).href;
 let serial=Promise.resolve();
-async function metadata(){const c=await caches.open(META),r=await c.match(KEY);return r?await r.json():null}
+async function metadata(){const c=await caches.open(META),r=await c.match(KEY);if(r)return await r.json();const legacy=await caches.open(LEGACY+'meta-v1'),old=await legacy.match(KEY);return old?await old.json():null}
 function scoped(url){const u=new URL(url,self.registration.scope);return u.origin===self.location.origin&&u.href.startsWith(self.registration.scope)}
 async function prepare(progress=()=>{}){
+ const previous=await metadata();
  const response=await fetch(ENTRY,{cache:'no-store'});if(!response.ok)throw Error('Cannot download the application entry point.');
  const html=await response.clone().text(),urls=new Set([ENTRY]);
  for(const m of html.matchAll(/<(?:script|link)\b[^>]*?\b(?:src|href)="([^"]+)"[^>]*>/gi)){if(scoped(m[1]))urls.add(new URL(m[1],ENTRY).href)}
@@ -24,11 +25,11 @@ async function prepare(progress=()=>{}){
   const data={name,assets:urls.size,prepared:new Date().toISOString()};
   const meta=await caches.open(META);await meta.put(KEY,new Response(JSON.stringify(data),{headers:{'Content-Type':'application/json'}}));
   // Retain the preceding snapshot until the new one is committed. Cleanup is best effort.
-  try{for(const k of await caches.keys())if(k.startsWith(PREFIX+'snapshot-')&&k!==name)await caches.delete(k)}catch{}
+  try{for(const k of await caches.keys())if(k.startsWith(PREFIX+'snapshot-')&&k!==name)await caches.delete(k);const legacy=await caches.open(LEGACY+'meta-v1');await legacy.delete(KEY);if(previous?.name?.startsWith(LEGACY+'snapshot-'))await caches.delete(previous.name)}catch{}
   return data;
  }catch(e){await caches.delete(name);throw e}
 }
-async function remove(){const meta=await caches.open(META);await meta.delete(KEY);for(const name of await caches.keys())if(name.startsWith(PREFIX+'snapshot-'))await caches.delete(name);return null}
+async function remove(){const previous=await metadata(),meta=await caches.open(META),legacy=await caches.open(LEGACY+'meta-v1');await meta.delete(KEY);await legacy.delete(KEY);for(const name of await caches.keys())if(name.startsWith(PREFIX+'snapshot-'))await caches.delete(name);if(previous?.name?.startsWith(LEGACY+'snapshot-'))await caches.delete(previous.name);return null}
 self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('message',e=>{const port=e.ports[0];if(!port)return;const action=e.data?.action;if(!['status','prepare','remove'].includes(action))return;

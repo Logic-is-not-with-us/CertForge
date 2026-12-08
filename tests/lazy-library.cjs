@@ -27,6 +27,10 @@ async function exit(page){await page.locator(await page.locator('#quickExit').is
     await page.locator('#begin').click();await page.waitForFunction(()=>document.querySelector('#sessionNote')?.textContent.includes('Unable to load questions'));
     assert(await page.locator('#begin').isEnabled());assert.equal(await page.evaluate(()=>localStorage.getItem('certforge.v2')),null);
     await page.unroute('**/banks/*.json');
+    await page.route('**/banks/*.json',async route=>{const response=await route.fetch(),rows=await response.json();rows[0].explanation+=' altered';await route.fulfill({response,json:rows})});
+    await page.locator('#begin').click();await page.waitForFunction(()=>document.querySelector('#sessionNote')?.textContent.includes('Unable to load questions'));
+    assert.equal(await page.evaluate(()=>localStorage.getItem('certforge.v2')),null);
+    await page.unroute('**/banks/*.json');
     await page.locator('#begin').click();await page.locator('[data-answer="0"]').waitFor();
     assert(await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.items.length===5&&s.items.every(q=>q.question&&q.explanation&&q.options.length)}));
     assert(await page.evaluate(()=>Object.entries(window.BANKS).filter(([id,rows])=>rows[0]?.question).map(([id])=>id).join(',')==='itil'));
@@ -40,6 +44,9 @@ async function exit(page){await page.locator(await page.locator('#quickExit').is
    }
    await page.close();
   }
+  const parity=await browser.newPage({viewport:{width:1440,height:900},serviceWorkers:'block'});await parity.goto(base+'/');const original=await parity.evaluate(()=>JSON.stringify(window.BANKS));await parity.goto(base+'/lazy/');
+  const ids=await parity.evaluate(()=>window.CATALOG.map(c=>c.id));for(let start=0;start<ids.length;start+=6)await parity.evaluate(ids=>Promise.all(ids.map(id=>window.CFLoadBank(id).then(()=>true))),ids.slice(start,start+6));
+  const hydrated=await parity.evaluate(()=>JSON.stringify(window.BANKS));assert.equal(hydrated,original,'hydrated bank content/order differs from source');await parity.close();console.log('PASS V16 exact content parity '+ids.length+' banks');
   assert(metrics.lazy.decodedBytes<metrics.eager.decodedBytes,'startup bytes did not decrease');
   console.log('V16_STARTUP '+JSON.stringify(metrics));
   const p=await browser.newPage({viewport:{width:390,height:844}});await p.goto(base+'/lazy/');await p.locator('#offlinePrepare').waitFor({state:'visible',timeout:30000});await p.locator('#offlinePrepare').click();await p.waitForFunction(()=>document.querySelector('#offlineStatus')?.textContent.includes('Offline copy saved'),{},{timeout:180000});
