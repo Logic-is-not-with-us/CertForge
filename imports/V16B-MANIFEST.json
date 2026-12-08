@@ -1,0 +1,82 @@
+{
+  "batch": "V16B",
+  "staged": 2188,
+  "files": [
+    "questions-licensed-v16b-crisc-1.js",
+    "questions-licensed-v16b-crisc-2.js",
+    "questions-licensed-v16b-crisc-3.js",
+    "questions-licensed-v16b-crisc-4.js",
+    "questions-licensed-v16b-cysa-1.js",
+    "questions-licensed-v16b-cysa-2.js",
+    "questions-licensed-v16b-cysa-3.js",
+    "questions-licensed-v16b-cysa-4.js",
+    "questions-licensed-v16b-pentest-1.js",
+    "questions-licensed-v16b-pentest-2.js",
+    "questions-licensed-v16b-pentest-3.js",
+    "questions-licensed-v16b-pentest-4.js",
+    "questions-licensed-v16b-pentest-5.js",
+    "questions-licensed-v16b-linuxplus-1.js",
+    "questions-licensed-v16b-linuxplus-2.js",
+    "questions-licensed-v16b-linuxplus-3.js",
+    "questions-licensed-v16b-linuxplus-4.js",
+    "questions-licensed-v16b-linuxplus-5.js",
+    "questions-licensed-v16b-network-1.js",
+    "questions-licensed-v16b-network-2.js",
+    "questions-licensed-v16b-network-3.js",
+    "questions-licensed-v16b-network-4.js",
+    "questions-licensed-v16b-network-5.js"
+  ],
+  "tracks": [
+    {
+      "track": "crisc",
+      "repo": "crisc",
+      "revision": "f7e47a4906990dacf04e299a2c7b5e1275a18471",
+      "raw": 400,
+      "studyOnly": false,
+      "accepted": 379,
+      "duplicate": 10,
+      "repeated_option_set": 11
+    },
+    {
+      "track": "cysa",
+      "repo": "cysa-plus",
+      "revision": "e3c22929f3e05fa9950e725d597e4b0908fbac6d",
+      "raw": 400,
+      "studyOnly": true,
+      "accepted": 379,
+      "repeated_option_set": 21
+    },
+    {
+      "track": "pentest",
+      "repo": "pentest-plus",
+      "revision": "a7439bca9f08e3b3231251bf945904af947395d5",
+      "raw": 500,
+      "studyOnly": true,
+      "accepted": 493,
+      "repeated_option_set": 7
+    },
+    {
+      "track": "linuxplus",
+      "repo": "linux-plus",
+      "revision": "8a7fc7dcc82cf6d07a70bf3093574bdd1a819c03",
+      "raw": 500,
+      "studyOnly": true,
+      "accepted": 495,
+      "invalid": 4,
+      "repeated_option_set": 1
+    },
+    {
+      "track": "network",
+      "repo": "network-plus",
+      "revision": "be5b6cb1c60c558541e555e3c5ca1c64aa1f7d23",
+      "raw": 500,
+      "studyOnly": false,
+      "accepted": 442,
+      "repeated_option_set": 55,
+      "duplicate": 3
+    }
+  ],
+  "errors": [],
+  "license": "CC-BY-NC-SA-4.0",
+  "activation": "Independent practice drafts; not official exam questions. Technical and difficulty review pending."
+}

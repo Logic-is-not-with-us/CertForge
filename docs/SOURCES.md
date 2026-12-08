@@ -187,3 +187,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V16A depth acquisition
 
 1477 normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16A-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.
+
+## V16B depth acquisition
+
+2188 normalized original practice drafts from Rizwan Virani's independently authored academic repositories. Separate question packs remain CC BY-NC-SA 4.0; full upstream license notices, source revisions, attribution and adaptation descriptions retained. See imports/V16B-MANIFEST.json. No official questions claimed. Prior-outline or unresolved mapping items study-only.
