@@ -22,6 +22,7 @@ const payload='window.BANKS='+JSON.stringify(metadata)+';window.CF_BANK_FILES='+
 fs.writeFileSync(path.join(out,'bank-index.js'),payload);fs.writeFileSync(path.join(out,'bank-manifest.json'),JSON.stringify({version:1,files:Object.values(files)}));
 const first=tags[0][0];let generated=html.replace(first,'<script src="bank-index.js?v='+version+'"></script><script src="bank-loader.js?v=1"></script>');
 for(const [tag] of tags.slice(1))generated=generated.replace(tag,'');
+for(const name of ['catalog.js','engine.js','app-v2.js','styles-v2.css','labs.js','pwa.js','bank-loader.js']){const hash=crypto.createHash('sha256').update(fs.readFileSync(path.join(out,name))).digest('hex').slice(0,16);generated=generated.replace(name+generated.slice(generated.indexOf(name)+name.length).match(/^\?[^\"]*/)?.[0],name+'?v='+hash)}
 generated=generated.replace('</head>','<link rel="certforge-bank-manifest" href="bank-manifest.json">\n</head>');
 assert(!/<script src="questions/.test(generated),'Unexpected eager script');
 fs.writeFileSync(path.join(out,'index.html'),generated);

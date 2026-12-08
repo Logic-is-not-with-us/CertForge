@@ -1,0 +1,31 @@
+name: V16 lazy library verification
+on:
+  push:
+    branches: [feature/mobile-first-ui]
+  pull_request:
+    paths:
+      - 'scripts/build-lazy.cjs'
+      - 'bank-loader.js'
+      - 'app-v2.js'
+      - 'sw.js'
+      - 'tests/lazy-library.cjs'
+jobs:
+  lazy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: certforge-lazy-preview
+          path: .build/lazy/
+          include-hidden-files: true
+          retention-days: 7
