@@ -1,0 +1,38 @@
+{
+  "accepted": {
+    "source": "nex-arc-learning/free-practice-questions",
+    "revision": "72ff6fa17b4f68f1e6af18e0e172e90c02867908",
+    "advertisedQuestions": 1080,
+    "selectedTracks": 27,
+    "selectedCandidates": 270,
+    "license": "CC-BY-NC-4.0",
+    "excludedScope": "Other certifications outside existing catalog; SY0-701 superseded by configured SY0-801."
+  },
+  "screened": [
+    {
+      "source": "https://github.com/CertRamp/free-certification-practice-questions",
+      "revision": "39d7e51b5ca9569f656ef2e474004be7878be5c4",
+      "advertised": 1314,
+      "status": "link-only",
+      "reason": "README explicitly prohibits republication; personal study only."
+    },
+    {
+      "source": "https://github.com/GKastner87/prince2-practitioner-practice",
+      "revision": "ea439f2e74718b7a72de2833f4422e75f5747826",
+      "status": "permission pending",
+      "reason": "Two original 70-mark Practitioner forms advertised, redistribution grant not established; supplied Foundation provenance separate."
+    },
+    {
+      "source": "https://github.com/Arunkumarpanchanana/ITIL-V5-Mastery",
+      "revision": "a80289b55170d7b30cdf41fdcea19b31c028e4c8",
+      "status": "permission pending",
+      "reason": "Free course; no explicit reuse license established."
+    },
+    {
+      "source": "https://github.com/SatenderKumar3024/SSCP-Exam-Preparation---My-Progress-and-Practice-Test",
+      "revision": "6f2ba19a8eb1c58a7232d87fc3e24f2604b38916",
+      "status": "excluded",
+      "reason": "README advertises real exam questions; originality and rights not established."
+    }
+  ]
+}

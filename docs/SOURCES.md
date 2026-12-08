@@ -211,3 +211,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V20A Microsoft targeted intake
 
 157 MD-102 licensed study drafts (AzharBhad, MIT, pinned October 27 outline source); 35 unsupported/structurally unresolved records preserved separately. 18 SC-200 original constructed-response cases with 54 prompts and rubrics retained as review-only (SC200 Azure SOC Academy contributors, MIT). No official items copied. ExamLab rights and public entry routes recorded without claiming access to the bulk dataset. See imports/V20A-MANIFEST.json and V20A-DISCOVERY.json.
+
+## V21A Nex Arc Learning acquisition
+
+268 normalized study-only questions across 27 tracks from the original CC BY-NC 4.0 free question repository (Nex Arc Learning). All source option rationales, citations and exam identifiers retained. Superseded/out-of-scope exams excluded; no paid bank content retrieved. See imports/V21A-MANIFEST.json and imports/V21A-DISCOVERY.json.
