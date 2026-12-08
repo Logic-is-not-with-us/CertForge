@@ -219,3 +219,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V21B CKAD practical source inventory
 
 TiPunchLabs/ckad-dojo by Xavier Guéret and contributors, CC BY-NC-SA 4.0, pinned 8555a97951858176773fd91da9fc69e4d41f7967: 398 parsed task headings across 20 source sets; 121 tasks across six complete source snapshots retained in review namespace with solutions, setup/templates, and static scoring assets. Fourteen credited adapted sets are source-linked only until upstream rights reconciled. Source v1.35 differs from current official v1.37. No upstream commands executed, no verified runnable forms or runtime question additions. See imports/V21B-CKAD-MANIFEST.json.
+
+## V22A RHCSA practical acquisition
+
+Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f97d09c5a: eight current RHEL 10 mock sets and 48 labs, 305 total task slots (283 exact distinct task texts), with source instructions, check and solution metadata, and setup assets preserved in a static review namespace. RHEL 9 indexed separately. Source claims successful live replay, not independently reproduced by CertForge. No commands executed or MCQs added. See imports/V22A-RHCSA-MANIFEST.json.

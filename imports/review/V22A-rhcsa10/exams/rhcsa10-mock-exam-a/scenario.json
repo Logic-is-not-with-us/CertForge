@@ -1,0 +1,392 @@
+{
+  "id": "rhcsa10-mock-exam-a",
+  "title": "RHCSA 10 Mock Exam A",
+  "description": "A 23-task RHCSA 10 mock exam covering boot recovery, networking, Flatpak management, systemd timers, LVM storage, firewall, SELinux, shell scripting, and chrony time synchronisation across client and server.",
+  "objective_tags": [
+    "boot-and-recovery",
+    "essential-tools",
+    "networking-and-firewall",
+    "selinux-and-default-perms",
+    "shell-scripting",
+    "software-management",
+    "software-scheduling-time",
+    "storage-lvm",
+    "users-sudo-ssh"
+  ],
+  "supported_modes": [
+    "exam"
+  ],
+  "time_limit_minutes": 180,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": true,
+    "requires_server": true
+  },
+  "content": {
+    "exam": {
+      "tasks": [
+        "On client, recover root access from the console.\n\nSet the root password to: cinder9",
+        "On client, set the hostname to clienta.exam10.lab.\nAdd a persistent hosts entry so that servera.exam10.lab resolves to 192.168.122.3.",
+        "On client, configure the network connection for eth1 with the following settings:\n\nIP Address: 192.168.122.60/24\nGateway: 192.168.122.1\nDNS: 192.168.122.3\nMethod: manual\nAutoconnect: yes",
+        "On client, configure the bootloader so every installed kernel boots with the kernel argument audit_backlog_limit=8192.\n\nRequirements:\n- The change must persist across reboots.\n- Do not rely on a one-time GRUB edit.",
+        "On client and server, create enabled BaseOS and AppStream repository definitions with BaseOS at http://server/repo/BaseOS/ and AppStream at http://server/repo/AppStream/; disable GPG checks.",
+        "On server, configure the server hostname and persistent IPv4 networking:\n\nHostname: servera.exam10.lab\nHosts entry: 192.168.122.60 clienta.exam10.lab\neth1 address: 192.168.122.3/24\nGateway: 192.168.122.1\nDNS resolver: 192.168.122.3",
+        "On client, add a system-level Flatpak remote named examaflatpak.\n\nRemote URL: file:///opt/rhcsa/flatpak/repo\nGPG verification: disabled\nApplication state: org.rhcsa.Tools must be installed.",
+        "On client, create group opsa10.\nCreate users anna10 and atlas10 with opsa10 as a supplementary group.\nSet passwords for both users to cinder9.",
+        "On client, allow members of %opsa10 to run /usr/bin/systemctl without a password prompt.",
+        "On client, set the maximum password age for anna10 to 45 days and the password warning period to 7 days.",
+        "On client, create an executable script /usr/local/bin/a-who that accepts a username as its first argument and prints that user's primary group name.",
+        "On client, write all usernames whose login shell ends with sh to /root/a-shell-users.txt, one per line, sorted alphabetically.",
+        "On client, create /root/exam-a-report.txt containing REPORT-A and copy it to server:/root/exam-a-report.txt.",
+        "On server, publish /var/www/html/server-a.html containing RHCSA10-A and serve httpd on TCP port 8200.",
+        "On server, create and enable serveratimer.timer so it appends SERVER-A to /var/log/serveratimer.log every 10 minutes.",
+        "On client, create physical volume on /dev/sdb, volume group vga10, logical volume dataa of 384 MiB, format it with XFS, and mount it persistently at /mnt/dataa10.",
+        "On server, create group servera10 and user srva10 with password cinder9, then add the user to servera10.",
+        "On server, create /srv/servera10 owned by root:servera10 with mode 2770.",
+        "On server, persistently enable the SELinux boolean httpd_can_network_connect.",
+        "On client, create the directory /srv/opsa10 owned by root:opsa10 with mode 3770 (setgid + sticky + rwx for owner and group).",
+        "On server, enable persistent systemd journal storage.",
+        "On server, make chronyd available as the lab time source. On client, configure chronyd with server as its only time source.",
+        "On server, export /exports/exam-a to the 192.168.122.0/24 network. On client, mount server:/exports/exam-a persistently at /mnt/aprojects."
+      ],
+      "task_titles": [
+        "Recover root password",
+        "Set hostname",
+        "Configure eth1 networking",
+        "Persist kernel boot argument",
+        "Configure BaseOS and AppStream repositories",
+        "Configure the server hostname and persistent IPv4 networking",
+        "Add a system-level Flatpak remote named examaflatpak",
+        "Create group opsa10",
+        "Allow members of %opsa10 to run /usr/bin/systemctl without a password",
+        "Configure password aging",
+        "Create user lookup script",
+        "List shell users",
+        "Copy exam report to server",
+        "Publish web content",
+        "Configure systemd timer",
+        "Configure LVM storage",
+        "Create user and group",
+        "Create /srv/servera10 owned by root:servera10 with mode 2770",
+        "Persist SELinux boolean",
+        "Create the directory /srv/opsa10 owned by root:opsa10 with mode 3770",
+        "Enable persistent journal",
+        "Configure chrony time source",
+        "Configure NFS export and mount"
+      ],
+      "task_points": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "hints": [
+        "Make all changes persistent across reboots unless a task explicitly states otherwise.",
+        "Use local repositories and local documentation only; do not depend on internet access.",
+        "Flatpak and systemd timer tasks are RHCSA 10 specific topics."
+      ],
+      "checks": [
+        "echo cinder9 | su - root -c whoami 2>/dev/null | grep -qx root",
+        "hostnamectl --static | grep -qx clienta.exam10.lab && grep -Eq '^192\\.168\\.122\\.3[[:space:]]+servera\\.exam10\\.lab' /etc/hosts",
+        "connection_name=\"System eth1\"; nmcli -g NAME connection show \"$connection_name\" >/dev/null 2>&1 || connection_name=\"$(private_dev=\"$(ip -o -4 addr show | awk '$4 ~ /^192\\.168\\.122\\./ {print $2; exit}')\"; nmcli -t -f NAME,DEVICE connection show --active | awk -F: -v d=\"$private_dev\" '$2 == d {print $1; exit}')\"; test -n \"$connection_name\" && nmcli -g ipv4.addresses connection show \"$connection_name\" | grep -qx '192.168.122.60/24' && nmcli -g ipv4.gateway connection show \"$connection_name\" | grep -qx '192.168.122.1' && nmcli -g ipv4.dns connection show \"$connection_name\" | grep -qx '192.168.122.3' && nmcli -g ipv4.method connection show \"$connection_name\" | grep -qx manual",
+        "grubby --info=ALL | grep -q 'audit_backlog_limit=8192'",
+        "awk 'function flush(){if(baseurl ~ /^http:\\/\\/server\\/repo\\/BaseOS\\/?$/ && enabled == \"1\" && gpgcheck == \"0\") base=1;if(baseurl ~ /^http:\\/\\/server\\/repo\\/AppStream\\/?$/ && enabled == \"1\" && gpgcheck == \"0\") app=1}function value(){sub(/^[^=]*=/, \"\"); gsub(/^[ \\t]+|[ \\t]+$/, \"\"); return $0}/^[[:space:]]*\\[/ {flush(); baseurl=enabled=gpgcheck=\"\"; next}/^[[:space:]]*baseurl[[:space:]]*=/ {baseurl=value(); next}/^[[:space:]]*enabled[[:space:]]*=/ {enabled=value(); next}/^[[:space:]]*gpgcheck[[:space:]]*=/ {gpgcheck=value(); next}END{flush(); exit !(base && app)}' /etc/yum.repos.d/*.repo && ssh server bash -lc 'set -euo pipefail; awk '\"'\"'function flush(){if(baseurl ~ /^http:\\/\\/server\\/repo\\/BaseOS\\/?$/ && enabled == \"1\" && gpgcheck == \"0\") base=1;if(baseurl ~ /^http:\\/\\/server\\/repo\\/AppStream\\/?$/ && enabled == \"1\" && gpgcheck == \"0\") app=1}function value(){sub(/^[^=]*=/, \"\"); gsub(/^[ \\t]+|[ \\t]+$/, \"\"); return $0}/^[[:space:]]*\\[/ {flush(); baseurl=enabled=gpgcheck=\"\"; next}/^[[:space:]]*baseurl[[:space:]]*=/ {baseurl=value(); next}/^[[:space:]]*enabled[[:space:]]*=/ {enabled=value(); next}/^[[:space:]]*gpgcheck[[:space:]]*=/ {gpgcheck=value(); next}END{flush(); exit !(base && app)}'\"'\"' /etc/yum.repos.d/*.repo'",
+        "ssh server bash -lc 'set -euo pipefail; hostnamectl --static | grep -qx servera.exam10.lab && awk '\"'\"'$1 == \"192.168.122.60\" {for (i = 2; i <= NF; i++) if ($i == \"clienta.exam10.lab\") found = 1} END {exit !found}'\"'\"' /etc/hosts && connection_name=\"System eth1\"; nmcli -g NAME connection show \"$connection_name\" >/dev/null 2>&1 || connection_name=\"$(private_dev=\"$(ip -o -4 addr show | awk '\"'\"'$4 ~ /^192\\.168\\.122\\./ {print $2; exit}'\"'\"')\"; nmcli -t -f NAME,DEVICE connection show --active | awk -F: -v private_dev=\"$private_dev\" '\"'\"'$2 == private_dev {print $1; exit}'\"'\"')\"; test -n \"$connection_name\" && nmcli -g ipv4.addresses connection show \"$connection_name\" | grep -qx '\"'\"'192.168.122.3/24'\"'\"' && nmcli -g ipv4.gateway connection show \"$connection_name\" | grep -qx '\"'\"'192.168.122.1'\"'\"' && nmcli -g ipv4.dns connection show \"$connection_name\" | grep -qx '\"'\"'192.168.122.3'\"'\"' && nmcli -g ipv4.method connection show \"$connection_name\" | grep -qx manual'",
+        "flatpak remotes --system --columns=name,url 2>/dev/null | awk '$1 == \"examaflatpak\" && $2 == \"file:///opt/rhcsa/flatpak/repo\" {found=1} END {exit !found}' && flatpak list --system --app --columns=application 2>/dev/null | grep -qx org.rhcsa.Tools",
+        "getent group opsa10 >/dev/null && id -nG anna10 | tr ' ' '\\n' | grep -qx opsa10 && id -nG atlas10 | tr ' ' '\\n' | grep -qx opsa10",
+        "grep -ERq '^%opsa10[[:space:]]+ALL=\\(ALL\\)[[:space:]]+NOPASSWD:[[:space:]]*/usr/bin/systemctl$' /etc/sudoers.d",
+        "chage -l anna10 | grep -Eq 'Maximum.*45' && chage -l anna10 | grep -Eq 'warning.*7'",
+        "test -x /usr/local/bin/a-who && /usr/local/bin/a-who root | grep -qx root",
+        "test -s /root/a-shell-users.txt && grep -q '^root$' /root/a-shell-users.txt",
+        "ssh server bash -lc 'set -euo pipefail; grep -Fxq REPORT-A /root/exam-a-report.txt'",
+        "ssh server bash -lc 'set -euo pipefail; grep -Fxq RHCSA10-A /var/www/html/server-a.html && grep -Eq '\"'\"'^Listen[[:space:]]+8200$'\"'\"' /etc/httpd/conf.d/exam-a-port.conf && semanage port -l | awk '\"'\"'$1 == \"http_port_t\" && $2 == \"tcp\" && $0 ~ /(^|[ ,])8200([, ]|$)/ {found=1} END {exit !found}'\"'\"' && firewall-cmd --permanent --query-port=8200/tcp && firewall-cmd --query-port=8200/tcp && systemctl is-enabled httpd | grep -qx enabled && systemctl is-active httpd | grep -qx active'",
+        "ssh server bash -lc 'set -euo pipefail; systemctl is-enabled serveratimer.timer | grep -qx enabled && grep -Eq '\"'\"'^OnCalendar=\\*:0/10$'\"'\"' /etc/systemd/system/serveratimer.timer && grep -Fxq '\"'\"'echo SERVER-A >> /var/log/serveratimer.log'\"'\"' /usr/local/sbin/serveratimer.sh'",
+        "lv_path=/dev/vga10/dataa; mapper_path=/dev/mapper/vga10-dataa; mountpoint=/mnt/dataa10; lv_uuid=\"$(blkid -s UUID -o value \"$lv_path\")\"; lvs \"$lv_path\" >/dev/null 2>&1 && findmnt -no TARGET \"$mountpoint\" | grep -qx \"$mountpoint\" && awk -v dev=\"$lv_path\" -v mapper=\"$mapper_path\" -v uuid=\"$lv_uuid\" -v target=\"$mountpoint\" '$1 !~ /^#/ && $2 == target && $3 == \"xfs\" && ($1 == dev || $1 == mapper || $1 == \"UUID=\" uuid || $1 == \"/dev/disk/by-uuid/\" uuid) {found=1} END {exit !found}' /etc/fstab",
+        "ssh server bash -lc 'set -euo pipefail; getent group servera10 >/dev/null && id -nG srva10 | tr '\"'\"' '\"'\"' '\"'\"'\\n'\"'\"' | grep -qx servera10'",
+        "ssh server bash -lc 'set -euo pipefail; getent group servera10 >/dev/null && stat -c '\"'\"'%U:%G:%a'\"'\"' /srv/servera10 | grep -qx root:servera10:2770'",
+        "ssh server bash -lc 'set -euo pipefail; getsebool httpd_can_network_connect | grep -Eq -- '\"'\"'--> on$'\"'\"' && semanage boolean -l -C | grep -E '\"'\"'^httpd_can_network_connect\\s+\\(on\\s*,\\s*on\\)'\"'\"''",
+        "stat -c '%G:%a' /srv/opsa10 | grep -qx opsa10:3770",
+        "ssh server bash -lc 'set -euo pipefail; files=\"\"; test -d /var/log/journal && systemctl is-active systemd-journald | grep -qx active && files=$(find /etc/systemd -maxdepth 2 \\( -path /etc/systemd/journald.conf -o -path '\"'\"'/etc/systemd/journald.conf.d/*.conf'\"'\"' \\) -type f 2>/dev/null); test -n \"$files\" && awk '\"'\"'FNR == 1 {in_journal=0} /^[[:space:]]*\\[Journal\\][[:space:]]*($|#)/ {in_journal=1; next} /^[[:space:]]*\\[/ {in_journal=0} in_journal && /^[[:space:]]*Storage[[:space:]]*=[[:space:]]*persistent[[:space:]]*($|#)/ {found=1} END {exit !found}'\"'\"' $files'",
+        "grep -Eq '^server[[:space:]]+server[[:space:]]+iburst' /etc/chrony.conf && systemctl is-enabled chronyd | grep -qx enabled && systemctl is-active chronyd | grep -qx active && ssh server bash -lc 'set -euo pipefail; systemctl is-enabled chronyd | grep -qx enabled && systemctl is-active chronyd | grep -qx active'",
+        "findmnt -no SOURCE,TARGET /mnt/aprojects | grep -qx 'server:/exports/exam-a /mnt/aprojects' && grep -Eq '^server:/exports/exam-a[[:space:]]+/mnt/aprojects[[:space:]]+nfs([[:space:]]|$)' /etc/fstab && ssh server bash -lc 'set -euo pipefail; grep -Eq \"^/exports/exam-a[[:space:]]+192\\\\.168\\\\.122\\\\.0/24\" /etc/exports.d/exam-a-integrated.exports && systemctl is-active nfs-server | grep -qx active'"
+      ],
+      "solution_outline": [
+        "Start with root recovery (task 1) since the root password is needed for all other tasks.",
+        "Configure networking and hostname early so server connectivity works for repo and chrony tasks.",
+        "Work through each question independently, verifying before moving on."
+      ],
+      "solution_commands": [
+        [
+          "# Boot into emergency mode: at GRUB, press 'e', append rd.break to the linux line, Ctrl+X",
+          "# mount -o remount,rw /sysroot",
+          "# chroot /sysroot",
+          "# echo cinder9 | passwd --stdin root",
+          "# touch /.autorelabel",
+          "# exit; exit"
+        ],
+        [
+          "hostnamectl set-hostname clienta.exam10.lab",
+          "echo '192.168.122.3 servera.exam10.lab' >> /etc/hosts"
+        ],
+        [
+          "nmcli connection modify \"System eth1\" ipv4.addresses 192.168.122.60/24 ipv4.gateway 192.168.122.1 ipv4.dns 192.168.122.3 ipv4.method manual connection.autoconnect yes",
+          "nmcli connection up \"System eth1\""
+        ],
+        [
+          "grubby --update-kernel=ALL --args='audit_backlog_limit=8192'"
+        ],
+        [
+          "cat > /etc/yum.repos.d/rhcsa10-exam.repo <<'EOF'\n[rhcsa10-exam-baseos]\nname=RHCSA10 Exam BaseOS\nbaseurl=http://server/repo/BaseOS/\nenabled=1\ngpgcheck=0\n\n[rhcsa10-exam-appstream]\nname=RHCSA10 Exam AppStream\nbaseurl=http://server/repo/AppStream/\nenabled=1\ngpgcheck=0\nEOF",
+          "dnf clean all",
+          "# On server:",
+          "cat > /etc/yum.repos.d/rhcsa10-exam.repo <<'EOF'\n[rhcsa10-exam-baseos]\nname=RHCSA10 Exam BaseOS\nbaseurl=http://server/repo/BaseOS/\nenabled=1\ngpgcheck=0\n\n[rhcsa10-exam-appstream]\nname=RHCSA10 Exam AppStream\nbaseurl=http://server/repo/AppStream/\nenabled=1\ngpgcheck=0\nEOF",
+          "dnf clean all"
+        ],
+        [
+          "# On server:",
+          "hostnamectl set-hostname servera.exam10.lab",
+          "grep -Eq '^192\\.168\\.122\\.60[[:space:]]+clienta\\.exam10\\.lab$' /etc/hosts || echo '192.168.122.60 clienta.exam10.lab' >> /etc/hosts",
+          "connection_name=\"System eth1\"",
+          "nmcli -g NAME connection show \"$connection_name\" >/dev/null 2>&1 || connection_name=\"$(private_dev=\"$(ip -o -4 addr show | awk '$4 ~ /^192\\.168\\.122\\./ {print $2; exit}')\"; nmcli -t -f NAME,DEVICE connection show --active | awk -F: -v private_dev=\"$private_dev\" '$2 == private_dev {print $1; exit}')\"",
+          "nmcli connection modify \"$connection_name\" ipv4.addresses 192.168.122.3/24 ipv4.gateway 192.168.122.1 ipv4.dns 192.168.122.3 ipv4.method manual connection.autoconnect yes",
+          "nmcli connection up \"$connection_name\""
+        ],
+        [
+          "flatpak remote-add --system --if-not-exists --no-gpg-verify examaflatpak file:///opt/rhcsa/flatpak/repo",
+          "flatpak install --system -y examaflatpak org.rhcsa.Tools",
+          "flatpak list --system --app"
+        ],
+        [
+          "groupadd opsa10",
+          "useradd -G opsa10 anna10",
+          "useradd -G opsa10 atlas10",
+          "echo cinder9 | passwd --stdin anna10",
+          "echo cinder9 | passwd --stdin atlas10"
+        ],
+        [
+          "echo '%opsa10 ALL=(ALL) NOPASSWD: /usr/bin/systemctl' > /etc/sudoers.d/opsa10",
+          "chmod 440 /etc/sudoers.d/opsa10"
+        ],
+        [
+          "chage -M 45 -W 7 anna10"
+        ],
+        [
+          "cat > /usr/local/bin/a-who <<'EOF'",
+          "#!/bin/bash",
+          "test -n \"${1:-}\" || exit 2",
+          "id -gn \"$1\"",
+          "EOF",
+          "chmod +x /usr/local/bin/a-who"
+        ],
+        [
+          "awk -F: '$7 ~ /sh$/ {print $1}' /etc/passwd | sort > /root/a-shell-users.txt"
+        ],
+        [
+          "echo REPORT-A > /root/exam-a-report.txt",
+          "test -f /root/.ssh/id_ed25519 || ssh-keygen -t ed25519 -N '' -f /root/.ssh/id_ed25519 -C rhcsa10-exam >/dev/null 2>&1",
+          "ssh-copy-id -i /root/.ssh/id_ed25519.pub root@server",
+          "scp -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o IdentitiesOnly=yes -i /root/.ssh/id_ed25519 /root/exam-a-report.txt root@server:/root/exam-a-report.txt"
+        ],
+        [
+          "# On server:",
+          "mkdir -p /var/www/html",
+          "echo RHCSA10-A > /var/www/html/server-a.html",
+          "restorecon -v /var/www/html/server-a.html || true",
+          "cat > /etc/httpd/conf.d/exam-a-port.conf <<'EOF'\nListen 8200\nEOF",
+          "semanage port -a -t http_port_t -p tcp 8200 2>/dev/null || semanage port -m -t http_port_t -p tcp 8200",
+          "firewall-cmd --permanent --add-port=8200/tcp",
+          "firewall-cmd --reload",
+          "systemctl enable --now httpd",
+          "systemctl restart httpd"
+        ],
+        [
+          "# On server:",
+          "cat > /usr/local/sbin/serveratimer.sh <<'EOF'\n#!/bin/bash\necho SERVER-A >> /var/log/serveratimer.log\nEOF",
+          "chmod +x /usr/local/sbin/serveratimer.sh",
+          "cat > /etc/systemd/system/serveratimer.service <<'EOF'\n[Unit]\nDescription=Server A timer job\n\n[Service]\nType=oneshot\nExecStart=/usr/local/sbin/serveratimer.sh\nEOF",
+          "cat > /etc/systemd/system/serveratimer.timer <<'EOF'\n[Unit]\nDescription=Run server A timer job\n\n[Timer]\nOnCalendar=*:0/10\nPersistent=true\n\n[Install]\nWantedBy=timers.target\nEOF",
+          "systemctl daemon-reload",
+          "systemctl enable --now serveratimer.timer"
+        ],
+        [
+          "pvcreate /dev/sdb",
+          "vgcreate vga10 /dev/sdb",
+          "lvcreate -L 384M -n dataa vga10",
+          "mkfs.xfs /dev/vga10/dataa",
+          "mkdir -p /mnt/dataa10",
+          "uuid=$(blkid -s UUID -o value /dev/vga10/dataa)",
+          "test -n \"$uuid\" && echo \"UUID=$uuid /mnt/dataa10 xfs defaults 0 0\" >> /etc/fstab",
+          "mount -a"
+        ],
+        [
+          "# On server:",
+          "getent group servera10 >/dev/null || groupadd servera10",
+          "id srva10 >/dev/null 2>&1 || useradd srva10",
+          "gpasswd -a srva10 servera10",
+          "echo 'srva10:cinder9' | chpasswd"
+        ],
+        [
+          "# On server:",
+          "getent group servera10 >/dev/null || groupadd servera10",
+          "mkdir -p /srv/servera10",
+          "chown root:servera10 /srv/servera10",
+          "chmod 2770 /srv/servera10"
+        ],
+        [
+          "# On server:",
+          "setsebool -P httpd_can_network_connect on",
+          "getsebool httpd_can_network_connect"
+        ],
+        [
+          "mkdir -p /srv/opsa10",
+          "chown root:opsa10 /srv/opsa10",
+          "chmod 3770 /srv/opsa10"
+        ],
+        [
+          "# On server:",
+          "mkdir -p /var/log/journal /etc/systemd/journald.conf.d",
+          "cat > /etc/systemd/journald.conf.d/99-rhcsa-persistent.conf <<'EOF'\n[Journal]\nStorage=persistent\nEOF",
+          "systemctl restart systemd-journald",
+          "journalctl --flush"
+        ],
+        [
+          "# On server:",
+          "cat > /etc/yum.repos.d/rhcsa10-exam.repo <<'EOF'\n[rhcsa10-exam-baseos]\nname=RHCSA10 Exam BaseOS\nbaseurl=http://server/repo/BaseOS/\nenabled=1\ngpgcheck=0\n\n[rhcsa10-exam-appstream]\nname=RHCSA10 Exam AppStream\nbaseurl=http://server/repo/AppStream/\nenabled=1\ngpgcheck=0\nEOF",
+          "dnf clean all",
+          "dnf install -y chrony",
+          "systemctl enable --now chronyd",
+          "firewall-cmd --permanent --add-service=ntp >/dev/null 2>&1 || true",
+          "firewall-cmd --reload >/dev/null 2>&1 || true",
+          "# On client:",
+          "cat > /etc/yum.repos.d/rhcsa10-exam.repo <<'EOF'\n[rhcsa10-exam-baseos]\nname=RHCSA10 Exam BaseOS\nbaseurl=http://server/repo/BaseOS/\nenabled=1\ngpgcheck=0\n\n[rhcsa10-exam-appstream]\nname=RHCSA10 Exam AppStream\nbaseurl=http://server/repo/AppStream/\nenabled=1\ngpgcheck=0\nEOF",
+          "dnf clean all",
+          "dnf install -y chrony",
+          "cat > /etc/chrony.conf <<'EOF'\nserver server iburst\nmakestep 1.0 3\nEOF",
+          "systemctl enable --now chronyd"
+        ],
+        [
+          "# On server:",
+          "mkdir -p /exports/exam-a",
+          "echo 'exam a export' > /exports/exam-a/README",
+          "cat > /etc/exports.d/exam-a-integrated.exports <<'EOF'\n/exports/exam-a 192.168.122.0/24(rw,sync,no_root_squash)\nEOF",
+          "systemctl enable --now nfs-server",
+          "firewall-cmd --permanent --add-service=nfs",
+          "firewall-cmd --permanent --add-service=mountd",
+          "firewall-cmd --permanent --add-service=rpc-bind",
+          "firewall-cmd --reload",
+          "exportfs -arv",
+          "# On client:",
+          "mkdir -p /mnt/aprojects",
+          "grep -Eq '^server:/exports/exam-a[[:space:]]+/mnt/aprojects[[:space:]]+nfs' /etc/fstab || echo 'server:/exports/exam-a /mnt/aprojects nfs defaults,_netdev 0 0' >> /etc/fstab",
+          "mount -a"
+        ]
+      ],
+      "task_targets": [
+        "client",
+        "client",
+        "client",
+        "client",
+        "both",
+        "server",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "both",
+        "server",
+        "server",
+        "client",
+        "server",
+        "server",
+        "server",
+        "client",
+        "server",
+        "both",
+        "both"
+      ],
+      "target_balance": {
+        "client_only": 12,
+        "server_only": 7,
+        "client_server": 4
+      },
+      "solution_targets": [
+        "client",
+        "client",
+        "client",
+        "client",
+        "both",
+        "server",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "both",
+        "server",
+        "server",
+        "client",
+        "server",
+        "server",
+        "server",
+        "client",
+        "server",
+        "both",
+        "both"
+      ],
+      "check_targets": [
+        "client",
+        "client",
+        "client",
+        "client",
+        "both",
+        "server",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "client",
+        "server",
+        "server",
+        "server",
+        "client",
+        "server",
+        "server",
+        "server",
+        "client",
+        "server",
+        "both",
+        "both"
+      ]
+    }
+  },
+  "vm_scripts": {
+    "client": "scripts/client.sh",
+    "server": "scripts/server.sh"
+  }
+}

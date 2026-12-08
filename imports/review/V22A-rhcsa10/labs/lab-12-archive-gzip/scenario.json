@@ -1,0 +1,60 @@
+{
+  "id": "lab-12-archive-gzip",
+  "title": "RHCSA 10 Lab 12: Archive with Gzip",
+  "description": "Create and inspect compressed archives",
+  "objective_tags": [
+    "essential-tools"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 20,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": false
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, create /root/rhcsa10-etc.tar.gz as a gzip archive containing /etc/hosts and /etc/fstab."
+      ],
+      "hints": [
+        "Use tar -czf.",
+        "Use tar -tzf to inspect gzip archives."
+      ],
+      "checks": [
+        "test -f /root/rhcsa10-etc.tar.gz && file /root/rhcsa10-etc.tar.gz | grep -qi gzip && tar -tzf /root/rhcsa10-etc.tar.gz | grep -Eq 'etc/(hosts|fstab)'"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Create gzip archive"
+      ],
+      "task_points": [
+        10
+      ],
+      "solution_commands": [
+        [
+          "tar -czf /root/rhcsa10-etc.tar.gz /etc/hosts /etc/fstab",
+          "tar -tzf /root/rhcsa10-etc.tar.gz"
+        ]
+      ],
+      "task_targets": [
+        "client"
+      ],
+      "solution_targets": [
+        "client"
+      ],
+      "check_targets": [
+        "client"
+      ]
+    }
+  },
+  "vm_scripts": null,
+  "scope": "client"
+}

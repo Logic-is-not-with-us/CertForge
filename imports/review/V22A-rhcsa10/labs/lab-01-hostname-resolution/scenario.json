@@ -1,0 +1,84 @@
+{
+  "id": "lab-01-hostname-resolution",
+  "title": "RHCSA 10 Lab 01: Hostname Resolution",
+  "description": "Configure persistent hostname and local name resolution",
+  "objective_tags": [
+    "networking-and-firewall"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 25,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "vm_scripts": {
+    "client": "scripts/client.sh"
+  },
+  "flags": {
+    "password_recovery": false,
+    "requires_server": true
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On server, set the persistent hostname to server10.lab.example.",
+        "On client, set the persistent hostname to client10.lab.example.",
+        "On client, add a persistent hosts entry mapping server10.lab.example to 192.168.122.3."
+      ],
+      "hints": [
+        "Use hostnamectl for the static hostname.",
+        "Edit /etc/hosts for local host resolution."
+      ],
+      "checks": [
+        "# server hostnamectl --static | grep -qx server10.lab.example",
+        "hostnamectl --static | grep -qx client10.lab.example",
+        "awk '$1 == \"192.168.122.3\" {for (i = 2; i <= NF; i++) if ($i == \"server10.lab.example\") found = 1} END {exit !found}' /etc/hosts && getent hosts server10.lab.example | grep -q '192.168.122.3'"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Set the persistent hostname to server10.lab.example",
+        "Set the persistent hostname to client10.lab.example",
+        "Add persistent host entry"
+      ],
+      "task_points": [
+        10,
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "# On server:",
+          "hostnamectl set-hostname server10.lab.example"
+        ],
+        [
+          "hostnamectl set-hostname client10.lab.example"
+        ],
+        [
+          "echo '192.168.122.3 server10.lab.example' >> /etc/hosts",
+          "hostnamectl --static",
+          "getent hosts server10.lab.example"
+        ]
+      ],
+      "task_targets": [
+        "server",
+        "client",
+        "client"
+      ],
+      "solution_targets": [
+        "server",
+        "client",
+        "client"
+      ],
+      "check_targets": [
+        "server",
+        "client",
+        "client"
+      ]
+    }
+  },
+  "scope": "client-server"
+}

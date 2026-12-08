@@ -1,0 +1,3913 @@
+{
+  "batch": "V22A",
+  "track": "rhcsa",
+  "repo": "firassBenNacib/RHCSA-Simulator",
+  "revision": "3f0ad3679305caeb4851fdf5262c1b0f97d09c5a",
+  "author": "Firas Ben Nacib",
+  "license": "MIT",
+  "licenseNotice": "docs/licenses/rhcsa-simulator-v22a-MIT.txt",
+  "official": {
+    "code": "EX200",
+    "version": "RHEL 10",
+    "format": "performance-based; persistent final state",
+    "source": "https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam",
+    "verified": "2026-12-08",
+    "officialTaskCount": null,
+    "officialDomainWeights": null
+  },
+  "current": {
+    "mockSets": 8,
+    "labs": 48,
+    "mockTaskSlots": 181,
+    "labTaskSlots": 124,
+    "allTaskSlots": 305,
+    "exactUniqueTaskTexts": 283,
+    "exactRepeatedTaskTexts": 22,
+    "distinctNormalizedTaskTitles": 163,
+    "copiedFiles": 241,
+    "sourceExamMinutes": 180,
+    "independentlyVerifiedRunnableForms": 0,
+    "semanticFamilyCount": null,
+    "scenariosWithGradingIssues": 1
+  },
+  "legacy": {
+    "mockSets": 8,
+    "labs": 48,
+    "taskSlots": 284,
+    "activation": "link only"
+  },
+  "newRuntimeQuestions": 0,
+  "rows": [
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-a",
+      "title": "RHCSA 10 Mock Exam A",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-a",
+      "tasks": 23,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "networking-and-firewall",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 23,
+      "gradingIssues": [],
+      "solutions": 23,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-a/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-a/EXAM_SOLUTION.md",
+          "sha256": "6821322f88fcd9840a30be9da784a6b8bf74fb3e6acca7a7f8350739cd77d754",
+          "bytes": 9339
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-a/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-a/EXAM_TASKS.md",
+          "sha256": "0b8ea43a47a79ba61469c744bb717992ef47fc3c8cf0f00dca88d71194d729d1",
+          "bytes": 5784
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-a/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-a/scenario.json",
+          "sha256": "8838eee1361f9446760634cc939b124c7bd679a65ed946cbd52d0b36ecd2e618",
+          "bytes": 23681
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-a/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-a/scripts/client.sh.review.txt",
+          "sha256": "74997f37f863983668648d61157fe649cbeb20f60f0b8d6e87682b3d862efbc2",
+          "bytes": 3506
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-a/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-a/scripts/server.sh.review.txt",
+          "sha256": "80a16a441f69b8433fdf67a36ed7d79f261624bf0b05e19b826afb9aa1e78bb3",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-b",
+      "title": "RHCSA 10 Mock Exam B",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-b",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "filesystems-and-autofs",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-b/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-b/EXAM_SOLUTION.md",
+          "sha256": "3395b4f58a031aad1125b98af42e7d6d31b56c2be91a604d12cddf852ddba194",
+          "bytes": 8353
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-b/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-b/EXAM_TASKS.md",
+          "sha256": "85f2468ffcfa822339c9acc098b65bfcc31b4c0c4afd23879fbf38663848eaf4",
+          "bytes": 4921
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-b/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-b/scenario.json",
+          "sha256": "3d260b643942c91717f7cd6f8bbe5f4e6066aa1f880f9fd323104be7f7b9a9b2",
+          "bytes": 20308
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-b/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-b/scripts/client.sh.review.txt",
+          "sha256": "087f1e59dd225ed073f942bb92cc0b4852a929c6c0b43d556e8a1cfb38c04626",
+          "bytes": 3665
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-b/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-b/scripts/server.sh.review.txt",
+          "sha256": "b98f6245ceb3097d393825c0073c63b54d7bbf6b483ae15dd80e623d5a179e4e",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-c",
+      "title": "RHCSA 10 Mock Exam C",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-c",
+      "tasks": 23,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "filesystems-and-autofs",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 23,
+      "gradingIssues": [],
+      "solutions": 23,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-c/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-c/EXAM_SOLUTION.md",
+          "sha256": "466a913fd65d090fadbd86a891368ca7c9705c0461c9d8a693079f8a089b01d8",
+          "bytes": 9291
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-c/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-c/EXAM_TASKS.md",
+          "sha256": "0ade95110badda48fae64cc91d8de6eb2a31e0c5e91f44f9824c7f62a4352b24",
+          "bytes": 5383
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-c/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-c/scenario.json",
+          "sha256": "e366609261d95a264c75d219ade41814e5ceb26d804a22e2ac35b9992ecef77c",
+          "bytes": 23285
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-c/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-c/scripts/client.sh.review.txt",
+          "sha256": "351acaec070b152d4f9478a1b7b8355cb39035377e922ca6e6557a099c0ff51c",
+          "bytes": 3677
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-c/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-c/scripts/server.sh.review.txt",
+          "sha256": "eb22648cbb6522d1d0982f732e83415656046f10304a84964415ade89d27235f",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-d",
+      "title": "RHCSA 10 Mock Exam D",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-d",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "filesystems-and-autofs",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-d/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-d/EXAM_SOLUTION.md",
+          "sha256": "1fa74e5208ef4ef949241377e8ff369dfeaf9024031dc6a9e066317fa05a9cf4",
+          "bytes": 8766
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-d/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-d/EXAM_TASKS.md",
+          "sha256": "b1b893ed4b31e0374c37c18563cd563ee08fc01ae36af8d88b6e688606d13775",
+          "bytes": 4940
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-d/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-d/scenario.json",
+          "sha256": "16980c6c5253a6c6b52458129d61e81724bb793f4f185306ab09ad8295427289",
+          "bytes": 21133
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-d/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-d/scripts/client.sh.review.txt",
+          "sha256": "aea97d6ee21150336bd84993e8e3c9c7ecd288ed94dca5e1d363513e97a1b886",
+          "bytes": 4027
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-d/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-d/scripts/server.sh.review.txt",
+          "sha256": "56d545ea055a5efadd93498efc2c559718600891e728e7fbe956f622f70b0fab",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-e",
+      "title": "RHCSA 10 Mock Exam E",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-e",
+      "tasks": 23,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "filesystems-and-autofs",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 23,
+      "gradingIssues": [],
+      "solutions": 23,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-e/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-e/EXAM_SOLUTION.md",
+          "sha256": "3573d8c44d500659266f9afdcd73bbb482b01276de9f7236d0243ea74bcea3f8",
+          "bytes": 8568
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-e/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-e/EXAM_TASKS.md",
+          "sha256": "5d503185438b0bf8d3ddc26fc89eb0a52e884bcb9e609c859fbad26c7d6bcd0c",
+          "bytes": 5115
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-e/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-e/scenario.json",
+          "sha256": "804a54cdbfc478df9ebd9a756d393d860e802ffc1bb4185f378385a7dc3d2ec7",
+          "bytes": 21148
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-e/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-e/scripts/client.sh.review.txt",
+          "sha256": "d0a2b62ec061ba1f1b059eba4efaca5ba9c0a98ec2852e53fa8a7f74ba355645",
+          "bytes": 3905
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-e/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-e/scripts/server.sh.review.txt",
+          "sha256": "ca715f2c86b0281763d3516bb1163b1f1f39e7acb6ee825b1cc9cc77bfb763eb",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-f",
+      "title": "RHCSA 10 Mock Exam F",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-f",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-f/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-f/EXAM_SOLUTION.md",
+          "sha256": "851542f6cfa843e7257693945ba888c31767fe2a700b050be581eed1a5d3b9af",
+          "bytes": 7533
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-f/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-f/EXAM_TASKS.md",
+          "sha256": "7b2d470d8b7d093768be8b7d207e8c5d03b028f0f131b727aa96d83bb1828780",
+          "bytes": 4799
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-f/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-f/scenario.json",
+          "sha256": "567ea55d479b2e6ce712759da42533399253f21f617b9254549cc1856b0e0b09",
+          "bytes": 19140
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-f/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-f/scripts/client.sh.review.txt",
+          "sha256": "92937f3103c1e2702f0dad38d842680ae2f931bd1b8e08f1b8011b5fd2656daa",
+          "bytes": 4353
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-f/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-f/scripts/server.sh.review.txt",
+          "sha256": "3f76b899c96cc1bf78e75f8fd3a1fa29c7e3bcc070c52953d56be17fbf520d27",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-g",
+      "title": "RHCSA 10 Mock Exam G",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-g",
+      "tasks": 23,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "filesystems-and-autofs",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 23,
+      "gradingIssues": [],
+      "solutions": 23,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-g/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-g/EXAM_SOLUTION.md",
+          "sha256": "2300a5c190ce8ad255ad37b10461c657b838fc0fe595f137ef3515f486e0947b",
+          "bytes": 8348
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-g/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-g/EXAM_TASKS.md",
+          "sha256": "b47b2d3244b13a55ad3d0c2e7e00e4c2934d0a6c2691d84eee185f9981257c4c",
+          "bytes": 5732
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-g/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-g/scenario.json",
+          "sha256": "7cca4375946515ad6a7f0dfcbe9b720e143df8b9b3a62b23ff3f61c47a940403",
+          "bytes": 22649
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-g/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-g/scripts/client.sh.review.txt",
+          "sha256": "efc5c1c416c9ce08e43771bb0fc8ee98fba39bd2e987ee3931519e879e8cf117",
+          "bytes": 4499
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-g/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-g/scripts/server.sh.review.txt",
+          "sha256": "2f9a3900edfaaa06049dadf177d206d1f795e6c8a901de8d7b75a89c67918199",
+          "bytes": 358
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "exam",
+      "id": "rhcsa10-mock-exam-h",
+      "title": "RHCSA 10 Mock Exam H",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa10/rhcsa10-mock-exam-h",
+      "tasks": 23,
+      "points": 100,
+      "minutes": 180,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "essential-tools",
+        "networking-and-firewall",
+        "processes-logs-tuning",
+        "selinux-and-default-perms",
+        "shell-scripting",
+        "software-management",
+        "software-scheduling-time",
+        "storage-lvm",
+        "users-sudo-ssh"
+      ],
+      "checks": 23,
+      "gradingIssues": [],
+      "solutions": 23,
+      "files": [
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-h/EXAM_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-h/EXAM_SOLUTION.md",
+          "sha256": "4659e49838bf64dfdb3702cf1653caf2bdb84125d8aec89c3409f21c387481f8",
+          "bytes": 8334
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-h/EXAM_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-h/EXAM_TASKS.md",
+          "sha256": "c239f1afcd59c3fdf933349541413b2894a1c4658b0fed2115e7d0b10e74f18a",
+          "bytes": 4990
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-h/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-h/scenario.json",
+          "sha256": "b1c31ccb13af73705bbb5ad09c59434fe12f4aa5fe892adb03999d5ebf7be1dd",
+          "bytes": 20499
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-h/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-h/scripts/client.sh.review.txt",
+          "sha256": "caab8bfc814ca3d04392176e22d4076c4de2b74072f12593afc8ee4383ad96aa",
+          "bytes": 3578
+        },
+        {
+          "sourcePath": "scenarios/exams/rhcsa10/rhcsa10-mock-exam-h/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/exams/rhcsa10-mock-exam-h/scripts/server.sh.review.txt",
+          "sha256": "fccfa8b2687bf6ba55d70c734050a08c144e07201a70f57f9d91b95f19bb27a4",
+          "bytes": 860
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-01-hostname-resolution",
+      "title": "RHCSA 10 Lab 01: Hostname Resolution",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-01-hostname-resolution",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-01-hostname-resolution/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-01-hostname-resolution/LAB_SOLUTION.md",
+          "sha256": "38e5c6f9ec5aab09003418684f422e046b76f3b684ef7a6320b8a53c2ab9c05f",
+          "bytes": 1069
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-01-hostname-resolution/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-01-hostname-resolution/LAB_TASKS.md",
+          "sha256": "164657367a109f3bc4b372b86c95c559ec4109ba3f49815bc1ac681cd89dd599",
+          "bytes": 1029
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-01-hostname-resolution/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-01-hostname-resolution/scenario.json",
+          "sha256": "beee2b65822e934627799e6d04d558a63ccaf82dbac2e1b6a58a80d4862cee02",
+          "bytes": 2357
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-01-hostname-resolution/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-01-hostname-resolution/scripts/client.sh.review.txt",
+          "sha256": "af5ee1175c7980f77c8642f3c9904ed704d29f60ed4157338384e6ec5c067050",
+          "bytes": 288
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-02-ipv4-nmcli",
+      "title": "RHCSA 10 Lab 02: IPv4 Networking",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-02-ipv4-nmcli",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-02-ipv4-nmcli/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-02-ipv4-nmcli/LAB_SOLUTION.md",
+          "sha256": "6d3a6e745d5d7a35cf0eba38c24c3148e740fd6fadb0af20f9c3caac63251bad",
+          "bytes": 1277
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-02-ipv4-nmcli/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-02-ipv4-nmcli/LAB_TASKS.md",
+          "sha256": "408076bac2bb2bb48508ee1862d20518ad378febc3a5c6df41776f7ffe2fe3c7",
+          "bytes": 1086
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-02-ipv4-nmcli/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-02-ipv4-nmcli/scenario.json",
+          "sha256": "8bd4e956baae4348ae7d7f04a2ab977587d5f57e683f053de3e6ed1e9a5f2148",
+          "bytes": 3893
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-02-ipv4-nmcli/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-02-ipv4-nmcli/scripts/client.sh.review.txt",
+          "sha256": "c205e29c777eb59cc9484a9e020d6c858574d54ff43cf0a391d19c78337c4efa",
+          "bytes": 361
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-03-ipv6-nmcli",
+      "title": "RHCSA 10 Lab 03: IPv6 Networking",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-03-ipv6-nmcli",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-03-ipv6-nmcli/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-03-ipv6-nmcli/LAB_SOLUTION.md",
+          "sha256": "c864257bb04f40087ed1fff88c4d6510e99ba0147d11206fd5670c5f4b34bd2f",
+          "bytes": 1225
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-03-ipv6-nmcli/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-03-ipv6-nmcli/LAB_TASKS.md",
+          "sha256": "1a658349723a83f4f291d62cd59bcb9957b235fee7ddf9c2573fefad70556177",
+          "bytes": 1002
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-03-ipv6-nmcli/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-03-ipv6-nmcli/scenario.json",
+          "sha256": "e752e27b308235fe7e3953c29845e21e3a7ebcd3ae5254f29ecc7f0a00fe6655",
+          "bytes": 3747
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-03-ipv6-nmcli/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-03-ipv6-nmcli/scripts/client.sh.review.txt",
+          "sha256": "528965d0155fb6289ad5b59c08a70d398af1a70f42b9776660c45337f008793d",
+          "bytes": 333
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-04-rpm-repositories",
+      "title": "RHCSA 10 Lab 04: RPM Repositories",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-04-rpm-repositories",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 35,
+      "objectiveTags": [
+        "software-management"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-04-rpm-repositories/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-04-rpm-repositories/LAB_SOLUTION.md",
+          "sha256": "3ea00b910b3b0585390809b6766c1f4ed0b8c8fa533182d0222d0882c48f0bc4",
+          "bytes": 1622
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-04-rpm-repositories/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-04-rpm-repositories/LAB_TASKS.md",
+          "sha256": "a885e7b553ed0fef81ba832799e8761ea6f4ea7969c41898f13b995fb54ce3ca",
+          "bytes": 1281
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-04-rpm-repositories/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-04-rpm-repositories/scenario.json",
+          "sha256": "b57f200461dc2e1314881445da102fe81407df9d702883a0b5150e1becb20f6a",
+          "bytes": 3896
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-04-rpm-repositories/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-04-rpm-repositories/scripts/client.sh.review.txt",
+          "sha256": "2651e056bc52a6513c1ebc0923abb70e6bdca336348b963e5af53d6929d4981e",
+          "bytes": 139
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-04-rpm-repositories/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-04-rpm-repositories/scripts/server.sh.review.txt",
+          "sha256": "da32da44865f1bc20a01ea7b7f7495dec702bc126c5729d83121a0111647f8fa",
+          "bytes": 187
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-05-rpm-packages",
+      "title": "RHCSA 10 Lab 05: RPM Packages",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-05-rpm-packages",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-management"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-05-rpm-packages/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-05-rpm-packages/LAB_SOLUTION.md",
+          "sha256": "c0fd61953f5cec642ef54d9e87b646d6d09ea9444d83b01374c06fce9a22cf91",
+          "bytes": 874
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-05-rpm-packages/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-05-rpm-packages/LAB_TASKS.md",
+          "sha256": "79111c9cb702a62d2ed7a8d921ea529e7eab3ab43ce7ec69462f14917928b150",
+          "bytes": 870
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-05-rpm-packages/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-05-rpm-packages/scenario.json",
+          "sha256": "91a93ac7a3e271afa4a51f5c550a5454bd0a90f8453aa0bdb789779905ae4579",
+          "bytes": 1858
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-05-rpm-packages/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-05-rpm-packages/scripts/client.sh.review.txt",
+          "sha256": "b4698d8df7cd86dbef3af7a822620a3101b4cb9a2b176f6c99e9bf357ed78887",
+          "bytes": 498
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-05-rpm-packages/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-05-rpm-packages/scripts/server.sh.review.txt",
+          "sha256": "f6e992932e7a446af53e17bf3115998f5200eef48c061f5ab0fe46ce5aeaf49b",
+          "bytes": 458
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-06-flatpak-remote",
+      "title": "RHCSA 10 Lab 06: Flatpak Remote",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-06-flatpak-remote",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-management"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-06-flatpak-remote/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-06-flatpak-remote/LAB_SOLUTION.md",
+          "sha256": "dfd2a46875bba450b088d31a19f3a276943f9ab3ff3f552fa298346698425243",
+          "bytes": 1240
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-06-flatpak-remote/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-06-flatpak-remote/LAB_TASKS.md",
+          "sha256": "e4811117eb31acc6198261a50138beb49b84661b8896707161cd383033a934f9",
+          "bytes": 1090
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-06-flatpak-remote/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-06-flatpak-remote/scenario.json",
+          "sha256": "4394e08da735f204602043fae052bcf00c06d75b6100027f0a1b12124e59bf93",
+          "bytes": 2853
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-06-flatpak-remote/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-06-flatpak-remote/scripts/client.sh.review.txt",
+          "sha256": "b3f440029a49ecdca98ce51e99b960eaea414646c518f01725a9f1f15f1e208b",
+          "bytes": 544
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-06-flatpak-remote/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-06-flatpak-remote/scripts/server.sh.review.txt",
+          "sha256": "bed41322aef5069e1dd2afe2bee35fe1d3288ea4b43142810b35c0e1e5ecba08",
+          "bytes": 167
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-07-flatpak-package",
+      "title": "RHCSA 10 Lab 07: Flatpak Package",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-07-flatpak-package",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "software-management"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-07-flatpak-package/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-07-flatpak-package/LAB_SOLUTION.md",
+          "sha256": "cc0dce2c4e6f3a8d3b6306eba9293ba795ea600e1f108aed608eb4ae7590155f",
+          "bytes": 1237
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-07-flatpak-package/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-07-flatpak-package/LAB_TASKS.md",
+          "sha256": "bc632abd0578e11083ff23b9a610e2dd40fcc7118675dde366c86f4f31404e63",
+          "bytes": 1156
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-07-flatpak-package/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-07-flatpak-package/scenario.json",
+          "sha256": "cb0b29830816149dba463a8ff5c510f0812eaf356cf014fe0f8e7965e7cd3b02",
+          "bytes": 2662
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-07-flatpak-package/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-07-flatpak-package/scripts/client.sh.review.txt",
+          "sha256": "96b80d77b97b66caacffa1f66885741bd6005cd1038a5e93e8e01c0f76acaa0a",
+          "bytes": 649
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-07-flatpak-package/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-07-flatpak-package/scripts/server.sh.review.txt",
+          "sha256": "cd43ce3ea136367d73622297c6e252d1772d19a7c5cb831408b2889e6b38e156",
+          "bytes": 165
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-08-shell-script-args",
+      "title": "RHCSA 10 Lab 08: Script Arguments",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-08-shell-script-args",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "shell-scripting"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-08-shell-script-args/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-08-shell-script-args/LAB_SOLUTION.md",
+          "sha256": "e29db9d3bfb48c423f552870d6e6e8fd2bd52e07e882d30b599d8884cba7a97c",
+          "bytes": 984
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-08-shell-script-args/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-08-shell-script-args/LAB_TASKS.md",
+          "sha256": "714a19fc5d49e17af77a825eb36e739a993d0a94d17ead36803015703597a423",
+          "bytes": 897
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-08-shell-script-args/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-08-shell-script-args/scenario.json",
+          "sha256": "ad016e6256c4c90b063a2ada4408592ff61b6a693ea458e6de67f0a8efa0d8ba",
+          "bytes": 2019
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-09-shell-loop",
+      "title": "RHCSA 10 Lab 09: Loop Script",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-09-shell-loop",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "shell-scripting"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-09-shell-loop/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-09-shell-loop/LAB_SOLUTION.md",
+          "sha256": "373a36620c8de6553aef992bc9d0c9b8941be403e6c7d16d33f5a73b935418a8",
+          "bytes": 1014
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-09-shell-loop/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-09-shell-loop/LAB_TASKS.md",
+          "sha256": "1891e47ffc7c9b8086d3f1866645cfc71ea336a2d637d9677e6f8eed8377b982",
+          "bytes": 866
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-09-shell-loop/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-09-shell-loop/scenario.json",
+          "sha256": "79f39121cdc89b776aa2d66d27fbccae5335ecb5793d869a32924d053006fd13",
+          "bytes": 2052
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-10-find-copy",
+      "title": "RHCSA 10 Lab 10: Find and Copy",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-10-find-copy",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-10-find-copy/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-10-find-copy/LAB_SOLUTION.md",
+          "sha256": "ac3acbcf77ac01420a29c6dd1041195f61e302256856ea808b8f77f71e891274",
+          "bytes": 848
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-10-find-copy/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-10-find-copy/LAB_TASKS.md",
+          "sha256": "4607572027bd476e1b8beedbe9afcf17d0fd5159d1467f8d26c1271e6b125b27",
+          "bytes": 844
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-10-find-copy/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-10-find-copy/scenario.json",
+          "sha256": "293b3ace9d2ee7766801db3224d1bdca75b7b1689b645a6845d86b473d35bd93",
+          "bytes": 1959
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-10-find-copy/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-10-find-copy/scripts/client.sh.review.txt",
+          "sha256": "01fc3099c38126234ead6588e1ef3baa52a4d71cb436ce1438cffeaefa5b48dd",
+          "bytes": 220
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-11-grep-regex",
+      "title": "RHCSA 10 Lab 11: Grep Regex",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-11-grep-regex",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-11-grep-regex/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-11-grep-regex/LAB_SOLUTION.md",
+          "sha256": "163b1f5500d065133cfbe6dd46764a5ffcc8368862e14d5a5c7012a8ef569293",
+          "bytes": 880
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-11-grep-regex/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-11-grep-regex/LAB_TASKS.md",
+          "sha256": "9e2f09577a75fcec3630f3d932073ca58d0e500031f9e79c176299c9595b3195",
+          "bytes": 857
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-11-grep-regex/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-11-grep-regex/scenario.json",
+          "sha256": "25bc24b8f307be5c4f6856b88273c3701a4ce38cb7a20aa68a61828640cfa2f0",
+          "bytes": 1828
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-12-archive-gzip",
+      "title": "RHCSA 10 Lab 12: Archive with Gzip",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-12-archive-gzip",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 20,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-12-archive-gzip/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-12-archive-gzip/LAB_SOLUTION.md",
+          "sha256": "b8efe91f99a0564b78e135b51bed6ee260409aeb4a8180f7a40ab25e197fb9d3",
+          "bytes": 683
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-12-archive-gzip/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-12-archive-gzip/LAB_TASKS.md",
+          "sha256": "43d7384be84f68104f277ba5547ac6eaa9b9d1d4d416356e8e184d898c6b3de2",
+          "bytes": 677
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-12-archive-gzip/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-12-archive-gzip/scenario.json",
+          "sha256": "34697d5129a8f1a2949bc1a84e88e055ab8d1d654a66bafb9471979921405594",
+          "bytes": 1448
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-13-links",
+      "title": "RHCSA 10 Lab 13: Hard and Soft Links",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-13-links",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-13-links/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-13-links/LAB_SOLUTION.md",
+          "sha256": "b2797c6f8515476a8d99f5dc8185c6ee75612032ba19965ebafb80c7fb92ad0e",
+          "bytes": 940
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-13-links/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-13-links/LAB_TASKS.md",
+          "sha256": "6a219b9aea8c889d4ac1e37ee0f893a753b617e99582cb45f7818c13f9abbac2",
+          "bytes": 997
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-13-links/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-13-links/scenario.json",
+          "sha256": "21fee7103858a96c58c9e8f991ba4d56ff7e78353d1a3db045cf98edd3820918",
+          "bytes": 2144
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-14-permissions-umask",
+      "title": "RHCSA 10 Lab 14: Permissions and Umask",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-14-permissions-umask",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-14-permissions-umask/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-14-permissions-umask/LAB_SOLUTION.md",
+          "sha256": "22ec1eda2468e639a356a5db44f40974986812a33d37c5617e0f997415de1c4f",
+          "bytes": 992
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-14-permissions-umask/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-14-permissions-umask/LAB_TASKS.md",
+          "sha256": "1eafb8afdbbae34f99a5604770f069a98b3812940ebb08d53fc1f3365ee833a7",
+          "bytes": 961
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-14-permissions-umask/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-14-permissions-umask/scenario.json",
+          "sha256": "ce00c1f221fcc2dc320e7c3ada23d739325531f5f016fab0478cbd4732c88abd",
+          "bytes": 2016
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-15-users-groups-sudo",
+      "title": "RHCSA 10 Lab 15: Users Groups and Sudo",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-15-users-groups-sudo",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-15-users-groups-sudo/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-15-users-groups-sudo/LAB_SOLUTION.md",
+          "sha256": "ebe25eb36bcb8d45b2699232927b034f28e5c7c6726e231205fd95e64fa8714c",
+          "bytes": 1084
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-15-users-groups-sudo/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-15-users-groups-sudo/LAB_TASKS.md",
+          "sha256": "51371fb7553bfe0b060fb1bb8320f878aa530f6b987f883d7e7974701abbabba",
+          "bytes": 1017
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-15-users-groups-sudo/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-15-users-groups-sudo/scenario.json",
+          "sha256": "d0f7e9aa329d01b487d10239dc04db84c1356af167cca7fd87c45d2116800d21",
+          "bytes": 2383
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-16-password-aging",
+      "title": "RHCSA 10 Lab 16: Password Aging",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-16-password-aging",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-16-password-aging/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-16-password-aging/LAB_SOLUTION.md",
+          "sha256": "cf6ddc751e43b8f22b9963575037b94ad1f722aae12cd378fd62597410e3b1ae",
+          "bytes": 866
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-16-password-aging/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-16-password-aging/LAB_TASKS.md",
+          "sha256": "691c3753dc2f39e2aa01bb430d58575961641b7a7efd91bfd86fd8cdd12fe30b",
+          "bytes": 895
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-16-password-aging/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-16-password-aging/scenario.json",
+          "sha256": "7ba9b37ad0257699027e6604920b71a93497c748ea4accf99bc455fa43d3e13e",
+          "bytes": 1945
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-16-password-aging/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-16-password-aging/scripts/client.sh.review.txt",
+          "sha256": "5c0df597880f7655a0bad3f41d019bd51dffc0ae8b00050761ff261dcd7be6a8",
+          "bytes": 297
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-17-user-defaults",
+      "title": "RHCSA 10 Lab 17: User Defaults",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-17-user-defaults",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-17-user-defaults/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-17-user-defaults/LAB_SOLUTION.md",
+          "sha256": "9f07c88bdad3ed6fc408ce42bcee623f637587fcadea3557df6628086003a754",
+          "bytes": 780
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-17-user-defaults/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-17-user-defaults/LAB_TASKS.md",
+          "sha256": "cdb35a4a86c999c4693dafacafc714c9ce847c85048837cb493a2b4ee520b7f3",
+          "bytes": 836
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-17-user-defaults/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-17-user-defaults/scenario.json",
+          "sha256": "c2f70c10b657ba279cd564d7cd44fcefb49ca541fa8e773b770119a61ed426da",
+          "bytes": 1710
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-18-ssh-key-auth",
+      "title": "RHCSA 10 Lab 18: SSH Key Authentication",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-18-ssh-key-auth",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 30,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-18-ssh-key-auth/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-18-ssh-key-auth/LAB_SOLUTION.md",
+          "sha256": "94ea99a4f0a1ddb1f863f02d152e150adfa514a3d406984613db885d24279ce6",
+          "bytes": 1164
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-18-ssh-key-auth/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-18-ssh-key-auth/LAB_TASKS.md",
+          "sha256": "9d35765c47172d8f5c98b738ea7d9a8afe60a954801983021d4a816e4f9a61e2",
+          "bytes": 1179
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-18-ssh-key-auth/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-18-ssh-key-auth/scenario.json",
+          "sha256": "34aee5ded926da6ad2ebcedab9808d77cb7167140a10dd704a581bd927b52a73",
+          "bytes": 2678
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-18-ssh-key-auth/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-18-ssh-key-auth/scripts/client.sh.review.txt",
+          "sha256": "dd665114fca18666957eb4a1c6467960eb438e89020e955e392415b6d7f6fb45",
+          "bytes": 128
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-18-ssh-key-auth/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-18-ssh-key-auth/scripts/server.sh.review.txt",
+          "sha256": "dd665114fca18666957eb4a1c6467960eb438e89020e955e392415b6d7f6fb45",
+          "bytes": 128
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-19-firewalld-service",
+      "title": "RHCSA 10 Lab 19: Firewalld Service",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-19-firewalld-service",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "networking-and-firewall",
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-19-firewalld-service/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-19-firewalld-service/LAB_SOLUTION.md",
+          "sha256": "7bcba977e294c67c22a814585b71d32b778fde702023014afc084e58feb72f5e",
+          "bytes": 1019
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-19-firewalld-service/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-19-firewalld-service/LAB_TASKS.md",
+          "sha256": "487033704b3581475aac0bdbbde44f06de6050c502bd3d788e9fd7f9b565b75b",
+          "bytes": 1005
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-19-firewalld-service/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-19-firewalld-service/scenario.json",
+          "sha256": "6e9a508667312bbf7c9abce93e8fad05230e14bac7b8dfe1e1bdcc0508cfcdc4",
+          "bytes": 2226
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-19-firewalld-service/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-19-firewalld-service/scripts/client.sh.review.txt",
+          "sha256": "af66a1a7444f80df2647065e225bb39ab154d00ff107ebd575cb6a112fffb1c8",
+          "bytes": 263
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-19-firewalld-service/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-19-firewalld-service/scripts/server.sh.review.txt",
+          "sha256": "af66a1a7444f80df2647065e225bb39ab154d00ff107ebd575cb6a112fffb1c8",
+          "bytes": 263
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-20-selinux-mode",
+      "title": "RHCSA 10 Lab 20: SELinux Mode",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-20-selinux-mode",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-20-selinux-mode/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-20-selinux-mode/LAB_SOLUTION.md",
+          "sha256": "3996ab2ee886aff365912cff8b19db9d36ba4fadd1dafb985de3e66e709947e9",
+          "bytes": 838
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-20-selinux-mode/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-20-selinux-mode/LAB_TASKS.md",
+          "sha256": "d65c2c810326cab93a3eaa0abde71325fa1f5cf68c21a0d938c09d394bdff95a",
+          "bytes": 798
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-20-selinux-mode/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-20-selinux-mode/scenario.json",
+          "sha256": "271083ca1fefe40f4ad45bdae580ef09d95453043cd7856cf01a6a5a7d18485c",
+          "bytes": 1741
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-20-selinux-mode/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-20-selinux-mode/scripts/client.sh.review.txt",
+          "sha256": "0890fd8136388ba6e8060baf709d5ad09356c3820af6db6797a05662bdfedfd2",
+          "bytes": 190
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-21-selinux-restorecon",
+      "title": "RHCSA 10 Lab 21: Restore SELinux Context",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-21-selinux-restorecon",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 20,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-21-selinux-restorecon/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-21-selinux-restorecon/LAB_SOLUTION.md",
+          "sha256": "235255d0c5cbcb0909e035887c90576594d7333c3b7eaf555989f9624c6c468a",
+          "bytes": 734
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-21-selinux-restorecon/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-21-selinux-restorecon/LAB_TASKS.md",
+          "sha256": "c3f0469373b5f8aa424f3ba700f4e46c2608cca37536cace5c41631a58c52835",
+          "bytes": 723
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-21-selinux-restorecon/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-21-selinux-restorecon/scenario.json",
+          "sha256": "863766407d7bb75897899289e8b327a5968010c512158fcf2b1b09c57b65b4a5",
+          "bytes": 1508
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-21-selinux-restorecon/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-21-selinux-restorecon/scripts/client.sh.review.txt",
+          "sha256": "b6e0101ecd6c0cd7c4be5d9613fb1a0146e2fb5a46d17afebe2d2e86716d11e8",
+          "bytes": 219
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-22-selinux-port",
+      "title": "RHCSA 10 Lab 22: SELinux HTTP Port",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-22-selinux-port",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "selinux-and-default-perms",
+        "networking-and-firewall"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-22-selinux-port/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-22-selinux-port/LAB_SOLUTION.md",
+          "sha256": "44f31d6c45ba6d65c35f8860fa4b2fc143769c7bddd3c5bd70d1853938c7e9b6",
+          "bytes": 944
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-22-selinux-port/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-22-selinux-port/LAB_TASKS.md",
+          "sha256": "95f1f4a769a0f30ad4b5f8b9e0be1cea28d8d68ff0a4c18d8cb166df6da1bfea",
+          "bytes": 851
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-22-selinux-port/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-22-selinux-port/scenario.json",
+          "sha256": "351e818f81b32a02f54563d720f9e40024c31343b553758efe931a252b00d02c",
+          "bytes": 1928
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-22-selinux-port/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-22-selinux-port/scripts/server.sh.review.txt",
+          "sha256": "4bc19f2e6d7a48dff6cd0d8c2c524a1fa4434e910c73755433ff902f16267b91",
+          "bytes": 273
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-23-selinux-boolean",
+      "title": "RHCSA 10 Lab 23: SELinux Boolean",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-23-selinux-boolean",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 15,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-23-selinux-boolean/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-23-selinux-boolean/LAB_SOLUTION.md",
+          "sha256": "a9d55f993c22a793d3a08201008016b9d73efcc6a425b99ee8695578789cd133",
+          "bytes": 811
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-23-selinux-boolean/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-23-selinux-boolean/LAB_TASKS.md",
+          "sha256": "249e2f5910e2226fa10f03b2431651754f1241fffb24b769444054e37ffac1c2",
+          "bytes": 801
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-23-selinux-boolean/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-23-selinux-boolean/scenario.json",
+          "sha256": "26dbbd31f7fa57841512717491660f08566b9973024c65f17b21022269f56bd3",
+          "bytes": 1754
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-23-selinux-boolean/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-23-selinux-boolean/scripts/server.sh.review.txt",
+          "sha256": "f17a398f54dfb64111bfdb912c23d53df7bcd739fe696b72d2c45aa389966916",
+          "bytes": 218
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-24-process-priority",
+      "title": "RHCSA 10 Lab 24: Process Priority",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-24-process-priority",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-24-process-priority/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-24-process-priority/LAB_SOLUTION.md",
+          "sha256": "deff7f2f5be563404cf52a52757edf642d39f6c9557ba6a12b07c06b2c8b8d7a",
+          "bytes": 883
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-24-process-priority/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-24-process-priority/LAB_TASKS.md",
+          "sha256": "d13fff6b2ab1a2b305669dfd318b083244f5f7eb61bea4ae577e5aabc1f42807",
+          "bytes": 809
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-24-process-priority/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-24-process-priority/scenario.json",
+          "sha256": "b62feb90f0e131265f306c15febf0346993557500970fb570ceb9a04f3da6af5",
+          "bytes": 1920
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-24-process-priority/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-24-process-priority/scripts/client.sh.review.txt",
+          "sha256": "866d7ba8eba5fb6303a480b209edda2de43286eaa6833965c5ba90c38430bb76",
+          "bytes": 223
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-24-process-priority/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-24-process-priority/scripts/server.sh.review.txt",
+          "sha256": "123a264e9e2a0cb728c3e51ecbf4dfb253bd270143e11e6385b585f3f9e4f539",
+          "bytes": 221
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-25-tuned-profile",
+      "title": "RHCSA 10 Lab 25: Tuned Profile",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-25-tuned-profile",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 15,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-25-tuned-profile/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-25-tuned-profile/LAB_SOLUTION.md",
+          "sha256": "1d91266c7bb570048a935142511b6705aedb723864fae0fc4c899c700502fd08",
+          "bytes": 782
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-25-tuned-profile/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-25-tuned-profile/LAB_TASKS.md",
+          "sha256": "e4d9cc7c2e4d28e6de29a1bb338c5958fcba8ec0f6cb66d9a2fe95f785325792",
+          "bytes": 778
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-25-tuned-profile/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-25-tuned-profile/scenario.json",
+          "sha256": "c70924eadcf92b72f2232a3ac2fe3107c0340c3a05636199ba3e3d4ca64ea5e8",
+          "bytes": 1757
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-25-tuned-profile/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-25-tuned-profile/scripts/client.sh.review.txt",
+          "sha256": "e3446358715bf22393977d4a699c8c0efbd42f191cbeb2596662a9f4327f3b72",
+          "bytes": 192
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-25-tuned-profile/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-25-tuned-profile/scripts/server.sh.review.txt",
+          "sha256": "e3446358715bf22393977d4a699c8c0efbd42f191cbeb2596662a9f4327f3b72",
+          "bytes": 192
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-26-persistent-journal",
+      "title": "RHCSA 10 Lab 26: Persistent Journal",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-26-persistent-journal",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-26-persistent-journal/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-26-persistent-journal/LAB_SOLUTION.md",
+          "sha256": "5ef89b2d58760d5196c583fae3ebe1e7f9e19d1f355003b0c642b2ca8d4d94bb",
+          "bytes": 898
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-26-persistent-journal/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-26-persistent-journal/LAB_TASKS.md",
+          "sha256": "96b6c8f291176e6a5aa90d07001080a5c5f25bcf930eb68ef86120f3bb2e33e7",
+          "bytes": 809
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-26-persistent-journal/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-26-persistent-journal/scenario.json",
+          "sha256": "a71f1aa3f6bfbae35e52b6737d50a9735e890bfef6f8bfae742067ab537441de",
+          "bytes": 2338
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-26-persistent-journal/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-26-persistent-journal/scripts/client.sh.review.txt",
+          "sha256": "8a8868b8df85736a1174673c2419994f935b1f99cd73411f887630cceb2c8f6a",
+          "bytes": 384
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-26-persistent-journal/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-26-persistent-journal/scripts/server.sh.review.txt",
+          "sha256": "069bcd24befd04476263da8d3708804b194551e5cfdf9aec9340e24a8ae18b57",
+          "bytes": 380
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-27-rsyslog-logger",
+      "title": "RHCSA 10 Lab 27: Rsyslog Logger",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-27-rsyslog-logger",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-27-rsyslog-logger/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-27-rsyslog-logger/LAB_SOLUTION.md",
+          "sha256": "10f0a6c18149c3c4743a0b26210e91c09b4beaee472354ef000ae6f43064e379",
+          "bytes": 1072
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-27-rsyslog-logger/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-27-rsyslog-logger/LAB_TASKS.md",
+          "sha256": "49b0fda194b86851b9ad94ebaae450b1dda9106fce1100fda51bbd2c72985c49",
+          "bytes": 996
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-27-rsyslog-logger/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-27-rsyslog-logger/scenario.json",
+          "sha256": "b4bc55ea8da462ad9a2c0f17eb5e2699fccc3f6d8871c8675f3e93b123f5798d",
+          "bytes": 2250
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-27-rsyslog-logger/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-27-rsyslog-logger/scripts/client.sh.review.txt",
+          "sha256": "6fa6cf273ac0360f2c67a65509618030a2a825c089549142072f926317eb2518",
+          "bytes": 205
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-27-rsyslog-logger/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-27-rsyslog-logger/scripts/server.sh.review.txt",
+          "sha256": "6fa6cf273ac0360f2c67a65509618030a2a825c089549142072f926317eb2518",
+          "bytes": 205
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-28-chrony-client",
+      "title": "RHCSA 10 Lab 28: Chrony Client",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-28-chrony-client",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time",
+        "processes-logs-tuning"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-28-chrony-client/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-28-chrony-client/LAB_SOLUTION.md",
+          "sha256": "97f86416b382b88eebc0e8a8f72e0ce1b3058cc591d05251465cc65d630a1637",
+          "bytes": 1248
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-28-chrony-client/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-28-chrony-client/LAB_TASKS.md",
+          "sha256": "f31e2feb0d8ac2eb825416c34973c4a970890d46d90780d43173d674058d8cba",
+          "bytes": 1048
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-28-chrony-client/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-28-chrony-client/scenario.json",
+          "sha256": "306ef8c9c7ad529fd7ceb0467317f2a76f8453823fdc596b39e71ecce83e4e6a",
+          "bytes": 2719
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-28-chrony-client/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-28-chrony-client/scripts/client.sh.review.txt",
+          "sha256": "ab5843091aa2219a7163ffa51b2d5944dbaaf6c28cb99bd2e3ac9104df78947e",
+          "bytes": 211
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-28-chrony-client/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-28-chrony-client/scripts/server.sh.review.txt",
+          "sha256": "bae7a2e0f04449a8664bf6a7a4d9edac0063e0f9aadb730c9b9727a1d1ac3bee",
+          "bytes": 326
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-29-default-target",
+      "title": "RHCSA 10 Lab 29: Default Target",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-29-default-target",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "boot-and-recovery"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-29-default-target/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-29-default-target/LAB_SOLUTION.md",
+          "sha256": "f1c3a967c27ef5e6cdc026b6cd00bb05717fc2a65cad9d378e0a1d9f5d0726e3",
+          "bytes": 696
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-29-default-target/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-29-default-target/LAB_TASKS.md",
+          "sha256": "476d381f57c69aff67d803d796324ae657c6d919df85fa34387a7eada7d300b8",
+          "bytes": 701
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-29-default-target/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-29-default-target/scenario.json",
+          "sha256": "daa9c9d3b5fa6a6bbe7f701da04ca7187f9cc8d96e50cc6e23079eb424187c2c",
+          "bytes": 1509
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-29-default-target/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-29-default-target/scripts/client.sh.review.txt",
+          "sha256": "67d5ac0384b5db4eb3ead9d9c611a66ede15cedbd0ecbea650d24efeddedb58b",
+          "bytes": 150
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-29-default-target/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-29-default-target/scripts/server.sh.review.txt",
+          "sha256": "67d5ac0384b5db4eb3ead9d9c611a66ede15cedbd0ecbea650d24efeddedb58b",
+          "bytes": 150
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-30-systemd-service",
+      "title": "RHCSA 10 Lab 30: Custom Service",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-30-systemd-service",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-30-systemd-service/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-30-systemd-service/LAB_SOLUTION.md",
+          "sha256": "26a6eed02e266b51c03ab7c48cb39f43e9a0d4e6f6f62554fbffe2fdbc5ee1bb",
+          "bytes": 1306
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-30-systemd-service/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-30-systemd-service/LAB_TASKS.md",
+          "sha256": "f645101688b4ea9ad9cd0afc32d5fc647c6e4ed8372fbb3e91039fdfc4e970ec",
+          "bytes": 965
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-30-systemd-service/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-30-systemd-service/scenario.json",
+          "sha256": "184528bb46295659e6d2449d0ce3117429c4ef7182903b6b81da2084ee643d26",
+          "bytes": 2801
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-30-systemd-service/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-30-systemd-service/scripts/server.sh.review.txt",
+          "sha256": "c85f9f89019b092e93bd909464e16838d90264fafdd01f9587d154b7999916af",
+          "bytes": 297
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-31-systemd-timer",
+      "title": "RHCSA 10 Lab 31: Systemd Timer",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-31-systemd-timer",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-31-systemd-timer/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-31-systemd-timer/LAB_SOLUTION.md",
+          "sha256": "6bc4bffe82c3e430ba8acaba1923882bffedb2c6f4ccc6d82b894d1b48c7eb8d",
+          "bytes": 1314
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-31-systemd-timer/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-31-systemd-timer/LAB_TASKS.md",
+          "sha256": "f00ea60288a83c7c7cc9e2ffff316de268b553d561cb01637a0831006612e890",
+          "bytes": 1048
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-31-systemd-timer/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-31-systemd-timer/scenario.json",
+          "sha256": "ef011400b727be759a4985e69cd8ee8ad2d4e472989c513024754fe10d89260d",
+          "bytes": 3197
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-31-systemd-timer/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-31-systemd-timer/scripts/server.sh.review.txt",
+          "sha256": "8ce7a0bf8487b966c6c6796274b747669df08c137ecfe20f97d5711fc29402b2",
+          "bytes": 327
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-32-cron",
+      "title": "RHCSA 10 Lab 32: Cron Job",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-32-cron",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-32-cron/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-32-cron/LAB_SOLUTION.md",
+          "sha256": "292a4eb0179bc7b7d33caf51a12b4d6408c9609877394398d319503cdff30c9b",
+          "bytes": 914
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-32-cron/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-32-cron/LAB_TASKS.md",
+          "sha256": "b506522ffa181fe7d11b1fa3a5576e759967c43c8df2b730a3a5e98eef612007",
+          "bytes": 930
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-32-cron/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-32-cron/scenario.json",
+          "sha256": "70c8f5e36914d191948e19a5c32ba06e270589dd782d7bbc735dc87dd78bea20",
+          "bytes": 2141
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-32-cron/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-32-cron/scripts/client.sh.review.txt",
+          "sha256": "1d8b4937a4a5506a8efeaa92bf385231a9a0f3f54cf7434a941d7e43bfeaf655",
+          "bytes": 183
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-32-cron/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-32-cron/scripts/server.sh.review.txt",
+          "sha256": "1d8b4937a4a5506a8efeaa92bf385231a9a0f3f54cf7434a941d7e43bfeaf655",
+          "bytes": 183
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-33-at-job",
+      "title": "RHCSA 10 Lab 33: At Job",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-33-at-job",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-33-at-job/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-33-at-job/LAB_SOLUTION.md",
+          "sha256": "313e2424bca7eb87d4b9c4d9da904138ecbbec3f294b946b5f1cb178e74981ed",
+          "bytes": 881
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-33-at-job/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-33-at-job/LAB_TASKS.md",
+          "sha256": "7b2dcbc0e88524fc15db95ac981c3aee0533c712a8ca4a198f4c146663b9f559",
+          "bytes": 872
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-33-at-job/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-33-at-job/scenario.json",
+          "sha256": "64dd40e16dda6f1a39f83e895d72b2bf6a4b8679a07ed24aba3529f9f4edc1ed",
+          "bytes": 2267
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-33-at-job/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-33-at-job/scripts/client.sh.review.txt",
+          "sha256": "aa12c693d4306360b1f17da9ea4fb0128cd93be3a37ee887a7a9640f32be6ea9",
+          "bytes": 179
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-33-at-job/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-33-at-job/scripts/server.sh.review.txt",
+          "sha256": "aa12c693d4306360b1f17da9ea4fb0128cd93be3a37ee887a7a9640f32be6ea9",
+          "bytes": 179
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-34-grub-argument",
+      "title": "RHCSA 10 Lab 34: Kernel Argument",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-34-grub-argument",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 20,
+      "objectiveTags": [
+        "boot-and-recovery"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-34-grub-argument/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-34-grub-argument/LAB_SOLUTION.md",
+          "sha256": "0490d60059e33e3acd801ea4a65e48f473fcfcc992d6a978653f8f5c88c782db",
+          "bytes": 756
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-34-grub-argument/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-34-grub-argument/LAB_TASKS.md",
+          "sha256": "ef2e1aeb23958f1afc103e425bf3b0378b7776e6e97eb778b4e88dadb2a80010",
+          "bytes": 749
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-34-grub-argument/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-34-grub-argument/scenario.json",
+          "sha256": "c08a847e8f91fd3cd04a79f992f5da7bcc0c872ad915ef05e8d6c6ef8c448663",
+          "bytes": 1524
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-34-grub-argument/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-34-grub-argument/scripts/client.sh.review.txt",
+          "sha256": "d7600144638bd5f9c749f20cfc483268063a4767144685d275be74c95a0a8d65",
+          "bytes": 179
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-35-root-recovery",
+      "title": "RHCSA 10 Lab 35: Root Recovery",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-35-root-recovery",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "boot-and-recovery"
+      ],
+      "checks": 1,
+      "gradingIssues": [
+        "Check count differs from task count; mapping must be independently verified",
+        "Console/manual check placeholder; no automatic credit"
+      ],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-35-root-recovery/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-35-root-recovery/LAB_SOLUTION.md",
+          "sha256": "7be4bc4857651024d9966399ca5e928f00f356765dccf04ac757d78bf9899c8e",
+          "bytes": 930
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-35-root-recovery/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-35-root-recovery/LAB_TASKS.md",
+          "sha256": "4a69b9addea5faa847a27dddcee22f414f27c698a809afe60ee5e27c0414343b",
+          "bytes": 959
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-35-root-recovery/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-35-root-recovery/scenario.json",
+          "sha256": "72b76bb37877bab2f81e8dca9a3823f4b44e31226fad28166a7b3f7abd0571d4",
+          "bytes": 1893
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-35-root-recovery/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-35-root-recovery/scripts/client.sh.review.txt",
+          "sha256": "6e7124940a975eb7f0deb4fb25873e4f880e38255b6c870ac668e84ee8d6e86e",
+          "bytes": 128
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-36-xfs-label-mount",
+      "title": "RHCSA 10 Lab 36: XFS Label Mount",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-36-xfs-label-mount",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-36-xfs-label-mount/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-36-xfs-label-mount/LAB_SOLUTION.md",
+          "sha256": "b1e56d61cab422779a03c6707497d9eb947ba814ceeaa8fa523b34819780431b",
+          "bytes": 1060
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-36-xfs-label-mount/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-36-xfs-label-mount/LAB_TASKS.md",
+          "sha256": "2128274f865a3c72837386849efa91ec002b7929fcb76570c6071cd8911a3b47",
+          "bytes": 954
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-36-xfs-label-mount/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-36-xfs-label-mount/scenario.json",
+          "sha256": "a013c462996fdc267d0587a5fff484352b3da9fd20369845f563b3130c3f04df",
+          "bytes": 2232
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-36-xfs-label-mount/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-36-xfs-label-mount/scripts/client.sh.review.txt",
+          "sha256": "e1a9a1129cd1fc0ba9b905db5d833112636a5da1f7e147fb9a6d653b50f747ee",
+          "bytes": 269
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-37-swap",
+      "title": "RHCSA 10 Lab 37: Swap Space",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-37-swap",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-37-swap/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-37-swap/LAB_SOLUTION.md",
+          "sha256": "be4b47c67fe2bb30671ba4e21f5df3f26d8f232053fa7ac8efc1d0271107801d",
+          "bytes": 976
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-37-swap/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-37-swap/LAB_TASKS.md",
+          "sha256": "5b26c313838230149392ed1096b25626a65dfcc769ce24102177d83ca3689255",
+          "bytes": 844
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-37-swap/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-37-swap/scenario.json",
+          "sha256": "cfa4961fb9c9e6cb7c7e6fcc0e8c5dc9171c3937fa5b62cfea36e692d1ff728b",
+          "bytes": 2318
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-37-swap/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-37-swap/scripts/client.sh.review.txt",
+          "sha256": "748a67ef80a821c7ecc6869f3ae1769d13fd18eefc92af928c4bea0b7a7829bd",
+          "bytes": 521
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-38-lvm-create",
+      "title": "RHCSA 10 Lab 38: LVM Create",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-38-lvm-create",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 40,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-38-lvm-create/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-38-lvm-create/LAB_SOLUTION.md",
+          "sha256": "ac15c4165269aef18220a5616cbfa56ad8ac9e1fe1667b80a03936040531259d",
+          "bytes": 1093
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-38-lvm-create/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-38-lvm-create/LAB_TASKS.md",
+          "sha256": "7ad6c585f554e3ee97db7f9462df53bee93cdfa5c168802920a383c1d8f88a5c",
+          "bytes": 923
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-38-lvm-create/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-38-lvm-create/scenario.json",
+          "sha256": "494774c487bb447027d2c5d177a9a7164cf1837442150c9c7b47d5dc3702a81a",
+          "bytes": 2621
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-38-lvm-create/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-38-lvm-create/scripts/client.sh.review.txt",
+          "sha256": "1606075ed18d2e772507a02846d57c9bd82b8fec00498031de73a502bf25016e",
+          "bytes": 406
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-39-lvm-extend",
+      "title": "RHCSA 10 Lab 39: LVM Extend",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-39-lvm-extend",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-39-lvm-extend/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-39-lvm-extend/LAB_SOLUTION.md",
+          "sha256": "3173fc2a14e8aa38281217528dd20a224800493c14be7e21ba079452048dfc0e",
+          "bytes": 1039
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-39-lvm-extend/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-39-lvm-extend/LAB_TASKS.md",
+          "sha256": "c036678fae5f032ccebc919de8992a21a3c339fa4ebf7cab277edfc86ca3dc5d",
+          "bytes": 920
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-39-lvm-extend/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-39-lvm-extend/scenario.json",
+          "sha256": "15af2fd5a9944a7a300f857712d60b794843c73b6b5e8528c8f74335505a4055",
+          "bytes": 2299
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-39-lvm-extend/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-39-lvm-extend/scripts/client.sh.review.txt",
+          "sha256": "bf81f30a51115f653c727d7afe169c8122b730ce175ebaf6fde45bead6e5de1c",
+          "bytes": 406
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-40-vfat-filesystem",
+      "title": "RHCSA 10 Lab 40: VFAT Filesystem",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-40-vfat-filesystem",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-40-vfat-filesystem/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-40-vfat-filesystem/LAB_SOLUTION.md",
+          "sha256": "98d02de1c33ed2b99e7c33a2c6eab8d522a854d0ff73650aec14b5b22da9e324",
+          "bytes": 1122
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-40-vfat-filesystem/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-40-vfat-filesystem/LAB_TASKS.md",
+          "sha256": "7ae7c39a9f784df52df183e02ed2e52aac289a920c950e04ee2dbeeb09200d1a",
+          "bytes": 897
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-40-vfat-filesystem/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-40-vfat-filesystem/scenario.json",
+          "sha256": "5b5a1da9ce3ee3ab2ca6b803c05b01387454421dedaed77f30507929c5f7eaad",
+          "bytes": 2425
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-40-vfat-filesystem/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-40-vfat-filesystem/scripts/client.sh.review.txt",
+          "sha256": "5dce94c7c8fe469047a0dd922dcfcba64f7a0caaf74fff25cf4f03735e736a95",
+          "bytes": 317
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-41-nfs-mount",
+      "title": "RHCSA 10 Lab 41: NFS Direct Mount",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-41-nfs-mount",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "filesystems-and-autofs"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-41-nfs-mount/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-41-nfs-mount/LAB_SOLUTION.md",
+          "sha256": "e341d7ec1ccf7fd2c5d9ce569bae45fc0343ce7d618c12aac2194270406ad306",
+          "bytes": 1082
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-41-nfs-mount/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-41-nfs-mount/LAB_TASKS.md",
+          "sha256": "67c4218a2b505200a51ef8223b13c2a7947facb55dd93ee4d586a354fabec373",
+          "bytes": 942
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-41-nfs-mount/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-41-nfs-mount/scenario.json",
+          "sha256": "881fa6ede35c5abed7245547b0095c002c5f2797f80f9a5202f563924440e017",
+          "bytes": 2193
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-41-nfs-mount/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-41-nfs-mount/scripts/client.sh.review.txt",
+          "sha256": "6bd182e96a06bac47124e1301b86ceec524a45bb13ac1a46f966ca13b53b75bb",
+          "bytes": 258
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-41-nfs-mount/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-41-nfs-mount/scripts/server.sh.review.txt",
+          "sha256": "0db72ca337d82cea7f232de107bc167d4534c9aa6614c7c0ae258eb6d77d40e2",
+          "bytes": 414
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-42-autofs",
+      "title": "RHCSA 10 Lab 42: Autofs",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-42-autofs",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "filesystems-and-autofs"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-42-autofs/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-42-autofs/LAB_SOLUTION.md",
+          "sha256": "89dd11289945d89afa891d15151ee0616a363fde25d630bda9c47c9d67ea3e0e",
+          "bytes": 1011
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-42-autofs/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-42-autofs/LAB_TASKS.md",
+          "sha256": "419764485d94032f1745404d450227480fc1742c2bb3f4b61f7a4e7bb4845693",
+          "bytes": 929
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-42-autofs/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-42-autofs/scenario.json",
+          "sha256": "a1513c49c653656d3109d5b3cb63c48dc631c6608c671158e375999c113eac08",
+          "bytes": 2157
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-42-autofs/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-42-autofs/scripts/client.sh.review.txt",
+          "sha256": "4e116a36e24c1ce268451a4f13b4ee8cb3f991351bc241fd8b1bb77289cc6024",
+          "bytes": 255
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-42-autofs/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-42-autofs/scripts/server.sh.review.txt",
+          "sha256": "505a0a4e7bd31a8d39244f6b4dca0c14c7cc2e0eab2cf9a6c0903aa99f6c3c04",
+          "bytes": 440
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-43-sticky-directory",
+      "title": "RHCSA 10 Lab 43: Sticky Directory",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-43-sticky-directory",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-43-sticky-directory/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-43-sticky-directory/LAB_SOLUTION.md",
+          "sha256": "e58d66034aca16ebf2a593b24947f97f1175365a1b5ec3ba4c24f6e4bf0f56ec",
+          "bytes": 914
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-43-sticky-directory/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-43-sticky-directory/LAB_TASKS.md",
+          "sha256": "2b89eae987061e6a003e6f748a88c991b6eff32f551c1b9bc2bad413e844c174",
+          "bytes": 965
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-43-sticky-directory/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-43-sticky-directory/scenario.json",
+          "sha256": "c0755b4d57b353de4b1379b2cba4ac2c90bc4e140a4f7f2343ff42473ea50d1e",
+          "bytes": 1990
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-43-sticky-directory/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-43-sticky-directory/scripts/server.sh.review.txt",
+          "sha256": "e92052a23538d539cc2d2efdde43abe7626c23efed8a2a1884ac50189fcb5a69",
+          "bytes": 148
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-44-permission-repair",
+      "title": "RHCSA 10 Lab 44: Permission Repair",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-44-permission-repair",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-44-permission-repair/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-44-permission-repair/LAB_SOLUTION.md",
+          "sha256": "871796410c6ae82550663ecdc3560de5197d61e52a490095d8f4f4486a2adc82",
+          "bytes": 961
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-44-permission-repair/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-44-permission-repair/LAB_TASKS.md",
+          "sha256": "b1b0f2e7b37675b619788e5b6b08b915adada0d0e72c8f00797c4dc04c3f7855",
+          "bytes": 1009
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-44-permission-repair/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-44-permission-repair/scenario.json",
+          "sha256": "bc9917167abb9de52c60dcc1136bb828c36bd913a39f24bc524ffc3e30bf44d2",
+          "bytes": 2003
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-45-secure-copy",
+      "title": "RHCSA 10 Lab 45: Secure Copy",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-45-secure-copy",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-45-secure-copy/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-45-secure-copy/LAB_SOLUTION.md",
+          "sha256": "aa83ee03c3a9d944a4226d5b0d1512f3fb73d642f0592eac1c44ffbd90ef8aad",
+          "bytes": 1301
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-45-secure-copy/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-45-secure-copy/LAB_TASKS.md",
+          "sha256": "49dfd6d76b9acd09943763b52e5bc5c88671136b864bd5fceb962daa89280c79",
+          "bytes": 852
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-45-secure-copy/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-45-secure-copy/scenario.json",
+          "sha256": "36ffe09e90de9a1ef309e144762d6ef26b34fb57649b20e8dccce905c57b75e4",
+          "bytes": 2231
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-45-secure-copy/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-45-secure-copy/scripts/client.sh.review.txt",
+          "sha256": "0deb848acb1f21741df05329b1d4f447b86f2803a6b9b8a16e26ffacf1090461",
+          "bytes": 120
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-45-secure-copy/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-45-secure-copy/scripts/server.sh.review.txt",
+          "sha256": "858df4e5d7dd9bdf51c370104338ea65a898221c08796686e244caa75fcb4225",
+          "bytes": 115
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-46-package-file-install",
+      "title": "RHCSA 10 Lab 46: Package Install from Local Repositories",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-46-package-file-install",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-management"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-46-package-file-install/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-46-package-file-install/LAB_SOLUTION.md",
+          "sha256": "271dc2294d49e7219dcbe5bdaa6c932ef108a0376c770d842923efccd4f070ac",
+          "bytes": 954
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-46-package-file-install/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-46-package-file-install/LAB_TASKS.md",
+          "sha256": "d5502528c7dc58ae73021b32c59d7115c7a94935bcb1b478829c1c9e4ed50bd4",
+          "bytes": 960
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-46-package-file-install/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-46-package-file-install/scenario.json",
+          "sha256": "c38148c70b1b4e49faa7d7be0ab0b9b9401634b1f617ad6a95e6f4d4637ceeaf",
+          "bytes": 1981
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-46-package-file-install/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-46-package-file-install/scripts/client.sh.review.txt",
+          "sha256": "55222ed69dd6f8f7805ae9e495ea9928712721ddd3a3cd7a0b2aca865db85853",
+          "bytes": 130
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-46-package-file-install/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-46-package-file-install/scripts/server.sh.review.txt",
+          "sha256": "211dfa2e06c02cd85395073ec57af2ee3fdc1ca773196d82622a8518aef1ce22",
+          "bytes": 458
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-47-documentation",
+      "title": "RHCSA 10 Lab 47: Local Documentation",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-47-documentation",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-47-documentation/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-47-documentation/LAB_SOLUTION.md",
+          "sha256": "878a1f3dbdc810e27eaab95461c5efc5a57ed04c2820680653dbf1e956c54a2e",
+          "bytes": 920
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-47-documentation/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-47-documentation/LAB_TASKS.md",
+          "sha256": "f9c5b1c9d9a18a8d9d57c3ef7c11e4034ad680a82faefc75c29a77ed201f1a3f",
+          "bytes": 729
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-47-documentation/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-47-documentation/scenario.json",
+          "sha256": "d2e1114c551f34abf4f281a0ae4a10da6d6cdf46911abd2c83f9b2767f8d437c",
+          "bytes": 1624
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa10",
+      "mode": "lab",
+      "id": "lab-48-service-network-boot",
+      "title": "RHCSA 10 Lab 48: Network Service Boot",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa10/lab-48-service-network-boot",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-48-service-network-boot/LAB_SOLUTION.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-48-service-network-boot/LAB_SOLUTION.md",
+          "sha256": "c19e4b2a37899eeb6bdd3b22d03fadd1ca45e10a64cb94bd772aa7d58036dd0c",
+          "bytes": 1216
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-48-service-network-boot/LAB_TASKS.md",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-48-service-network-boot/LAB_TASKS.md",
+          "sha256": "a707c4d1a7cddc84103023ab131d5bba5b8fe66c2538b4c5f5c9826065a86067",
+          "bytes": 1082
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-48-service-network-boot/scenario.json",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-48-service-network-boot/scenario.json",
+          "sha256": "00e0ef51eccf1fcce6d74e1d15d38a0c6f321d182e6617a21afb53e0522f13ef",
+          "bytes": 2571
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-48-service-network-boot/scripts/client.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-48-service-network-boot/scripts/client.sh.review.txt",
+          "sha256": "ef4f5107519c7e06551e9d46b9fc7dcff8faf5ab1f881bbafc78c786bf08ff8c",
+          "bytes": 296
+        },
+        {
+          "sourcePath": "scenarios/labs/rhcsa10/lab-48-service-network-boot/scripts/server.sh",
+          "localPath": "imports/review/V22A-rhcsa10/labs/lab-48-service-network-boot/scripts/server.sh.review.txt",
+          "sha256": "ef4f5107519c7e06551e9d46b9fc7dcff8faf5ab1f881bbafc78c786bf08ff8c",
+          "bytes": 296
+        }
+      ],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "static RHEL 10 review assets; no execution or runtime question count"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-a",
+      "title": "Mock Exam A",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-a",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-b",
+      "title": "Mock Exam B",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-b",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-c",
+      "title": "Mock Exam C",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-c",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-d",
+      "title": "Mock Exam D",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-d",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-e",
+      "title": "Mock Exam E",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-e",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-f",
+      "title": "Mock Exam F",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-f",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-g",
+      "title": "Mock Exam G",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-g",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "exam",
+      "id": "mock-exam-h",
+      "title": "Mock Exam H",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/exams/rhcsa9/mock-exam-h",
+      "tasks": 22,
+      "points": 100,
+      "minutes": 150,
+      "objectiveTags": [
+        "boot-and-recovery",
+        "networking-and-firewall",
+        "software-management",
+        "users-sudo-ssh",
+        "storage-lvm",
+        "containers"
+      ],
+      "checks": 22,
+      "gradingIssues": [],
+      "solutions": 22,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-01-networking-hostname",
+      "title": "Lab 01: Networking and Hostname",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-01-networking-hostname",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-02-root-recovery",
+      "title": "Lab 02: Root Password Recovery",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-02-root-recovery",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 40,
+      "objectiveTags": [
+        "boot-and-recovery"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-03-dnf-repositories",
+      "title": "Lab 03: DNF Repository Configuration",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-03-dnf-repositories",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 40,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-04-selinux-http-port",
+      "title": "Lab 04: SELinux Custom HTTP Port",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-04-selinux-http-port",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-05-users-groups-sudo",
+      "title": "Lab 05: Users Groups and Sudo",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-05-users-groups-sudo",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 40,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-06-shared-setgid-directory",
+      "title": "Lab 06: Shared Setgid Directory",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-06-shared-setgid-directory",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "filesystems-and-autofs",
+        "selinux-and-default-perms"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-07-cron-logger",
+      "title": "Lab 07: Cron Scheduling",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-07-cron-logger",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-08-autofs-nfs",
+      "title": "Lab 08: Autofs with NFS",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-08-autofs-nfs",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 40,
+      "objectiveTags": [
+        "filesystems-and-autofs"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-09-archive-bzip2",
+      "title": "Lab 09: Tar Archive with Bzip2",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-09-archive-bzip2",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-10-acl-permissions",
+      "title": "Lab 10: ACL and Permissions",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-10-acl-permissions",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-11-chrony-client",
+      "title": "Lab 11: Time Synchronization",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-11-chrony-client",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-12-find-copy-preserve",
+      "title": "Lab 12: Find and Copy with Structure",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-12-find-copy-preserve",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 25,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-13-grep-filter",
+      "title": "Lab 13: Text Filtering with Grep",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-13-grep-filter",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-14-user-fixed-uid",
+      "title": "Lab 14: User with Fixed UID",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-14-user-fixed-uid",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-15-lvm-create-mount",
+      "title": "Lab 15: LVM Creation and Mount",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-15-lvm-create-mount",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 40,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-16-swap-space",
+      "title": "Lab 16: Additional Swap Space",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-16-swap-space",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 25,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-17-resize-logical-volume",
+      "title": "Lab 17: Resize A Logical Volume",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-17-resize-logical-volume",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 30,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-18-tuned-profile",
+      "title": "Lab 18: Tuned Recommended Profile",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-18-tuned-profile",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 15,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-19-login-messages",
+      "title": "Lab 19: Login Greeting Messages",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-19-login-messages",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-20-build-container-image",
+      "title": "Lab 20: Build Container Image",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-20-build-container-image",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 30,
+      "objectiveTags": [
+        "containers"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-21-run-container",
+      "title": "Lab 21: Run A Container",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-21-run-container",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "containers"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-22-container-autostart",
+      "title": "Lab 22: Container Autostart with Systemd",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-22-container-autostart",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "containers"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-23-umask-defaults",
+      "title": "Lab 23: Umask Defaults",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-23-umask-defaults",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "selinux-and-default-perms",
+        "users-sudo-ssh"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-24-password-aging-defaults",
+      "title": "Lab 24: Password Aging Defaults",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-24-password-aging-defaults",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-25-pwquality-policy",
+      "title": "Lab 25: Pwquality Policy",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-25-pwquality-policy",
+      "tasks": 1,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-26-default-acl-shared-dir",
+      "title": "Lab 26: Default ACL Shared Directory",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-26-default-acl-shared-dir",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 30,
+      "objectiveTags": [
+        "filesystems-and-autofs",
+        "selinux-and-default-perms"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-27-at-job",
+      "title": "Lab 27: At Job Scheduling",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-27-at-job",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-28-selinux-custom-docroot",
+      "title": "Lab 28: SELinux Custom Document Root",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-28-selinux-custom-docroot",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "selinux-and-default-perms",
+        "networking-and-firewall"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-29-firewalld-rich-rule",
+      "title": "Lab 29: Firewalld Rich Rule",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-29-firewalld-rich-rule",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 20,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-30-links-hard-soft",
+      "title": "Lab 30: Hard and Soft Links",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-30-links-hard-soft",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 15,
+      "objectiveTags": [
+        "essential-tools"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-31-shell-loop-script",
+      "title": "Lab 31: Shell Loop Script",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-31-shell-loop-script",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "shell-scripting"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-32-ssh-key-auth",
+      "title": "Lab 32: SSH Key Authentication",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-32-ssh-key-auth",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 35,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-33-grub-kernel-arg",
+      "title": "Lab 33: Bootloader Kernel Argument",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-33-grub-kernel-arg",
+      "tasks": 1,
+      "points": 10,
+      "minutes": 20,
+      "objectiveTags": [
+        "boot-and-recovery"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-34-journald-rsyslog",
+      "title": "Lab 34: Journald Persistence and Rsyslog",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-34-journald-rsyslog",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "processes-logs-tuning",
+        "software-scheduling-time"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-35-process-priority-tuned",
+      "title": "Lab 35: Process Priority and Tuned",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-35-process-priority-tuned",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-36-nfs-direct-mount",
+      "title": "Lab 36: Persistent NFS Direct Mount",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-36-nfs-direct-mount",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "filesystems-and-autofs",
+        "storage-lvm"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-37-services-default-target",
+      "title": "Lab 37: Services and Default Target",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-37-services-default-target",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 20,
+      "objectiveTags": [
+        "software-scheduling-time",
+        "boot-and-recovery"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-38-selinux-boolean",
+      "title": "Lab 38: SELinux Boolean",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-38-selinux-boolean",
+      "tasks": 1,
+      "points": 20,
+      "minutes": 15,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 1,
+      "gradingIssues": [],
+      "solutions": 1,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-39-ssh-key-rsync",
+      "title": "Lab 39: SSH Key Authentication and Rsync",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-39-ssh-key-rsync",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 30,
+      "objectiveTags": [
+        "users-sudo-ssh",
+        "essential-tools"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-40-script-args-conditionals",
+      "title": "Lab 40: Script Arguments and Conditionals",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-40-script-args-conditionals",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 25,
+      "objectiveTags": [
+        "shell-scripting",
+        "users-sudo-ssh"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-41-ipv6-networking",
+      "title": "Lab 41: IPv6 Networking",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-41-ipv6-networking",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "networking-and-firewall"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-42-process-kill-renice",
+      "title": "Lab 42: Process Kill and Renice",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-42-process-kill-renice",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "processes-logs-tuning"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-43-package-install-remove",
+      "title": "Lab 43: Package Install and Remove",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-43-package-install-remove",
+      "tasks": 2,
+      "points": 20,
+      "minutes": 25,
+      "objectiveTags": [
+        "software-scheduling-time"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-44-filesystem-label-mount",
+      "title": "Lab 44: Filesystem By Label",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-44-filesystem-label-mount",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "storage-lvm"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-45-restorecon-httpd",
+      "title": "Lab 45: Restore Default SELinux Context",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-45-restorecon-httpd",
+      "tasks": 2,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "selinux-and-default-perms"
+      ],
+      "checks": 2,
+      "gradingIssues": [],
+      "solutions": 2,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-46-container-inspect",
+      "title": "Lab 46: Container Load and Inspect",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-46-container-inspect",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 25,
+      "objectiveTags": [
+        "containers"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-47-user-password-aging",
+      "title": "Lab 47: Per-User Password Aging",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-47-user-password-aging",
+      "tasks": 3,
+      "points": 30,
+      "minutes": 25,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 3,
+      "gradingIssues": [],
+      "solutions": 3,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    },
+    {
+      "track": "rhcsa9",
+      "mode": "lab",
+      "id": "lab-48-ssh-key-scp",
+      "title": "Lab 48: SSH Key Authentication and SCP",
+      "sourceURL": "https://github.com/firassBenNacib/RHCSA-Simulator/tree/3f0ad3679305caeb4851fdf5262c1b0f97d09c5a/scenarios/labs/rhcsa9/lab-48-ssh-key-scp",
+      "tasks": 4,
+      "points": 40,
+      "minutes": 25,
+      "objectiveTags": [
+        "users-sudo-ssh"
+      ],
+      "checks": 4,
+      "gradingIssues": [],
+      "solutions": 4,
+      "files": [],
+      "sourceLiveReplayClaim": true,
+      "certforgeLiveReplay": false,
+      "activation": "legacy RHEL 9 source-linked inventory; no task content copied"
+    }
+  ]
+}

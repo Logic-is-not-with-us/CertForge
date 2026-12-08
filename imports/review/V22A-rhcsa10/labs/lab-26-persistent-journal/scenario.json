@@ -1,0 +1,75 @@
+{
+  "id": "lab-26-persistent-journal",
+  "title": "RHCSA 10 Lab 26: Persistent Journal",
+  "description": "Preserve systemd journal logs",
+  "objective_tags": [
+    "processes-logs-tuning"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 20,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": true
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On server, create the persistent systemd journal directory.",
+        "On server, configure systemd-journald to store logs persistently and flush current journal data."
+      ],
+      "hints": [
+        "Create /var/log/journal.",
+        "Restart systemd-journald after changing storage."
+      ],
+      "checks": [
+        "# server test -d /var/log/journal",
+        "# server files=\"\"; test -d /var/log/journal && systemctl is-active systemd-journald | grep -qx active && files=$(find /etc/systemd -maxdepth 2 \\( -path /etc/systemd/journald.conf -o -path '/etc/systemd/journald.conf.d/*.conf' \\) -type f 2>/dev/null); test -n \"$files\" && awk 'FNR == 1 {in_journal=0} /^[[:space:]]*\\[Journal\\][[:space:]]*($|#)/ {in_journal=1; next} /^[[:space:]]*\\[/ {in_journal=0} in_journal && /^[[:space:]]*Storage[[:space:]]*=[[:space:]]*persistent[[:space:]]*($|#)/ {found=1} END {exit !found}' $files"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Enable persistent journal",
+        "Enable persistent journal"
+      ],
+      "task_points": [
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "mkdir -p /var/log/journal"
+        ],
+        [
+          "mkdir -p /etc/systemd/journald.conf.d",
+          "cat > /etc/systemd/journald.conf.d/99-rhcsa-persistent.conf <<'EOF'\n[Journal]\nStorage=persistent\nEOF",
+          "systemctl restart systemd-journald",
+          "journalctl --flush"
+        ]
+      ],
+      "task_targets": [
+        "server",
+        "server"
+      ],
+      "solution_targets": [
+        "server",
+        "server"
+      ],
+      "check_targets": [
+        "server",
+        "server"
+      ]
+    }
+  },
+  "vm_scripts": {
+    "client": "scripts/client.sh",
+    "server": "scripts/server.sh"
+  },
+  "scope": "server"
+}

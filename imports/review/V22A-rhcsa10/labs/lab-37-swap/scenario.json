@@ -1,0 +1,85 @@
+{
+  "id": "lab-37-swap",
+  "title": "RHCSA 10 Lab 37: Swap Space",
+  "description": "Add persistent swap space",
+  "objective_tags": [
+    "storage-lvm"
+  ],
+  "supported_modes": [
+    "lab"
+  ],
+  "time_limit_minutes": 25,
+  "tracks": [
+    "rhcsa10"
+  ],
+  "rhel_major": 10,
+  "flags": {
+    "password_recovery": false,
+    "requires_server": false
+  },
+  "content": {
+    "lab": {
+      "tasks": [
+        "On client, create a 512 MiB swap partition on /dev/sdb.",
+        "On client, enable the swap immediately.",
+        "On client, make the swap persistent across reboots."
+      ],
+      "hints": [
+        "Use mkswap.",
+        "Use UUID or device path in /etc/fstab."
+      ],
+      "checks": [
+        "blkid /dev/sdb1 | grep -q 'TYPE=\"swap\"'",
+        "swapon --show=NAME --noheadings | grep -qx /dev/sdb1",
+        "swap_uuid=\"$(blkid -s UUID -o value /dev/sdb1)\"; test -n \"$swap_uuid\" && swapon --show=NAME --noheadings | grep -qx /dev/sdb1 && awk -v dev=\"/dev/sdb1\" -v uuid=\"$swap_uuid\" '$1 !~ /^#/ && $2 == \"swap\" && $3 == \"swap\" && ($1 == dev || $1 == \"UUID=\" uuid || $1 == \"/dev/disk/by-uuid/\" uuid) {found=1} END {exit !found}' /etc/fstab"
+      ],
+      "solution_outline": [
+        "Make the requested configuration persistent and verify it before finishing."
+      ],
+      "task_titles": [
+        "Configure persistent swap",
+        "Enable the swap immediately",
+        "Make the swap persistent across reboots"
+      ],
+      "task_points": [
+        10,
+        10,
+        10
+      ],
+      "solution_commands": [
+        [
+          "parted -s /dev/sdb mklabel gpt mkpart primary linux-swap 1MiB 513MiB",
+          "partprobe /dev/sdb || true",
+          "udevadm settle",
+          "mkswap /dev/sdb1"
+        ],
+        [
+          "swapon /dev/sdb1"
+        ],
+        [
+          "uuid=$(blkid -s UUID -o value /dev/sdb1)",
+          "echo \"UUID=$uuid swap swap defaults 0 0\" >> /etc/fstab"
+        ]
+      ],
+      "task_targets": [
+        "client",
+        "client",
+        "client"
+      ],
+      "solution_targets": [
+        "client",
+        "client",
+        "client"
+      ],
+      "check_targets": [
+        "client",
+        "client",
+        "client"
+      ]
+    }
+  },
+  "vm_scripts": {
+    "client": "scripts/client.sh"
+  },
+  "scope": "client"
+}
