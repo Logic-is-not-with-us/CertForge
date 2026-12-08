@@ -1,0 +1,156 @@
+name: V23A original management questions and publisher workbook
+on:
+  push:
+    branches: [acquisition/v16-licensed-depth]
+    paths: ['.github/workflows/v23a-management.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: acquisition/v16-licensed-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Normalize original licensed questions and preserve workbook review data
+        run: |
+          python - <<'PY'
+          import collections, concurrent.futures, hashlib, io, json, pathlib, re, subprocess, urllib.request, zipfile
+          from xml.etree import ElementTree as ET
+          P=pathlib.Path
+          batch="V23A"
+          assert not P("imports/V23A-MANIFEST.json").exists()
+          def fetch(repo,rev,path):
+              u=f"https://raw.githubusercontent.com/{repo}/{rev}/{path}"
+              with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"CertForge licensed practice acquisition"}),timeout=45) as f:b=f.read(4_000_001)
+              assert len(b)<=4_000_000
+              return b
+          def write(path,obj):P(path).write_text(json.dumps(obj,indent=2,ensure_ascii=True)+"\n",encoding="utf8")
+          def norm(s):return re.sub(r"\s+"," ",s.strip()).lower()
+          def sig(o):return tuple(sorted(map(norm,o)))
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify({banks:box.window.BANKS,catalog:box.window.CATALOG}));"""
+          data=json.loads(subprocess.check_output(["node","-e",js],text=True));banks=data["banks"];catalog={q["id"]:q for q in data["catalog"]}
+          baseline=sum(map(len,banks.values()));assert baseline==24615 and len(banks)==74
+          seen={norm(q["question"]) for a in banks.values() for q in a}
+          option_seen={sig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list) and all(isinstance(x,str) for x in q["options"])}
+          source_configs=[
+          ("cisa","musatoktas/cisa-prep","690d76ad937f5e74a99ea1f26bf5ce18c1f1ccfc",[
+          ("domain-1-audit-process.md","Information System Auditing Process"),
+          ("domain-2-governance.md","Governance and Management of IT"),
+          ("domain-3-acquisition-development.md","Information Systems Acquisition, Development and Implementation"),
+          ("domain-4-operations-resilience.md","Information Systems Operations and Business Resilience"),
+          ("domain-5-protection.md","Protection of Information Assets")]),
+          ("pmp","musatoktas/pmp-prep","a50e23037cc71f030030d5285d45fc24bb8037b4",[
+          ("people.md","People"),("process.md","Process"),("business-environment.md","Business environment")])]
+          packs={};reviews=[];reports=[];notices=[]
+          for track,repo,rev,files in source_configs:
+              paths=["README.md","LICENSE"]+["questions/"+p for p,_ in files]
+              with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:payload=list(pool.map(lambda path:fetch(repo,rev,path).decode("utf8"),paths))
+              readme,license=payload[:2]
+              assert "All sample questions here are original" in readme and "Musa Toktas" in license and "(CC BY 4.0)" in license and "free to share and adapt" in license
+              notice=f"docs/licenses/musa-toktas-{track}-v23a-CC-BY-4.0.txt";notices.append(notice)
+              P(notice).write_text(license+"\nSource: https://github.com/"+repo+"/tree/"+rev+"\nAdaptation: normalized option labels, source domain and explanation; study-only pending review.\n",encoding="utf8")
+              for (short,domain),src in zip(files,payload[2:]):
+                  path="questions/"+short
+                  url=f"https://github.com/{repo}/blob/{rev}/{path}"
+                  rows=list(re.finditer(r"(?m)^\*\*(\d+)\.\*\*\s+([\s\S]*?)(?=^\*\*\d+\.\*\*|\Z)",src))
+                  assert rows,(track,path)
+                  assert len({m[1] for m in rows})==len(rows)
+                  stats=collections.Counter()
+                  for m in rows:
+                      sid=short+":"+m[1];block=m[2];stats["raw"]+=1
+                      opts=list(re.finditer(r"(?m)^-\s+([A-H])\.\s+(.+)$",block))
+                      key=re.search(r"<details>\s*<summary>Answer</summary>\s*\*\*([A-H])\.\*\*\s*([\s\S]*?)</details>",block)
+                      if not opts or not key:
+                          reviews.append({"track":track,"sourceId":sid,"sourceURL":url,"sourceMarkdown":block,"reason":"Unsupported option/key syntax"});stats["reviewOnly"]+=1;continue
+                      stem=block[:opts[0].start()].strip();labels=[o[1] for o in opts];options=[o[2].strip() for o in opts];explanation=key[2].strip()
+                      if not(3<=len(options)<=8 and labels==list("ABCDEFGH")[:len(options)] and len(set(map(norm,options)))==len(options) and key[1] in labels and len(explanation)>25 and len(stem)>15):
+                          reviews.append({"track":track,"sourceId":sid,"sourceURL":url,"sourceMarkdown":block,"reason":"Structural or explanation issue"});stats["reviewOnly"]+=1;continue
+                      if norm(stem) in seen:stats["duplicateStem"]+=1;continue
+                      if sig(options) in option_seen:stats["duplicateOptionSet"]+=1;continue
+                      canonical=next((d for d in (catalog[track].get("weights") or {}) if norm(d)==norm(domain)),domain)
+                      q=dict(id=track+"-ext-v23a-"+hashlib.sha256(sid.encode()).hexdigest()[:16],domain=canonical,question=stem,options=options,answer=options[labels.index(key[1])],explanation=explanation,sourceAuthor="Musa Toktas",sourceId=sid,sourceRevision=rev,sourceURL=url,sourceLicense="CC-BY-4.0",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Normalized Markdown and mapped answer letter to option text; retained original explanations and source domain.",origin="licensed practice draft",reviewStatus="external-unreviewed",studyOnly=True,versionStatus="Study only: original 2026 preparation material; technical accuracy and current objective mapping require independent review.",sourceObjective=domain,references=[url,catalog[track]["source"]])
+                      packs.setdefault(track,[]).append(q);seen.add(norm(stem));option_seen.add(sig(options));stats["accepted"]+=1
+                  assert stats["raw"]==sum(v for k,v in stats.items() if k!="raw")
+                  reports.append(dict(track=track,path=path,sourceRevision=rev,sha256=hashlib.sha256(src.encode()).hexdigest(),**stats))
+          items=sum(map(len,packs.values()));assert items>30
+          # Preserve publisher workbook as inert grouped cell records for manual evaluation, with
+          # explicit answer/style metadata rather than guessing the key from colour.
+          repo="PacktPublishing/Program-Management-Professional-PgMP-Exam-Prep-Course";rev="c5e0bd832711c071fe6bb0972c8b725c4c5634b1"
+          license=fetch(repo,rev,"LICENSE").decode();assert "Copyright (c) 2022 Packt" in license and "Permission is hereby granted" in license
+          raw=fetch(repo,rev,"Course%20Quiz.xlsx");assert hashlib.sha256(raw).hexdigest()=="90355f14ed093caef272afab6489026d56c613ca3a2a25ef66628cf21d476493"
+          notice="docs/licenses/packt-pgmp-v23a-MIT.txt";notices.append(notice)
+          P(notice).write_text(license+"\nSource: https://github.com/"+repo+"/tree/"+rev+"\nAdaptation: extracted workbook cell values and style IDs as inert review data, with question grouping; no inferred answer keys or current-version claims.\n",encoding="utf8")
+          ns={"m":"http://schemas.openxmlformats.org/spreadsheetml/2006/main"};sets=[]
+          with zipfile.ZipFile(io.BytesIO(raw)) as z:
+              assert sum(x.file_size for x in z.infolist())<40_000_000 and not any("vbaProject" in n or "externalLink" in n for n in z.namelist())
+              def xml(n):return ET.fromstring(z.read(n))
+              strings=["".join(t.text or "" for t in s.findall(".//m:t",ns)) for s in xml("xl/sharedStrings.xml").findall("m:si",ns)]
+              rels={a.attrib["Id"]:a.attrib["Target"] for a in xml("xl/_rels/workbook.xml.rels")}
+              for s in xml("xl/workbook.xml").findall("m:sheets/m:sheet",ns):
+                  target=rels[s.attrib["{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"]]
+                  path=target.lstrip("/") if target.startswith("/") else "xl/"+target
+                  assert path.startswith("xl/worksheets/") and ".." not in path
+                  groups=[];group=None
+                  for row in xml(path).findall("m:sheetData/m:row",ns):
+                      cells=[]
+                      for c in row.findall("m:c",ns):
+                          v=c.findtext("m:v",None,ns)
+                          if c.attrib.get("t")=="s" and v is not None:v=strings[int(v)]
+                          elif c.attrib.get("t")=="inlineStr":v="".join(t.text or "" for t in c.findall(".//m:t",ns))
+                          if v is not None and v.strip():cells.append({"cell":c.attrib["r"],"text":v,"style":c.attrib.get("s","0"),"formulaPresent":c.find("m:f",ns)is not None})
+                      if not cells:continue
+                      label=next((re.fullmatch(r"Question\s+(\d+)\s*:?",x["text"].strip(),re.I) for x in cells if re.fullmatch(r"Question\s+(\d+)\s*:?",x["text"].strip(),re.I)),None)
+                      if label:
+                          group={"questionNumber":int(label[1]),"rows":[]};groups.append(group)
+                      if group is not None:group["rows"].append({"row":row.attrib["r"],"cells":cells})
+                  assert groups and len({g["questionNumber"] for g in groups})==len(groups)
+                  sets.append({"sheet":s.attrib["name"],"groups":groups})
+              styles=ET.tostring(xml("xl/styles.xml"),encoding="unicode") if "xl/styles.xml" in z.namelist() else None
+          pgmp_count=sum(len(s["groups"]) for s in sets)
+          write("imports/review/V23A-pgmp-workbook.json",{"source":repo,"revision":rev,"sourceLicense":"MIT","sourceLicenseNotice":notice,"sourceYear":2022,"reviewStatus":"external-unreviewed","questionGroups":pgmp_count,"sets":sets,"stylesXml":styles,"activation":"Review only; inspect answer key, workbook drawings and technical accuracy; no answer inference or runtime addition."})
+          write("imports/review/V23A-markdown-unresolved.json",{"items":reviews,"activation":"none"})
+          file="questions-licensed-v23a-toktas.js"
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          P(file).write_text("/* Musa Toktas, CC BY 4.0; see source notices. */\n(function(){const packs="+json.dumps(packs,ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+          manifest={"batch":batch,"baseline":baseline,"staged":items,"files":[file],"tracks":reports,"reviewFiles":["imports/review/V23A-pgmp-workbook.json","imports/review/V23A-markdown-unresolved.json"],"pgmpWorkbookGroups":pgmp_count,"pgmpWorkbookSheetCounts":[{"sheet":s["sheet"],"groups":len(s["groups"])} for s in sets],"licenseNotices":notices,"activation":"CISA/PMP study-only; publisher PgMP workbook review-only"}
+          write("imports/V23A-MANIFEST.json",manifest);write("v23a-report.json",manifest)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());d["batches"].append(dict(id=batch,manifest="imports/V23A-MANIFEST.json",staged=items,files=[file]));write(str(reg),d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,f'<script src="{file}?v=23a"></script>'+anchor),encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V23A original management practice and publisher workbook\n\n{items} CISA/PMP study-only drafts from Musa Toktas (CC BY 4.0); {pgmp_count} grouped PgMP publisher workbook records (Packt, MIT, 2022) preserved as inert review-only data. No inferred keys or current-version claims for workbook. See imports/V23A-MANIFEST.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Validate and reconcile
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v23a-coverage.json
+          node -e "const m=require('./imports/V23A-MANIFEST.json'),c=require('./v23a-coverage.json');if(c.total!==m.baseline+m.staged||c.tracks!==74)throw Error('Count mismatch');console.log('V23A_RECONCILIATION',c.total,m.staged,c.examEligible)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v23a-management-review
+          path: |
+            v23a-report.json
+            v23a-coverage.json
+            imports/V23A-MANIFEST.json
+            imports/review/V23A-*.json
+            questions-licensed-v23a-*.js
+            docs/licenses/*-v23a-*.txt
+      - name: Publish validated materials
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/V23A-MANIFEST.json imports/review/V23A-*.json imports/BULK-REGISTRY.json docs/licenses/*-v23a-*.txt docs/SOURCES.md index.html questions-licensed-v23a-*.js
+          git commit -m "V23A: add licensed CISA/PMP study drafts and preserve PgMP workbook review"
+          git push origin HEAD:refs/heads/acquisition/v16-licensed-depth
