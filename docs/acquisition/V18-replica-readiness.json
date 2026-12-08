@@ -4,10 +4,155 @@
   "estimated2x": 8,
   "estimated3x": 7,
   "replicaReady": 0,
-  "unassessed": 42,
-  "knownRawGap2x": 2525,
-  "knownRawGap3x": 4571,
+  "unassessed": 35,
+  "knownRawGap2x": 4359,
+  "knownRawGap3x": 7415,
   "rows": [
+    {
+      "id": "pfmp",
+      "name": "PfMP",
+      "items": 10,
+      "timedCandidates": 10,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 170,
+      "planningVariants": [
+        {
+          "code": "PfMP",
+          "count": 170,
+          "minutes": 240,
+          "scored": 150,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/portfolio-management-professional-exam-outline.pdf",
+          "weights": {
+            "Strategic Alignment": 25,
+            "Governance": 20,
+            "Portfolio Performance": 25,
+            "Portfolio Risk Management": 15,
+            "Communications Management": 15
+          },
+          "types": [
+            "multiple-choice"
+          ],
+          "breaks": null,
+          "version": "Published ECO; current certification page confirms length and time",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 330,
+      "preferred3x": 500,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "pgmp",
+      "name": "PgMP",
+      "items": 40,
+      "timedCandidates": 24,
+      "studyOnly": 16,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 170,
+      "planningVariants": [
+        {
+          "code": "PgMP",
+          "count": 170,
+          "minutes": 240,
+          "scored": 150,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/program-management-professional-handbook.pdf",
+          "weights": {
+            "Strategic Program Management": 15,
+            "Program Life Cycle": 44,
+            "Benefits Management": 11,
+            "Stakeholder Management": 16,
+            "Governance": 14
+          },
+          "types": [
+            "multiple-choice"
+          ],
+          "breaks": [],
+          "version": "Handbook revised 2024-03-11; length confirmed on current certification page",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 316,
+      "preferred3x": 486,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "ccsp",
+      "name": "CCSP (August 2026)",
+      "items": 660,
+      "timedCandidates": 72,
+      "studyOnly": 588,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 150,
+      "planningVariants": [
+        {
+          "code": "CCSP",
+          "min": 100,
+          "max": 150,
+          "minutes": 180,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+          "weights": {
+            "Cloud Concepts, Architecture and Design": 17,
+            "Cloud Data Security": 20,
+            "Cloud Platform & Infrastructure Security": 17,
+            "Cloud Application Security": 16,
+            "Cloud Security Operations": 17,
+            "Legal, Risk and Compliance": 13
+          },
+          "version": "Effective August 2026",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
+        }
+      ],
+      "approximateForms": null,
+      "minimum2x": 228,
+      "preferred3x": 378,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "CAT item calibration and stopping rules unavailable; approximation only",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
     {
       "id": "csslp",
       "name": "CSSLP",
@@ -84,6 +229,182 @@
       ]
     },
     {
+      "id": "acp",
+      "name": "PMI-ACP",
+      "items": 40,
+      "timedCandidates": 40,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 120,
+      "planningVariants": [
+        {
+          "code": "PMI-ACP",
+          "count": 120,
+          "minutes": 180,
+          "scored": 100,
+          "unscored": 20,
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf",
+          "weights": {
+            "Mindset": 28,
+            "Leadership": 25,
+            "Product": 19,
+            "Delivery": 28
+          },
+          "types": [
+            "single-response",
+            "multiple-response",
+            "drag-and-drop",
+            "exhibit"
+          ],
+          "breaks": [
+            {
+              "after": 60,
+              "minutes": 10,
+              "lockPrevious": true
+            }
+          ],
+          "version": "March 2026 outline",
+          "verified": "2026-12-08",
+          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 200,
+      "preferred3x": 320,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "verify supported item types, exhibits, scoring and section rules",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "gsec",
+      "name": "GSEC",
+      "items": 10,
+      "timedCandidates": 10,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 106,
+      "planningVariants": [
+        {
+          "code": "GSEC",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 72,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/security-essentials-gsec",
+          "effective": "2026-04-06",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 202,
+      "preferred3x": 308,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "verify supported item types, exhibits, scoring and section rules",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "gcih",
+      "name": "GCIH",
+      "items": 10,
+      "timedCandidates": 10,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 106,
+      "planningVariants": [
+        {
+          "code": "GCIH",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 69,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-incident-handler-gcih",
+          "effective": "2025-05-10",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 202,
+      "preferred3x": 308,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "verify supported item types, exhibits, scoring and section rules",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "gcia",
+      "name": "GCIA",
+      "items": 10,
+      "timedCandidates": 10,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 106,
+      "planningVariants": [
+        {
+          "code": "GCIA",
+          "count": 106,
+          "minutes": 240,
+          "passPercent": 67,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia",
+          "effective": "2023-01-21",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 202,
+      "preferred3x": 308,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
+        "no independently reviewed distinct families recorded",
+        "verify supported item types, exhibits, scoring and section rules",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
       "id": "sscp",
       "name": "SSCP",
       "items": 68,
@@ -100,10 +421,24 @@
           "minutes": 120,
           "adaptive": true,
           "types": [
-            "multiple choice",
-            "advanced item types"
+            "single-response",
+            "advanced-item"
           ],
-          "source": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline"
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+          "weights": {
+            "Security Concepts and Practices": 16,
+            "Access Controls": 15,
+            "Risk Identification, Monitoring and Analysis": 15,
+            "Incident Response and Recovery": 14,
+            "Cryptography": 9,
+            "Network and Communications Security": 16,
+            "Systems and Application Security": 15
+          },
+          "version": "Effective October 2025",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
         }
       ],
       "approximateForms": null,
@@ -236,6 +571,46 @@
       "estimated3x": false,
       "replicaReady": false,
       "gaps": [
+        "no independently reviewed distinct families recorded",
+        "verify supported item types, exhibits, scoring and section rules",
+        "empirical difficulty calibration and independent mixed-format form review outstanding"
+      ]
+    },
+    {
+      "id": "gcfa",
+      "name": "GCFA",
+      "items": 10,
+      "timedCandidates": 10,
+      "studyOnly": 0,
+      "reviewedDistinctFamilies": 0,
+      "configuredLength": null,
+      "planningLength": 82,
+      "planningVariants": [
+        {
+          "code": "GCFA",
+          "count": 82,
+          "minutes": 180,
+          "passPercent": 71,
+          "types": [
+            "knowledge-response",
+            "CyberLive"
+          ],
+          "source": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa",
+          "effective": "2023-03-18",
+          "verified": "2026-12-08",
+          "note": "Published format is subject to candidate-specific version. CyberLive task mix and scoring undisclosed; require isolated executable tasks."
+        }
+      ],
+      "approximateForms": 0,
+      "minimum2x": 154,
+      "preferred3x": 236,
+      "domainGap2x": null,
+      "domainGap3x": null,
+      "estimated2x": false,
+      "estimated3x": false,
+      "replicaReady": false,
+      "gaps": [
+        "verify/map domain quotas; use official syllabus where weights undisclosed",
         "no independently reviewed distinct families recorded",
         "verify supported item types, exhibits, scoring and section rules",
         "empirical difficulty calibration and independent mixed-format form review outstanding"
@@ -688,46 +1063,45 @@
       "studyOnly": 0,
       "reviewedDistinctFamilies": 0,
       "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
+      "planningLength": 150,
+      "planningVariants": [
+        {
+          "code": "CISSP",
+          "min": 100,
+          "max": 150,
+          "minutes": 180,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+          "weights": {
+            "Security and Risk Management": 16,
+            "Asset Security": 10,
+            "Security Architecture and Engineering": 13,
+            "Communication and Network Security": 13,
+            "Identity and Access Management (IAM)": 13,
+            "Security Assessment and Testing": 12,
+            "Security Operations": 13,
+            "Software Development Security": 10
+          },
+          "version": "Current before April 2027 revision",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
+        }
+      ],
       "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
+      "minimum2x": 0,
+      "preferred3x": 0,
       "domainGap2x": null,
       "domainGap3x": null,
       "estimated2x": false,
       "estimated3x": false,
       "replicaReady": false,
       "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "CAT item calibration and stopping rules unavailable; approximation only",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "ccsp",
-      "name": "CCSP (August 2026)",
-      "items": 660,
-      "timedCandidates": 72,
-      "studyOnly": 588,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
         "verify/map domain quotas; use official syllabus where weights undisclosed",
         "no independently reviewed distinct families recorded",
         "CAT item calibration and stopping rules unavailable; approximation only",
@@ -1008,85 +1382,6 @@
       ]
     },
     {
-      "id": "acp",
-      "name": "PMI-ACP",
-      "items": 40,
-      "timedCandidates": 40,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "verify supported item types, exhibits, scoring and section rules",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "pgmp",
-      "name": "PgMP",
-      "items": 40,
-      "timedCandidates": 24,
-      "studyOnly": 16,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "pfmp",
-      "name": "PfMP",
-      "items": 10,
-      "timedCandidates": 10,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
       "id": "cc",
       "name": "Certified in Cybersecurity (CC)",
       "items": 559,
@@ -1094,129 +1389,45 @@
       "studyOnly": 0,
       "reviewedDistinctFamilies": 0,
       "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
+      "planningLength": 125,
+      "planningVariants": [
+        {
+          "code": "CC",
+          "min": 100,
+          "max": 125,
+          "minutes": 120,
+          "adaptive": true,
+          "types": [
+            "single-response",
+            "advanced-item"
+          ],
+          "scaledPass": 700,
+          "scaledMaximum": 1000,
+          "source": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+          "weights": {
+            "Security Principles": 24,
+            "Security Governance": 17.3,
+            "Identity And Access Management (IAM) Concepts": 20,
+            "Networking and Cloud Security Concepts": 21.3,
+            "Security Operations and Incident Response": 17.3
+          },
+          "version": "Effective September 2026; published rounded weights sum to 99.9",
+          "verified": "2026-12-08",
+          "note": "Published CAT range; maximum-length inventory target only. No vendor adaptive calibration."
+        }
+      ],
       "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
+      "minimum2x": 0,
+      "preferred3x": 0,
       "domainGap2x": null,
       "domainGap3x": null,
       "estimated2x": false,
       "estimated3x": false,
       "replicaReady": false,
       "gaps": [
-        "verify official length/range",
         "verify/map domain quotas; use official syllabus where weights undisclosed",
         "no independently reviewed distinct families recorded",
         "CAT item calibration and stopping rules unavailable; approximation only",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "gsec",
-      "name": "GSEC",
-      "items": 10,
-      "timedCandidates": 10,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "verify supported item types, exhibits, scoring and section rules",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "gcih",
-      "name": "GCIH",
-      "items": 10,
-      "timedCandidates": 10,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "verify supported item types, exhibits, scoring and section rules",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "gcfa",
-      "name": "GCFA",
-      "items": 10,
-      "timedCandidates": 10,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "verify supported item types, exhibits, scoring and section rules",
-        "empirical difficulty calibration and independent mixed-format form review outstanding"
-      ]
-    },
-    {
-      "id": "gcia",
-      "name": "GCIA",
-      "items": 10,
-      "timedCandidates": 10,
-      "studyOnly": 0,
-      "reviewedDistinctFamilies": 0,
-      "configuredLength": null,
-      "planningLength": null,
-      "planningVariants": [],
-      "approximateForms": null,
-      "minimum2x": null,
-      "preferred3x": null,
-      "domainGap2x": null,
-      "domainGap3x": null,
-      "estimated2x": false,
-      "estimated3x": false,
-      "replicaReady": false,
-      "gaps": [
-        "verify official length/range",
-        "verify official current format",
-        "verify/map domain quotas; use official syllabus where weights undisclosed",
-        "no independently reviewed distinct families recorded",
-        "verify supported item types, exhibits, scoring and section rules",
         "empirical difficulty calibration and independent mixed-format form review outstanding"
       ]
     },
