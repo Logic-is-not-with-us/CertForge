@@ -227,3 +227,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V23A original management practice and publisher workbook
 
 76 CISA/PMP study-only drafts from Musa Toktas (CC BY 4.0); 44 grouped PgMP publisher workbook records (Packt, MIT, 2022) preserved as inert review-only data. No inferred keys or current-version claims for workbook. See imports/V23A-MANIFEST.json.
+
+## V24A interactive PBQ study
+
+209 complete previously preserved CySA+/PenTest+/Linux+ scenarios by Rizwan Virani, CC BY-NC-SA 4.0, converted to field-specific matching without mixing choice sets. One scenario = one item, with 697 answer fields and source explanations. Study only, not official scoring or validated timed forms. See imports/V24A-MANIFEST.json and V17D review files.
