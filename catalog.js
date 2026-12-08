@@ -743,7 +743,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",
@@ -1207,13 +1207,38 @@ window.CATALOG = [
     "provider": "Microsoft",
     "category": "Infrastructure",
     "count": null,
-    "minutes": null,
+    "minutes": 100,
     "pass": null,
     "source": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
     "format": "mixed",
     "practice": "https://aiskillsnavigator.microsoft.com/en-us/credentials/cert-57e330bf940c3190307c3cf3ac748b36ab3f679ffbaf34ba8b4d121fe28d5c3f",
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
-    "practiceKind": "Official current practice assessment (free, sign-in)"
+    "note": "Official 100-minute assessment, may include interactive components; exact question count not disclosed. New licensed study drafts pending item-level review. No fixed-length official mock or scaled scoring claim.",
+    "practiceKind": "Official current practice assessment (free, sign-in)",
+    "formatVerified": "2026-12-08",
+    "blueprintSource": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/md-102",
+    "versionNote": "English skills measured October 27, 2026; official 100-minute assessment. Exact item count not disclosed.",
+    "weightRanges": {
+      "Prepare infrastructure for devices": [
+        20,
+        25
+      ],
+      "Manage and maintain devices": [
+        25,
+        30
+      ],
+      "Protect devices": [
+        15,
+        20
+      ],
+      "Manage and secure applications": [
+        15,
+        20
+      ],
+      "Optimize endpoint operations by using automation, monitoring, and reporting": [
+        10,
+        15
+      ]
+    }
   },
   {
     "id": "ms102",

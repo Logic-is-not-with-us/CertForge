@@ -1,0 +1,464 @@
+{
+  "track": "md102",
+  "items": [
+    {
+      "sourceId": "Q1.07",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/01-prepare-infrastructure-questions.md#q107",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "1.2.1"
+      ],
+      "domain": "Prepare infrastructure for devices",
+      "sourceMarkdown": "*Yes/No series*\n\nYou block personally owned Windows devices with a device platform restriction. For each statement, select **Yes** if the enrollment succeeds.\n\n1. A device deployed with Windows Autopilot user-driven mode enrolls.\n2. A user joins a new laptop through OOBE without Autopilot, and the laptop's serial isn't in corporate identifiers.\n3. A hybrid joined device enrolls through the Group Policy automatic enrollment setting.\n\n**Objective:** 1.2.1\n\n<details>\n<summary>Answer</summary>\n\n1. **Yes** - Autopilot devices are corporate.\n2. **No** - it's treated as personal unless a corporate identifier (manufacturer, model, serial) exists.\n3. **Yes** - GPO auto-enrollment of hybrid joined devices is considered corporate.\n\n</details>",
+      "reason": "Unsupported yes/no series or answer notation; review required"
+    },
+    {
+      "sourceId": "Q1.14",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/01-prepare-infrastructure-questions.md#q114",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "1.2.5"
+      ],
+      "domain": "Prepare infrastructure for devices",
+      "sourceMarkdown": "You need corporate iPads to enroll automatically, be supervised, and prevent users from removing the management profile. Which two components are required? Each correct answer presents part of the solution.\n\n- A. An ADE (enrollment program) token from Apple Business Manager\n- B. An enrollment profile with **Locked enrollment** set to Yes\n- C. A web based device enrollment profile\n- D. A Managed Google Play binding\n- E. An account driven user enrollment profile\n\n**Objective:** 1.2.5\n\n<details>\n<summary>Answer</summary>\n\n**A and B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q1.17",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/01-prepare-infrastructure-questions.md#q117",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "1.3.2"
+      ],
+      "domain": "Prepare infrastructure for devices",
+      "sourceMarkdown": "You want every Windows device in the **London-Devices** group to be tagged automatically with the **London** scope tag. What should you do?\n\n- A. Add the London scope tag to each device manually.\n- B. Assign the London scope tag to the London-Devices group in the scope tag's Assignments.\n- C. Use an assignment filter.\n- D. Create a dynamic user group.\n\n**Objective:** 1.3.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q1.21",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/01-prepare-infrastructure-questions.md#q121",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "1.3.4",
+        "1.3.5"
+      ],
+      "domain": "Prepare infrastructure for devices",
+      "sourceMarkdown": "Devices with no compliance policy assigned are currently allowed through a Conditional Access policy that requires compliant devices. You need to block them. What should you change?\n\n- A. The compliance status validity period\n- B. *Mark devices with no compliance policy assigned as* \u2192 Not compliant\n- C. Enhanced jailbreak detection\n- D. The CA policy to require hybrid join\n\n**Objective:** 1.3.4, 1.3.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.04",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q204",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.1.2"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "A retail company needs lobby kiosks to be deployed without any user signing in. Devices have TPM 2.0 and a wired network. Which Autopilot mode should you use?\n\n- A. User-driven\n- B. Pre-provisioning\n- C. Self-deploying\n- D. Existing devices\n\n**Objective:** 2.1.2\n\n<details>\n<summary>Answer</summary>\n\n**C.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.06",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q206",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.1.2",
+        "2.1.3"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "*Yes/No series.* You configure Autopilot devices to be Microsoft Entra hybrid joined.\n\n1. You can use self-deploying mode.\n2. The device name template in the Autopilot profile determines the computer name.\n3. You need the Intune Connector for Active Directory.\n\n**Objective:** 2.1.2, 2.1.3\n\n<details>\n<summary>Answer</summary>\n\n1. **No** - self-deploying is Entra join only.\n2. **No** - hybrid devices get names from the **Domain Join** profile's prefix.\n3. **Yes**.\n\n</details>",
+      "reason": "Unsupported yes/no series or answer notation; review required"
+    },
+    {
+      "sourceId": "Q2.09",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q209",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.1.4"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "Which component displays your company logo on the Autopilot sign-in page?\n\n- A. Intune Company Portal customization\n- B. Microsoft Entra company branding\n- C. The Autopilot deployment profile\n- D. The Enrollment Status Page\n\n**Objective:** 2.1.4\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.12",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q212",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.1.6"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "You need to upgrade Windows 10 devices to Windows 11, version 25H2 over two weeks with automatic batching. Which policy should you create?\n\n- A. Update ring with a feature update deferral of 14 days\n- B. Feature update policy with **Make update available gradually**\n- C. Expedited quality update policy\n- D. Edition upgrade profile\n\n**Objective:** 2.1.6\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.15",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q215",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.1.7"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "You want Cloud PC users to roll back their own Cloud PC to an earlier state. What should you configure?\n\n- A. A provisioning policy\n- B. A user settings policy with point-in-time restore and user-initiated restore\n- C. Windows Backup for Organizations\n- D. An Autopilot Reset\n\n**Objective:** 2.1.7\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.20",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q220",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.2"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "Warehouse Android devices are enrolled as **dedicated**. They must show only three apps and prevent users from leaving the launcher. What should you configure?\n\n- A. App protection policy\n- B. Device restrictions profile with multi-app kiosk mode (Managed Home Screen)\n- C. OEMConfig for Samsung\n- D. Personally owned work profile restrictions\n\n**Objective:** 2.2.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.21",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q221",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.3"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "An iOS restriction that blocks AirDrop applies to company iPads but not to employees' personal iPhones enrolled with the Company Portal. Why?\n\n- A. The APNs certificate expired.\n- B. The setting requires supervised devices.\n- C. Personal devices need an app protection policy.\n- D. The profile must be assigned to device groups.\n\n**Objective:** 2.2.3\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.22",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q222",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.4"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "macOS devices must allow Microsoft Defender Full Disk Access without users approving prompts. Which payload should you deploy?\n\n- A. System extensions\n- B. Privacy Preferences Policy Control (PPPC)\n- C. Platform SSO\n- D. FileVault\n\n**Objective:** 2.2.4\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.23",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q223",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.5"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "You need to configure barcode symbologies on Zebra rugged devices enrolled as Android Enterprise dedicated devices. What should you use?\n\n- A. Custom OMA-URI profile\n- B. OEMConfig profile with the Zebra OEMConfig app\n- C. App configuration policy for Managed Home Screen\n- D. Device restrictions profile\n\n**Objective:** 2.2.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.24",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q224",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.5"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "How should you deploy Microsoft Teams Rooms on Windows devices with Windows Autopilot?\n\n- A. User-driven mode with the room's resource account signing in during OOBE\n- B. Self-deploying mode, with the Teams Rooms resource account assigned to the Autopilot device for autologon\n- C. Pre-provisioning with hybrid join\n- D. Autopilot device preparation assigned to the resource account\n\n**Objective:** 2.2.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.25",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q225",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.2.6"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "A configuration profile is assigned to **All devices**. You need to prevent it from applying to devices whose name starts with `MTR-`, without creating new groups. What should you do?\n\n- A. Add an exclusion group.\n- B. Add an assignment filter in **Exclude** mode with `(device.deviceName -startsWith \"MTR-\")`.\n- C. Create a scope tag.\n- D. Use a device category.\n\n**Objective:** 2.2.6\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.30",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q230",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.3.3"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "Help desk operators must be able to respond to UAC prompts during remote sessions with Microsoft Entra-authenticated users, and sessions must be reported. What should you configure?\n\n- A. Quick Assist\n- B. Remote Help with the Elevation permission in the help desk role\n- C. Remote Desktop with LAPS\n- D. Windows 365 Frontline\n\n**Objective:** 2.3.3\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.33",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q233",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.3.6"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "After a driver update, several laptops of one model show frequent stop errors. You want Intune to highlight the common factor automatically. What should you use?\n\n- A. Endpoint analytics startup performance\n- B. Advanced Analytics anomalies (device correlation groups)\n- C. The device compliance report\n- D. Windows Update for Business reports\n\n**Objective:** 2.3.6\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.34",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q234",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.4.1"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "A contractor's personal Android phone has a work profile. The contract ends. You must remove corporate data without affecting personal photos. Which action should you use?\n\n- A. Wipe\n- B. Retire\n- C. Delete\n- D. Autopilot Reset\n\n**Objective:** 2.4.1\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.35",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q235",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.4.2"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "You need to rename 450 Windows devices with a naming template. What should you use?\n\n- A. Bulk device actions in the portal, in one run\n- B. Bulk device actions in several runs of up to 100 devices, or Microsoft Graph\n- C. The Autopilot device name template\n- D. A configuration profile\n\n**Objective:** 2.4.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.36",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q236",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.4.3"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "Compliance reports show many devices with outdated antivirus security intelligence after a network outage. What's the fastest way to fix it?\n\n- A. Change the update ring deferrals.\n- B. Run the **Update Windows Defender security intelligence** action in bulk.\n- C. Reinstall Microsoft Defender.\n- D. Create a new antivirus policy.\n\n**Objective:** 2.4.3\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q2.40",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/02-manage-maintain-devices-questions.md#q240",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "2.4.7"
+      ],
+      "domain": "Manage and maintain devices",
+      "sourceMarkdown": "A user reports that three different apps failed to install across her laptop and phone. You want one view of everything assigned to her and its status. Where should you look?\n\n- A. Devices > Monitor > Device actions\n- B. Troubleshooting + support > Troubleshoot (select the user)\n- C. Collect diagnostics on the laptop\n- D. Reports > Endpoint analytics\n\n**Objective:** 2.4.7\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.05",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q305",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.2"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "The encryption report shows several devices as *Not encrypted* with the status detail *WinRE not configured*. What should you do?\n\n- A. Increase the key size to XTS-AES 256.\n- B. Enable the Windows Recovery Environment on the devices (for example, `reagentc /enable`).\n- C. Assign a FileVault policy.\n- D. Disable the TPM requirement.\n\n**Objective:** 3.1.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.06",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q306",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.3"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "On public networks, only firewall rules defined in Intune may apply. Local rules created by applications must be ignored. What should you configure?\n\n- A. Default inbound action = Block (Public)\n- B. Allow Local Policy Merge = False (Public)\n- C. Disable Stealth Mode = True\n- D. A firewall rules policy blocking all apps\n\n**Objective:** 3.1.3\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.09",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q309",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.4"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "Users must be prevented from copying data to unapproved USB drives. An approved encrypted USB model must remain writable. What should you configure?\n\n- A. ASR rule *Block untrusted and unsigned processes that run from USB*\n- B. **Device Control** policy with an allow rule for the approved device and a deny-write rule for other removable storage\n- C. BitLocker To Go\n- D. App Control for Business\n\n**Objective:** 3.1.4\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.11",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q311",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.5"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "You want Microsoft's recommended Windows hardening with the least configuration effort, and later adopt new recommendations when Microsoft updates them. What should you use?\n\n- A. Settings catalog policy built manually\n- B. Security baseline for Windows, updated to new versions as released\n- C. Group Policy analytics\n- D. Compliance policy\n\n**Objective:** 3.1.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.12",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q312",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.5"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "After you assign the Windows security baseline, BitLocker settings show **Conflict** on devices that also receive your endpoint security disk encryption policy. The security team owns BitLocker. What should you do?\n\n- A. Delete the disk encryption policy.\n- B. Set the BitLocker settings in the baseline to Not configured.\n- C. Assign the baseline to user groups.\n- D. Change the baseline version.\n\n**Objective:** 3.1.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.13",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q313",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.6"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "Devices that Defender for Endpoint rates as high risk must lose access to SharePoint Online. Which three components are required? Select three.\n\n- A. Intune\u2013Defender for Endpoint connector enabled on both sides\n- B. Compliance policy with *Require the device to be at or under the machine risk score*\n- C. Conditional Access policy requiring a compliant device\n- D. An app protection policy\n- E. A security baseline\n\n**Objective:** 3.1.6\n\n<details>\n<summary>Answer</summary>\n\n**A, B and C.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.14",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q314",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.6"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "A SOC analyst needs to stop a compromised laptop from communicating on the network while keeping the Defender connection for investigation. Which action should they take?\n\n- A. Intune Wipe\n- B. Defender **Isolate device**\n- C. Intune Retire\n- D. Disable the user in Entra ID\n\n**Objective:** 3.1.6\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.16",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q316",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.7"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "How are iOS devices onboarded to Defender for Endpoint with Intune?\n\n- A. EDR policy for iOS\n- B. Deploy the Microsoft Defender app (with app configuration). Onboarding completes when the user signs in, or via zero-touch on supervised devices\n- C. SCEP certificate profile\n- D. Custom .mobileconfig\n\n**Objective:** 3.1.7\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.17",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q317",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.1.8"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "Only Windows components, Microsoft Store apps, and applications deployed through Intune may run. Which configuration should you use? Select two.\n\n- A. Configure the Intune Management Extension as a **managed installer**\n- B. App Control for Business built-in controls: trust Windows components/Store apps + **trust apps from managed installers**\n- C. AppLocker executable rules\n- D. ASR rule *Block executable files unless they meet a prevalence criterion*\n- E. SmartScreen\n\n**Objective:** 3.1.8\n\n<details>\n<summary>Answer</summary>\n\n**A and B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.19",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q319",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.2.1",
+        "3.2.2"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "You need devices to stay on Windows 11, version 24H2 while you validate 25H2, and still receive monthly security updates. What should you configure?\n\n- A. Update ring with a 365-day feature deferral\n- B. **Feature update policy** targeting 24H2 + update ring for quality updates\n- C. Pause feature updates for 35 days\n- D. Expedited quality update\n\n**Objective:** 3.2.1, 3.2.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.20",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q320",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.2.2"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "A critical zero-day patch was released. Devices in the broad ring have a 7-day quality deferral. You must install the patch within 24 hours. What should you do?\n\n- A. Change the ring deferral to 0 and wait.\n- B. Create an **expedited** quality update policy with a 1-day restart.\n- C. Pause the ring.\n- D. Create a driver update policy.\n\n**Objective:** 3.2.2\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.21",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q321",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.2.3"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "You need Windows, Microsoft 365 Apps, Edge and driver updates managed in coordinated rings with minimal policy maintenance. What should you use?\n\n- A. Individual update ring policies\n- B. **Windows Autopatch groups**\n- C. WSUS\n- D. Configuration Manager\n\n**Objective:** 3.2.3\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    },
+    {
+      "sourceId": "Q3.22",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q322",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.2.3"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "*Yes/No series.* A device is targeted by a quality update policy with Hotpatch = Allow.\n\n1. The device must run Windows 11 24H2 or later Enterprise.\n2. Virtualization-based security must be running.\n3. The device will never restart for updates again.\n\n**Objective:** 3.2.3\n\n<details>\n<summary>Answer</summary>\n\n1. **Yes**.\n2. **Yes**.\n3. **No** - quarterly baselines and some fixes still require a restart.\n\n</details>",
+      "reason": "Unsupported yes/no series or answer notation; review required"
+    },
+    {
+      "sourceId": "Q3.24",
+      "sourceURL": "https://github.com/AzharBhad/MD-102-Microsoft-365-Endpoint-Administrator/blob/940e955af6a1196ef8d8f151ad9684d8e40e55ea/06-Practice-Questions/03-protect-devices-questions.md#q324",
+      "sourceRevision": "940e955af6a1196ef8d8f151ad9684d8e40e55ea",
+      "sourceAuthor": "AzharBhad",
+      "sourceLicense": "MIT",
+      "sourceObjective": [
+        "3.2.5"
+      ],
+      "domain": "Protect devices",
+      "sourceMarkdown": "Zebra scanners enrolled as dedicated devices must be locked to a validated firmware version and updated only during a scheduled window. What should you use?\n\n- A. Device restrictions > System update > Automatic\n- B. **Zebra LifeGuard OTA** FOTA deployment (Intune Plan 2)\n- C. OEMConfig for Samsung\n- D. Compliance minimum patch level\n\n**Objective:** 3.2.5\n\n<details>\n<summary>Answer</summary>\n\n**B.**\n\n</details>",
+      "reason": "Structural review required"
+    }
+  ],
+  "activation": "review only; no runtime count"
+}

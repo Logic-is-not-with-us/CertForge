@@ -527,6 +527,15 @@
         "questions-licensed-v17c-ccnp-1.js",
         "questions-licensed-v17c-pmp-1.js"
       ]
+    },
+    {
+      "id": "V20A",
+      "manifest": "imports/V20A-MANIFEST.json",
+      "staged": 157,
+      "files": [
+        "questions-licensed-v20a-md102-1.js",
+        "questions-licensed-v20a-md102-2.js"
+      ]
     }
   ]
 }

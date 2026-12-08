@@ -207,3 +207,7 @@ See `imports/EXTERNAL-MOCK-SOURCES.json`: 13 PassPup banks with 2733 advertised 
 ## V17D practical acquisition
 
 209 complete CC BY-NC-SA 4.0 multi-field exhibit scenarios (697 fields) retained in standalone review datasets; existing 1,367 V16B MCQs reconciled structurally. No upstream code executed; no runtime activation or extra question count. See imports/V17D-MANIFEST.json. Multi-field renderer and grading require implementation with UI/UX workstream.
+
+## V20A Microsoft targeted intake
+
+157 MD-102 licensed study drafts (AzharBhad, MIT, pinned October 27 outline source); 35 unsupported/structurally unresolved records preserved separately. 18 SC-200 original constructed-response cases with 54 prompts and rubrics retained as review-only (SC200 Azure SOC Academy contributors, MIT). No official items copied. ExamLab rights and public entry routes recorded without claiming access to the bulk dataset. See imports/V20A-MANIFEST.json and V20A-DISCOVERY.json.
