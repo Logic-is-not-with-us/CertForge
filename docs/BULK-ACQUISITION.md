@@ -12,3 +12,7 @@ Target: approximately 10,000 accepted distinct practice items per major release,
 ## Supplemental study tier
 
 Mechanically screened openly licensed material with unresolved version or repetition gaps may be published as explicitly unreviewed supplemental study drafts (`studyOnly:true`). Such items are available in untimed study/review modes only, never in timed practice, full-form counts or blueprint capacity. This is not independent technical approval; the major-release target for accepted mock-exam questions is unchanged. The original quarantine artifact remains unmodified. Source licenses and provenance still apply. Do not publish known wrong or template filler items.
+
+## Noncommercial source license policy (2026-12-08)
+
+Owner confirmed CertForge is free and noncommercial. CC BY-NC 4.0 content may be admitted with explicit content-level attribution, upstream terms, adaptation notice and license URL. Do not relicense such content as MIT or use it commercially without permission. License eligibility is separate from exam version and technical correctness. PassPup question pages are explicitly covered by its terms; source hashes, record counts and exclusions are reconciled. Current-version banks are draft timed-practice candidates, not official or independently validated items. Undated or insufficiently checked banks are study-only.
