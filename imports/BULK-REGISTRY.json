@@ -568,6 +568,22 @@
         "questions-licensed-v24a-pentest-4.js",
         "questions-licensed-v24a-linuxplus-1.js"
       ]
+    },
+    {
+      "id": "V25A",
+      "manifest": "imports/V25A-MANIFEST.json",
+      "staged": 693,
+      "files": [
+        "questions-licensed-v25a-sscp-1.js",
+        "questions-licensed-v25a-sscp-2.js",
+        "questions-licensed-v25a-sscp-3.js",
+        "questions-licensed-v25a-sscp-4.js",
+        "questions-licensed-v25a-sscp-5.js",
+        "questions-licensed-v25a-sscp-6.js",
+        "questions-licensed-v25a-ccsp-1.js",
+        "questions-licensed-v25a-ccsp-2.js",
+        "questions-licensed-v25a-ccsp-3.js"
+      ]
     }
   ]
 }

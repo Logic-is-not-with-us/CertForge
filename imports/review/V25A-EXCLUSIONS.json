@@ -1,0 +1,302 @@
+[
+  {
+    "track": "sscp",
+    "sourceId": "3",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "5",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "6",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "16",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "30",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "31",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "32",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "38",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "41",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "47",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "48",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "54",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "55",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "56",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "57",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "82",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "86",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "87",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "88",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "89",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "128",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "131",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "133",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "134",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "135",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "136",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "140",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "169",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "176",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "179",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "181",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "194",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "195",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "292",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "302",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "303",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "304",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "428",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "429",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "430",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "431",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "434",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "sscp",
+    "sourceId": "445",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "2",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "3",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "5",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "8",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "28",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "46",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "52",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "109",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "135",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "141",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "153",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "156",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "157",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "181",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "222",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "224",
+    "reason": "repeated option set"
+  },
+  {
+    "track": "ccsp",
+    "sourceId": "230",
+    "reason": "repeated option set"
+  }
+]

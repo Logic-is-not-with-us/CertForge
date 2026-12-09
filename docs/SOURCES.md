@@ -231,3 +231,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V24A interactive PBQ study
 
 209 complete previously preserved CySA+/PenTest+/Linux+ scenarios by Rizwan Virani, CC BY-NC-SA 4.0, converted to field-specific matching without mixing choice sets. One scenario = one item, with 697 answer fields and source explanations. Study only, not official scoring or validated timed forms. See imports/V24A-MANIFEST.json and V17D review files.
+
+## V25A licensed ISC2 supplemental depth
+
+693 structurally valid, deduplicated SSCP and CCSP questions from Lawrence Peseckis (MIT), with original upstream AI-generation disclosure retained. Current official domain headings mapped by number, not independently validated against detailed objectives. Study-only, excluded from timed exam capacity. See imports/V25A-MANIFEST.json.

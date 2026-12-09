@@ -1,0 +1,90 @@
+{
+  "batch": "V25A",
+  "baseline": 24900,
+  "staged": 693,
+  "files": [
+    "questions-licensed-v25a-sscp-1.js",
+    "questions-licensed-v25a-sscp-2.js",
+    "questions-licensed-v25a-sscp-3.js",
+    "questions-licensed-v25a-sscp-4.js",
+    "questions-licensed-v25a-sscp-5.js",
+    "questions-licensed-v25a-sscp-6.js",
+    "questions-licensed-v25a-ccsp-1.js",
+    "questions-licensed-v25a-ccsp-2.js",
+    "questions-licensed-v25a-ccsp-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "sscp",
+      "baseline": 68,
+      "raw": 500,
+      "accepted": 457,
+      "repeated option set": 43,
+      "domainCounts": {
+        "Security Concepts and Practices": 71,
+        "Access Controls": 65,
+        "Risk Identification, Monitoring and Analysis": 70,
+        "Incident Response and Recovery": 63,
+        "Cryptography": 44,
+        "Network and Communications Security": 69,
+        "Systems and Application Security": 75
+      },
+      "sourceDomains": {
+        "1: Security Operations and Administration": 80,
+        "2: Access Controls": 75,
+        "3: Risk Identification, Monitoring, and Analysis": 75,
+        "4: Incident Response and Recovery": 70,
+        "5: Cryptography": 45,
+        "6: Network and Communications Security": 80,
+        "7: Systems and Application Security": 75
+      },
+      "currentOfficialWeights": {
+        "Security Concepts and Practices": 16,
+        "Access Controls": 15,
+        "Risk Identification, Monitoring and Analysis": 15,
+        "Incident Response and Recovery": 14,
+        "Cryptography": 9,
+        "Network and Communications Security": 16,
+        "Systems and Application Security": 15
+      },
+      "officialOutline": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+      "maxExamItems": 125
+    },
+    {
+      "track": "ccsp",
+      "baseline": 660,
+      "raw": 253,
+      "accepted": 236,
+      "repeated option set": 17,
+      "domainCounts": {
+        "Cloud Concepts, Architecture and Design": 37,
+        "Cloud Data Security": 55,
+        "Cloud Platform & Infrastructure Security": 38,
+        "Cloud Application Security": 34,
+        "Cloud Security Operations": 39,
+        "Legal, Risk and Compliance": 33
+      },
+      "sourceDomains": {
+        "1: Cloud Concepts, Architecture & Design": 42,
+        "2: Cloud Data Security": 57,
+        "3: Cloud Platform & Infrastructure Security": 40,
+        "4: Cloud Application Security": 38,
+        "5: Cloud Security Operations": 40,
+        "6: Legal, Risk & Compliance": 36
+      },
+      "currentOfficialWeights": {
+        "Cloud Concepts, Architecture and Design": 17,
+        "Cloud Data Security": 20,
+        "Cloud Platform & Infrastructure Security": 17,
+        "Cloud Application Security": 16,
+        "Cloud Security Operations": 17,
+        "Legal, Risk and Compliance": 13
+      },
+      "officialOutline": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+      "maxExamItems": 150
+    }
+  ],
+  "sourceGeneration": "AI-generated, independently unreviewed",
+  "activation": "study-only; not counted as timed candidates or disjoint replica forms",
+  "rejected": 60
+}
