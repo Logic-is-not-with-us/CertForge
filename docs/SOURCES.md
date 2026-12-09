@@ -247,3 +247,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V26A CSSLP and ISSMP original practice drafts
 
 200 original AI-assisted questions, 100 per certification, distributed exactly in proportion to the publicly published domain weights. References: official ISC2 outlines, NIST SP 800-218 and SP 800-37 Rev. 2. No third-party questions copied. Study-only pending independent review; advanced item types and official difficulty not yet calibrated. See imports/V26A-MANIFEST.json and imports/authored/V26A-*.json.
+
+## V26B CGRC original practice drafts
+
+100 original AI-assisted CGRC questions, distributed exactly in proportion to the publicly published domain weights. References: official ISC2 CGRC outline, NIST RMF, FIPS 199, SP 800-53 and SP 800-53A. No third-party questions copied. Study-only pending independent review; advanced item types and official difficulty not yet calibrated. See imports/V26B-MANIFEST.json and imports/authored/V26B-*.json.

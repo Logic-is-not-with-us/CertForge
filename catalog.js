@@ -726,8 +726,18 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cgrc",
     "format": "mixed",
     "practice": null,
-    "note": "125 items, including advanced item types; original short diagnostic only.",
-    "formatVerified": "2026-12-07"
+    "note": "125 items, 180 minutes; official multiple-choice and advanced item formats. Additional original drafts are study-only; no full replica yet validated.",
+    "formatVerified": "2026-12-09",
+    "weights": {
+      "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+      "Scope of the System": 10,
+      "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+      "Implementation of Security and Privacy Controls": 17,
+      "Assessment/Audit of Security and Privacy Controls": 16,
+      "System Compliance": 14,
+      "Compliance Maintenance": 13
+    },
+    "blueprintSource": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
   },
   {
     "id": "sscp",
