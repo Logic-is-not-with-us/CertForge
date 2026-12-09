@@ -1,0 +1,63 @@
+name: V36A import pinned CISSP source records
+on:
+  push:
+    branches: [release/v36-cissp-source]
+    paths: ['.github/workflows/v36a-cissp.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v36-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v36-cissp-source
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Merge validated prior acquisition when available
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge --no-edit origin/main
+          git fetch origin refs/heads/release/v35-comptia-exhibits:refs/remotes/origin/release/v35-comptia-exhibits
+          if git cat-file -e origin/release/v35-comptia-exhibits:imports/V35A-MANIFEST.json 2>/dev/null; then
+            git merge --no-edit origin/release/v35-comptia-exhibits
+          fi
+      - run: npm install --no-save he@1.2.0
+      - run: node --check scripts/import-v36a-cissp.cjs
+      - name: Normalize and deduplicate 800 verified source records
+        run: node scripts/import-v36a-cissp.cjs
+      - name: Reconcile all runtime records and study-only status
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v36a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V36A-depth.json
+          node -e "const c=require('./v36a-coverage.json'),m=require('./imports/V36A-MANIFEST.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V36A_RUNTIME',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v36a-cissp
+          path: |
+            imports/V36A-MANIFEST.json
+            imports/review/V36A-EXCLUSIONS.json
+            questions-licensed-v36a-*.js
+            docs/acquisition/V36A-depth.json
+            v36a-coverage.json
+      - name: Publish validated candidate branch
+        run: |
+          git add index.html docs/SOURCES.md imports/BULK-REGISTRY.json imports/V36A-MANIFEST.json imports/review/V36A-EXCLUSIONS.json questions-licensed-v36a-*.js docs/acquisition/V36A-depth.json
+          git commit -m "V36A: integrate screened CISSP source bank"
+          git push origin HEAD:refs/heads/release/v36-cissp-source
