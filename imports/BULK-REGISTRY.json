@@ -826,6 +826,28 @@
         "questions-licensed-v38a-pmp-2.js",
         "questions-licensed-v38a-pmp-3.js"
       ]
+    },
+    {
+      "id": "V39A",
+      "manifest": "imports/V39A-MANIFEST.json",
+      "staged": 1389,
+      "files": [
+        "questions-licensed-v39a-securityx-1.js",
+        "questions-licensed-v39a-securityx-2.js",
+        "questions-licensed-v39a-securityx-3.js",
+        "questions-licensed-v39a-az305-1.js",
+        "questions-licensed-v39a-az305-2.js",
+        "questions-licensed-v39a-az305-3.js",
+        "questions-licensed-v39a-network-1.js",
+        "questions-licensed-v39a-network-2.js",
+        "questions-licensed-v39a-network-3.js",
+        "questions-licensed-v39a-gcpeng-1.js",
+        "questions-licensed-v39a-gcpeng-2.js",
+        "questions-licensed-v39a-gcpeng-3.js",
+        "questions-licensed-v39a-cka-1.js",
+        "questions-licensed-v39a-cka-2.js",
+        "questions-licensed-v39a-cka-3.js"
+      ]
     }
   ]
 }
