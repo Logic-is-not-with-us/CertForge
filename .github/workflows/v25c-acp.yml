@@ -1,0 +1,127 @@
+name: V25C licensed PMI-ACP supplemental acquisition
+on:
+  push:
+    branches: [release/v25-depth]
+    paths: ['.github/workflows/v25c-acp.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v25-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Screen source and preserve GPL question data
+        run: |
+          python - <<'PY'
+          import collections,hashlib,json,pathlib,re,subprocess,unicodedata,urllib.request
+          P=pathlib.Path
+          repo="masteramuk/mock-pmiagile";rev="16af37681456e9284ebd54eab22850958b5c6dcb"
+          def fetch(path):
+              u=f"https://raw.githubusercontent.com/{repo}/{rev}/{path}"
+              with urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"CertForge licensed practice acquisition"}),timeout=45) as f:b=f.read(4_000_001)
+              assert len(b)<=4_000_000;return b
+          def write(p,d):P(p).write_text(json.dumps(d,ensure_ascii=True,indent=2)+"\n",encoding="utf8")
+          def norm(s):return re.sub(r"\W+"," ",unicodedata.normalize("NFKC",s).casefold()).strip()
+          def sig(o):return tuple(sorted(map(norm,o)))
+          def shingle(s):
+              t=norm(s).split();return set(zip(t,t[1:],t[2:]))
+          def patch(p,old,new):
+              p=P(p);s=p.read_text();assert s.count(old)==1,(str(p),old[:80],s.count(old));p.write_text(s.replace(old,new),encoding="utf8")
+          readme=fetch("README.md").decode();how=fetch("HOWTORUN.md").decode();license=fetch("LICENSE").decode()
+          assert "Copyright (c) 2026 Haszeli Ahmad" in readme and "GNU General Public License v3.0" in readme and "associated question dataset were developed using Artificial Intelligence" in how and "not been fully verified" in how and "GNU GENERAL PUBLIC LICENSE" in license
+          source=fetch("data/clean/questions-list.json");records=json.loads(source);assert len(records)==625
+          notice="docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt";P(notice).write_text(license,encoding="utf8")
+          folder=P("docs/source-data/v25c-pmi-acp");assert not folder.exists();folder.mkdir(parents=True)
+          (folder/"questions-list.json").write_bytes(source)
+          (folder/"UPSTREAM-README.txt").write_text(readme,encoding="utf8")
+          (folder/"UPSTREAM-HOWTORUN.txt").write_text(how,encoding="utf8")
+          (folder/"NOTICE.txt").write_text("Copyright (c) 2026 Haszeli Ahmad. Source: https://github.com/"+repo+"/tree/"+rev+"\nQuestion dataset licensed GPL-3.0-only. The independently distributed source data and CertForge's adapted question data remain GPL-3.0-only. Original source and full license included. Transformations: whitespace cleanup, duplicate filtering, ID prefix, answer letter to option text, provenance and study-only metadata. Source explicitly AI-generated and not independently validated. No upstream application code imported. Not official PMI material.\n",encoding="utf8")
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify(box.window.BANKS));"""
+          banks=json.loads(subprocess.check_output(["node","-e",js],text=True));baseline=sum(map(len,banks.values()));assert baseline==25693 and len(banks)==74
+          seen={norm(q["question"]) for a in banks.values() for q in a};opts={sig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list)}
+          similar=[(q["id"],shingle(q["question"])) for q in banks["acp"]]
+          old_domains={"Agile Principles and Mindset","Value-Driven Delivery","Stakeholder Engagement","Team Performance","Adaptive Planning","Problem Detection and Resolution","Continuous Improvement"}
+          stats=collections.Counter();domains=collections.Counter();difficulty=collections.Counter();rejected=[];rows=[];ids=set()
+          url=f"https://github.com/{repo}/blob/{rev}/data/clean/questions-list.json"
+          for q in records:
+              stats["raw"]+=1;sid=str(q.get("id"));stem=str(q.get("question","")).strip();o=q.get("options");answer=q.get("answer");e=str(q.get("explanation","")).strip();domain=q.get("domain");reason=None;near=None
+              if sid in ids:reason="duplicate source ID"
+              elif not(isinstance(o,list) and 3<=len(o)<=8 and all(isinstance(x,str) and x.strip() for x in o) and len(set(map(norm,o)))==len(o) and isinstance(answer,str) and len(answer)==1 and answer in "ABCDEFGH"[:len(o)] and len(stem)>25 and len(e)>35):reason="invalid structure"
+              elif norm(stem) in seen:reason="duplicate stem"
+              elif sig(o) in opts:reason="repeated option set"
+              elif re.search(r"\b(?:actual exam question|exam dump|recalled exam question)\b",stem,re.I):reason="provenance warning"
+              else:
+                  sh=shingle(stem)
+                  for other,existing in similar:
+                      overlap=len(sh&existing);union=len(sh|existing)
+                      if union and overlap/union>=0.82:reason="near duplicate stem";near=other;break
+              ids.add(sid)
+              if reason:
+                  stats[reason]+=1;rejected.append({"sourceId":sid,"reason":reason,"near":near});continue
+              if not isinstance(domain,str) or not domain.strip():stats["missing domain"]+=1;rejected.append({"sourceId":sid,"reason":"missing domain"});continue
+              itemid="acp-ext-v25c-ahmad-"+hashlib.sha256(sid.encode()).hexdigest()[:16]
+              o=[x.strip() for x in o]
+              item=dict(id=itemid,domain=domain,question=stem,options=o,answer=o[ord(answer)-65],explanation=e,sourceAuthor="Haszeli Ahmad",sourceId=sid,sourceRevision=rev,sourceURL=url,sourceLicense="GPL-3.0-only",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Converted source ID and answer letter, retained old domain and source difficulty, filtered duplicates. Adapted data remains GPL-3.0-only; preferred source preserved under docs/source-data/v25c-pmi-acp.",sourceObjective=domain,sourceDifficulty=q.get("difficulty"),sourceGeneration="Upstream disclosed Gemini-generated questions",origin="licensed practice draft",reviewStatus="external-unreviewed",studyOnly=True,versionStatus="Study only: source uses legacy seven-domain PMI-ACP outline; current four-domain mapping and accuracy pending.",references=[url,"https://www.pmi.org/certifications/agile-acp"])
+              rows.append(item);seen.add(norm(stem));opts.add(sig(o));similar.append((itemid,shingle(stem)));stats["accepted"]+=1;domains[domain]+=1;difficulty[str(q.get("difficulty"))]+=1
+          assert stats["raw"]==sum(v for k,v in stats.items() if k!="raw")
+          assert len(rows)>100
+          files=[];wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          for start in range(0,len(rows),80):
+              file=f"questions-licensed-v25c-acp-{start//80+1}.js";files.append(file)
+              P(file).write_text("/* Copyright (c) 2026 Haszeli Ahmad. Adapted question data GPL-3.0-only; corresponding source docs/source-data/v25c-pmi-acp; see docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt. */\n(function(){const packs="+json.dumps({"acp":rows[start:start+80]},ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+          # Preserve exact license notice, source and generator transformation separately from other question packs.
+          manifest=dict(batch="V25C",baseline=baseline,staged=len(rows),files=files,track="acp",source=repo,revision=rev,sha256=hashlib.sha256(source).hexdigest(),license="GPL-3.0-only",licenseNotice=notice,preferredSource=str(folder/"questions-list.json"),sourceGeneration="AI-generated, upstream disclosed",counts=dict(stats),legacyDomainCounts=dict(domains),sourceDifficulty=dict(difficulty),official={"count":120,"minutes":180,"weights":{"Mindset":28,"Leadership":25,"Product":19,"Delivery":28},"source":"https://www.pmi.org/certifications/agile-acp","verified":"2026-12-09"},activation="Study-only; no current domain mapping or timed eligibility inferred")
+          write("imports/V25C-MANIFEST.json",manifest);write("imports/review/V25C-EXCLUSIONS.json",rejected)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());d["batches"].append(dict(id="V25C",manifest="imports/V25C-MANIFEST.json",staged=len(rows),files=files));write(reg,d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=25c"></script>' for f in files)+anchor),encoding="utf8")
+          for path in ["tests/validate.cjs","tests/bulk-acquisition.cjs"]:
+              p=P(path);s=p.read_text();s2=s.replace("'CC-BY-NC-SA-4.0'].includes(q.sourceLicense)","'CC-BY-NC-SA-4.0','GPL-3.0-only'].includes(q.sourceLicense)").replace("'CC-BY-NC-SA-4.0']);","'CC-BY-NC-SA-4.0','GPL-3.0-only']);")
+              assert s2!=s;p.write_text(s2,encoding="utf8")
+          patch("scripts/build-lazy.cjs","fs.copyFileSync(path.join(root,'docs','SOURCES.md'),path.join(out,'docs','SOURCES.md'));","fs.copyFileSync(path.join(root,'docs','SOURCES.md'),path.join(out,'docs','SOURCES.md'));if(fs.existsSync(path.join(root,'docs','source-data')))fs.cpSync(path.join(root,'docs','source-data'),path.join(out,'docs','source-data'),{recursive:true});")
+          cat=P("catalog.js");d=json.loads(re.sub(r";\s*$","",re.sub(r"^window\.CATALOG\s*=\s*","",cat.read_text())))
+          for p in d:
+              if p["id"]=="acp":
+                  p.update(count=120,minutes=180,weights=manifest["official"]["weights"],blueprintSource=manifest["official"]["source"],formatVerified="2026-12-09",versionNote="Current four-domain exam outline; supplemental legacy-domain source drafts are study-only pending remapping. Full replica not validated.")
+          cat.write_text("window.CATALOG = "+json.dumps(d,ensure_ascii=True,indent=2)+";\n",encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V25C PMI-ACP supplemental study dataset\n\n{len(rows)} structurally screened questions from Haszeli Ahmad, GPL-3.0-only, original upstream Gemini-generation disclosure retained. Source uses older seven-domain classification; no claims of current exam alignment. Adapted question data remains GPL-3.0-only, original preferred source and copyright notice distributed in docs/source-data/v25c-pmi-acp/ and full license in {notice}. No upstream program code incorporated. See imports/V25C-MANIFEST.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Validate question totals, eligibility and optimized artifact
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v25c-coverage.json
+          node -e "const m=require('./imports/V25C-MANIFEST.json'),c=require('./v25c-coverage.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V25C_RECONCILIATION',c.total,c.examEligible)"
+          node scripts/build-lazy.cjs
+          cmp docs/source-data/v25c-pmi-acp/questions-list.json .build/lazy/docs/source-data/v25c-pmi-acp/questions-list.json
+          cmp docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt .build/lazy/docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v25c-acp
+          path: |
+            imports/V25C-MANIFEST.json
+            imports/review/V25C-EXCLUSIONS.json
+            questions-licensed-v25c-*.js
+            v25c-coverage.json
+            docs/source-data/v25c-pmi-acp/
+            docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt
+      - name: Publish validated candidate
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.js index.html tests/validate.cjs tests/bulk-acquisition.cjs scripts/build-lazy.cjs docs/SOURCES.md imports/BULK-REGISTRY.json imports/V25C-MANIFEST.json imports/review/V25C-EXCLUSIONS.json questions-licensed-v25c-*.js docs/source-data/v25c-pmi-acp docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt
+          git commit -m "V25C: add licensed PMI-ACP source drafts with deduplication and corresponding source"
+          git push origin HEAD:refs/heads/release/v25-depth
