@@ -696,6 +696,23 @@
         "questions-licensed-v32a-capm-8.js",
         "questions-licensed-v32a-capm-9.js"
       ]
+    },
+    {
+      "id": "V33A",
+      "manifest": "imports/V33A-MANIFEST.json",
+      "staged": 254,
+      "files": [
+        "questions-licensed-v33a-pfmp-1.js",
+        "questions-licensed-v33a-gcpdev-1.js",
+        "questions-licensed-v33a-gcpnet-1.js",
+        "questions-licensed-v33a-awsdevops-1.js",
+        "questions-licensed-v33a-awsassoc-1.js",
+        "questions-licensed-v33a-awspro-1.js",
+        "questions-licensed-v33a-awssec-1.js",
+        "questions-licensed-v33a-gcpeng-1.js",
+        "questions-licensed-v33a-gcpca-1.js",
+        "questions-licensed-v33a-gcpsec-1.js"
+      ]
     }
   ]
 }
