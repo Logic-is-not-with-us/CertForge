@@ -235,3 +235,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V25A licensed ISC2 supplemental depth
 
 693 structurally valid, deduplicated SSCP and CCSP questions from Lawrence Peseckis (MIT), with original upstream AI-generation disclosure retained. Current official domain headings mapped by number, not independently validated against detailed objectives. Study-only, excluded from timed exam capacity. See imports/V25A-MANIFEST.json.
+
+## V25B PfMP original study questions
+
+100 new CertForge AI-assisted questions based on PMI's public PfMP examination outline, covering all five domains with 25/20/25/15/15 distribution. The questions are independently authored practice drafts, not copied, recalled, or paraphrased from restricted exam banks. They are study-only pending independent review. Official format: 170 questions, 240 minutes. See imports/authored/V25B-pfmp.json and imports/V25B-MANIFEST.json.

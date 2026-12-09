@@ -105,7 +105,7 @@
         "A alone"
       ],
       "answer": "A and C",
-      "explanation": "A+C costs $8m and produces 15 units. B+C costs $7m and produces 14. A+B exceeds the optional budget and omits C.",
+      "explanation": "A+C consumes the $8m remaining after mandatory compliance and produces 15 units of value. B+C violates the A/C dependency; A+B exceeds the available budget. A alone also violates the dependency.",
       "references": [
         "https://www.pmi.org/certifications/portfolio-management-pfmp"
       ],

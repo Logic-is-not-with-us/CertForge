@@ -636,13 +636,22 @@ window.CATALOG = [
     "name": "PfMP",
     "provider": "PMI",
     "category": "Management",
-    "count": null,
-    "minutes": null,
+    "count": 170,
+    "minutes": 240,
     "pass": null,
     "source": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "format": "fixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official 170-question, 240-minute format. Supplemental original drafts are study-only; full exam simulation is not yet available.",
+    "weights": {
+      "Strategic Alignment": 25,
+      "Governance": 20,
+      "Portfolio Performance": 25,
+      "Portfolio Risk Management": 15,
+      "Communications Management": 15
+    },
+    "blueprintSource": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "formatVerified": "2026-12-09"
   },
   {
     "id": "scrum",
@@ -765,7 +774,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",

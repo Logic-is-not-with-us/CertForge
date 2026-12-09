@@ -584,6 +584,15 @@
         "questions-licensed-v25a-ccsp-2.js",
         "questions-licensed-v25a-ccsp-3.js"
       ]
+    },
+    {
+      "id": "V25B",
+      "manifest": "imports/V25B-MANIFEST.json",
+      "staged": 100,
+      "files": [
+        "questions-original-v25b-pfmp-1.js",
+        "questions-original-v25b-pfmp-2.js"
+      ]
     }
   ]
 }
