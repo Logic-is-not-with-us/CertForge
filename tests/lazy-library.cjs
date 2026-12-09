@@ -26,11 +26,11 @@ async function exit(page){await page.locator(await page.locator('#quickExit').is
     await page.route('**/banks/*.json',r=>r.fulfill({status:503,body:'temporary error'}));
     await page.locator('#begin').click();await page.waitForFunction(()=>document.querySelector('#sessionNote')?.textContent.includes('Unable to load questions'));
     assert(await page.locator('#begin').isEnabled());assert.equal(await page.evaluate(()=>localStorage.getItem('certforge.v2')),null);
-    await page.unroute('**/banks/*.json');
-    await page.route('**/banks/*.json',async route=>{const response=await route.fetch(),rows=await response.json();rows[0].explanation+=' altered';await route.fulfill({response,json:rows})});
+    await page.unrouteAll({behavior:'wait'});
+    await page.route('**/banks/*.json',async route=>{const file=path.resolve(lazy,new URL(route.request().url()).pathname.replace(/^\/lazy\//,''));assert(file.startsWith(path.join(lazy,'banks')+path.sep));const rows=JSON.parse(fs.readFileSync(file,'utf8'));rows[0].explanation+=' altered';await route.fulfill({status:200,json:rows})});
     await page.locator('#begin').click();await page.waitForFunction(()=>document.querySelector('#sessionNote')?.textContent.includes('Unable to load questions'));
     assert.equal(await page.evaluate(()=>localStorage.getItem('certforge.v2')),null);
-    await page.unroute('**/banks/*.json');
+    await page.unrouteAll({behavior:'wait'});
     await page.locator('#begin').click();await page.locator('[data-answer="0"]').waitFor();
     assert(await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.items.length===5&&s.items.every(q=>q.question&&q.explanation&&q.options.length)}));
     assert(await page.evaluate(()=>Object.entries(window.BANKS).filter(([id,rows])=>rows[0]?.question).map(([id])=>id).join(',')==='itil'));
