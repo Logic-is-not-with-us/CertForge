@@ -672,6 +672,14 @@
         "questions-original-v29a-gcia-1.js",
         "questions-original-v29a-gcfa-1.js"
       ]
+    },
+    {
+      "id": "V30A",
+      "manifest": "imports/V30A-MANIFEST.json",
+      "staged": 60,
+      "files": [
+        "questions-original-v30a-aaia-1.js"
+      ]
     }
   ]
 }

@@ -62,3 +62,5 @@ require('./v27a-parity.cjs');
 require('./v27b-practical.cjs');
 
 require('./v29a-parity.cjs');
+
+require('./v30a-parity.cjs');

@@ -722,7 +722,14 @@ window.CATALOG = [
     "source": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
     "format": "fixed",
     "practice": null,
-    "note": "90-question official outline; starter diagnostic, no official scoring or domain weighting yet."
+    "note": "Published examination length and duration verified. Supplemental original questions are study-only; full fidelity has not been validated.",
+    "blueprintSource": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+    "formatVerified": "2026-12-09",
+    "weights": {
+      "AI Governance and Risk": 33,
+      "AI Operations": 46,
+      "AI Auditing Tools and Techniques": 21
+    }
   },
   {
     "id": "cgrc",
