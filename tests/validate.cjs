@@ -53,3 +53,5 @@ console.log(JSON.stringify({tracks:c.length,active:Object.keys(b).length,questio
 const extSources=JSON.parse(get('imports/EXTERNAL-MOCK-SOURCES.json'));for(const item of extSources.passpup.banks){assert(c.find(x=>x.id===item.track).externalMocks.some(x=>x.url===item.url));assert.equal(item.disposition,'external-link-only');assert(/^https:\/\/passpup\.com\/exams\//.test(item.url));}assert.equal(extSources.passpup.overlappingLinkedItems,extSources.passpup.banks.reduce((n,x)=>n+x.items,0));for(const item of extSources.official){assert.equal(c.find(x=>x.id===item.track).practice,item.url);assert.equal(item.disposition,'link-only');}assert.equal(c.find(x=>x.id==='capm').count,150);assert.equal(c.find(x=>x.id==='capm').minutes,180);console.log('EXTERNAL_MOCK_SOURCES PASS');
 
 require('./v25b-pfmp.cjs');
+
+require('./v26a-original.cjs');

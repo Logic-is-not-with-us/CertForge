@@ -608,6 +608,17 @@
         "questions-licensed-v25c-acp-7.js",
         "questions-licensed-v25c-acp-8.js"
       ]
+    },
+    {
+      "id": "V26A",
+      "manifest": "imports/V26A-MANIFEST.json",
+      "staged": 200,
+      "files": [
+        "questions-original-v26a-csslp-1.js",
+        "questions-original-v26a-csslp-2.js",
+        "questions-original-v26a-issmp-1.js",
+        "questions-original-v26a-issmp-2.js"
+      ]
     }
   ]
 }

@@ -769,8 +769,19 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/csslp",
     "format": "mixed",
     "practice": null,
-    "note": "125 items, including advanced item types; original short diagnostic only.",
-    "formatVerified": "2026-12-07"
+    "note": "125 items, 180 minutes; official multiple-choice and advanced item formats. Additional original drafts are study-only; no full replica yet validated.",
+    "formatVerified": "2026-12-09",
+    "weights": {
+      "Secure Software Concepts": 12,
+      "Secure Software Lifecycle Management": 11,
+      "Secure Software Requirements": 13,
+      "Secure Software Architecture and Design": 15,
+      "Secure Software Implementation": 14,
+      "Secure Software Testing": 14,
+      "Secure Software Deployment, Operations, Maintenance": 11,
+      "Secure Software Supply Chain": 10
+    },
+    "blueprintSource": "https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline"
   },
   {
     "id": "cc",
@@ -811,8 +822,17 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/issmp",
     "format": "mixed",
     "practice": null,
-    "note": "125 items, including advanced item types; original short diagnostic only.",
-    "formatVerified": "2026-12-07"
+    "note": "125 items, 180 minutes; official multiple-choice and advanced item formats. Additional original drafts are study-only; no full replica yet validated.",
+    "formatVerified": "2026-12-09",
+    "weights": {
+      "Leadership and Organizational Management": 21,
+      "Systems Lifecycle Management": 15,
+      "Risk Management": 20,
+      "Security Operations": 18,
+      "Contingency Management": 12,
+      "Law, Ethics, and Security Compliance Management": 14
+    },
+    "blueprintSource": "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline"
   },
   {
     "id": "gsec",
