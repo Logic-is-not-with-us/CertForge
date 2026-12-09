@@ -1,0 +1,78 @@
+{
+  "batch": "V28A",
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "license": "CC-BY-NC-4.0",
+  "ownerDecision": "Free, noncommercial; retain attribution and license; all new banks study-only",
+  "tracks": {
+    "ccsp": {
+      "slug": "ccsp",
+      "count": 204,
+      "domains": 6,
+      "version": "August 2022 (legacy)",
+      "versionMarker": "August 2022",
+      "reviewReason": "Current August 2026 outline and CAT compatibility pending",
+      "examEligible": false
+    },
+    "ceh": {
+      "slug": "ceh",
+      "count": 212,
+      "domains": 9,
+      "version": "CEH v13 / 312-50 / blueprint v5.0",
+      "versionMarker": "CEH v13",
+      "reviewReason": "Technical accuracy and current blueprint mapping pending",
+      "examEligible": false
+    },
+    "cism": {
+      "slug": "cism",
+      "count": 200,
+      "domains": 4,
+      "version": "2022 job practice (legacy)",
+      "versionMarker": "2022 job practice",
+      "reviewReason": "Current job-practice mapping pending",
+      "examEligible": false
+    },
+    "cka": {
+      "slug": "cka",
+      "count": 200,
+      "domains": 5,
+      "version": "Kubernetes knowledge practice; source version undated",
+      "reviewReason": "Knowledge supplement only; does not reproduce hands-on tasks",
+      "examEligible": false
+    },
+    "ckad": {
+      "slug": "ckad",
+      "count": 200,
+      "domains": 5,
+      "version": "Kubernetes knowledge practice; source version undated",
+      "reviewReason": "Knowledge supplement only; does not reproduce hands-on tasks",
+      "examEligible": false
+    },
+    "secplus": {
+      "slug": "comptia-security-plus",
+      "count": 200,
+      "domains": 5,
+      "version": "SY0-701 (legacy bank)",
+      "versionMarker": "SY0-701",
+      "reviewReason": "Configured SY0-801 alignment pending",
+      "examEligible": false
+    },
+    "cc": {
+      "slug": "isc2-cc",
+      "count": 201,
+      "domains": 5,
+      "version": "Earlier five-domain outline (source undated)",
+      "reviewReason": "September 2026 outline and CAT mapping pending",
+      "examEligible": false
+    },
+    "scrum": {
+      "slug": "psm-i",
+      "count": 204,
+      "domains": 5,
+      "version": "Scrum Guide (2020)",
+      "versionMarker": "Scrum Guide (2020)",
+      "reviewReason": "Independent technical review; source weights not assumed official",
+      "examEligible": false
+    }
+  }
+}

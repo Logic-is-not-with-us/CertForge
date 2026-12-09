@@ -638,6 +638,31 @@
         "questions-original-v27a-gsec-1.js",
         "questions-original-v27a-gcih-1.js"
       ]
+    },
+    {
+      "id": "V28A",
+      "manifest": "imports/V28A-MANIFEST.json",
+      "staged": 1547,
+      "files": [
+        "questions-licensed-v28a-ccsp-1.js",
+        "questions-licensed-v28a-ccsp-2.js",
+        "questions-licensed-v28a-ceh-1.js",
+        "questions-licensed-v28a-ceh-2.js",
+        "questions-licensed-v28a-ceh-3.js",
+        "questions-licensed-v28a-cism-1.js",
+        "questions-licensed-v28a-cism-2.js",
+        "questions-licensed-v28a-cka-1.js",
+        "questions-licensed-v28a-cka-2.js",
+        "questions-licensed-v28a-ckad-1.js",
+        "questions-licensed-v28a-ckad-2.js",
+        "questions-licensed-v28a-secplus-1.js",
+        "questions-licensed-v28a-secplus-2.js",
+        "questions-licensed-v28a-cc-1.js",
+        "questions-licensed-v28a-cc-2.js",
+        "questions-licensed-v28a-scrum-1.js",
+        "questions-licensed-v28a-scrum-2.js",
+        "questions-licensed-v28a-scrum-3.js"
+      ]
     }
   ]
 }

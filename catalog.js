@@ -916,13 +916,15 @@ window.CATALOG = [
     "name": "CEH",
     "provider": "EC-Council",
     "category": "Security",
-    "count": null,
-    "minutes": null,
+    "count": 125,
+    "minutes": 240,
     "pass": null,
     "source": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
-    "format": "mixed",
+    "format": "fixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "CEH knowledge examination: 125 multiple-choice items, four hours. Separate optional CEH Practical exam is not reproduced. Study-only source bank; current difficulty and accuracy require independent review.",
+    "formatVerified": "2026-12-09",
+    "blueprintSource": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/"
   },
   {
     "id": "pentest",
