@@ -1,0 +1,36 @@
+{
+  "batch": "V32A",
+  "sources": [
+    {
+      "repo": "randommarcus/capm-exam-simulator",
+      "rev": "79c9c7b98ea8649f352ad249208a96440e61202d",
+      "count": 524,
+      "license": "MIT, original code and content"
+    },
+    {
+      "repo": "aalamkh/capm-prep",
+      "rev": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+      "count": 150,
+      "license": "MIT, original repo content"
+    },
+    {
+      "repo": "ThanhNguyxnOrg/awesome-cert-sherpa",
+      "rev": "80ca48c3d330bf820181d8b7e00722ba792a573e",
+      "count": null,
+      "scope": "nine previously unused banks; exact counts computed by importer",
+      "license": "MIT"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "Certification Tool and Die Examulator pools",
+      "reason": "Explicit personal-use-only license; redistribution prohibited",
+      "url": "https://www.certificationtoolanddie.com/other/intellectual-property-notice"
+    },
+    {
+      "source": "ExamLab",
+      "reason": "CC BY-NC 4.0 established; public bulk dataset not yet located; no automated repeated random sampling",
+      "url": "https://examlab.net/en/about"
+    }
+  ]
+}

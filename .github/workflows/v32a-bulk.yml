@@ -1,0 +1,57 @@
+name: V32A multi-source bulk question acquisition
+on:
+  push:
+    branches: [release/v32-bulk-capm-sherpa]
+    paths: ['.github/workflows/v32a-bulk.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v32-bulk-capm-sherpa
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.3 json5==0.12.1
+      - run: python -m py_compile scripts/import-v32a-bulk.py
+      - name: Acquire three pinned licensed source repositories as inert data
+        run: python scripts/import-v32a-bulk.py
+      - name: Validate entire runtime and reconcile eligibility
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v32a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V32A-depth.json
+          node -e "const c=require('./v32a-coverage.json'),m=require('./imports/V32A-MANIFEST.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V32A_RECONCILED',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v32a-bulk
+          path: |
+            imports/V32A-MANIFEST.json
+            imports/review/V32A-*.json
+            questions-licensed-v32a-*.js
+            v32a-coverage.json
+            docs/acquisition/V32A-depth.json
+      - name: Publish validated candidate
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html docs/SOURCES.md docs/licenses/*-v32-MIT.txt imports/BULK-REGISTRY.json imports/V32A-MANIFEST.json imports/review/V32A-*.json questions-licensed-v32a-*.js docs/acquisition/V32A-depth.json
+          git commit -m "V32A: publish screened multi-source CAPM and CertSherpa practice banks"
+          git push origin HEAD:refs/heads/release/v32-bulk-capm-sherpa

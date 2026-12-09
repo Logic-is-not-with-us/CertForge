@@ -1,0 +1,161 @@
+{
+  "batch": "V32A",
+  "baseline": 28352,
+  "staged": 653,
+  "files": [
+    "questions-licensed-v32a-capm-1.js",
+    "questions-licensed-v32a-capm-2.js",
+    "questions-licensed-v32a-capm-3.js",
+    "questions-licensed-v32a-capm-4.js",
+    "questions-licensed-v32a-capm-5.js",
+    "questions-licensed-v32a-capm-6.js",
+    "questions-licensed-v32a-capm-7.js",
+    "questions-licensed-v32a-capm-8.js",
+    "questions-licensed-v32a-capm-9.js"
+  ],
+  "sources": [
+    {
+      "source": "randommarcus/capm-exam-simulator",
+      "revision": "79c9c7b98ea8649f352ad249208a96440e61202d",
+      "key": "sudarshan",
+      "raw": 524,
+      "accepted": 523,
+      "byTrack": {
+        "capm": {
+          "raw": 524,
+          "accepted": 523
+        }
+      },
+      "assets": [
+        {
+          "path": "js/questions.js",
+          "sha256": "e024604d75d01b1d417685b0f79827c04aa967ca4a2e302e2f5a0a9a79dd615a"
+        }
+      ]
+    },
+    {
+      "source": "aalamkh/capm-prep",
+      "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+      "key": "capm-prep",
+      "raw": 150,
+      "accepted": 130,
+      "byTrack": {
+        "capm": {
+          "raw": 150,
+          "accepted": 130
+        }
+      },
+      "assets": [
+        {
+          "path": "data/questions-fundamentals.json",
+          "sha256": "4dd9585db2f5b677909dfb5b6c9e491cb8522f1cb9cce9b73331f4bea3a935da"
+        },
+        {
+          "path": "data/questions-predictive.json",
+          "sha256": "4b60cfced4597dc3775fbe7a04f623ca6c1bd94260e0eef6f4ae9b23b740f7f5"
+        },
+        {
+          "path": "data/questions-agile.json",
+          "sha256": "d31a6c196a3a805ec6fc82440a307b0ac67efd31a03f622f58ce8d1d646d5149"
+        },
+        {
+          "path": "data/questions-business-analysis.json",
+          "sha256": "b9ff644d9d2f4ae39928888ed58748726f9994ab782ed4c4ac17e052e5708d0c"
+        }
+      ]
+    },
+    {
+      "source": "ThanhNguyxnOrg/awesome-cert-sherpa",
+      "revision": "80ca48c3d330bf820181d8b7e00722ba792a573e",
+      "key": "sherpa",
+      "raw": 1050,
+      "accepted": 0,
+      "byTrack": {
+        "awsassoc": {
+          "raw": 120,
+          "accepted": 0
+        },
+        "az104": {
+          "raw": 130,
+          "accepted": 0
+        },
+        "az900": {
+          "raw": 120,
+          "accepted": 0
+        },
+        "gcpeng": {
+          "raw": 100,
+          "accepted": 0
+        },
+        "cka": {
+          "raw": 130,
+          "accepted": 0
+        },
+        "ccna": {
+          "raw": 130,
+          "accepted": 0
+        },
+        "network": {
+          "raw": 100,
+          "accepted": 0
+        },
+        "cissp": {
+          "raw": 100,
+          "accepted": 0
+        },
+        "secplus": {
+          "raw": 120,
+          "accepted": 0
+        }
+      },
+      "assets": [
+        {
+          "path": "bank/cloud/aws-saa.yml",
+          "sha256": "0b2701d465d0fa412723532b481c11d08ce3a0a9d977f921704c13c7406ea5d9"
+        },
+        {
+          "path": "bank/cloud/az-104.yml",
+          "sha256": "658a2a360b108dc8d9a9c37f768be483f0f32202317e773e076839dfa7f9052a"
+        },
+        {
+          "path": "bank/cloud/az-900.yml",
+          "sha256": "1b861874970c95ee908bee6358045daad6d6aa8cac8a6b746b153db2cc1ba4fb"
+        },
+        {
+          "path": "bank/cloud/gcp-ace.yml",
+          "sha256": "bcb26e7f04af14d16aa00a04c793aaede1dd8fd7363f94825b833277190cb484"
+        },
+        {
+          "path": "bank/devops/cka.yml",
+          "sha256": "38a7c924d50ae349dd6def9a26e459a9b38a9d09eeacda089e1b95c8df2448cd"
+        },
+        {
+          "path": "bank/networking/ccna.yml",
+          "sha256": "4f954cd930c4c441a3890ebcd18151c49777a3df9260ad463fd3aecb603c68fb"
+        },
+        {
+          "path": "bank/networking/network-plus.yml",
+          "sha256": "de7f7642e9dae6686d090ce5d6132bca5fc17ac0bb426fd692a3fc8ca76381a5"
+        },
+        {
+          "path": "bank/security/cissp.yml",
+          "sha256": "e2006c598dee2bffda7e91f135ecb59cff07644b7623dd9c7c3a4bc4403c768c"
+        },
+        {
+          "path": "bank/security/security-plus.yml",
+          "sha256": "abdf27d79b0c0d3a7ac05b6f664c79a6fdd5215deaf22844404f124c8ef0c50e"
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "track": "capm",
+      "baseline": 227,
+      "accepted": 653
+    }
+  ],
+  "excluded": 1060,
+  "unsupported": 11,
+  "activation": "Study-only; no current-version or official difficulty claim"
+}

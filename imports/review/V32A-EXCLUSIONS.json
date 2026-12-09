@@ -1,0 +1,6362 @@
+[
+  {
+    "source": "sudarshan",
+    "track": "capm",
+    "sourceId": "d1-003",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "fundamentals-010",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "fundamentals-015",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "fundamentals-030",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "fundamentals-031",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "fundamentals-033",
+    "reason": "invalid options"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "predictive-005",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "predictive-007",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "predictive-009",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "capm-prep",
+    "track": "capm",
+    "sourceId": "predictive-024",
+    "reason": "invalid options"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-secure-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-resilient-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-highperf-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-costopt-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "awsassoc",
+    "sourceId": "saa-expand-070",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d1-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d2-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d2-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d2-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d2-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d2-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d3-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d4-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-v1-d5-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-extra-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az104",
+    "sourceId": "az104-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-concepts-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-services-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-governance-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "az900",
+    "sourceId": "az900-expand-070",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-projects-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-billing-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-iam-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-iam-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-compute-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-vpc-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-gke-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-storage-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-operations-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-kms-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-iam-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-projects-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-compute-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-lb-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-cloudrun-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-functions-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-sql-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-pubsub-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-operations-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-appengine-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-storage-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-vpc-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-gke-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-iam-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-kms-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-operations-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-spanner-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-cloudrun-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-sql-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-bigquery-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "gcpeng",
+    "sourceId": "gcp-ace-expand-070",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d1-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d2-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d2-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d2-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d2-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d2-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d3-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d4-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d4-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d4-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-v1-d5-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-extra-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cka",
+    "sourceId": "cka-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-002",
+    "reason": "invalid options"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d1-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d2-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d3-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d4-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d4-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d4-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d5-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d5-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d5-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d5-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d5-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d6-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d6-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-v1-d6-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-extra-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-010",
+    "reason": "invalid options"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "ccna",
+    "sourceId": "ccna-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-osi-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-tcpip-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-ports-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-subnet-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-ipv6-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-switch-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-wifi-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-snmp-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-syslog-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-method-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-vlan-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-stp-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-dhcp-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-nat-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-aaa-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-vpn-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-idsips-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-wpa3-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-routing-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-doc-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-subnet-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-icmpv6-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-pmtud-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-vlansec-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-dot1x-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-qos-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-dns-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-capture-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-cable-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-dr-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-048",
+    "reason": "invalid options"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "network",
+    "sourceId": "nplus-expand-070",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-risk-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-risk-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-risk-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-risk-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-asset-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-asset-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-asset-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-arch-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-arch-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-arch-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-arch-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-net-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-net-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-net-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-net-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-iam-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-iam-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-iam-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-iam-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-test-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-test-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-test-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-secops-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-secops-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-secops-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-secops-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-sdlc-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-sdlc-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-sdlc-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-sdlc-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "cissp",
+    "sourceId": "cissp-expand-070",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-general-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-general-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-general-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-general-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-threats-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-architecture-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-architecture-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-architecture-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-architecture-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-architecture-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-operations-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-management-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-extra-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-001",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-002",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-003",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-004",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-005",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-006",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-008",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-009",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-010",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-011",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-012",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-013",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-014",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-015",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-016",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-017",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-018",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-019",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-020",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-021",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-022",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-023",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-024",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-025",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-026",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-027",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-028",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-029",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-030",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-031",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-032",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-033",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-034",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-035",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-036",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-037",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-038",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-039",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-040",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-041",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-042",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-043",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-044",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-045",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-046",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-047",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-048",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-049",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-050",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-051",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-052",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-053",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-054",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-055",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-056",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-057",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-058",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-059",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-060",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-061",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-062",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-063",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-064",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-065",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-066",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-067",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-068",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-069",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "sherpa",
+    "track": "secplus",
+    "sourceId": "sec701-expand-070",
+    "reason": "duplicate stem"
+  }
+]

@@ -271,3 +271,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V30A original AI audit practice
 
 60 original AI-assisted AAIA practice drafts across all three ISACA domains. Includes realistic risk, data quality, quantitative model evaluation and audit evidence decisions. Study-only pending independent review. Domain allocation 20/28/12 approximates published 33/46/21 percent weights. See imports/V30A-MANIFEST.json.
+
+## V32A multi-source bulk acquisition
+
+653 licensed original study questions from Sudarshan, CAPM Prep contributors and CertSherpa contributors, pinned MIT-licensed sources. CAPM sources retain source domain mapping; CertSherpa uses provisional source tags, not official weights. Unsupported hotspots and fill-blank records preserved separately. Source licenses, revisions, exact per-track counts, exclusions and source file hashes are in imports/V32A-MANIFEST.json. All additional items study-only pending independent validation.
