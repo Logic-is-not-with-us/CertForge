@@ -1,0 +1,128 @@
+name: V24A interactive performance-based study acquisition
+on:
+  push:
+    branches: [release/v24-pbq-study]
+    paths: ['.github/workflows/v24a-pbq-study.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v24-pbq-study
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Integrate preserved source scenarios and field controls
+        run: |
+          python - <<'PY'
+          import collections,hashlib,json,pathlib,re,subprocess
+          P=pathlib.Path
+          def patch(path,old,new):
+              p=P(path);s=p.read_text();assert s.count(old)==1,(path,old[:150],s.count(old));p.write_text(s.replace(old,new),encoding="utf8")
+          def write(p,o):P(p).write_text(json.dumps(o,ensure_ascii=True,indent=2)+"\n",encoding="utf8")
+          # Support disjoint choices per matching row, while retaining normal matching behavior.
+          patch("engine.js","function validStructuredQuestion(q){","function fieldChoices(q,k){return q.fieldOptions&&Object.hasOwn(q.fieldOptions,k)?q.options.filter(o=>q.fieldOptions[k].includes(o)):q.options}\nfunction validStructuredQuestion(q){")
+          patch("engine.js","q.options.length>12||new Set(q.options)","q.options.length>(q.fieldOptions?96:12)||new Set(q.options)")
+          patch("engine.js","const pairs=Object.entries(q.pairs);return pairs.length>=2&&pairs.length<=12&&pairs.every(([k,v])=>k.trim()&&!['__proto__','constructor','prototype'].includes(k)&&q.options.includes(v))","""const pairs=Object.entries(q.pairs);const base=pairs.length>=2&&pairs.length<=12&&pairs.every(([k,v])=>k.trim()&&!['__proto__','constructor','prototype'].includes(k)&&q.options.includes(v));
+           if(!base)return false;
+           if(!q.fieldOptions)return true;
+           if(q.studyOnly!==true||typeof q.fieldOptions!=='object'||Array.isArray(q.fieldOptions)||Object.keys(q.fieldOptions).length!==pairs.length)return false;
+           return pairs.every(([k,v])=>Object.hasOwn(q.fieldOptions,k)&&Array.isArray(q.fieldOptions[k])&&q.fieldOptions[k].length>=2&&q.fieldOptions[k].length<=12&&new Set(q.fieldOptions[k]).size===q.fieldOptions[k].length&&q.fieldOptions[k].every(o=>q.options.includes(o))&&q.fieldOptions[k].includes(v))&&q.options.every(o=>pairs.some(([k])=>q.fieldOptions[k].includes(o)))""")
+          patch("engine.js","Object.prototype.hasOwnProperty.call(q.pairs,k)&&q.options.includes(v)","Object.prototype.hasOwnProperty.call(q.pairs,k)&&fieldChoices(q,k).includes(v)")
+          patch("engine.js","return{examPool,practiceSeconds","return{fieldChoices,examPool,practiceSeconds")
+          patch("app-v2.js","Choose a match for each item. A choice may be used more than once.","'+(q.fieldOptions?'Choose one answer for each field in this scenario.':'Choose a match for each item. A choice may be used more than once.')+'")
+          patch("app-v2.js","q.options.map((o,j)=>'<option value=\"'+(j+1)+'\" '+(chosen[k]===o?'selected':'')","E.fieldChoices(q,k).map((o,j)=>'<option value=\"'+(j+1)+'\" '+(chosen[k]===o?'selected':'')")
+          patch("app-v2.js","if(index>=0)entries.push([key,q.options[index]]);","if(index>=0&&index<E.fieldChoices(q,key).length)entries.push([key,E.fieldChoices(q,key)[index]]);")
+          # Deterministic field-specific explanation; preserve line breaks in log exhibits.
+          patch("app-v2.js","<div class=\"case\">'+esc(q.context)+'</div>","<div class=\"case\"'+(q.fieldOptions?' style=\"white-space:pre-wrap;overflow-wrap:anywhere\"':'')+'>'+esc(q.context)+'</div>")
+          patch("app-v2.js","<p>'+esc(q.explanation)+'</p>'+(q.rationales?","<p>'+esc(q.explanation)+'</p>'+(q.fieldExplanations?'<ul>'+Object.entries(q.fieldExplanations).map(([k,v])=>'<li><strong>'+esc(k)+':</strong> '+esc(v)+'</li>').join('')+'</ul>':'')+(q.rationales?")
+          # Keep browser regression compatible with structured source questions, including CCNP.
+          old="""const indices=await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2')),q=s.items[s.pos];const expected=Array.isArray(q.answer)?q.answer:[q.answer];return q.options.map((o,i)=>expected.includes(o)?i:-1).filter(i=>i>=0)});for(const i of indices)await page.locator('[data-answer="'+i+'"]').click();"""
+          new="""const q=await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.items[s.pos]});if(q.kind==='matching'){for(const [i,[k,v]] of Object.entries(Object.entries(q.pairs))){const opts=q.fieldOptions?q.options.filter(o=>q.fieldOptions[k].includes(o)):q.options;await page.locator('[data-match="'+i+'"]').selectOption(String(opts.indexOf(v)+1));}}else if(q.kind==='ordering'){for(const v of q.answer)await page.locator('#orderAdd'+q.options.indexOf(v)).click();}else{const expected=Array.isArray(q.answer)?q.answer:[q.answer];for(const i of q.options.map((o,i)=>expected.includes(o)?i:-1).filter(i=>i>=0))await page.locator('[data-answer="'+i+'"]').click();}"""
+          patch("tests/browser.cjs",old,new)
+          # Convert entire scenarios, never fields as separate questions.
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify(box.window.BANKS));"""
+          banks=json.loads(subprocess.check_output(["node","-e",js],text=True));baseline=sum(map(len,banks.values()));assert baseline==24691
+          norm=lambda s:re.sub(r"\s+"," ",s.strip()).lower()
+          stems={norm(q["question"]) for a in banks.values() for q in a};ids={q["id"] for a in banks.values() for q in a}
+          packs={};reports=[];files=[]
+          for track,expected in [("cysa",30),("pentest",150),("linuxplus",29)]:
+              raw=json.loads(P(f"imports/review/V17D-{track}-pbq.json").read_text());assert len(raw["items"])==expected
+              rows=[];fieldcount=0;skips=[]
+              for q in raw["items"]:
+                  assert q["track"]==track and q["studyOnly"] and q["reviewStatus"]=="external-unreviewed"
+                  pairs={};choices={};expl={};union=[]
+                  for i,f in enumerate(q["fields"],1):
+                      k=f"{i}. {f['label']}";o=f["options"];assert 2<=len(o)<=12 and len(set(map(norm,o)))==len(o) and 0<=f["correctIndex"]<len(o)
+                      choices[k]=o;pairs[k]=o[f["correctIndex"]];expl[k]=f["explanation"]
+                      for v in o:
+                          if v not in union:union.append(v)
+                  stem=q["title"]+": "+q["brief"]
+                  # Include source exhibit identity if another item has the same short brief.
+                  if norm(stem) in stems:stem+=" ("+q["exhibitTitle"]+")"
+                  if norm(stem) in stems:skips.append({"id":q["id"],"reason":"Duplicate normalized scenario stem"});continue
+                  assert q["id"] not in ids and 2<=len(pairs)<=12 and 2<=len(union)<=96
+                  item=dict(id=q["id"],kind="matching",domain=q["domain"],question=stem,context=q["exhibitTitle"]+"\n\n"+q["exhibitText"],options=union,pairs=pairs,fieldOptions=choices,fieldExplanations=expl,explanation=q["summary"],sourceAuthor=q["sourceAuthor"],sourceId=q["sourceId"],sourceRevision=q["sourceRevision"],sourceURL=q["sourceURL"],sourceLicense=q["sourceLicense"],sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+q["localLicenseNotice"],sourceChanges=q["sourceChanges"]+" Adapted to field-specific matching interface; original choice sets and correct values preserved; hints excluded from assessment.",sourceFormat=q["sourceFormat"],origin="licensed practice draft",studyOnly=True,reviewStatus="external-unreviewed",versionStatus="Study only: performance-based scenario; source accuracy and official-format fidelity require independent review.",references=[q["sourceURL"]])
+                  assert P(q["localLicenseNotice"]).is_file()
+                  rows.append(item);fieldcount+=len(pairs);stems.add(norm(stem));ids.add(q["id"])
+              assert len(rows)+len(skips)==expected
+              reports.append(dict(track=track,raw=expected,accepted=len(rows),fields=fieldcount,excluded=skips))
+              wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+              for start in range(0,len(rows),40):
+                  file=f"questions-licensed-v24a-{track}-{start//40+1}.js";files.append(file)
+                  P(file).write_text("/* Rizwan Virani, CC BY-NC-SA 4.0. See source notices. */\n(function(){const packs="+json.dumps({track:rows[start:start+40]},ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+          staged=sum(t["accepted"] for t in reports);assert staged>190
+          manifest={"batch":"V24A","baseline":baseline,"staged":staged,"files":files,"tracks":reports,"activation":"Interactive study-only PBQ scenarios; one item per complete exhibit, never per field; all-fields-correct practice scoring, not official scoring."}
+          write("imports/V24A-MANIFEST.json",manifest)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());d["batches"].append(dict(id="V24A",manifest="imports/V24A-MANIFEST.json",staged=staged,files=files));write(reg,d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1
+          idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=24a"></script>' for f in files)+anchor).replace('engine.js?v=15-ui-mobile12','engine.js?v=24a').replace('app-v2.js?v=15b-sources','app-v2.js?v=24a'),encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V24A interactive PBQ study\n\n{staged} complete previously preserved CySA+/PenTest+/Linux+ scenarios by Rizwan Virani, CC BY-NC-SA 4.0, converted to field-specific matching without mixing choice sets. One scenario = one item, with {sum(t['fields'] for t in reports)} answer fields and source explanations. Study only, not official scoring or validated timed forms. See imports/V24A-MANIFEST.json and V17D review files.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+          cat > tests/v24a-pbq-fields.cjs <<'JS'
+          'use strict';
+          const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),E=require('../engine.js');
+          const m=require('../imports/V24A-MANIFEST.json');
+          let n=0,fields=0;
+          for(const f of m.files){const pack=JSON.parse(fs.readFileSync(f,'utf8').match(/const packs=([\s\S]*?);const normalize=/)[1]);for(const q of Object.values(pack).flat()){n++;fields+=Object.keys(q.pairs).length;assert(E.validStructuredQuestion(q));assert(E.correct(q,q.pairs));assert(!E.complete(q,{}));assert.equal(E.examPool([q]).length,0);for(const [k,v] of Object.entries(q.pairs)){assert(E.fieldChoices(q,k).includes(v));assert(q.fieldExplanations[k]);const outside=q.options.find(o=>!q.fieldOptions[k].includes(o));if(outside)assert(!E.validResponse(q,{[k]:outside}));const partial={...q.pairs};delete partial[k];assert(!E.complete(q,partial));}assert.equal(Object.keys(q.pairs).length,Object.keys(q.fieldOptions).length);}}
+          assert.equal(n,m.staged);assert.equal(fields,m.tracks.reduce((s,t)=>s+t.fields,0));console.log('V24A_PBQ_FIELD_TEST PASS '+n+' scenarios '+fields+' fields');
+          JS
+      - name: Validate entire library and field-specific grading
+        run: |
+          node tests/v24a-pbq-fields.cjs
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v24a-coverage.json
+          node -e "const m=require('./imports/V24A-MANIFEST.json'),c=require('./v24a-coverage.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected eligibility or total');console.log('V24A_RECONCILED',c.total,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v24a-interactive-study
+          path: |
+            imports/V24A-MANIFEST.json
+            v24a-coverage.json
+            questions-licensed-v24a-*.js
+            tests/v24a-pbq-fields.cjs
+      - name: Publish validated integration candidate
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add engine.js app-v2.js tests/browser.cjs tests/v24a-pbq-fields.cjs index.html imports/BULK-REGISTRY.json imports/V24A-MANIFEST.json docs/SOURCES.md questions-licensed-v24a-*.js
+          git commit -m "V24A: activate complete licensed multi-field PBQ scenarios in study mode"
+          git push origin HEAD:refs/heads/release/v24-pbq-study

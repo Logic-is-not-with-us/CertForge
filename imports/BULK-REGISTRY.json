@@ -555,6 +555,19 @@
       "files": [
         "questions-licensed-v23a-toktas.js"
       ]
+    },
+    {
+      "id": "V24A",
+      "manifest": "imports/V24A-MANIFEST.json",
+      "staged": 209,
+      "files": [
+        "questions-licensed-v24a-cysa-1.js",
+        "questions-licensed-v24a-pentest-1.js",
+        "questions-licensed-v24a-pentest-2.js",
+        "questions-licensed-v24a-pentest-3.js",
+        "questions-licensed-v24a-pentest-4.js",
+        "questions-licensed-v24a-linuxplus-1.js"
+      ]
     }
   ]
 }

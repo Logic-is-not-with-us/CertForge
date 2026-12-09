@@ -3,16 +3,21 @@
 function shuffle(input,random=Math.random){const a=[...input];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function answerSet(q){return Array.isArray(q.answer)?q.answer:[q.answer]}
 function structured(q){return q.kind==='ordering'||q.kind==='matching'}
+function fieldChoices(q,k){return q.fieldOptions&&Object.hasOwn(q.fieldOptions,k)?q.options.filter(o=>q.fieldOptions[k].includes(o)):q.options}
 function validStructuredQuestion(q){
- if(!structured(q)||!Array.isArray(q.options)||q.options.length<2||q.options.length>12||new Set(q.options).size!==q.options.length||!q.options.every(x=>typeof x==='string'&&x.trim()))return false;
+ if(!structured(q)||!Array.isArray(q.options)||q.options.length<2||q.options.length>(q.fieldOptions?96:12)||new Set(q.options).size!==q.options.length||!q.options.every(x=>typeof x==='string'&&x.trim()))return false;
  if(q.kind==='ordering')return Array.isArray(q.answer)&&q.answer.length>=2&&q.answer.length<=q.options.length&&new Set(q.answer).size===q.answer.length&&q.answer.every(x=>q.options.includes(x));
  if(!q.pairs||typeof q.pairs!=='object'||Array.isArray(q.pairs))return false;
- const pairs=Object.entries(q.pairs);return pairs.length>=2&&pairs.length<=12&&pairs.every(([k,v])=>k.trim()&&!['__proto__','constructor','prototype'].includes(k)&&q.options.includes(v))
+ const pairs=Object.entries(q.pairs);const base=pairs.length>=2&&pairs.length<=12&&pairs.every(([k,v])=>k.trim()&&!['__proto__','constructor','prototype'].includes(k)&&q.options.includes(v));
+ if(!base)return false;
+ if(!q.fieldOptions)return true;
+ if(q.studyOnly!==true||typeof q.fieldOptions!=='object'||Array.isArray(q.fieldOptions)||Object.keys(q.fieldOptions).length!==pairs.length)return false;
+ return pairs.every(([k,v])=>Object.hasOwn(q.fieldOptions,k)&&Array.isArray(q.fieldOptions[k])&&q.fieldOptions[k].length>=2&&q.fieldOptions[k].length<=12&&new Set(q.fieldOptions[k]).size===q.fieldOptions[k].length&&q.fieldOptions[k].every(o=>q.options.includes(o))&&q.fieldOptions[k].includes(v))&&q.options.every(o=>pairs.some(([k])=>q.fieldOptions[k].includes(o)))
 }
 
 function validResponse(q,a){
  if(a===null||a===undefined)return true;
- if(q.kind==='matching')return typeof a==='object'&&!Array.isArray(a)&&q.pairs&&Object.entries(a).every(([k,v])=>Object.prototype.hasOwnProperty.call(q.pairs,k)&&q.options.includes(v));
+ if(q.kind==='matching')return typeof a==='object'&&!Array.isArray(a)&&q.pairs&&Object.entries(a).every(([k,v])=>Object.prototype.hasOwnProperty.call(q.pairs,k)&&fieldChoices(q,k).includes(v));
  if(q.kind==='ordering'||Array.isArray(q.answer))return Array.isArray(a)&&a.length<=q.answer.length&&new Set(a).size===a.length&&a.every(x=>q.options.includes(x));
  return typeof a==='string'&&q.options.includes(a)
 }
@@ -50,5 +55,5 @@ const result=first.concat(shuffle(rest,random));return {items:result,boundaries:
 function sectionBounds(state){const bounds=state.boundaries||[state.items.length],index=state.section||0;return {start:index?bounds[index-1]:0,end:bounds[index],index,total:bounds.length}}
 function startBreak(state,now,duration){const section=sectionBounds(state);if(section.index>=section.total-1||state.breakUntil||state.deadline<=now)return false;state.section=section.index+1;state.pos=section.end;state.breakUntil=now+duration;state.deadline+=duration;return true}
 function endBreak(state,now){if(!state.breakUntil)return false;state.deadline-=Math.max(0,state.breakUntil-now);delete state.breakUntil;return true}
-return{examPool,practiceSeconds,practiceLengths,shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
+return{fieldChoices,examPool,practiceSeconds,practiceLengths,shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
 });
