@@ -1,0 +1,50 @@
+{
+  "batch": "V26B",
+  "baseline": 26506,
+  "staged": 100,
+  "files": [
+    "questions-original-v26b-cgrc-1.js",
+    "questions-original-v26b-cgrc-2.js"
+  ],
+  "tracks": [
+    {
+      "track": "cgrc",
+      "baseline": 40,
+      "accepted": 100,
+      "domainCounts": {
+        "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+        "Scope of the System": 10,
+        "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+        "Implementation of Security and Privacy Controls": 17,
+        "Assessment/Audit of Security and Privacy Controls": 16,
+        "System Compliance": 14,
+        "Compliance Maintenance": 13
+      },
+      "answerPositionCounts": {
+        "0": 25,
+        "1": 25,
+        "2": 25,
+        "3": 25
+      },
+      "official": {
+        "questions": 125,
+        "minutes": 180,
+        "weights": {
+          "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+          "Scope of the System": 10,
+          "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+          "Implementation of Security and Privacy Controls": 17,
+          "Assessment/Audit of Security and Privacy Controls": 16,
+          "System Compliance": 14,
+          "Compliance Maintenance": 13
+        },
+        "url": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "effective": "2024-06-15"
+      },
+      "sourceFile": "imports/authored/V26B-cgrc.json",
+      "sourceSha256": "2839e27845dc4a1f8833fed6bf773813e003f6800d9e66ea7c8c91fcbb1e281b"
+    }
+  ],
+  "authorship": "Original AI-assisted practice drafts; no restricted question banks used",
+  "activation": "Study-only; no change to timed candidates; independent technical review and calibration outstanding"
+}

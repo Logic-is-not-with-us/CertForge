@@ -55,3 +55,5 @@ const extSources=JSON.parse(get('imports/EXTERNAL-MOCK-SOURCES.json'));for(const
 require('./v25b-pfmp.cjs');
 
 require('./v26a-original.cjs');
+
+require('./v26b-original.cjs');

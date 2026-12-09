@@ -619,6 +619,15 @@
         "questions-original-v26a-issmp-1.js",
         "questions-original-v26a-issmp-2.js"
       ]
+    },
+    {
+      "id": "V26B",
+      "manifest": "imports/V26B-MANIFEST.json",
+      "staged": 100,
+      "files": [
+        "questions-original-v26b-cgrc-1.js",
+        "questions-original-v26b-cgrc-2.js"
+      ]
     }
   ]
 }
