@@ -1,0 +1,716 @@
+{
+  "batch": "V38A",
+  "baseline": 32005,
+  "version": "38a",
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "termsSha256": "1b6087e608f64480ccafd56a32135d7180e23b29fcd033d5b11c98feda70c58e",
+  "license": "CC-BY-NC-4.0",
+  "staged": 3029,
+  "examEligibleCandidates": 0,
+  "studyOnlyCandidates": 3029,
+  "files": [
+    "questions-licensed-v38a-cobit-1.js",
+    "questions-licensed-v38a-cobit-2.js",
+    "questions-licensed-v38a-cobit-3.js",
+    "questions-licensed-v38a-cisa-1.js",
+    "questions-licensed-v38a-cisa-2.js",
+    "questions-licensed-v38a-cisa-3.js",
+    "questions-licensed-v38a-crisc-1.js",
+    "questions-licensed-v38a-crisc-2.js",
+    "questions-licensed-v38a-crisc-3.js",
+    "questions-licensed-v38a-awsdevops-1.js",
+    "questions-licensed-v38a-awsdevops-2.js",
+    "questions-licensed-v38a-awsdevops-3.js",
+    "questions-licensed-v38a-awspro-1.js",
+    "questions-licensed-v38a-awspro-2.js",
+    "questions-licensed-v38a-awspro-3.js",
+    "questions-licensed-v38a-cysa-1.js",
+    "questions-licensed-v38a-cysa-2.js",
+    "questions-licensed-v38a-cysa-3.js",
+    "questions-licensed-v38a-linuxplus-1.js",
+    "questions-licensed-v38a-linuxplus-2.js",
+    "questions-licensed-v38a-linuxplus-3.js",
+    "questions-licensed-v38a-acp-1.js",
+    "questions-licensed-v38a-acp-2.js",
+    "questions-licensed-v38a-acp-3.js",
+    "questions-licensed-v38a-awsassoc-1.js",
+    "questions-licensed-v38a-awsassoc-2.js",
+    "questions-licensed-v38a-awsassoc-3.js",
+    "questions-licensed-v38a-az104-1.js",
+    "questions-licensed-v38a-az104-2.js",
+    "questions-licensed-v38a-az104-3.js",
+    "questions-licensed-v38a-cissp-1.js",
+    "questions-licensed-v38a-cissp-2.js",
+    "questions-licensed-v38a-cissp-3.js",
+    "questions-licensed-v38a-secplus-1.js",
+    "questions-licensed-v38a-secplus-2.js",
+    "questions-licensed-v38a-secplus-3.js",
+    "questions-licensed-v38a-pmp-1.js",
+    "questions-licensed-v38a-pmp-2.js",
+    "questions-licensed-v38a-pmp-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "cobit",
+      "source": "https://passpup.com/exams/cobit/",
+      "overviewSha256": "b81386a741f2bc4f91af08baf6e6c83c3a19b3a7862d6e7e92443e1fc3b4b366",
+      "version": "COBIT 7 (source stated November 2026; source weight differences pending review)",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 201,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Framework Introduction",
+          "url": "https://passpup.com/exams/cobit/framework-introduction/",
+          "sha256": "0a3a769b18f07a6a287175c77d1685392ed7278100cf40e021643689c4aedd62",
+          "raw": 20,
+          "accepted": 20
+        },
+        {
+          "domain": "Principles",
+          "url": "https://passpup.com/exams/cobit/principles/",
+          "sha256": "ac9079566ab9334726bf0d397c24f72d5fa4ec6d7a3649f02e13d2b1453e1270",
+          "raw": 17,
+          "accepted": 17
+        },
+        {
+          "domain": "Governance System and Components",
+          "url": "https://passpup.com/exams/cobit/governance-system-and-components/",
+          "sha256": "c8f093eba5855a0e27fc5518d13a1034d53c93f1f6e9fdae6d57d2aead5bd782",
+          "raw": 65,
+          "accepted": 64,
+          "duplicate": 1
+        },
+        {
+          "domain": "Governance and Management Objectives",
+          "url": "https://passpup.com/exams/cobit/governance-and-management-objectives/",
+          "sha256": "31a31f054974f792ae71e7a6349cfda8de6c4e50902dee47a05bde4d76e48ede",
+          "raw": 54,
+          "accepted": 51,
+          "repeated_option_set": 3
+        },
+        {
+          "domain": "Performance Management",
+          "url": "https://passpup.com/exams/cobit/performance-management/",
+          "sha256": "0b60576140e3cecc59bd169c4d546eec5e65069db3b0f4425121be5366d6a290",
+          "raw": 20,
+          "accepted": 20
+        },
+        {
+          "domain": "Designing a Tailored Governance System",
+          "url": "https://passpup.com/exams/cobit/designing-a-tailored-governance-system/",
+          "sha256": "98e82078a349843982f436be812b2de510f6d1b17730ab384ce4da380a487289",
+          "raw": 10,
+          "accepted": 10
+        },
+        {
+          "domain": "Business Case",
+          "url": "https://passpup.com/exams/cobit/business-case/",
+          "sha256": "28e857c1d5c414f4bbc59e777ea2272b91ae100d38af0048806a99becdcabcfd",
+          "raw": 3,
+          "accepted": 3
+        },
+        {
+          "domain": "Implementation",
+          "url": "https://passpup.com/exams/cobit/implementation/",
+          "sha256": "158cd7f15d6a03eca29630da6c9df44f762519aab540d3d6c5d834f7b2e90eec",
+          "raw": 16,
+          "accepted": 16
+        }
+      ]
+    },
+    {
+      "track": "cisa",
+      "source": "https://passpup.com/exams/cisa/",
+      "overviewSha256": "b77c0ee548a579342fbed78690f1acc6252a98c7e23b15ec48edf9f71bec64ab",
+      "version": "2024 job practice",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 202,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Information System Auditing Process",
+          "url": "https://passpup.com/exams/cisa/information-system-auditing-process/",
+          "sha256": "0c74b3010dbcb5c70894f06a07bbcec2212ee8b7d93ded25c85c3afb9ff0428c",
+          "raw": 37,
+          "accepted": 35,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Governance and Management of IT",
+          "url": "https://passpup.com/exams/cisa/governance-and-management-of-it/",
+          "sha256": "f708dab2b24eafc9f2dd2bc92ddc25eefabe5c05ca2d3e1eac061fb5c05ea9ac",
+          "raw": 37,
+          "accepted": 37
+        },
+        {
+          "domain": "Information Systems Acquisition, Development and Implementation",
+          "url": "https://passpup.com/exams/cisa/information-systems-acquisition-development-and-implementation/",
+          "sha256": "a35e13e7ad02bcdf596f4f53bac443d3bedd3da088ea98b14fd2db8d94e59c2d",
+          "raw": 25,
+          "accepted": 25
+        },
+        {
+          "domain": "Information Systems Operations and Business Resilience",
+          "url": "https://passpup.com/exams/cisa/information-systems-operations-and-business-resilience/",
+          "sha256": "22611c1a93f77a6dc6be0ad0d0decf9fab44bf5818546ff44a00433e63820f1d",
+          "raw": 53,
+          "accepted": 53
+        },
+        {
+          "domain": "Protection of Information Assets",
+          "url": "https://passpup.com/exams/cisa/protection-of-information-assets/",
+          "sha256": "e67a80dce7e931aa27502b4f619886dcfdea9785cfa1ee55a2a53d29c7e415a9",
+          "raw": 53,
+          "accepted": 52,
+          "repeated_option_set": 1
+        }
+      ]
+    },
+    {
+      "track": "crisc",
+      "source": "https://passpup.com/exams/crisc/",
+      "overviewSha256": "5e79758cbf8fa4b9c1f741abf2db84083a9c7e1096e73073c3db97ad7cad1c5b",
+      "version": "2025 job practice",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 205,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Governance",
+          "url": "https://passpup.com/exams/crisc/governance/",
+          "sha256": "4786b3ec80fc6b68edac82b16b268909dbf9bbd07febafdb83dc52154d2dbde8",
+          "raw": 53,
+          "accepted": 53
+        },
+        {
+          "domain": "Risk Assessment",
+          "url": "https://passpup.com/exams/crisc/risk-assessment/",
+          "sha256": "b8b830775cd63272937119b3e26286541aad125019dbdd27c9631b69b2c7aa91",
+          "raw": 45,
+          "accepted": 45
+        },
+        {
+          "domain": "Risk Response and Reporting",
+          "url": "https://passpup.com/exams/crisc/risk-response-and-reporting/",
+          "sha256": "aa15626f3c7ca77335d7e1bc537f07cf08dcea8abddf4ed5faa8eb6c064aa153",
+          "raw": 66,
+          "accepted": 66
+        },
+        {
+          "domain": "Technology and Security",
+          "url": "https://passpup.com/exams/crisc/technology-and-security/",
+          "sha256": "7eb757d4f4de3bbe41d840f42bd1cc3b9116cf1123788a355b12c9fc3f4bcfb8",
+          "raw": 41,
+          "accepted": 41
+        }
+      ]
+    },
+    {
+      "track": "awsdevops",
+      "source": "https://passpup.com/exams/aws-dop-c02/",
+      "overviewSha256": "ad8eeb4f175856e57752480eec302ecc4a1f46467f93da48fd0f71e093d6c299",
+      "version": "DOP-C02",
+      "advertised": 207,
+      "raw": 207,
+      "accepted": 207,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "SDLC Automation",
+          "url": "https://passpup.com/exams/aws-dop-c02/sdlc-automation/",
+          "sha256": "e8e61878c189be56cab98e1eddee58c4b9caf309d86fb1ed46f9eb9055b64e8a",
+          "raw": 46,
+          "accepted": 46
+        },
+        {
+          "domain": "Configuration Management and IaC",
+          "url": "https://passpup.com/exams/aws-dop-c02/configuration-management-and-iac/",
+          "sha256": "19f46b0ee0a54ca44720a23fe25ad40c2f5a414a411af7252d51101f80eb37af",
+          "raw": 35,
+          "accepted": 35
+        },
+        {
+          "domain": "Resilient Cloud Solutions",
+          "url": "https://passpup.com/exams/aws-dop-c02/resilient-cloud-solutions/",
+          "sha256": "2bb93faab04b62b23a25a24f0f611c2be17bcc3a372c11e1d1758f9f9cb12a3c",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Monitoring and Logging",
+          "url": "https://passpup.com/exams/aws-dop-c02/monitoring-and-logging/",
+          "sha256": "e206c721dbc794b075725acb824be354c2c7efeb2bce200a9af41ae31e112f50",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Incident and Event Response",
+          "url": "https://passpup.com/exams/aws-dop-c02/incident-and-event-response/",
+          "sha256": "689531dd7c851a128952ef42ca845c532613ef71952760e0e928b40d1dd95657",
+          "raw": 29,
+          "accepted": 29
+        },
+        {
+          "domain": "Security and Compliance",
+          "url": "https://passpup.com/exams/aws-dop-c02/security-and-compliance/",
+          "sha256": "8cd06eb31f48eb066515485ffd66f70fefc9b8acc2c4bb364e4e1f7310eb2898",
+          "raw": 35,
+          "accepted": 35
+        }
+      ]
+    },
+    {
+      "track": "awspro",
+      "source": "https://passpup.com/exams/aws-sap-c03/",
+      "overviewSha256": "e79ce7aa24274f0a0b02ea7ecd694c81f7776c8af5732efd2ce4df834b52f054",
+      "version": "SAP-C03 (source stated November 2026)",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 205,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Architecture Design and Implementation Built for the Cloud",
+          "url": "https://passpup.com/exams/aws-sap-c03/architecture-design-and-implementation-built-for-the-cloud/",
+          "sha256": "00e90bfd187bda09a7d7b613fb742773c9838113c29475e73b2fc98ab6e973c9",
+          "raw": 51,
+          "accepted": 51
+        },
+        {
+          "domain": "Security, Compliance, and Governance",
+          "url": "https://passpup.com/exams/aws-sap-c03/security-compliance-and-governance/",
+          "sha256": "a5910a6a10e56c8810ae901b6353d2020616682d03e77d85983fa8d813b90e59",
+          "raw": 51,
+          "accepted": 51
+        },
+        {
+          "domain": "Cost-Optimized Architecture Design",
+          "url": "https://passpup.com/exams/aws-sap-c03/cost-optimized-architecture-design/",
+          "sha256": "37a411edb02ec631a183171e8a36f1bc2bfeafd3f3c03a93df1392625d45de60",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Resilience, Migration, and Business Continuity",
+          "url": "https://passpup.com/exams/aws-sap-c03/resilience-migration-and-business-continuity/",
+          "sha256": "e8e596edb122613e9999a00da19fb2a9d307120877a925e818f765801f28abf8",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Operational Excellence and Automation",
+          "url": "https://passpup.com/exams/aws-sap-c03/operational-excellence-and-automation/",
+          "sha256": "31c81771552e26af71cedc60a0fdb47deea0fba7fc033695c1159ccad9c34f02",
+          "raw": 41,
+          "accepted": 41
+        }
+      ]
+    },
+    {
+      "track": "cysa",
+      "source": "https://passpup.com/exams/comptia-cysa-plus/",
+      "overviewSha256": "d76ffd7fd48d8b14eecf9dabe7410d6dfadc194d073f6662b04166ac6f007a25",
+      "version": "CS0-004",
+      "advertised": 211,
+      "raw": 211,
+      "accepted": 211,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/comptia-cysa-plus/security-operations/",
+          "sha256": "3465441991cf8c9e528e8d32ac2c47121244e581cbdaf4d4f628ca6c937a0021",
+          "raw": 76,
+          "accepted": 76
+        },
+        {
+          "domain": "Vulnerability Management",
+          "url": "https://passpup.com/exams/comptia-cysa-plus/vulnerability-management/",
+          "sha256": "dbbaffe7b2c7010a72db97b8f023859f427a877af89ce33785a37c2cd67263ea",
+          "raw": 53,
+          "accepted": 53
+        },
+        {
+          "domain": "Incident Response and Management",
+          "url": "https://passpup.com/exams/comptia-cysa-plus/incident-response-and-management/",
+          "sha256": "97c0e14bd1742c03c1e48f560cccdfa3f8f64c5ea0288e4f7bf3dabec7e96ce2",
+          "raw": 49,
+          "accepted": 49
+        },
+        {
+          "domain": "Reporting and Communication",
+          "url": "https://passpup.com/exams/comptia-cysa-plus/reporting-and-communication/",
+          "sha256": "8da2b45a5c9060fff80428e972b4e974d97fc8b0d5b813c085812e8583b82cd5",
+          "raw": 33,
+          "accepted": 33
+        }
+      ]
+    },
+    {
+      "track": "linuxplus",
+      "source": "https://passpup.com/exams/comptia-linux-plus/",
+      "overviewSha256": "9a1d96e66aaf46ff093b5417deca0ceb79d80097e0aa958efb9d6ea91fa3be86",
+      "version": "XK0-006",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 203,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "System Management",
+          "url": "https://passpup.com/exams/comptia-linux-plus/system-management/",
+          "sha256": "7186829591fb3ce0ea19fef0a22921d152062af65fe7a7e9c4fac102528e3468",
+          "raw": 47,
+          "accepted": 46,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Services and User Management",
+          "url": "https://passpup.com/exams/comptia-linux-plus/services-and-user-management/",
+          "sha256": "a590da2efd09fadd8b75ad828452fb97b191ef525641fdf20f42c69122e7846d",
+          "raw": 41,
+          "accepted": 40,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Security",
+          "url": "https://passpup.com/exams/comptia-linux-plus/security/",
+          "sha256": "51f47d983ea1a65211d6f5340eb68bc142eea86232913881f29fa79b4e7a269d",
+          "raw": 37,
+          "accepted": 37
+        },
+        {
+          "domain": "Automation, Orchestration, and Scripting",
+          "url": "https://passpup.com/exams/comptia-linux-plus/automation-orchestration-and-scripting/",
+          "sha256": "ada50aa6c2f4f7d3077038cec03b00ff74a0c86178cde6fdad7d99b53f36d136",
+          "raw": 35,
+          "accepted": 35
+        },
+        {
+          "domain": "Troubleshooting",
+          "url": "https://passpup.com/exams/comptia-linux-plus/troubleshooting/",
+          "sha256": "6c31bdbf009101a9c76d3b3bb1d2de3cbc9dccbc6373304a2ccf37fded7af9bf",
+          "raw": 45,
+          "accepted": 45
+        }
+      ]
+    },
+    {
+      "track": "acp",
+      "source": "https://passpup.com/exams/pmi-acp/",
+      "overviewSha256": "373fb4cc87d51179ae872b005b6fd5ed690139febcb6c7635aa988c5fdd1108d",
+      "version": "November 2024 ECO (prior version, study only)",
+      "advertised": 204,
+      "raw": 204,
+      "accepted": 202,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Mindset",
+          "url": "https://passpup.com/exams/pmi-acp/mindset/",
+          "sha256": "95456d54a2864682ceea50834d03e671794e71e2e88f2524488dbe9dd2c48fd6",
+          "raw": 57,
+          "accepted": 55,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Leadership",
+          "url": "https://passpup.com/exams/pmi-acp/leadership/",
+          "sha256": "9fb6864b0698c91c0e352b0acb90cb68b611605ce1cfce942430c322ab6dc883",
+          "raw": 51,
+          "accepted": 51
+        },
+        {
+          "domain": "Product",
+          "url": "https://passpup.com/exams/pmi-acp/product/",
+          "sha256": "55e543c06ba9d83acc150b58898c0d4c3cf097dbe81e51ba062a3b86d6324ea0",
+          "raw": 39,
+          "accepted": 39
+        },
+        {
+          "domain": "Delivery",
+          "url": "https://passpup.com/exams/pmi-acp/delivery/",
+          "sha256": "e328a487a4775159cb0cd99bea5d1c7a5271ad94faf573eacd1decd06f69ed62",
+          "raw": 57,
+          "accepted": 57
+        }
+      ]
+    },
+    {
+      "track": "awsassoc",
+      "source": "https://passpup.com/exams/aws-saa-c03/",
+      "overviewSha256": "bba3d132ff895309e7dfe551c3fc4d7f2bbf30c073e7cdebbaedf26465effac7",
+      "version": "SAA-C03",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 300,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Design Secure Architectures",
+          "url": "https://passpup.com/exams/aws-saa-c03/design-secure-architectures/",
+          "sha256": "99da5258ba5e9160762037636c3f4c75a6de600c36dbf486f0791caff1e990e9",
+          "raw": 150,
+          "duplicate": 60,
+          "accepted": 90
+        },
+        {
+          "domain": "Design Resilient Architectures",
+          "url": "https://passpup.com/exams/aws-saa-c03/design-resilient-architectures/",
+          "sha256": "77ed6c6cee0ab1fa829c89285fdc6a064c16c45fb97e7ada1e8b012280ed9301",
+          "raw": 130,
+          "duplicate": 52,
+          "accepted": 78
+        },
+        {
+          "domain": "Design High-Performing Architectures",
+          "url": "https://passpup.com/exams/aws-saa-c03/design-high-performing-architectures/",
+          "sha256": "cae5f42a6ae7a7d963db2790d99354c093e1cb06838ce7b35969d9eb485e0704",
+          "raw": 120,
+          "duplicate": 48,
+          "accepted": 72
+        },
+        {
+          "domain": "Design Cost-Optimized Architectures",
+          "url": "https://passpup.com/exams/aws-saa-c03/design-cost-optimized-architectures/",
+          "sha256": "ec26e7222454d254f4e0252902dabc20b456d88ec37a7b394ea17cf7f153c834",
+          "raw": 100,
+          "duplicate": 40,
+          "accepted": 60
+        }
+      ]
+    },
+    {
+      "track": "az104",
+      "source": "https://passpup.com/exams/az-104/",
+      "overviewSha256": "1e9142a7374cceb53635e6300defe276e27e506530f29275aa92bb3c82545626",
+      "version": "2026 skills outline (source stated)",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 298,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Manage Azure Identities and Governance",
+          "url": "https://passpup.com/exams/az-104/manage-azure-identities-and-governance/",
+          "sha256": "e066cbefec40ee5ccdc9a0fc6634289a84d2ef38146aef826db30ff81d938189",
+          "raw": 120,
+          "duplicate": 48,
+          "accepted": 72
+        },
+        {
+          "domain": "Implement and Manage Storage",
+          "url": "https://passpup.com/exams/az-104/implement-and-manage-storage/",
+          "sha256": "6a6ded5b5bdd316ee814dc191a4073728b0c6b7bdec306f13cee22fce211e9ac",
+          "raw": 95,
+          "duplicate": 38,
+          "accepted": 56,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Deploy and Manage Azure Compute Resources",
+          "url": "https://passpup.com/exams/az-104/deploy-and-manage-azure-compute-resources/",
+          "sha256": "6e1982318fe2df7b1f080b667ff0a430910591b3f33c5b897a413da61f6f3166",
+          "raw": 120,
+          "duplicate": 48,
+          "accepted": 72
+        },
+        {
+          "domain": "Implement and Manage Virtual Networking",
+          "url": "https://passpup.com/exams/az-104/implement-and-manage-virtual-networking/",
+          "sha256": "e610e149e5f54e272286ede7144e88966fcd3395c2216c01433afb86362c8e46",
+          "raw": 95,
+          "duplicate": 38,
+          "accepted": 56,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Monitor and Maintain Azure Resources",
+          "url": "https://passpup.com/exams/az-104/monitor-and-maintain-azure-resources/",
+          "sha256": "0b8914a5a607cd50cf0338bd9e1e308bd4e67fc97c5de45bfe13e9807124459b",
+          "raw": 70,
+          "duplicate": 28,
+          "accepted": 42
+        }
+      ]
+    },
+    {
+      "track": "cissp",
+      "source": "https://passpup.com/exams/cissp/",
+      "overviewSha256": "1f617285692d88513dcbd85504fd11f65ebd55175a9d7dd3b329b1a47a57b31e",
+      "version": "April 2024",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 209,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Security and Risk Management",
+          "url": "https://passpup.com/exams/cissp/security-and-risk-management/",
+          "sha256": "29fad15d73c0b9e313ab6bb26b6b6fe885d5dd526aab72a52830e73bf29a237d",
+          "raw": 75,
+          "duplicate": 42,
+          "accepted": 30,
+          "repeated_option_set": 3
+        },
+        {
+          "domain": "Asset Security",
+          "url": "https://passpup.com/exams/cissp/asset-security/",
+          "sha256": "985e8d6eb13a1a75e7282ffbfafb4da0e43168033c9bc9e02b3bb2d259204f29",
+          "raw": 50,
+          "duplicate": 29,
+          "accepted": 21
+        },
+        {
+          "domain": "Security Architecture and Engineering",
+          "url": "https://passpup.com/exams/cissp/security-architecture-and-engineering/",
+          "sha256": "14bb431942945460de50c62db8f7b6d16a66ba75f63359bce0166c47cb43d0c7",
+          "raw": 71,
+          "duplicate": 43,
+          "accepted": 28
+        },
+        {
+          "domain": "Communication and Network Security",
+          "url": "https://passpup.com/exams/cissp/communication-and-network-security/",
+          "sha256": "2edda3f88ba0e47cd35b2ef350bcf834d44ac648835430e844c5c818aeebdff4",
+          "raw": 67,
+          "duplicate": 39,
+          "accepted": 28
+        },
+        {
+          "domain": "Identity and Access Management (IAM)",
+          "url": "https://passpup.com/exams/cissp/identity-and-access-management-iam/",
+          "sha256": "b18aeb2220948061eb0eecd2a21c1c1460fc3bfcccac16041b9ebda661af3ef4",
+          "raw": 63,
+          "duplicate": 35,
+          "accepted": 28
+        },
+        {
+          "domain": "Security Assessment and Testing",
+          "url": "https://passpup.com/exams/cissp/security-assessment-and-testing/",
+          "sha256": "ce467bfeeb987b573d3720be96fcdc9efbc456c4cd3c22923d5086d19c2cd404",
+          "raw": 56,
+          "duplicate": 30,
+          "accepted": 26
+        },
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/cissp/security-operations/",
+          "sha256": "99e3f33b5d147210780c1fb1e361d929690398700a25f5dc93bb4da74bd800cb",
+          "raw": 65,
+          "duplicate": 37,
+          "accepted": 28
+        },
+        {
+          "domain": "Software Development Security",
+          "url": "https://passpup.com/exams/cissp/software-development-security/",
+          "sha256": "5eb38ddc50591939ab0601a825b89356d92ccd69f775667d3a7d8f28c69e29f3",
+          "raw": 53,
+          "duplicate": 33,
+          "accepted": 20
+        }
+      ]
+    },
+    {
+      "track": "secplus",
+      "source": "https://passpup.com/exams/comptia-security-plus/",
+      "overviewSha256": "646c9adabebbe3c9fe6bb688c7949a19115666745afc0a11c063f498f959137f",
+      "version": "SY0-701 legacy; not SY0-801",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 294,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "General Security Concepts",
+          "url": "https://passpup.com/exams/comptia-security-plus/general-security-concepts/",
+          "sha256": "23e0ee92ca57e5022ab2fde8a9738069122a7c1bfa945d6b5e7acf0b05e3d83f",
+          "raw": 60,
+          "duplicate": 21,
+          "repeated_option_set": 3,
+          "accepted": 36
+        },
+        {
+          "domain": "Threats, Vulnerabilities, and Mitigations",
+          "url": "https://passpup.com/exams/comptia-security-plus/threats-vulnerabilities-and-mitigations/",
+          "sha256": "40f8da4f11a8217b0578aa5be63bc223613ec795bfc5c26199c6a539308ead46",
+          "raw": 110,
+          "duplicate": 43,
+          "repeated_option_set": 1,
+          "accepted": 66
+        },
+        {
+          "domain": "Security Architecture",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-architecture/",
+          "sha256": "a6bbec96b3f7ba1dabcc17ca236b9c1ef69db6f0604257220532e334bc88781d",
+          "raw": 90,
+          "duplicate": 35,
+          "repeated_option_set": 3,
+          "accepted": 52
+        },
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-operations/",
+          "sha256": "30bd5734076900dc81156dee9e30d43f0bad973ca649ab42e265ba31759d53b9",
+          "raw": 140,
+          "duplicate": 52,
+          "repeated_option_set": 7,
+          "accepted": 81
+        },
+        {
+          "domain": "Security Program Management and Oversight",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-program-management-and-oversight/",
+          "sha256": "45ce17a79631e7863890179badea641e754862e285fd1e5b9f7afea8b8bdb07e",
+          "raw": 100,
+          "duplicate": 36,
+          "repeated_option_set": 5,
+          "accepted": 59
+        }
+      ]
+    },
+    {
+      "track": "pmp",
+      "source": "https://passpup.com/exams/pmp/",
+      "overviewSha256": "ed0686d2060ae691b433d7ac7a9f36402b6df38ea665956044b77256669466d6",
+      "version": "July 2026 ECO",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 292,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "People",
+          "url": "https://passpup.com/exams/pmp/people/",
+          "sha256": "997b1a4f288e360b50849fe7bb0f647760b7b0c5e0407cdde816802f1f085b51",
+          "raw": 166,
+          "duplicate": 69,
+          "accepted": 96,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Process",
+          "url": "https://passpup.com/exams/pmp/process/",
+          "sha256": "7a1d6146004ac911e3e8ac51140bf8f9cfbe86f28295f1afb32f498497760492",
+          "raw": 204,
+          "duplicate": 84,
+          "accepted": 120
+        },
+        {
+          "domain": "Business Environment",
+          "url": "https://passpup.com/exams/pmp/business-environment/",
+          "sha256": "4ff62236fd3c1c15370cfe4e9365028f212cf455aa6a0b07fde62705cb488d81",
+          "raw": 130,
+          "duplicate": 54,
+          "accepted": 76
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "activation": "Candidate branch only until reconciliation and review; external-unreviewed drafts, not real exam items."
+}

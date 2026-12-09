@@ -1,0 +1,124 @@
+{
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "license": "CC-BY-NC-4.0",
+  "tracks": {
+    "cobit": {
+      "slug": "cobit",
+      "domains": 8,
+      "count": 205,
+      "versionMarker": "COBIT 7",
+      "version": "COBIT 7 (source stated November 2026; source weight differences pending review)",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "cisa": {
+      "slug": "cisa",
+      "domains": 5,
+      "count": 205,
+      "versionMarker": "2024 job practice",
+      "version": "2024 job practice",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "crisc": {
+      "slug": "crisc",
+      "domains": 4,
+      "count": 205,
+      "versionMarker": "2025 job practice",
+      "version": "2025 job practice",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "awsdevops": {
+      "slug": "aws-dop-c02",
+      "domains": 6,
+      "count": 207,
+      "versionMarker": "DOP-C02",
+      "version": "DOP-C02",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "awspro": {
+      "slug": "aws-sap-c03",
+      "domains": 5,
+      "count": 205,
+      "versionMarker": "SAP-C03",
+      "version": "SAP-C03 (source stated November 2026)",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "cysa": {
+      "slug": "comptia-cysa-plus",
+      "domains": 4,
+      "count": 211,
+      "versionMarker": "CS0-004",
+      "version": "CS0-004",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "linuxplus": {
+      "slug": "comptia-linux-plus",
+      "domains": 5,
+      "count": 205,
+      "versionMarker": "XK0-006",
+      "version": "XK0-006",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "acp": {
+      "slug": "pmi-acp",
+      "domains": 4,
+      "count": 204,
+      "versionMarker": "November 2024",
+      "version": "November 2024 ECO (prior version, study only)",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "awsassoc": {
+      "slug": "aws-saa-c03",
+      "domains": 4,
+      "count": 500,
+      "versionMarker": "SAA-C03",
+      "version": "SAA-C03",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "az104": {
+      "slug": "az-104",
+      "domains": 5,
+      "count": 500,
+      "versionMarker": "2026 skills outline",
+      "version": "2026 skills outline (source stated)",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "cissp": {
+      "slug": "cissp",
+      "domains": 8,
+      "count": 500,
+      "versionMarker": "April 2024",
+      "version": "April 2024",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "secplus": {
+      "slug": "comptia-security-plus",
+      "domains": 5,
+      "count": 500,
+      "versionMarker": "SY0-701",
+      "version": "SY0-701 legacy; not SY0-801",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "pmp": {
+      "slug": "pmp",
+      "domains": 3,
+      "count": 500,
+      "versionMarker": "July 2026",
+      "version": "July 2026 ECO",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    }
+  }
+}
