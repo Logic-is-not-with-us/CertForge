@@ -263,3 +263,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V28A PassPup noncommercial source
 
 1547 structurally screened original practice drafts (0 eligible for timed practice sampling; 1547 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V28A-MANIFEST.json.
+
+## V29A original packet analysis and forensic practice
+
+48 original AI-assisted draft questions: GCIA 30 and GCFA 18 across their published objective areas. Includes synthetic packet headers, timestamps, log interpretation and artifact reasoning. Each has a rationale and public reference. Study-only pending independent review. GIAC domain weights are not inferred, and CyberLive is not represented as validated by MCQs. See imports/V29A-MANIFEST.json.

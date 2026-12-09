@@ -1,0 +1,86 @@
+{
+  "batch": "V29A",
+  "baseline": 28244,
+  "staged": 48,
+  "files": [
+    "questions-original-v29a-gcia-1.js",
+    "questions-original-v29a-gcfa-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "gcia",
+      "baseline": 10,
+      "accepted": 30,
+      "domainCounts": {
+        "Advanced IDS Concepts": 2,
+        "Application Protocols": 2,
+        "Concepts of TCP/IP and the Link Layer": 2,
+        "Fragmentation": 2,
+        "IDS Fundamentals and Network Architecture": 2,
+        "Intrusion Detection System Rules": 2,
+        "IP Headers": 2,
+        "IPv6": 2,
+        "Network Forensics and Traffic Analysis": 2,
+        "Packet Engineering": 2,
+        "SiLK and Other Traffic Analysis Tools": 2,
+        "TCP": 2,
+        "Tcpdump Filters": 2,
+        "UDP and ICMP": 2,
+        "Wireshark Fundamentals": 2
+      },
+      "answerPositionCounts": {
+        "3": 8,
+        "0": 8,
+        "1": 7,
+        "2": 7
+      },
+      "official": {
+        "questions": 106,
+        "minutes": 240,
+        "pass": 67,
+        "weights": null,
+        "url": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia/",
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ]
+      }
+    },
+    {
+      "track": "gcfa",
+      "baseline": 10,
+      "accepted": 18,
+      "domainCounts": {
+        "Analyzing Volatile Malicious Event Artifacts": 2,
+        "Analyzing Volatile Windows Event Artifacts": 2,
+        "Enterprise Environment Incident Response": 2,
+        "File System Timeline Artifact Analysis": 2,
+        "Identification of Malicious System and User Activity": 2,
+        "Identification of Normal System and User Activity": 2,
+        "Introduction to File System Timeline Forensics": 2,
+        "Introduction to Memory Forensics": 2,
+        "NTFS Artifact Analysis": 2
+      },
+      "answerPositionCounts": {
+        "3": 5,
+        "0": 5,
+        "1": 4,
+        "2": 4
+      },
+      "official": {
+        "questions": 82,
+        "minutes": 180,
+        "pass": 71,
+        "weights": null,
+        "url": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa/",
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ]
+      }
+    }
+  ],
+  "sourceFile": "imports/authored/V29A-gcia-gcfa.json",
+  "sourceSha256": "d44aa9f1a7880ac39741772ce08cbf2653d5cfa1e9d3ed4a354f3328612200c1",
+  "activation": "Original AI-assisted study-only; no change in timed eligibility"
+}

@@ -663,6 +663,15 @@
         "questions-licensed-v28a-scrum-2.js",
         "questions-licensed-v28a-scrum-3.js"
       ]
+    },
+    {
+      "id": "V29A",
+      "manifest": "imports/V29A-MANIFEST.json",
+      "staged": 48,
+      "files": [
+        "questions-original-v29a-gcia-1.js",
+        "questions-original-v29a-gcfa-1.js"
+      ]
     }
   ]
 }
