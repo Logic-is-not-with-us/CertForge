@@ -1,0 +1,120 @@
+name: V30A AAIA audit gap-first expansion
+on:
+  push:
+    branches: [release/v30-depth]
+    paths: ['.github/workflows/v30a-forensics.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v30-depth
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure release commit identity
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Integrate 60 original AI audit questions
+        run: |
+          python - <<'PY'
+          import collections,hashlib,json,pathlib,re,subprocess,unicodedata
+          P=pathlib.Path
+          def write(p,o):P(p).write_text(json.dumps(o,indent=2,ensure_ascii=True)+"\n",encoding="utf8")
+          def norm(s):return re.sub(r"\W+"," ",unicodedata.normalize("NFKC",s).casefold()).strip()
+          def sig(o):return tuple(sorted(map(norm,o)))
+          def patch(path,old,new):
+              p=P(path);s=p.read_text();assert s.count(old)==1,(path,old[:100],s.count(old));p.write_text(s.replace(old,new),encoding="utf8")
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify({banks:box.window.BANKS,catalog:box.window.CATALOG}));"""
+          data=json.loads(subprocess.check_output(["node","-e",js],text=True));banks=data["banks"];catalog=data["catalog"];baseline=sum(map(len,banks.values()));assert baseline==28292 and len(banks)==74
+          seen={norm(q["question"]) for a in banks.values() for q in a};opts={sig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list)};ids={q["id"] for a in banks.values() for q in a}
+          source="imports/authored/V30A-aaia.json";raw=json.loads(P(source).read_text());assert raw["batch"]=="V30A"
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          files=[];reports=[]
+          for t in raw["tracks"]:
+              track=t["track"];official=t["official"];rows=[];counts=collections.Counter();keys=collections.Counter()
+              assert len(t["items"])=={"aaia":60}[track]
+              for i,q in enumerate(t["items"],1):
+                  assert len(q["question"])>=40 and len(q["explanation"])>=40 and len(q["options"])==4 and len(set(map(norm,q["options"])))==4 and q["answer"] in q["options"]
+                  assert norm(q["question"]) not in seen,(track,i,"duplicate stem")
+                  assert sig(q["options"]) not in opts,(track,i,"duplicate options")
+                  if official["weights"]:assert q["domain"] in official["weights"]
+                  itemid=f"{track}-original-v30a-{i:03d}";assert itemid not in ids
+                  shift=(i*7+2)%4;options=q["options"][shift:]+q["options"][:shift]
+                  item=dict(q,id=itemid,options=options,origin="original draft",studyOnly=True,reviewStatus="internal-unreviewed",authorship="CertForge original AI-assisted",sourceGeneration="Original AI-assisted practice draft from public objectives; no protected exam items used",sourceObjective=q["domain"],versionStatus="Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.")
+                  rows.append(item);counts[q["domain"]]+=1;keys[options.index(item["answer"])]+=1;seen.add(norm(q["question"]));opts.add(sig(options));ids.add(itemid)
+              f=f"questions-original-v30a-{track}-1.js";files.append(f);P(f).write_text("/* CertForge original AI-assisted study material; not official or recalled exam items. */\n(function(){const packs="+json.dumps({track:rows},ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+              p=next(x for x in catalog if x["id"]==track)
+              p.update(count=official["questions"],minutes=official["minutes"],blueprintSource=official["url"],formatVerified="2026-12-09",note="Published examination length and duration verified. Supplemental original questions are study-only; full fidelity has not been validated.")
+              if official["weights"]:p["weights"]=official["weights"]
+              if track in ("gcia","gcfa"):
+                  p["format"]="mixed";p["pass"]=official["pass"];p["versionNote"]="Includes CyberLive performance tasks; CertForge knowledge practice does not reproduce the official practical environment or scoring. Attempt-specific parameters may differ."
+              reports.append(dict(track=track,baseline=len(banks[track]),accepted=len(rows),domainCounts=dict(counts),answerPositionCounts=dict(keys),official=official))
+          manifest=dict(batch="V30A",baseline=baseline,staged=sum(r["accepted"] for r in reports),files=files,tracks=reports,sourceFile=source,sourceSha256=hashlib.sha256(P(source).read_bytes()).hexdigest(),activation="Original AI-assisted study-only; no change in timed eligibility")
+          assert manifest["staged"]==60
+          write("imports/V30A-MANIFEST.json",manifest)
+          P("catalog.js").write_text("window.CATALOG = "+json.dumps(catalog,indent=2,ensure_ascii=True)+";\n",encoding="utf8")
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());assert not any(b["id"]=="V30A" for b in d["batches"]);d["batches"].append(dict(id="V30A",manifest="imports/V30A-MANIFEST.json",staged=60,files=files));write(reg,d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=27b">';assert s.count(anchor)==1
+          idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=29a"></script>' for f in files)+anchor).replace("catalog.js?v=29a","catalog.js?v=29a"),encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write("\n## V30A original AI audit practice\n\n60 original AI-assisted AAIA practice drafts across all three ISACA domains. Includes realistic risk, data quality, quantitative model evaluation and audit evidence decisions. Study-only pending independent review. Domain allocation 20/28/12 approximates published 33/46/21 percent weights. See imports/V30A-MANIFEST.json.\n")
+          p=P("tests/validate.cjs");p.write_text(p.read_text()+"\nrequire('./v30a-parity.cjs');\n",encoding="utf8")
+          # Keep original source domain labels intact; alias only in the coverage computation.
+          policy=P("imports/REPLICA-ACCEPTANCE.json");d=json.loads(policy.read_text());v=d["profiles"]["pgmp"]["variants"][0]
+          old=v["weights"];assert old=={"Strategic Program Management":15,"Program Life Cycle":44,"Benefits Management":11,"Stakeholder Management":16,"Governance":14}
+          v["weights"]={"Strategic Program Alignment":15,"Program Life Cycle Management":44,"Benefits Alignment":11,"Stakeholder Engagement":16,"Governance":14}
+          v["domainAliases"]={"Strategic Program Management":"Strategic Program Alignment","Program Life Cycle":"Program Life Cycle Management","Benefits Management":"Benefits Alignment","Business Alignment":"Benefits Alignment","Stakeholder Management":"Stakeholder Engagement"}
+          v["source"]="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pgmp-exam-content-outline-english.pdf"
+          v["verified"]="2026-12-09";v["version"]="March 2024 exam content outline; current website also labels domain III Business Alignment"
+          v["note"]="Published domain weights apply to scored items. Domain-label aliases support provisional coverage reporting only; they do not establish detailed objective compatibility or technical review."
+          write(policy,d)
+          p=P("tests/v26-depth.cjs");z=p.read_text();z=z.replace("const candidates=E.examPool(variantPool),weights=v.weights||p.weights||null;","const candidates=E.examPool(variantPool),weights=v.weights||p.weights||null;const mappedCandidates=v.domainAliases?candidates.map(q=>({...q,domain:v.domainAliases[q.domain]||q.domain})):candidates;")
+          assert "const mappedCandidates=" in z
+          z=z.replace("E.formCapacity(candidates,n,weights)","E.formCapacity(mappedCandidates,n,weights)").replace("E.blueprint(candidates,n,weights)","E.blueprint(mappedCandidates,n,weights)")
+          z=z.replace("weights,adaptive:","weights,domainAliases:v.domainAliases??null,adaptive:")
+          z=z.replace("Domain quotas and source difficulty need independent review.","Domain aliases are provisional coverage mappings, not review approvals. Domain quotas and source difficulty need independent review.")
+          P("tests/v30-depth.cjs").write_text(z,encoding="utf8")
+          print(json.dumps(manifest,indent=2))
+          PY
+          cat > tests/v30a-parity.cjs <<'JS'
+          'use strict';
+          const fs=require('node:fs'),assert=require('node:assert/strict'),E=require('../engine.js'),m=require('../imports/V30A-MANIFEST.json'),raw=require('../imports/authored/V30A-aaia.json');const t=raw.tracks[0],rows=JSON.parse(fs.readFileSync(m.files[0],'utf8').match(/const packs=([\s\S]*?);const normalize=/)[1]).aaia;assert.equal(rows.length,60);assert.equal(E.examPool(rows).length,0);const counts={},positions={};for(let i=0;i<rows.length;i++){const q=rows[i],s=t.items[i];assert.equal(q.question,s.question);assert.equal(q.answer,s.answer);assert.equal(q.explanation,s.explanation);assert.deepEqual([...q.options].sort(),[...s.options].sort());assert(E.correct(q,q.answer));assert(q.options.filter(o=>o!==q.answer).every(o=>!E.correct(q,o)));counts[q.domain]=(counts[q.domain]||0)+1;positions[q.options.indexOf(q.answer)]=(positions[q.options.indexOf(q.answer)]||0)+1;}assert.deepEqual(counts,{'AI Governance and Risk':20,'AI Operations':28,'AI Auditing Tools and Techniques':12});assert.deepEqual(positions,{0:15,1:15,2:15,3:15});console.log('V30A_SOURCE_PARITY PASS 60 original study-only questions, balanced answer positions');
+          JS
+      - name: Validate source parity, totals and optimized delivery
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v30a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V30A-depth.json
+          node -e "const c=require('./v30a-coverage.json'),m=require('./imports/V30A-MANIFEST.json');if(c.total!==m.baseline+60||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V30A_RECONCILIATION',c.total,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v30a-aaia
+          path: |
+            imports/V30A-MANIFEST.json
+            questions-original-v30a-*.js
+            docs/acquisition/V30A-depth.json
+            v30a-coverage.json
+      - name: Publish validated candidate
+        run: |
+          git add catalog.js index.html docs/SOURCES.md imports/BULK-REGISTRY.json imports/V30A-MANIFEST.json questions-original-v30a-*.js tests/validate.cjs tests/v30a-parity.cjs tests/v30-depth.cjs imports/REPLICA-ACCEPTANCE.json docs/acquisition/V30A-depth.json
+          git commit -m "V30A: activate 60 original AI audit questions and correct PgMP coverage"
+          git push origin HEAD:refs/heads/release/v30-depth
