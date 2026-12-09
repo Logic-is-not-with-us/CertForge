@@ -291,3 +291,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V36A CISSP licensed curriculum
 
 771 distinct screened study-only questions from Rizwan Virani (CC BY-NC-SA 4.0). All 800 source records were extracted without executing upstream JavaScript from pinned revision 7010ef9191da272e05ecacd50d7e19272f0500ec. Original answer keys, objective IDs, difficulty tags and explanations retained; HTML rationale converted to plain text, options rotated, duplicates excluded. Source JSON and source blob identities preserved under imports/staging/V36A. No CAT replica or official passing-score claim. See imports/V36A-MANIFEST.json.
+
+## V38A PassPup noncommercial source
+
+3029 structurally screened original practice drafts (0 eligible for timed practice sampling; 3029 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V38A-MANIFEST.json.

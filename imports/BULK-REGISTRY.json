@@ -780,6 +780,52 @@
         "questions-licensed-v36a-cissp-d8-1.js",
         "questions-licensed-v36a-cissp-d8-2.js"
       ]
+    },
+    {
+      "id": "V38A",
+      "manifest": "imports/V38A-MANIFEST.json",
+      "staged": 3029,
+      "files": [
+        "questions-licensed-v38a-cobit-1.js",
+        "questions-licensed-v38a-cobit-2.js",
+        "questions-licensed-v38a-cobit-3.js",
+        "questions-licensed-v38a-cisa-1.js",
+        "questions-licensed-v38a-cisa-2.js",
+        "questions-licensed-v38a-cisa-3.js",
+        "questions-licensed-v38a-crisc-1.js",
+        "questions-licensed-v38a-crisc-2.js",
+        "questions-licensed-v38a-crisc-3.js",
+        "questions-licensed-v38a-awsdevops-1.js",
+        "questions-licensed-v38a-awsdevops-2.js",
+        "questions-licensed-v38a-awsdevops-3.js",
+        "questions-licensed-v38a-awspro-1.js",
+        "questions-licensed-v38a-awspro-2.js",
+        "questions-licensed-v38a-awspro-3.js",
+        "questions-licensed-v38a-cysa-1.js",
+        "questions-licensed-v38a-cysa-2.js",
+        "questions-licensed-v38a-cysa-3.js",
+        "questions-licensed-v38a-linuxplus-1.js",
+        "questions-licensed-v38a-linuxplus-2.js",
+        "questions-licensed-v38a-linuxplus-3.js",
+        "questions-licensed-v38a-acp-1.js",
+        "questions-licensed-v38a-acp-2.js",
+        "questions-licensed-v38a-acp-3.js",
+        "questions-licensed-v38a-awsassoc-1.js",
+        "questions-licensed-v38a-awsassoc-2.js",
+        "questions-licensed-v38a-awsassoc-3.js",
+        "questions-licensed-v38a-az104-1.js",
+        "questions-licensed-v38a-az104-2.js",
+        "questions-licensed-v38a-az104-3.js",
+        "questions-licensed-v38a-cissp-1.js",
+        "questions-licensed-v38a-cissp-2.js",
+        "questions-licensed-v38a-cissp-3.js",
+        "questions-licensed-v38a-secplus-1.js",
+        "questions-licensed-v38a-secplus-2.js",
+        "questions-licensed-v38a-secplus-3.js",
+        "questions-licensed-v38a-pmp-1.js",
+        "questions-licensed-v38a-pmp-2.js",
+        "questions-licensed-v38a-pmp-3.js"
+      ]
     }
   ]
 }
