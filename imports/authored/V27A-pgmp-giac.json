@@ -1,0 +1,1463 @@
+{
+  "batch": "V27A",
+  "authorship": "Original AI-assisted practice drafts, written against public examination objectives; no copied or recalled examination items. Independent technical and difficulty review outstanding.",
+  "tracks": [
+    {
+      "track": "pgmp",
+      "official": {
+        "questions": 170,
+        "minutes": 240,
+        "weights": {
+          "Strategic Program Alignment": 15,
+          "Program Life Cycle Management": 44,
+          "Benefits Alignment": 11,
+          "Stakeholder Engagement": 16,
+          "Governance": 14
+        },
+        "url": "https://www.pmi.org/certifications/program-management-pgmp"
+      },
+      "items": [
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A regional bank proposes combining a mobile banking project, identity modernization and branch digitization into a program. Each project already has a business case. Which additional artifact should the program manager develop to justify program treatment?",
+          "options": [
+            "An integrated program business case showing incremental coordinated benefits and dependencies",
+            "A consolidated cost baseline obtained by adding the approved project budgets",
+            "A common project management methodology and shared status-report template",
+            "A single contract schedule for the three existing suppliers"
+          ],
+          "answer": "An integrated program business case showing incremental coordinated benefits and dependencies",
+          "explanation": "A program needs justification for benefits obtainable through coordinated management, rather than merely grouping existing project budgets or delivery processes.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A transformation program was approved to reduce operating expense by $12m annually. A corporate strategy update introduces a requirement to preserve customer support capacity. Which action should precede recommending a revised program scope?",
+          "options": [
+            "Evaluate alternative ways to realize the target outcomes under the updated strategic constraints",
+            "Request that every component manager reduce their operating-cost target proportionately",
+            "Ask the benefits owners to retain the original baseline until the next governance gate",
+            "Prioritize the component with the greatest completed work percentage"
+          ],
+          "answer": "Evaluate alternative ways to realize the target outcomes under the updated strategic constraints",
+          "explanation": "Strategic change may alter the feasibility and desirability of benefits. Reassessing alternatives against both objectives precedes a scope recommendation.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A sponsor proposes moving an unrelated office relocation into a cybersecurity modernization program because the program has available funding. What is the best response?",
+          "options": [
+            "Test whether the relocation contributes to program benefits or interdependencies and refer the funding decision to the appropriate governance authority",
+            "Accept the relocation if its budget fits the current program contingency",
+            "Treat the relocation as a mandatory program component if its sponsor is the same",
+            "Include it temporarily and reassess its relationship at program closure"
+          ],
+          "answer": "Test whether the relocation contributes to program benefits or interdependencies and refer the funding decision to the appropriate governance authority",
+          "explanation": "Common sponsorship or spare budget is insufficient to establish program alignment. The component's relationship and authorization must be assessed.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A national digital-services program has a goal of improving access. Its roadmap emphasizes the number of applications migrated, but baseline research indicates citizens mainly face identity verification barriers. What should the program manager do?",
+          "options": [
+            "Reevaluate the program's benefit assumptions and component priorities against the access outcome",
+            "Increase the migration target to offset the verification problem",
+            "Ask project managers to complete their original milestones before reviewing benefits",
+            "Create a separate status report for citizen feedback without changing priorities"
+          ],
+          "answer": "Reevaluate the program's benefit assumptions and component priorities against the access outcome",
+          "explanation": "Strategic alignment requires tracing outputs to the actual outcome. Evidence that an assumed causal relationship is weak should inform component selection.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A program's proposed benefit is $9m per year starting in year three. A phased alternative could deliver $3m per year in year one, $6m in year two and $8m from year three, with similar cost and risk. Which analysis best supports selection?",
+          "options": [
+            "Compare time-phased discounted incremental benefits, strategic fit and delivery constraints of the alternatives",
+            "Choose the first approach because its eventual annual benefit is higher",
+            "Choose the phased alternative solely because the first benefit occurs earlier",
+            "Compare only the total number of deliverables across both alternatives"
+          ],
+          "answer": "Compare time-phased discounted incremental benefits, strategic fit and delivery constraints of the alternatives",
+          "explanation": "Timing, sustainability, cost and risk influence program value. Neither steady-state benefit nor early delivery alone establishes the better decision.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "An acquired company has a separate customer data platform. Integrating it into an existing program could unlock common benefits, but the merger strategy permits the company to operate independently for two years. What should the program manager recommend?",
+          "options": [
+            "Model staged integration options consistent with the merger constraints and present the effect on program benefits",
+            "Add immediate full integration to the program baseline using existing contingency",
+            "Remove the acquired company's data capability from all future planning",
+            "Direct the platform project manager to negotiate a merger strategy independently"
+          ],
+          "answer": "Model staged integration options consistent with the merger constraints and present the effect on program benefits",
+          "explanation": "Program strategy must respect enterprise constraints while exploring coordinated approaches that can deliver incremental value.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A program begins with a proposed charter but uncertainty remains about which customer groups will benefit. The sponsor asks for a detailed component schedule. What should be clarified first?",
+          "options": [
+            "The target outcomes, initial benefits, strategic assumptions and scope boundaries needed to justify the program",
+            "The individual tasks and resource estimates for all prospective projects",
+            "The final dates for every component before stakeholder analysis",
+            "The final handover checklist for the operations team"
+          ],
+          "answer": "The target outcomes, initial benefits, strategic assumptions and scope boundaries needed to justify the program",
+          "explanation": "Program definition establishes why and what before detailed component delivery plans become credible.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Strategic Program Alignment",
+          "question": "A market change means one planned program benefit can now be achieved through ordinary operational improvement without the associated project. What is the most appropriate program-level decision process?",
+          "options": [
+            "Compare the operational alternative with continuing the component, including remaining cost, dependencies and benefit accountability",
+            "Continue the project because it appears on the approved program roadmap",
+            "Transfer the entire program to operations because one benefit no longer requires a project",
+            "Remove the benefit from reporting while retaining the planned project"
+          ],
+          "answer": "Compare the operational alternative with continuing the component, including remaining cost, dependencies and benefit accountability",
+          "explanation": "Program management optimizes the means of realizing coordinated benefits; alternatives should be evaluated when assumptions change.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program integrates three hospitals. Each hospital schedules its own patient-data migration, but one migration must complete before shared reporting can be tested. What should the program manager establish?",
+          "options": [
+            "A program-level dependency and milestone plan with accountable interface owners",
+            "A common project schedule template without interproject links",
+            "A single critical-path calculation that ignores operational readiness",
+            "A weekly status meeting focused only on each hospital's own milestones"
+          ],
+          "answer": "A program-level dependency and milestone plan with accountable interface owners",
+          "explanation": "Program integration requires explicit cross-component dependencies and ownership so plans can be coordinated.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A shared testing environment can support only one component at a time. Component A needs 8 days, B needs 5, C needs 7. B cannot start before A; C is independent. A must finish by day 10 and C by day 15. Which sequence meets all constraints?",
+          "options": [
+            "A then C then B",
+            "C then A then B",
+            "A then B then C",
+            "B then C then A"
+          ],
+          "answer": "A then C then B",
+          "explanation": "A finishes day 8, C day 15, and B day 20. C first makes A late, and A then B then C makes C finish day 20. B cannot precede A.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A component manager requests a six-week extension for a local feature. The delay does not affect the component's own contractual deadline but postpones an integrated launch. What should the program manager do?",
+          "options": [
+            "Evaluate the program milestone and benefit impacts and negotiate alternatives before the change decision",
+            "Approve the extension because the component remains within its contractual deadline",
+            "Reject the change solely because it affects another component",
+            "Update the program schedule after the component manager approves the change"
+          ],
+          "answer": "Evaluate the program milestone and benefit impacts and negotiate alternatives before the change decision",
+          "explanation": "A component change can affect program integration even when local tolerance is maintained; evaluate alternatives at the appropriate authority.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "Two component teams disagree on an API contract needed for their integrated product. Their individual schedules are both on track. What is the most appropriate action?",
+          "options": [
+            "Facilitate resolution of the interface requirements, assign ownership and validate the integrated milestone plan",
+            "Escalate the issue immediately as a request for program termination",
+            "Require both teams to continue using their own interface designs",
+            "Defer interface resolution until each component reaches acceptance"
+          ],
+          "answer": "Facilitate resolution of the interface requirements, assign ownership and validate the integrated milestone plan",
+          "explanation": "The program manager coordinates interdependent interfaces and resolves integration risks before local completion becomes costly rework.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program is midway through delivery when a supplier proposes a different technology. It lowers the supplier's cost but changes training and support requirements across four components. Which assessment should drive the decision?",
+          "options": [
+            "An integrated change-impact assessment covering technical interfaces, lifecycle costs, benefits and readiness",
+            "A comparison of the supplier's purchase price alone",
+            "The affected component's schedule impact only",
+            "A vote by the supplier and its component manager"
+          ],
+          "answer": "An integrated change-impact assessment covering technical interfaces, lifecycle costs, benefits and readiness",
+          "explanation": "Program change control evaluates cross-component consequences and whole-life outcomes rather than a local saving.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program has $4m contingency for identified risks. A component asks for $600k to add attractive scope that was not part of a risk response. What should the program manager do?",
+          "options": [
+            "Evaluate the proposal through change and funding governance rather than treating risk contingency as discretionary scope funding",
+            "Approve it if total contingency remains positive",
+            "Allocate the amount as a risk response and update the risk register afterward",
+            "Reject all scope changes until the contingency is exhausted"
+          ],
+          "answer": "Evaluate the proposal through change and funding governance rather than treating risk contingency as discretionary scope funding",
+          "explanation": "Contingency has a defined purpose. Scope enhancements require the appropriate business justification and authorization.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "The program's first component has completed its technical scope, but the receiving operational team has not been trained. The project manager requests closure. What is the best next step?",
+          "options": [
+            "Confirm acceptance and transition criteria, resolve readiness gaps and coordinate ownership before the component's operational handover",
+            "Close the component because its scope was technically complete",
+            "Delay every other component until the entire program is complete",
+            "Transfer training responsibility without identifying an accountable receiving owner"
+          ],
+          "answer": "Confirm acceptance and transition criteria, resolve readiness gaps and coordinate ownership before the component's operational handover",
+          "explanation": "Technical completion is not equivalent to successful transition. The program must coordinate operational readiness and benefit ownership.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program depends on a regulator's approval expected in six months. One component can deliver a compliant subset in three months without that approval. What should the manager assess?",
+          "options": [
+            "Whether staged delivery provides legitimate early benefits without prejudicing approval or later integration",
+            "Require all components to wait until the approval regardless of possible independent value",
+            "Authorize the entire release before regulatory approval",
+            "Treat the compliant subset as an unrelated program and remove it from the roadmap"
+          ],
+          "answer": "Whether staged delivery provides legitimate early benefits without prejudicing approval or later integration",
+          "explanation": "Staged delivery may realize benefits sooner, subject to legal, technical and dependency constraints.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program has an approved baseline of $30m, earned value of $12m and actual cost of $15m. Assuming future work follows current cost efficiency, what is the approximate cost forecast?",
+          "options": [
+            "$37.5m",
+            "$33m",
+            "$30m",
+            "$24m"
+          ],
+          "answer": "$37.5m",
+          "explanation": "CPI is 12/15 = 0.8. The conditional estimate at completion is BAC/CPI = 30/0.8 = $37.5m.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program office finds project managers reporting completion percentages using different rules. The aggregate progress measure fluctuates despite no change in work. Which improvement is most useful?",
+          "options": [
+            "Define consistent evidence-based progress measures and reconcile them to component and program baselines",
+            "Average the percentages with equal weight regardless of scope",
+            "Use the highest reported completion percentage for each component",
+            "Replace all measures with total expenditure"
+          ],
+          "answer": "Define consistent evidence-based progress measures and reconcile them to component and program baselines",
+          "explanation": "Comparable progress requires agreed measurement rules and appropriate aggregation tied to planned work.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A critical specialist is simultaneously committed to integration testing and a component's regulatory review. Only one activity can occur this week. What should the manager evaluate first?",
+          "options": [
+            "The dependency, regulatory and benefit consequences of feasible resequencing or resource alternatives",
+            "The preference of the specialist's line manager alone",
+            "Which project booked the specialist earliest",
+            "Which component has already spent more"
+          ],
+          "answer": "The dependency, regulatory and benefit consequences of feasible resequencing or resource alternatives",
+          "explanation": "Resource conflict resolution must consider the program-level consequences and hard constraints, not merely local claims.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program's pilot succeeds technically but reveals that the planned operating model requires more support staff than anticipated. What should be updated before scaling?",
+          "options": [
+            "The benefit and cost forecasts, operational readiness plan and decision package for the next release",
+            "Only the pilot test completion record",
+            "The program's original staffing assumptions without evidence",
+            "The component schedules while retaining the old operating-cost forecast"
+          ],
+          "answer": "The benefit and cost forecasts, operational readiness plan and decision package for the next release",
+          "explanation": "Pilot learning should inform the scalable solution, operating economics and decision conditions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A project in a program is cancelled after a supplier fails. Its deliverable was an enabling capability needed by two other projects. What is the immediate program management priority?",
+          "options": [
+            "Assess dependency impacts and evaluate replacement, workaround or scope alternatives",
+            "Close the two dependent projects without reviewing alternatives",
+            "Keep their original schedules because their contracts are separate",
+            "Treat the supplier failure only as a closed procurement issue"
+          ],
+          "answer": "Assess dependency impacts and evaluate replacement, workaround or scope alternatives",
+          "explanation": "Cancellation can affect other components and the benefits path; an integrated impact assessment guides the response.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program is delivered through a mix of predictive infrastructure work and iterative software development. What coordination approach is most appropriate?",
+          "options": [
+            "Use integrated interface milestones, dependency agreements and evidence-based release readiness while allowing different delivery methods",
+            "Require all component teams to adopt identical sprint lengths and lifecycle phases",
+            "Maintain separate roadmaps with no joint integration points",
+            "Authorize integration only after every project reaches formal closure"
+          ],
+          "answer": "Use integrated interface milestones, dependency agreements and evidence-based release readiness while allowing different delivery methods",
+          "explanation": "A program can coordinate diverse methodologies through shared outcomes, interfaces, milestones and governance.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A vendor contract covers a platform used by four program components. One component proposes terminating its portion of the service, which could trigger a shared minimum-spend penalty. What should be assessed?",
+          "options": [
+            "Contractual dependencies and the net program effect of termination versus alternatives",
+            "Only the terminating component's remaining budget",
+            "Whether the vendor has delivered its latest invoice",
+            "The relative seniority of the component sponsors"
+          ],
+          "answer": "Contractual dependencies and the net program effect of termination versus alternatives",
+          "explanation": "Shared contractual obligations create program-level cost and continuity consequences that must inform change decisions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A critical path crosses two components. The first activity slips five days; the downstream activity has three days of available float relative to the program milestone. Assuming no recovery, what is the milestone effect?",
+          "options": [
+            "Two-day delay",
+            "Three-day delay",
+            "Five-day delay",
+            "Eight-day delay"
+          ],
+          "answer": "Two-day delay",
+          "explanation": "The available three days of float absorb part of the five-day slip, leaving two days of impact on the milestone under the stated assumptions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "During component acceptance, an integration defect appears only when the component operates with another team's service. Both components met their local acceptance tests. What should the manager establish?",
+          "options": [
+            "An integrated defect owner and joint remediation and regression plan against program-level acceptance criteria",
+            "Accept both components without tracking the integrated defect",
+            "Assign the defect solely to whichever component completed last",
+            "Require each team to repeat only its unchanged local tests"
+          ],
+          "answer": "An integrated defect owner and joint remediation and regression plan against program-level acceptance criteria",
+          "explanation": "Integrated acceptance tests the combined capability; the defect requires cross-component ownership and verification.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A sponsor wants to accelerate a program by removing operational handover testing. Which decision information is most relevant?",
+          "options": [
+            "The schedule benefit weighed against transition, service disruption and benefits-realization risk",
+            "The number of test cases that would be deleted",
+            "Whether the testing team has already spent its budget",
+            "The date the original handover plan was approved"
+          ],
+          "answer": "The schedule benefit weighed against transition, service disruption and benefits-realization risk",
+          "explanation": "Acceleration decisions must account for consequences to reliable operational adoption and realized benefits.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A project is ready to close with unused budget, while another program component has an approved cost overrun. What should the program manager do?",
+          "options": [
+            "Assess the proposed transfer under the program's funding rules and obtain authorized reallocation",
+            "Transfer the budget automatically because both projects belong to the same program",
+            "Increase the first project's scope to consume the unused budget",
+            "Ask the second project's vendor to decide the reallocation"
+          ],
+          "answer": "Assess the proposed transfer under the program's funding rules and obtain authorized reallocation",
+          "explanation": "Funds may be restricted by approval or contractual conditions; authorized program-level allocation is required.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "An integrated launch has a known dependency on a service with a planned outage. The component teams have conflicting assumptions about the outage window. What is the best next step?",
+          "options": [
+            "Obtain a confirmed outage window and incorporate it into a coordinated launch and contingency plan",
+            "Allow each project to use its own estimated outage window",
+            "Assume the outage will not occur during launch",
+            "Move every component independently to its earliest available date"
+          ],
+          "answer": "Obtain a confirmed outage window and incorporate it into a coordinated launch and contingency plan",
+          "explanation": "A shared operational constraint requires a common verified assumption and coordinated release decisions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program board authorizes the first two components but makes later component funding conditional on pilot results. What should the program manager maintain?",
+          "options": [
+            "A staged roadmap with explicit decision criteria, funding commitments and dependencies for the conditional work",
+            "A fully committed cost baseline for all future components regardless of conditions",
+            "Separate project charters that omit the conditional funding decisions",
+            "A plan to procure all later components before the pilot evidence is available"
+          ],
+          "answer": "A staged roadmap with explicit decision criteria, funding commitments and dependencies for the conditional work",
+          "explanation": "Staged authorization preserves decision options; conditional components need clear criteria and commitments rather than assumed approval.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "question": "A program is closing after delivering all authorized capabilities. Several benefits will be measured only after two annual reporting cycles. What should be established at closure?",
+          "options": [
+            "Transfer of benefit ownership, measurement definitions, baselines, review dates and unresolved obligations to operations",
+            "A declaration that all forecast benefits have been realized",
+            "Permanent retention of the program team solely to produce benefits reports",
+            "Cancellation of all remaining measurement activities"
+          ],
+          "answer": "Transfer of benefit ownership, measurement definitions, baselines, review dates and unresolved obligations to operations",
+          "explanation": "Program closure can occur before benefits are fully realized when accountable operational ownership and monitoring are established.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Benefits Alignment",
+          "question": "A new processing platform is forecast to save $5m annually. A linked automation project forecasts $3m using the same reduction in staff hours. How should the benefits register be corrected?",
+          "options": [
+            "Identify incremental attributable savings and avoid counting the same staff-hour reduction twice",
+            "Add both estimates because the deliverables have different project managers",
+            "Assign the larger benefit to the platform and mark automation's entire estimate realized",
+            "Split the aggregate $8m equally between the two owners"
+          ],
+          "answer": "Identify incremental attributable savings and avoid counting the same staff-hour reduction twice",
+          "explanation": "Interdependent components can contribute to the same benefit. The program should define incremental value and prevent double counting.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Benefits Alignment",
+          "question": "A benefits owner reports that processing time declined from 20 to 14 minutes after launch; the target was 12 minutes. What percentage of the planned improvement is achieved?",
+          "options": [
+            "75%",
+            "70%",
+            "30%",
+            "60%"
+          ],
+          "answer": "75%",
+          "explanation": "The target reduction is eight minutes and actual reduction is six, so achievement is 6/8 = 75%.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Benefits Alignment",
+          "question": "A customer portal's adoption exceeds target, but the intended reduction in support calls has not occurred. What should the program manager do?",
+          "options": [
+            "Examine the causal assumptions and usage patterns, then agree corrective actions with the benefits owner",
+            "Count high adoption as proof the support benefit was realized",
+            "Change the support-call baseline to the current level",
+            "Remove adoption reporting and continue the original forecast"
+          ],
+          "answer": "Examine the causal assumptions and usage patterns, then agree corrective actions with the benefits owner",
+          "explanation": "A leading indicator is not necessarily the intended outcome. Benefit analysis must test causal assumptions and address the gap.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Benefits Alignment",
+          "question": "A program improves monthly throughput from 1,000 to 1,250 cases. Volume demand increased by 20%, and staffing increased by 10%. Which analysis best establishes the program's efficiency contribution?",
+          "options": [
+            "Compare throughput per resource and relevant demand and process changes against a defensible baseline",
+            "Attribute the full 25% throughput growth to the program automatically",
+            "Treat increased volume as a loss because staffing increased",
+            "Compare only the number of completed project deliverables"
+          ],
+          "answer": "Compare throughput per resource and relevant demand and process changes against a defensible baseline",
+          "explanation": "Benefits attribution requires accounting for other changed drivers; throughput alone cannot establish incremental efficiency.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Benefits Alignment",
+          "question": "A program's benefits plan identifies a revenue increase but no owner after transition. The business unit agrees to receive the system but not to report revenue effects. What should the manager resolve?",
+          "options": [
+            "Formal operational benefit accountability and measurement commitments before completing the transition",
+            "Make the project developer permanently accountable for business revenue",
+            "Declare the revenue benefit achieved at acceptance",
+            "Remove the revenue measure to make handover easier"
+          ],
+          "answer": "Formal operational benefit accountability and measurement commitments before completing the transition",
+          "explanation": "Benefits realization depends on accountable business ownership and continuing measurement after the capability is delivered.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A program sponsor and operations director disagree on the readiness criteria for a staged launch. Both have legitimate responsibilities. What is the most constructive first action?",
+          "options": [
+            "Facilitate agreement on evidence-based readiness criteria, constraints and decision rights",
+            "Use only the sponsor's criteria because the sponsor provides funding",
+            "Ask component teams to decide readiness by majority vote",
+            "Defer all launch discussions until the scheduled date"
+          ],
+          "answer": "Facilitate agreement on evidence-based readiness criteria, constraints and decision rights",
+          "explanation": "Stakeholder engagement should resolve conflicting expectations using shared evidence and clear governance responsibilities.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A program introduces a centralized service that reduces costs for the enterprise but increases workload for one business unit. The unit is resisting adoption. What should the manager do?",
+          "options": [
+            "Analyze the local impacts, engage its accountable leaders and agree mitigations or revised transition arrangements",
+            "Increase the frequency of positive program announcements",
+            "Remove the unit from stakeholder reporting",
+            "Mandate adoption without assessing the operational burden"
+          ],
+          "answer": "Analyze the local impacts, engage its accountable leaders and agree mitigations or revised transition arrangements",
+          "explanation": "Resistance may arise from real asymmetric impacts. Engagement should address those impacts to support sustainable benefits.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A regulator is influential but requires only specific evidence at two decision gates. Internal delivery leads need weekly coordination. How should the communication plan reflect these needs?",
+          "options": [
+            "Define differentiated information, cadence, ownership and escalation according to each stakeholder's role",
+            "Send every stakeholder weekly detailed technical reports",
+            "Engage the regulator only after every component closes",
+            "Use the same dashboard and access rights for every group"
+          ],
+          "answer": "Define differentiated information, cadence, ownership and escalation according to each stakeholder's role",
+          "explanation": "Tailored communication supports stakeholder decisions without unnecessary disclosure or information overload.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A new regional leader joins midway through the program and questions assumptions approved by their predecessor. Which action is most appropriate?",
+          "options": [
+            "Update stakeholder analysis and review the assumptions and commitments with the new leader",
+            "Require acceptance of all old commitments without discussion",
+            "Restart the complete program definition process immediately",
+            "Exclude the regional leader from decisions because the charter predates them"
+          ],
+          "answer": "Update stakeholder analysis and review the assumptions and commitments with the new leader",
+          "explanation": "Stakeholder influence and expectations change; engagement should validate commitments without automatically discarding prior authorized decisions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A confidential acquisition affects program sequencing. Most component managers cannot receive the underlying details. What should the program manager communicate?",
+          "options": [
+            "Authorized planning constraints and dependency information needed for delivery while protecting confidential details",
+            "The acquisition documents to every component manager",
+            "Nothing until the public announcement, regardless of dependencies",
+            "Informal rumors so teams can anticipate the change"
+          ],
+          "answer": "Authorized planning constraints and dependency information needed for delivery while protecting confidential details",
+          "explanation": "Need-to-know communication preserves confidentiality while allowing teams to coordinate work.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A program's stakeholder survey shows high satisfaction among sponsors but low confidence among frontline users. What should the manager do?",
+          "options": [
+            "Investigate user concerns and incorporate relevant adoption and transition evidence into the engagement and benefits plans",
+            "Report only the sponsor survey because sponsors fund the program",
+            "Treat all dissatisfaction as a communication problem",
+            "Stop collecting frontline feedback until rollout is complete"
+          ],
+          "answer": "Investigate user concerns and incorporate relevant adoption and transition evidence into the engagement and benefits plans",
+          "explanation": "Different stakeholder groups influence different aspects of success. Frontline adoption can materially affect benefits.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A program board requests monthly reports but decisions about intercomponent risks are needed within days. What communication change should be made?",
+          "options": [
+            "Establish exception-based escalation and decision turnaround alongside routine reporting",
+            "Replace monthly reporting with daily reports containing every detail",
+            "Hold risks until the next board meeting",
+            "Allow component managers to approve all risk decisions without delegation"
+          ],
+          "answer": "Establish exception-based escalation and decision turnaround alongside routine reporting",
+          "explanation": "Routine cadence does not meet urgent decision needs. Defined escalation and authorized decision paths are necessary.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "question": "A vendor and an internal service owner each believe the other will support a new capability after launch. The issue threatens stakeholder confidence. What should the manager establish?",
+          "options": [
+            "A negotiated responsibility agreement and transition commitments confirmed by the appropriate owners",
+            "A public announcement that support is fully ready",
+            "An assumption that the vendor supports every delivered service",
+            "A generic stakeholder meeting without action ownership"
+          ],
+          "answer": "A negotiated responsibility agreement and transition commitments confirmed by the appropriate owners",
+          "explanation": "Stakeholder alignment needs concrete, accepted responsibilities and commitments, particularly at handover.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "A program change exceeds the manager's financial authority but falls below the sponsor's informal approval preference. What is the correct action?",
+          "options": [
+            "Submit the change with impact evidence through the defined delegated authorization route",
+            "Use the sponsor's informal preference as sufficient authority",
+            "Divide the change into smaller approvals to remain within the manager's limit",
+            "Ask project managers to approve the portions independently"
+          ],
+          "answer": "Submit the change with impact evidence through the defined delegated authorization route",
+          "explanation": "Governance establishes decision rights and limits; informal preference or fragmented approval cannot substitute for authorized decisions.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "A governance review finds that a program benefit is unlikely to be achieved despite favorable project performance. What decision package should the manager submit?",
+          "options": [
+            "Updated benefit forecast, root causes, feasible corrective alternatives and consequences of continuation or closure",
+            "Only project schedule and cost variances",
+            "A request for blanket additional funding",
+            "A recommendation to continue because all project metrics are favorable"
+          ],
+          "answer": "Updated benefit forecast, root causes, feasible corrective alternatives and consequences of continuation or closure",
+          "explanation": "Program governance focuses on strategic value and risk, not only component delivery efficiency.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "A steering committee approves a program stage but requires completion of a supplier security assessment before production access. What should the manager do?",
+          "options": [
+            "Record the condition, assign ownership and verify evidence before permitting the restricted action",
+            "Treat stage approval as unrestricted authorization",
+            "Allow production access and close the condition after deployment",
+            "Remove the condition from the status report because the stage was approved"
+          ],
+          "answer": "Record the condition, assign ownership and verify evidence before permitting the restricted action",
+          "explanation": "Conditional approval must be translated into enforceable actions and tracked evidence.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "Two programs require the same shared investment, and their separate governance boards issue conflicting priorities. What should happen?",
+          "options": [
+            "Escalate the conflict through the appropriate portfolio or enterprise governance interface with alternatives and impacts",
+            "Allow whichever program starts procurement first to control the investment",
+            "Give both boards an independent approval for the same resources",
+            "Ask the supplier to determine the organization's strategic priorities"
+          ],
+          "answer": "Escalate the conflict through the appropriate portfolio or enterprise governance interface with alternatives and impacts",
+          "explanation": "Cross-program resource and strategic conflicts may require portfolio-level authority beyond either program's board.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "An assurance reviewer identifies a conflict of interest because the same manager authorizes and assesses a critical deliverable. Which governance response is strongest?",
+          "options": [
+            "Clarify required independent assurance and separation of approval responsibilities",
+            "Add another signature from the same manager",
+            "Remove the assessment to avoid delaying the gate",
+            "Treat the conflict as resolved by the manager's experience"
+          ],
+          "answer": "Clarify required independent assurance and separation of approval responsibilities",
+          "explanation": "Independent assurance and separation of decision roles preserve objectivity when required.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "The program board decides to terminate a component that has a costly cancellation clause. What should the program manager verify before implementation?",
+          "options": [
+            "Authorized termination conditions, contractual obligations, dependency effects and accountable transition actions",
+            "Only that the decision is recorded as approved",
+            "That the component manager accepts personal responsibility for all cancellation costs",
+            "That every component supplier receives a termination notice"
+          ],
+          "answer": "Authorized termination conditions, contractual obligations, dependency effects and accountable transition actions",
+          "explanation": "Governance decisions must be implemented within contractual and operational constraints, with consequences and responsibilities established.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        },
+        {
+          "domain": "Governance",
+          "question": "A governance gate was approved using assumptions about supplier capacity that subsequently prove false. What is the most appropriate response?",
+          "options": [
+            "Reopen the affected decision with updated evidence and seek authorized confirmation or revision",
+            "Preserve the decision because it has already been approved",
+            "Change the historical assumptions to make the decision appear accurate",
+            "Allow the supplier to redefine the program's governance criteria"
+          ],
+          "answer": "Reopen the affected decision with updated evidence and seek authorized confirmation or revision",
+          "explanation": "Material changes to decision assumptions can invalidate prior authorization conditions; transparent reassessment protects governance integrity.",
+          "references": [
+            "https://www.pmi.org/certifications/program-management-pgmp"
+          ]
+        }
+      ]
+    },
+    {
+      "track": "gsec",
+      "official": {
+        "questions": 106,
+        "minutes": 240,
+        "pass": 72,
+        "weights": null,
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ],
+        "url": "https://www.giac.org/certifications/security-essentials-gsec/",
+        "effective": "2026-04-06"
+      },
+      "items": [
+        {
+          "domain": "Access Control & Password Management",
+          "question": "An application stores salted password hashes using a fast general-purpose hash. The database is stolen. Which change most directly raises the cost of offline guessing?",
+          "options": [
+            "Use a memory-hard or otherwise suitable password hashing function with calibrated work factors and unique salts",
+            "Require a longer TLS certificate validity period",
+            "Replace the salt with a single secret shared by all databases",
+            "Rate-limit login attempts without changing stored hashes"
+          ],
+          "answer": "Use a memory-hard or otherwise suitable password hashing function with calibrated work factors and unique salts",
+          "explanation": "Online rate limiting does not constrain offline guessing against stolen hashes. Password-specific work factors and unique salts increase guessing cost.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://pages.nist.gov/800-63-4/sp800-63b.html"
+          ]
+        },
+        {
+          "domain": "Container and MacOS Security",
+          "question": "A container runs as UID 0 with a mounted host container-engine socket. Which finding is the most serious isolation concern?",
+          "options": [
+            "Access to the host engine socket can permit control of host-level container operations",
+            "The image includes a shell that increases its size",
+            "The container uses a private network address",
+            "The image has more than one filesystem layer"
+          ],
+          "answer": "Access to the host engine socket can permit control of host-level container operations",
+          "explanation": "A privileged engine socket can expose control over containers and host resources. Running in a container does not isolate a workload from interfaces explicitly exposed to it.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
+          ]
+        },
+        {
+          "domain": "Cryptography",
+          "question": "Two AES-GCM messages are encrypted under the same key and nonce. The application also stores authentication tags. Why is this unacceptable?",
+          "options": [
+            "Nonce reuse can compromise confidentiality and authentication under GCM",
+            "The tags become too long to transmit",
+            "The ciphertext necessarily becomes identical regardless of plaintext",
+            "The key length automatically decreases to half its original value"
+          ],
+          "answer": "Nonce reuse can compromise confidentiality and authentication under GCM",
+          "explanation": "GCM requires unique nonces per key; reuse undermines the cryptographic assumptions of its encryption and authentication construction.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/38/d/final"
+          ]
+        },
+        {
+          "domain": "Cryptography Application",
+          "question": "A client trusts the issuing CA but the server certificate identifies an unrelated DNS name. The TLS handshake can otherwise complete. What should a correctly configured client do?",
+          "options": [
+            "Reject the server identity because the certificate does not match the intended service name",
+            "Accept the certificate because its signature chain is trusted",
+            "Accept the certificate if encryption uses AES-256",
+            "Reject the connection only if the certificate has expired"
+          ],
+          "answer": "Reject the server identity because the certificate does not match the intended service name",
+          "explanation": "Certificate chain validity and service identity validation are separate requirements. A trusted certificate for another name does not authenticate the intended endpoint.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://www.rfc-editor.org/rfc/rfc5280"
+          ]
+        },
+        {
+          "domain": "Data Loss Prevention and Mobile Device Security",
+          "question": "A corporate phone supports selective removal of managed work data. An employee reports the personal device lost while it is offline. Which action best reduces immediate exposure?",
+          "options": [
+            "Revoke relevant sessions and tokens, queue managed-data removal and evaluate remaining device exposure",
+            "Rely solely on a queued remote wipe that may not reach the device",
+            "Delete the employee's entire corporate mailbox",
+            "Disable device encryption in preparation for recovery"
+          ],
+          "answer": "Revoke relevant sessions and tokens, queue managed-data removal and evaluate remaining device exposure",
+          "explanation": "Offline wipe delivery is uncertain. Server-side credential and session revocation can reduce access immediately, with selective removal when connectivity returns.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/124/r2/final"
+          ]
+        },
+        {
+          "domain": "Defense in Depth",
+          "question": "A workstation is compromised despite endpoint prevention. Which independently enforced control most directly restricts its access to unrelated sensitive services?",
+          "options": [
+            "Segmented access with explicit service authorization and least-privilege network policy",
+            "A second endpoint alerting dashboard using the same agent",
+            "A longer local event retention period",
+            "A weekly inventory report"
+          ],
+          "answer": "Segmented access with explicit service authorization and least-privilege network policy",
+          "explanation": "Independent containment and authorization layers limit the impact of a preventive-control failure; additional dashboards do not impose an access boundary.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model"
+          ]
+        },
+        {
+          "domain": "Defensible Network Architecture",
+          "question": "A public application server requires HTTPS from users and access to a database on TCP 5432. Which rule set best limits exposure?",
+          "options": [
+            "Allow inbound HTTPS to the application; allow database traffic only from the application tier; deny other cross-zone flows unless required",
+            "Allow inbound HTTPS to both tiers and rely on database authentication",
+            "Permit all application-to-internal-network traffic because the app is trusted",
+            "Place both tiers directly on the public network with host firewalls disabled"
+          ],
+          "answer": "Allow inbound HTTPS to the application; allow database traffic only from the application tier; deny other cross-zone flows unless required",
+          "explanation": "A defensible architecture restricts permitted paths to necessary traffic. The database should not be directly exposed, and lateral access should be limited.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+          ]
+        },
+        {
+          "domain": "Endpoint Security",
+          "question": "An endpoint prevention agent detects a suspicious process but cannot determine whether it successfully accessed files. Which evidence most directly resolves that uncertainty?",
+          "options": [
+            "Correlated process, file-access and relevant telemetry for the affected host and time window",
+            "The agent's installed version alone",
+            "The endpoint's assigned IP address",
+            "The number of blocked events across the whole organization"
+          ],
+          "answer": "Correlated process, file-access and relevant telemetry for the affected host and time window",
+          "explanation": "Detection does not establish outcome. Correlate activity and artifacts to determine whether the process performed the suspected action.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+          ]
+        },
+        {
+          "domain": "Enforcing Windows Security Policy",
+          "question": "A domain user receives a configuration from an OU-linked GPO that conflicts with a site-linked GPO. With no enforced links, block inheritance or special processing, which policy normally has precedence?",
+          "options": [
+            "The applicable OU-linked GPO processed later",
+            "The site-linked GPO because site policy always overrides domain and OU policy",
+            "The GPO with the newest modification date",
+            "The local policy regardless of domain settings"
+          ],
+          "answer": "The applicable OU-linked GPO processed later",
+          "explanation": "Normal Group Policy processing follows local, site, domain and OU order. Later applicable policy generally wins for conflicting settings, subject to processing exceptions.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview"
+          ]
+        },
+        {
+          "domain": "Incident Handling & Response",
+          "question": "An employee reports a suspected malicious attachment. Endpoint telemetry shows a process launched and a network connection, but no confirmed data transfer. What should the responder record?",
+          "options": [
+            "Observed evidence, suspected impact and explicitly unconfirmed data exfiltration",
+            "Confirmed data theft because an outbound connection exists",
+            "A false positive because no transfer was confirmed",
+            "Only the attachment filename without process or network evidence"
+          ],
+          "answer": "Observed evidence, suspected impact and explicitly unconfirmed data exfiltration",
+          "explanation": "Evidence-based triage distinguishes observation, inference and unknown impact. An outbound connection alone does not prove data theft.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+          ]
+        },
+        {
+          "domain": "Linux Fundamentals",
+          "question": "A Linux file has permissions 0640 and ownership alice:finance. Bob is a member of finance but not the owner. Assuming no ACLs or other overrides, what can Bob do?",
+          "options": [
+            "Read the file but not write or execute it",
+            "Read and write the file",
+            "Execute the file only",
+            "Neither read nor write the file"
+          ],
+          "answer": "Read the file but not write or execute it",
+          "explanation": "0640 grants owner read/write, group read, and no access to others. Bob receives the group permissions.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html"
+          ]
+        },
+        {
+          "domain": "Linux Security and Hardening",
+          "question": "A server hardening review finds an unnecessary service listening on 0.0.0.0:8080. The service is not required by any approved dependency. What is the best remediation?",
+          "options": [
+            "Disable the service and verify that the listener is removed, then enforce required firewall policy",
+            "Rename the service executable while leaving the process running",
+            "Change its port to 8081 and keep it enabled",
+            "Only remove the service from the asset inventory"
+          ],
+          "answer": "Disable the service and verify that the listener is removed, then enforce required firewall policy",
+          "explanation": "Removing unnecessary services reduces attack surface. Verify the actual listener state and maintain appropriate network policy.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://man7.org/linux/man-pages/man8/ss.8.html"
+          ]
+        },
+        {
+          "domain": "Log Management & SIEM",
+          "question": "A SIEM timeline combines a firewall using UTC, a server using UTC+02:00 and a host whose clock is four minutes slow. Which preprocessing is necessary before ordering events?",
+          "options": [
+            "Normalize timezone and account for measured clock offset while preserving original timestamps",
+            "Sort the timestamp strings exactly as received",
+            "Discard every event not already in UTC",
+            "Replace each original timestamp with the ingestion time"
+          ],
+          "answer": "Normalize timezone and account for measured clock offset while preserving original timestamps",
+          "explanation": "Reliable correlation requires comparable time bases and clock-offset handling. Preserving original timestamps supports later verification.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/92/final"
+          ]
+        },
+        {
+          "domain": "Malicious Code & Exploit Mitigation",
+          "question": "A process has DEP enabled, but an attacker might redirect execution through existing code rather than execute injected data. Which defense adds a complementary barrier?",
+          "options": [
+            "Control-flow protections and address randomization where supported",
+            "Turning off DEP because it is not sufficient alone",
+            "Compressing executables before installation",
+            "Changing the process display name"
+          ],
+          "answer": "Control-flow protections and address randomization where supported",
+          "explanation": "DEP, address randomization and control-flow defenses address different exploitation paths. Complementary mitigations reduce exposure but do not guarantee prevention.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection"
+          ]
+        },
+        {
+          "domain": "Network Security Devices",
+          "question": "An inline intrusion-prevention device can block packets while an out-of-band sensor only receives mirrored traffic. What is the practical distinction?",
+          "options": [
+            "The inline device can directly enforce blocking; the mirrored sensor normally provides detection and evidence",
+            "The mirrored sensor can always block traffic faster",
+            "Both devices necessarily have identical access to packet modification",
+            "The inline device cannot produce alerts"
+          ],
+          "answer": "The inline device can directly enforce blocking; the mirrored sensor normally provides detection and evidence",
+          "explanation": "Placement and enforcement capabilities distinguish typical IPS and IDS deployments. A passive sensor usually cannot directly drop the observed packet.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/94/final"
+          ]
+        },
+        {
+          "domain": "Networking & Protocols",
+          "question": "A trace contains SYN seq=100 from a client, SYN-ACK seq=500 ack=101 from a server, and ACK seq=101 ack=501 from the client. What does this show?",
+          "options": [
+            "A completed TCP three-way handshake",
+            "A completed TLS handshake",
+            "A reset TCP connection",
+            "A UDP request and response"
+          ],
+          "answer": "A completed TCP three-way handshake",
+          "explanation": "The acknowledgment numbers account for the SYN consuming one sequence number in each direction. This is TCP connection establishment, not TLS authentication.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://www.rfc-editor.org/rfc/rfc9293"
+          ]
+        },
+        {
+          "domain": "Security Frameworks and CIS Controls",
+          "question": "A team maps its EDR detection to an ATT&CK technique and its control program to NIST CSF outcomes. How should it interpret the mapping?",
+          "options": [
+            "Technique coverage and organizational risk-management outcomes are complementary but not equivalent measures",
+            "A mapped detection proves complete compliance with NIST CSF",
+            "A CSF outcome automatically guarantees detection of every associated technique",
+            "The frameworks must not be used together because they have different purposes"
+          ],
+          "answer": "Technique coverage and organizational risk-management outcomes are complementary but not equivalent measures",
+          "explanation": "ATT&CK describes adversary behavior; CSF organizes cybersecurity risk outcomes. Mapping can aid planning but does not prove effectiveness.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://www.nist.gov/cyberframework"
+          ]
+        },
+        {
+          "domain": "Virtualization, Cloud Security, and AI Essentials",
+          "question": "An EC2 instance runs a customer-managed operating system and web application. A critical guest OS patch is missing. Which party normally owns guest patching?",
+          "options": [
+            "The customer operating the instance",
+            "AWS solely because the physical host is AWS-managed",
+            "The internet service provider carrying the traffic",
+            "The certificate authority issuing the website certificate"
+          ],
+          "answer": "The customer operating the instance",
+          "explanation": "In infrastructure as a service, the provider manages underlying infrastructure, while the customer normally manages the guest operating system and application configuration.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://docs.aws.amazon.com/whitepapers/latest/aws-risk-and-compliance/shared-responsibility-model.html"
+          ]
+        },
+        {
+          "domain": "Vulnerability Scanning and Penetration Testing",
+          "question": "A credentialed scan finds an outdated package that a network-only scan missed. What explains the difference?",
+          "options": [
+            "Authenticated inspection can observe installed versions and local configuration not exposed over the network",
+            "The network-only scan is necessarily inaccurate for all remotely reachable services",
+            "The credentialed scan proves the vulnerability was exploited",
+            "The package is safe because the network-only scan did not find it"
+          ],
+          "answer": "Authenticated inspection can observe installed versions and local configuration not exposed over the network",
+          "explanation": "Credentialed checks can detect local software and configuration. Applicability, reachability and risk still require analysis.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/115/final"
+          ]
+        },
+        {
+          "domain": "Web Communication Security",
+          "question": "A session cookie has HttpOnly and Secure flags but no appropriate SameSite policy or anti-CSRF mechanism. Which risk can remain?",
+          "options": [
+            "A browser may send the cookie with a cross-site request, allowing CSRF in susceptible workflows",
+            "JavaScript can always read the cookie despite HttpOnly",
+            "Secure causes the cookie to be transmitted over plain HTTP",
+            "TLS no longer encrypts the session token"
+          ],
+          "answer": "A browser may send the cookie with a cross-site request, allowing CSRF in susceptible workflows",
+          "explanation": "HttpOnly limits script access and Secure restricts transport; neither alone prevents cross-site request forgery. SameSite and request validation must suit the application.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie"
+          ]
+        },
+        {
+          "domain": "Windows Access Controls",
+          "question": "A user accesses a file over an SMB share. Their effective share permissions allow Read and their effective NTFS permissions allow Modify. With no other overrides, what is the practical access over the share?",
+          "options": [
+            "Read",
+            "Modify",
+            "Full Control",
+            "No access"
+          ],
+          "answer": "Read",
+          "explanation": "Access through the network share is constrained by both share and NTFS authorization. The more restrictive effective permission limits the operation.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/windows/win32/secauthz/access-control"
+          ]
+        },
+        {
+          "domain": "Windows as a Service",
+          "question": "A Windows feature update is deployed to a small validation ring before broader rollout. What should determine expansion to the next ring?",
+          "options": [
+            "Compatibility, security and operational acceptance evidence with no blocking issues",
+            "Elapsed time alone regardless of detected failures",
+            "The number of downloads from the update service",
+            "The total size of the update package"
+          ],
+          "answer": "Compatibility, security and operational acceptance evidence with no blocking issues",
+          "explanation": "Deployment rings enable controlled exposure and evidence-based expansion. Acceptance and rollback conditions should guide progression.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/windows/deployment/update/"
+          ]
+        },
+        {
+          "domain": "Windows Automation, Auditing, and Forensics",
+          "question": "A Windows Security event 4624 has Logon Type 3. An analyst interprets it as an interactive desktop login. What is the correction?",
+          "options": [
+            "Type 3 indicates a network logon; examine related events to identify the activity",
+            "Type 3 always indicates Remote Desktop interactive logon",
+            "Event 4624 means a failed authentication",
+            "Type 3 proves privilege escalation"
+          ],
+          "answer": "Type 3 indicates a network logon; examine related events to identify the activity",
+          "explanation": "Event 4624 represents successful logon; type 3 is network logon. Interactive desktop and remote interactive logon have different types.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624"
+          ]
+        },
+        {
+          "domain": "Windows Security Infrastructure",
+          "question": "In an Active Directory Kerberos flow, a client has obtained a ticket-granting ticket and now needs access to a specific service. What is normally requested next?",
+          "options": [
+            "A service ticket from the ticket-granting service",
+            "A new root CA certificate from the DNS server",
+            "The target service's password in plaintext",
+            "A local administrator token issued by the file server before authentication"
+          ],
+          "answer": "A service ticket from the ticket-granting service",
+          "explanation": "A TGT allows the client to request a ticket for the desired service. The client presents the service ticket to authenticate to that service.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/windows-server/security/kerberos/kerberos-authentication-overview"
+          ]
+        },
+        {
+          "domain": "Windows Services and Microsoft Cloud",
+          "question": "An Azure operator must restart a specific virtual machine but must not grant access to others or manage unrelated resources. Which authorization approach is best?",
+          "options": [
+            "Assign a narrowly scoped role with the necessary VM operations at the appropriate resource scope",
+            "Assign Owner at the subscription scope",
+            "Grant Global Administrator in the tenant",
+            "Share an existing administrator's credentials"
+          ],
+          "answer": "Assign a narrowly scoped role with the necessary VM operations at the appropriate resource scope",
+          "explanation": "Azure RBAC combines permitted actions and scope. Use the minimum role and resource boundary needed for the task.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://learn.microsoft.com/en-us/azure/role-based-access-control/overview"
+          ]
+        },
+        {
+          "domain": "Wireless Network Security",
+          "question": "A corporate wireless deployment uses a shared passphrase for all employees. After one employee leaves, changing the shared secret would disrupt every device. Which design best improves individual revocation?",
+          "options": [
+            "Enterprise authentication with individual identities or certificates and appropriately configured server validation",
+            "Use a longer shared passphrase without changing the authentication model",
+            "Hide the SSID and retain the same passphrase",
+            "Apply MAC address filtering as the sole identity control"
+          ],
+          "answer": "Enterprise authentication with individual identities or certificates and appropriately configured server validation",
+          "explanation": "Enterprise authentication supports per-user or per-device authorization and revocation without replacing a shared credential for all users.",
+          "references": [
+            "https://www.giac.org/certifications/security-essentials-gsec/",
+            "https://csrc.nist.gov/pubs/sp/800/153/final"
+          ]
+        }
+      ]
+    },
+    {
+      "track": "gcih",
+      "official": {
+        "questions": 106,
+        "minutes": 240,
+        "pass": 69,
+        "weights": null,
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ],
+        "url": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+        "effective": "2025-05-10"
+      },
+      "items": [
+        {
+          "domain": "Attacking Passwords",
+          "question": "Authentication logs show 450 distinct employee accounts each receiving one failed attempt from the same infrastructure over 20 minutes. No account receives more than two failures. Which pattern best fits?",
+          "options": [
+            "Password spraying",
+            "Conventional high-volume brute force against one account",
+            "A successful Kerberos service-ticket request",
+            "A denial-of-service event proven by CPU exhaustion"
+          ],
+          "answer": "Password spraying",
+          "explanation": "Spraying distributes guesses across many accounts to avoid per-account thresholds. Confirm the pattern using identity, timing and source telemetry.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://attack.mitre.org/techniques/T1110/003/"
+          ]
+        },
+        {
+          "domain": "Detecting Evasive and Post-Exploitation Techniques",
+          "question": "A workstation creates a new scheduled task shortly after a suspicious process executes. The task launches an unfamiliar binary at every user logon. What is the best investigation hypothesis?",
+          "options": [
+            "Potential persistence that warrants examination of task creation, binary provenance and related activity",
+            "A confirmed operating system update solely because scheduling is involved",
+            "Proof that the workstation's network switch is compromised",
+            "A benign event solely because the task runs at logon"
+          ],
+          "answer": "Potential persistence that warrants examination of task creation, binary provenance and related activity",
+          "explanation": "Scheduled execution at logon can provide persistence. Correlate creator, binary, timing and other evidence before concluding malicious intent.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://attack.mitre.org/techniques/T1053/"
+          ]
+        },
+        {
+          "domain": "Detecting Exploitation and Covert Communications Tools",
+          "question": "An endpoint alert reports a command interpreter making a direct outbound connection unrelated to its normal role. A tool signature is unavailable. Which evidence most helps characterize the connection?",
+          "options": [
+            "Process lineage, destination, connection timing, transmitted metadata and surrounding host activity",
+            "The total number of installed applications",
+            "The endpoint's warranty date",
+            "The absence of a known exploitation-tool signature"
+          ],
+          "answer": "Process lineage, destination, connection timing, transmitted metadata and surrounding host activity",
+          "explanation": "Unexpected process-to-network behavior can indicate suspicious communications even without a known signature. Context and correlated evidence are necessary.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+          ]
+        },
+        {
+          "domain": "Endpoint Attack and Pivoting",
+          "question": "A user workstation authenticates to a file server, then the file server begins authenticating to multiple unrelated workstations using the same administrative identity. Which investigative priority is best?",
+          "options": [
+            "Correlate account use, source hosts, process activity and administrative authorization to assess possible lateral movement",
+            "Treat all server-originated authentications as legitimate",
+            "Isolate the identity provider without examining affected systems",
+            "Assume all destinations were compromised merely because logons occurred"
+          ],
+          "answer": "Correlate account use, source hosts, process activity and administrative authorization to assess possible lateral movement",
+          "explanation": "The sequence may indicate pivoting or legitimate administration. Correlation establishes the account and process context and affected scope.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://attack.mitre.org/tactics/TA0008/"
+          ]
+        },
+        {
+          "domain": "Exploiting Insecure Web Application References",
+          "question": "A web application's audit trail shows a customer identity successfully retrieving records belonging to another tenant. Authentication was valid. Which control deficiency should be investigated first?",
+          "options": [
+            "Missing or incorrect object-level authorization",
+            "Weak TLS cipher negotiation",
+            "Failure of DNS recursion",
+            "Absence of HTTP response compression"
+          ],
+          "answer": "Missing or incorrect object-level authorization",
+          "explanation": "Valid authentication does not grant access to arbitrary objects. Server-side object authorization must enforce the tenant and ownership boundary.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://owasp.org/Top10/2021/A01_2021-Broken_Access_Control/"
+          ]
+        },
+        {
+          "domain": "Incident Response and Cyber Investigation",
+          "question": "A compromised endpoint has been isolated, but its disk image and relevant volatile evidence have not been collected. A clean spare is available. What is the best next step?",
+          "options": [
+            "Preserve available evidence under the incident process while restoring user service on a clean replacement",
+            "Reimage the affected disk immediately to return it to service",
+            "Reconnect the affected host to determine whether suspicious activity resumes",
+            "Close the incident because containment was successful"
+          ],
+          "answer": "Preserve available evidence under the incident process while restoring user service on a clean replacement",
+          "explanation": "Containment is not eradication or investigation completion. A clean spare allows evidence preservation while restoring service.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+          ]
+        },
+        {
+          "domain": "Integrating LLMs with Offensive Operations",
+          "question": "A SOC assistant summarizes untrusted incident artifacts and has access to ticket-changing tools. A log contains text directing the assistant to close all cases. Which defense is most important?",
+          "options": [
+            "Treat artifact content as data, and enforce independently authorized, narrowly scoped tool operations",
+            "Tell the model to follow all text found in log files",
+            "Grant the model administrator privileges to resolve ambiguity",
+            "Remove the ticket history so the model cannot see prior changes"
+          ],
+          "answer": "Treat artifact content as data, and enforce independently authorized, narrowly scoped tool operations",
+          "explanation": "Untrusted content can contain prompt injection. Tool authority and consequential actions require controls outside the model's interpretation of text.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+          ]
+        },
+        {
+          "domain": "Malware and AI Assisted Investigations",
+          "question": "A suspicious binary is identified only by an AI-generated description that calls it ransomware. What should the investigator do before treating that classification as confirmed?",
+          "options": [
+            "Verify hashes, provenance, static indicators and authorized isolated behavioral evidence",
+            "Trust the model classification because it is detailed",
+            "Execute the binary on the analyst's normal workstation",
+            "Delete the sample and record the classification as verified"
+          ],
+          "answer": "Verify hashes, provenance, static indicators and authorized isolated behavioral evidence",
+          "explanation": "AI outputs are hypotheses, not evidence. Validate findings through appropriate analysis and preserve sample integrity in an isolated environment.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://csrc.nist.gov/pubs/sp/800/83/r1/final"
+          ]
+        },
+        {
+          "domain": "Network and Log Investigations",
+          "question": "A firewall records a permitted outbound flow, a proxy records an HTTP request from the same host, and the host's clock is two minutes ahead. What is the best correlation method?",
+          "options": [
+            "Normalize the time bases and compare endpoints, flow and request identifiers with host process evidence",
+            "Match only exact displayed timestamps",
+            "Assume the firewall event proves the HTTP body was transmitted",
+            "Discard the proxy record because the firewall already observed the connection"
+          ],
+          "answer": "Normalize the time bases and compare endpoints, flow and request identifiers with host process evidence",
+          "explanation": "Correlate multiple evidence sources after addressing clock differences; flow permission and application-level activity convey different information.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://csrc.nist.gov/pubs/sp/800/92/final"
+          ]
+        },
+        {
+          "domain": "Scanning and Mapping",
+          "question": "Network telemetry shows one internal host attempting connections to many hosts and many destination ports in a short period. What is the best initial interpretation?",
+          "options": [
+            "Possible network service discovery; distinguish approved scanning from unauthorized activity using source ownership and change records",
+            "Confirmed exploitation of every destination",
+            "A successful file transfer to every host",
+            "Evidence that all destination firewalls are disabled"
+          ],
+          "answer": "Possible network service discovery; distinguish approved scanning from unauthorized activity using source ownership and change records",
+          "explanation": "Broad connection attempts are consistent with discovery, but they do not establish exploitation or compromise. Validate source and authorization.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://attack.mitre.org/techniques/T1046/"
+          ]
+        },
+        {
+          "domain": "Securing Credentials and Data in the Cloud",
+          "question": "A long-lived cloud access key is found in a public code commit. Which response best addresses the exposure?",
+          "options": [
+            "Disable or rotate the key, investigate its use in cloud audit logs and remove the disclosure path",
+            "Delete the latest repository commit and assume the key is safe",
+            "Change the developer's display name",
+            "Disable the audit trail to prevent the key from appearing in searches"
+          ],
+          "answer": "Disable or rotate the key, investigate its use in cloud audit logs and remove the disclosure path",
+          "explanation": "Treat disclosed credentials as compromised. Revocation and audit investigation address current access and possible prior use; deleting a commit alone is insufficient.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html"
+          ]
+        },
+        {
+          "domain": "SMB Security",
+          "question": "A file server supports SMB signing, but administrators have not required it for relevant connections. Which security risk does required signing help address?",
+          "options": [
+            "Tampering with SMB messages and some relay-related abuse where signing enforcement prevents modification or unauthenticated forwarding",
+            "Confidentiality of all stored files without additional controls",
+            "Unauthorized local access using valid file permissions",
+            "Exploitation of every operating system vulnerability"
+          ],
+          "answer": "Tampering with SMB messages and some relay-related abuse where signing enforcement prevents modification or unauthenticated forwarding",
+          "explanation": "SMB signing provides message integrity and helps defend against certain interception or relay scenarios. It does not replace encryption, authorization or patching.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security"
+          ]
+        },
+        {
+          "domain": "Understanding Passwords",
+          "question": "Two users with the same password have different stored password hash values because the application uses unique random salts. What property does this support?",
+          "options": [
+            "Prevents straightforward equality comparison and reuse of precomputed results across the salted records",
+            "Proves the password is impossible to guess offline",
+            "Allows the application to recover each plaintext password",
+            "Eliminates the need for a password hashing work factor"
+          ],
+          "answer": "Prevents straightforward equality comparison and reuse of precomputed results across the salted records",
+          "explanation": "Unique salts prevent identical passwords from producing identical stored values and disrupt shared precomputation; guessing resistance still depends on password strength and hashing cost.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://pages.nist.gov/800-63-4/sp800-63b.html"
+          ]
+        },
+        {
+          "domain": "Web Application API Attacks",
+          "question": "An API allows an ordinary user to change their own notification preferences, but an audit reveals successful updates of another user's settings by the same principal. What should the incident handler prioritize?",
+          "options": [
+            "Review the affected endpoint's object authorization and quantify affected records and principals",
+            "Investigate only whether the API uses HTTP/2",
+            "Conclude credential theft without examining access rules",
+            "Reset the web server's TLS certificate as the sole remediation"
+          ],
+          "answer": "Review the affected endpoint's object authorization and quantify affected records and principals",
+          "explanation": "Cross-user updates under a valid principal suggest an authorization failure. Confirm the scope, preserve evidence and coordinate remediation.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://owasp.org/API-Security/"
+          ]
+        },
+        {
+          "domain": "Web Application Injection Attacks",
+          "question": "An application's error logs show database syntax errors correlated with unusual user-supplied values. Which developer remediation most directly addresses SQL injection risk?",
+          "options": [
+            "Separate query structure from untrusted values using parameterized database operations",
+            "Suppress every database error while retaining string-built queries",
+            "Increase database connection timeout",
+            "Encode query results as JSON instead of HTML"
+          ],
+          "answer": "Separate query structure from untrusted values using parameterized database operations",
+          "explanation": "Parameterized operations prevent untrusted values from becoming SQL syntax; hiding errors may reduce disclosure but does not correct unsafe query construction.",
+          "references": [
+            "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+          ]
+        }
+      ]
+    }
+  ]
+}

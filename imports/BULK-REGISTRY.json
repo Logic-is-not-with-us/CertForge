@@ -628,6 +628,16 @@
         "questions-original-v26b-cgrc-1.js",
         "questions-original-v26b-cgrc-2.js"
       ]
+    },
+    {
+      "id": "V27A",
+      "manifest": "imports/V27A-MANIFEST.json",
+      "staged": 91,
+      "files": [
+        "questions-original-v27a-pgmp-1.js",
+        "questions-original-v27a-gsec-1.js",
+        "questions-original-v27a-gcih-1.js"
+      ]
     }
   ]
 }

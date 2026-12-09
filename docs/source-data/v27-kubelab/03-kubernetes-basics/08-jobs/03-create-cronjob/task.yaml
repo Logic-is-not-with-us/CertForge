@@ -1,0 +1,58 @@
+version: 1
+title: Create a daily CronJob
+difficulty: beginner
+minutes: 5
+xp: 20
+topology: k3s
+objectives:
+  - Create a CronJob with a daily cron schedule
+concepts:
+  - k8s.cronjob.schedule
+params:
+  ns: { pick: [cron-newsroom, cron-gazette, cron-tribune] }
+  cron: { pick: [daily-run, daily-digest, daily-edition] }
+  hour: { int: [10, 18] }
+namespaces: ['{{ns}}']
+checks:
+  - id: cronjob
+    title: The CronJob {{cron}} runs busybox:1.37
+    k8s: { kind: cronjob, name: '{{cron}}', namespace: '{{ns}}' }
+    expect: >-
+      exists &&
+      object.spec.jobTemplate.spec.template.spec.containers[0].image.matches(r'^(docker\.io/)?(library/)?busybox:1\.37$')
+    fail: 'Expected CronJob {{cron}} in {{ns}} with the image busybox:1.37. Found the image {{object.spec.jobTemplate.spec.template.spec.containers.0.image}}.'
+  - id: command
+    title: "A Job from the CronJob {{cron}} runs date"
+    # Start one Job from the CronJob, like `kubectl create job --from`, and read what it printed.
+    command:
+      run: |
+        kubectl get cronjob {{cron}} -n {{ns}} >/dev/null 2>&1 || { echo "There is no CronJob {{cron}} in {{ns}}."; exit 1; }
+        job=kubelab-check-$(date +%s)
+        kubectl create job "$job" --from=cronjob/{{cron}} -n {{ns}} >/dev/null 2>&1 || { echo "kubectl create job --from=cronjob/{{cron}} failed."; exit 1; }
+        # Checks time out after 20 s, so wait briefly and let `within` try again.
+        kubectl wait --for=condition=complete "job/$job" -n {{ns}} --timeout=8s >/dev/null 2>&1
+        out=$(kubectl logs "job/$job" -n {{ns}} 2>&1 | head -5)
+        kubectl delete job "$job" -n {{ns}} --wait=false >/dev/null 2>&1
+        printf '%s\n' "$out" | grep -qE '[0-9]{2}:[0-9]{2}:[0-9]{2}' && exit 0
+        echo "A Job started from {{cron}} printed: $out"
+        exit 1
+    fail: '{{stdout}} Expected it to print the current date. A command with arguments needs one list entry per word, or sh -c with the whole line.'
+    within: 60s
+  - id: schedule
+    title: The CronJob runs every day at {{hour}}:00
+    k8s: { kind: cronjob, name: '{{cron}}', namespace: '{{ns}}' }
+    # Ignore leading zeros and extra spaces, so "00 08 * * *" counts too.
+    expect: >-
+      exists &&
+      object.spec.schedule.split(' ').filter(f, f != '').map(f, f.matches('^[0-9]+$') ? string(int(f)) : f) ==
+        ['0', string(params.hour), '*', '*', '*']
+    fail: "The schedule '{{object.spec.schedule}}' does not run every day at {{hour}}:00."
+hints:
+  - 'The schedule uses the cron format with five fields: minute, hour, day of month, month and day of week. A `*` means "every".'
+  - '`kubectl create cronjob` takes the schedule with `--schedule` and the command after `--`. Quote the schedule, because the shell would expand the `*` characters.'
+  - |
+    ```bash
+    kubectl create cronjob {{cron}} -n {{ns}} --image=busybox:1.37 --schedule="0 {{hour}} * * *" -- date
+    ```
+solution:
+  run: kubectl create cronjob {{cron}} -n {{ns}} --image=busybox:1.37 --schedule="0 {{hour}} * * *" -- date
