@@ -1,0 +1,466 @@
+{
+  "batch": "V28A",
+  "baseline": 26697,
+  "version": "28a",
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "termsSha256": "1e6d885b029c8feb4f95c208ac63e9ec629dad6b32a9c501662d0fd35d9bd275",
+  "license": "CC-BY-NC-4.0",
+  "staged": 1547,
+  "examEligibleCandidates": 0,
+  "studyOnlyCandidates": 1547,
+  "files": [
+    "questions-licensed-v28a-ccsp-1.js",
+    "questions-licensed-v28a-ccsp-2.js",
+    "questions-licensed-v28a-ceh-1.js",
+    "questions-licensed-v28a-ceh-2.js",
+    "questions-licensed-v28a-ceh-3.js",
+    "questions-licensed-v28a-cism-1.js",
+    "questions-licensed-v28a-cism-2.js",
+    "questions-licensed-v28a-cka-1.js",
+    "questions-licensed-v28a-cka-2.js",
+    "questions-licensed-v28a-ckad-1.js",
+    "questions-licensed-v28a-ckad-2.js",
+    "questions-licensed-v28a-secplus-1.js",
+    "questions-licensed-v28a-secplus-2.js",
+    "questions-licensed-v28a-cc-1.js",
+    "questions-licensed-v28a-cc-2.js",
+    "questions-licensed-v28a-scrum-1.js",
+    "questions-licensed-v28a-scrum-2.js",
+    "questions-licensed-v28a-scrum-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "ccsp",
+      "source": "https://passpup.com/exams/ccsp/",
+      "overviewSha256": "c4512f07009d3b1a2f2301d9379762a314d8dfff8afc55787bcb181b75842b50",
+      "version": "August 2022 (legacy)",
+      "raw": 204,
+      "accepted": 196,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Cloud Concepts, Architecture and Design",
+          "url": "https://passpup.com/exams/ccsp/cloud-concepts-architecture-and-design/",
+          "sha256": "2e99e5d708276661de567768343055b781c03aa8570afd021d203acac788200e",
+          "raw": 35,
+          "accepted": 31,
+          "repeated_option_set": 4
+        },
+        {
+          "domain": "Cloud Data Security",
+          "url": "https://passpup.com/exams/ccsp/cloud-data-security/",
+          "sha256": "17cecc5cb9c164041b6181e13a1372e4ce9463c05cfb72fe29561bf565729a41",
+          "raw": 37,
+          "accepted": 35,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Cloud Platform and Infrastructure Security",
+          "url": "https://passpup.com/exams/ccsp/cloud-platform-and-infrastructure-security/",
+          "sha256": "016c0ccea5c695678145601c3014e8e98bffe7f45cb951b014c539ac6171b67a",
+          "raw": 34,
+          "accepted": 32,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Cloud Application Security",
+          "url": "https://passpup.com/exams/ccsp/cloud-application-security/",
+          "sha256": "ed2d78d4d222c54d1e2cea3e0354a433fc687ac448d3a4114b90ca9ef8b5e32f",
+          "raw": 35,
+          "accepted": 35
+        },
+        {
+          "domain": "Cloud Security Operations",
+          "url": "https://passpup.com/exams/ccsp/cloud-security-operations/",
+          "sha256": "22a3f78b1e07c41cbcfcd2b281b14d929823d6a26bb9ea0d2f7b8e2946e0b362",
+          "raw": 32,
+          "accepted": 32
+        },
+        {
+          "domain": "Legal, Risk and Compliance",
+          "url": "https://passpup.com/exams/ccsp/legal-risk-and-compliance/",
+          "sha256": "b696a0ca6001426d5734395fa1e97a5e4e9a6a8621f80c77008110693e9b2886",
+          "raw": 31,
+          "accepted": 31
+        }
+      ]
+    },
+    {
+      "track": "ceh",
+      "source": "https://passpup.com/exams/ceh/",
+      "overviewSha256": "00876d135339c0f20df4e7ff45bc9793f9e1a11d7f4a86b63d3e9529bf7ed170",
+      "version": "CEH v13 / 312-50 / blueprint v5.0",
+      "raw": 212,
+      "accepted": 206,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Information Security and Ethical Hacking Overview",
+          "url": "https://passpup.com/exams/ceh/information-security-and-ethical-hacking-overview/",
+          "sha256": "8f115733140062613196070c5fe396a69bd5a65f67a934e79148d92a330438a6",
+          "raw": 14,
+          "repeated_option_set": 2,
+          "accepted": 12
+        },
+        {
+          "domain": "Reconnaissance Techniques",
+          "url": "https://passpup.com/exams/ceh/reconnaissance-techniques/",
+          "sha256": "994f0975e2cb199d66a7aee9d4c239c8872d72e236461a99dd326d8a4dbbbbac",
+          "raw": 34,
+          "accepted": 34
+        },
+        {
+          "domain": "System Hacking Phases and Attack Techniques",
+          "url": "https://passpup.com/exams/ceh/system-hacking-phases-and-attack-techniques/",
+          "sha256": "591b1c4212c3700e4935e1b467c21074c5f05e31bdb5af233f2b53e8369b3b69",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Network and Perimeter Hacking",
+          "url": "https://passpup.com/exams/ceh/network-and-perimeter-hacking/",
+          "sha256": "5c7f024a61c18483b29a44738d7a724d6f20c03b4c357d1dfc243aaea20dc18a",
+          "raw": 48,
+          "accepted": 47,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Web Application Hacking",
+          "url": "https://passpup.com/exams/ceh/web-application-hacking/",
+          "sha256": "4a1bc473b8efc3dad50dafb80c68f7f070d6bd7987935c0d48f6e8055dc50246",
+          "raw": 29,
+          "accepted": 28,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Wireless Network Hacking",
+          "url": "https://passpup.com/exams/ceh/wireless-network-hacking/",
+          "sha256": "385d59e6f02767d2d09201a9aeacbddac509ba644d624f11c53f7b9f1ba88743",
+          "raw": 12,
+          "accepted": 11,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Mobile Platform, IoT, and OT Hacking",
+          "url": "https://passpup.com/exams/ceh/mobile-platform-iot-and-ot-hacking/",
+          "sha256": "900761e967ffbb5b958d4e7477c3a07637bb1d58dc1098c6da0aad09b6b75cf3",
+          "raw": 20,
+          "accepted": 20
+        },
+        {
+          "domain": "Cloud Computing",
+          "url": "https://passpup.com/exams/ceh/cloud-computing/",
+          "sha256": "3e8d7c63d12e413e682c1e017265ed02cc22963e11fda5bdb972e0254d52bf80",
+          "raw": 12,
+          "accepted": 11,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Cryptography",
+          "url": "https://passpup.com/exams/ceh/cryptography/",
+          "sha256": "7f7cd97fbb777718801f06a73d752d81d946e5fef609a237fcaef466332a522b",
+          "raw": 12,
+          "accepted": 12
+        }
+      ]
+    },
+    {
+      "track": "cism",
+      "source": "https://passpup.com/exams/cism/",
+      "overviewSha256": "add7c28b2ae638e25da463c363b20cdac7268a1958003afcbb65d12f4ad5e6bc",
+      "version": "2022 job practice (legacy)",
+      "raw": 200,
+      "accepted": 195,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Information Security Governance",
+          "url": "https://passpup.com/exams/cism/information-security-governance/",
+          "sha256": "4b273318503a212bf1c6c36d11f9e56cdf1e2dbf3b6d436c28386140ea2aac49",
+          "raw": 34,
+          "accepted": 33,
+          "duplicate": 1
+        },
+        {
+          "domain": "Information Security Risk Management",
+          "url": "https://passpup.com/exams/cism/information-security-risk-management/",
+          "sha256": "4e6e376c83c5dc748888b99985bc419b9bebb7f1942cf935754349eb09cb8644",
+          "raw": 40,
+          "accepted": 40
+        },
+        {
+          "domain": "Information Security Program",
+          "url": "https://passpup.com/exams/cism/information-security-program/",
+          "sha256": "94d7ba37f7812a3aeded37f9db6c6bd9e981769ef621a17967928aa6d51cd05f",
+          "raw": 66,
+          "accepted": 65,
+          "duplicate": 1
+        },
+        {
+          "domain": "Incident Management",
+          "url": "https://passpup.com/exams/cism/incident-management/",
+          "sha256": "4d55190260b0fa6a146618fd1650f37569bc4badc4a5c736436bc9ea86cf72d4",
+          "raw": 60,
+          "accepted": 57,
+          "repeated_option_set": 3
+        }
+      ]
+    },
+    {
+      "track": "cka",
+      "source": "https://passpup.com/exams/cka/",
+      "overviewSha256": "08b7ad63e950f33bb418aca041d6ef87758648376ea4019269eb2b9a9825caed",
+      "version": "Kubernetes knowledge practice; source version undated",
+      "raw": 200,
+      "accepted": 191,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Cluster Architecture, Installation, and Configuration",
+          "url": "https://passpup.com/exams/cka/cluster-architecture-installation-and-configuration/",
+          "sha256": "be53796f876706c0139be1e8aef6a6eb5066e2ea09114c9829dc18b6c972683b",
+          "raw": 49,
+          "accepted": 46,
+          "repeated_option_set": 3
+        },
+        {
+          "domain": "Workloads and Scheduling",
+          "url": "https://passpup.com/exams/cka/workloads-and-scheduling/",
+          "sha256": "c034f3b3f96f470529864f78cf907c973424aaa863f9fa55a4f7e4c04d6f90dc",
+          "raw": 31,
+          "accepted": 31
+        },
+        {
+          "domain": "Services and Networking",
+          "url": "https://passpup.com/exams/cka/services-and-networking/",
+          "sha256": "ba3ae65aa15572ceb61252f70e7edbd77a796392285277c3cbb00ce98ade2686",
+          "raw": 39,
+          "repeated_option_set": 4,
+          "accepted": 35
+        },
+        {
+          "domain": "Storage",
+          "url": "https://passpup.com/exams/cka/storage/",
+          "sha256": "1321aec5a08a8c4e120141283793a6cb9963da5115019cdc7e39e5add926ebee",
+          "raw": 20,
+          "accepted": 18,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Troubleshooting",
+          "url": "https://passpup.com/exams/cka/troubleshooting/",
+          "sha256": "db40058d429719656e6f046445c6ac6af5823afbcd1148be882993d37c595b01",
+          "raw": 61,
+          "accepted": 61
+        }
+      ]
+    },
+    {
+      "track": "ckad",
+      "source": "https://passpup.com/exams/ckad/",
+      "overviewSha256": "4ed85cb12b163d696f9437828ad3151f80e632f1c3df60954ceb16bfde19bd4f",
+      "version": "Kubernetes knowledge practice; source version undated",
+      "raw": 200,
+      "accepted": 195,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Application Design and Build",
+          "url": "https://passpup.com/exams/ckad/application-design-and-build/",
+          "sha256": "f62104347f61ad56ab1951cc81cc880f6fe970eb531aa63ea23dadae286915c8",
+          "raw": 40,
+          "accepted": 38,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Application Deployment",
+          "url": "https://passpup.com/exams/ckad/application-deployment/",
+          "sha256": "f07d55701c154f275026b63495c78cbdb102c4dd822c66bdd834d395fcd2dea8",
+          "raw": 40,
+          "accepted": 39,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Application Observability and Maintenance",
+          "url": "https://passpup.com/exams/ckad/application-observability-and-maintenance/",
+          "sha256": "1a09ced6b61f8cb615b4fd543415fc292ac80e8d4ac86b5b098119207a6ab549",
+          "raw": 32,
+          "accepted": 31,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Application Environment, Configuration, and Security",
+          "url": "https://passpup.com/exams/ckad/application-environment-configuration-and-security/",
+          "sha256": "b7eb19f04613d010e0be3f3f74788296863120ff1255c586e8150d844ebd6206",
+          "raw": 48,
+          "accepted": 47,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Services and Networking",
+          "url": "https://passpup.com/exams/ckad/services-and-networking/",
+          "sha256": "c438193cd4acdffc55250dc397326e356f074af385cbefe07324311bb0a6628c",
+          "raw": 40,
+          "accepted": 40
+        }
+      ]
+    },
+    {
+      "track": "secplus",
+      "source": "https://passpup.com/exams/comptia-security-plus/",
+      "overviewSha256": "c11c125b35dcc7cfb81fd8515ba6a8f7e5e844b7c36833dcc2339c10c4789def",
+      "version": "SY0-701 (legacy bank)",
+      "raw": 200,
+      "accepted": 186,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "General Security Concepts",
+          "url": "https://passpup.com/exams/comptia-security-plus/general-security-concepts/",
+          "sha256": "5b7304acfda5a6412e15d96afc4a19f696f69130ffbb0414bf41a04b6e1c17c1",
+          "raw": 24,
+          "accepted": 21,
+          "repeated_option_set": 3
+        },
+        {
+          "domain": "Threats, Vulnerabilities, and Mitigations",
+          "url": "https://passpup.com/exams/comptia-security-plus/threats-vulnerabilities-and-mitigations/",
+          "sha256": "8e1aa6f38e76a456dfe6a0d9a53336f0dcca321e2a74f2d6c3ee943d6a133c74",
+          "raw": 44,
+          "accepted": 43,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Security Architecture",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-architecture/",
+          "sha256": "2f1893cb3d5ee6d5aa48f4f16e9996611cb13c83383215030d2dd436877ab0e6",
+          "raw": 36,
+          "accepted": 35,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-operations/",
+          "sha256": "322516048be344101cca7f79b2cb0d2b6884d067732f127b9e7b4eb9d9c0f062",
+          "raw": 56,
+          "accepted": 52,
+          "repeated_option_set": 4
+        },
+        {
+          "domain": "Security Program Management and Oversight",
+          "url": "https://passpup.com/exams/comptia-security-plus/security-program-management-and-oversight/",
+          "sha256": "c978e267e24b103ccc5c120253d5b7ccaffd4fcd28c7c349586bda44b0a9a698",
+          "raw": 40,
+          "accepted": 35,
+          "repeated_option_set": 4,
+          "duplicate": 1
+        }
+      ]
+    },
+    {
+      "track": "cc",
+      "source": "https://passpup.com/exams/isc2-cc/",
+      "overviewSha256": "f58ae1e18b897b2cd95886191cca3289153d43ad4b92cf52ad5d2ccd86b4ed3e",
+      "version": "Earlier five-domain outline (source undated)",
+      "raw": 201,
+      "accepted": 177,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Security Principles",
+          "url": "https://passpup.com/exams/isc2-cc/security-principles/",
+          "sha256": "0262c7105c5e590d4e5e583cd39bb253bf6aaa778d8b44e61b6107673e35ba5e",
+          "raw": 52,
+          "repeated_option_set": 11,
+          "accepted": 40,
+          "duplicate": 1
+        },
+        {
+          "domain": "Business Continuity, Disaster Recovery, and Incident Response Concepts",
+          "url": "https://passpup.com/exams/isc2-cc/business-continuity-disaster-recovery-and-incident-response-concepts/",
+          "sha256": "75c7ef176fdfa320a988c3e1764d72812d020a8ceea73d3f662413ee1dbf6119",
+          "raw": 20,
+          "accepted": 18,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Access Control Concepts",
+          "url": "https://passpup.com/exams/isc2-cc/access-control-concepts/",
+          "sha256": "271623e66d0ca2d7922d384ea9874a5a15aad7f855f95899f031aa80003b6721",
+          "raw": 44,
+          "accepted": 42,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Network Security",
+          "url": "https://passpup.com/exams/isc2-cc/network-security/",
+          "sha256": "a8e8f90a4cf67fe7f9f0bd7421ddeb55a911c85349837d4bd6c3bc1be1765e1b",
+          "raw": 48,
+          "duplicate": 1,
+          "accepted": 43,
+          "repeated_option_set": 4
+        },
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/isc2-cc/security-operations/",
+          "sha256": "417a03e961f8e37d6bf3e6678877751b5ecd6d212985eff222f338e7fbe59b5e",
+          "raw": 37,
+          "accepted": 34,
+          "duplicate": 1,
+          "repeated_option_set": 2
+        }
+      ]
+    },
+    {
+      "track": "scrum",
+      "source": "https://passpup.com/exams/psm-i/",
+      "overviewSha256": "c4d3d091807582848efb7aa336e03d815e42a186a5b30cd50528a4c346395909",
+      "version": "Scrum Guide (2020)",
+      "raw": 204,
+      "accepted": 201,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Empiricism and Scrum Fundamentals",
+          "url": "https://passpup.com/exams/psm-i/empiricism-and-scrum-fundamentals/",
+          "sha256": "0d6391da870318e7885416a544473bdd729252bb059e9c269aae996a54ff455d",
+          "raw": 40,
+          "accepted": 40
+        },
+        {
+          "domain": "The Scrum Team and Accountabilities",
+          "url": "https://passpup.com/exams/psm-i/the-scrum-team-and-accountabilities/",
+          "sha256": "fa671d3d73a37a4bb82a84d6a8624248920fa8d85c92685b9990d87fb5bb6119",
+          "raw": 40,
+          "accepted": 40
+        },
+        {
+          "domain": "Scrum Events",
+          "url": "https://passpup.com/exams/psm-i/scrum-events/",
+          "sha256": "6d8843bf8a6f893cdcec5f936036b35354210600daaa0adcca3627d4d86f3411",
+          "raw": 42,
+          "accepted": 40,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Scrum Artifacts and Commitments",
+          "url": "https://passpup.com/exams/psm-i/scrum-artifacts-and-commitments/",
+          "sha256": "bc9885b62849cd416871c5120dfb717891ac62304387fc2d616c002e19ea9080",
+          "raw": 42,
+          "accepted": 41,
+          "duplicate": 1
+        },
+        {
+          "domain": "Product Backlog Management and Value Delivery",
+          "url": "https://passpup.com/exams/psm-i/product-backlog-management-and-value-delivery/",
+          "sha256": "00c80f0990cb088f18fb18efff9ec1b1aae16a6df07e235144ed6df83977fe15",
+          "raw": 40,
+          "accepted": 40
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "activation": "Candidate branch only until reconciliation and review; external-unreviewed drafts, not real exam items."
+}

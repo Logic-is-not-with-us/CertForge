@@ -1,0 +1,6 @@
+PassPup question content and explanations, PassPup (John Stewart).
+Source: https://passpup.com/
+Terms: https://passpup.com/terms/ (checked 2026-12-09; SHA-256 1e6d885b029c8feb4f95c208ac63e9ec629dad6b32a9c501662d0fd35d9bd275)
+License: Creative Commons Attribution-NonCommercial 4.0 International
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Adaptation: English HTML extracted and normalized to CertForge data schema. Source URLs and hashes retained. Content remains noncommercial; this license does not apply to unrelated software or content.
