@@ -64,6 +64,15 @@
       "version": "Earlier five-domain outline (source undated)",
       "reviewReason": "September 2026 outline and CAT mapping pending",
       "examEligible": false
+    },
+    "scrum": {
+      "slug": "psm-i",
+      "count": 204,
+      "domains": 5,
+      "version": "Scrum Guide (2020)",
+      "versionMarker": "Scrum Guide (2020)",
+      "reviewReason": "Independent technical review; source weights not assumed official",
+      "examEligible": false
     }
   }
 }

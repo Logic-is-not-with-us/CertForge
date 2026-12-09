@@ -34,6 +34,8 @@ jobs:
           test -f imports/V27B-PRACTICAL-MANIFEST.json
           node -e "const m=require('./imports/V27A-MANIFEST.json');if(m.baseline+m.staged!==26697)throw Error('V27 prerequisite not reconciled')"
       - run: python -m pip install beautifulsoup4==4.14.3
+      - name: Compile acquisition script before retrieval
+        run: python -m py_compile scripts/import-passpup-v28a.py
       - name: Acquire original licensed public domain pages
         run: python scripts/import-passpup-v28a.py .build/v28a
       - name: Validate and reconcile entire runtime
