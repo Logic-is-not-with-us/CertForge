@@ -61,11 +61,11 @@ def parse_page(soup):
             for z in copy.find_all("summary"):z.decompose()
             body=txt(copy)
             if body.startswith(key_text):explanation=body[len(key_text):].strip()
-        if not explanation or len(explanation)<25 or card.find(["img","pre","table","svg"]) or re.search(r"refer to (?:the )?(?:exhibit|figure|diagram)|shown in the (?:exhibit|figure|diagram)",stem,re.I):
+        if not explanation or len(explanation)<18 or card.find(["img","pre","table"]) or re.search(r"refer to (?:the )?(?:exhibit|figure|diagram)|shown in the (?:exhibit|figure|diagram)",stem,re.I):
             result.append((num,None,"missing_context"));continue
         result.append((num,{"question":stem,"options":options,"answer":options[idx],"explanation":explanation},None))
     return result
-fixture=BeautifulSoup('<ol><li><h3>Question 1. Test?</h3><ol><li>One</li><li>Two</li><li>Three</li></ol><details><summary>Show answer</summary><p>Answer: B. Two</p><p>Two is the correct value here.</p></details></li></ol>',"html.parser")
+fixture=BeautifulSoup('<ol><li><h3>Question 1. Test?</h3><ol><li>One</li><li>Two</li><li>Three</li></ol><details><summary><svg aria-hidden="true"></svg>Show answer</summary><p>Answer: B. Two</p><p>Two is the correct value here.</p></details></li></ol>',"html.parser")
 assert parse_page(fixture)[0][1]["answer"]=="Two"
 js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box);console.log(JSON.stringify(box.window.BANKS));"""
 active=json.loads(subprocess.check_output(["node","-e",js],cwd=ROOT,text=True))
