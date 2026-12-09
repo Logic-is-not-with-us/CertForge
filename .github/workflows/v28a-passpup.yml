@@ -1,0 +1,64 @@
+name: V28A expanded PassPup licensed acquisition
+on:
+  push:
+    branches: [release/v28-passpup-depth]
+    paths: ['.github/workflows/v28a-passpup.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v28-passpup-depth
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Incorporate completed V27 integration before acquisition
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin refs/heads/release/v27-practical:refs/remotes/origin/release/v27-practical
+          git merge --no-edit origin/release/v27-practical
+          test -f imports/V27A-MANIFEST.json
+          test -f imports/V27B-PRACTICAL-MANIFEST.json
+          node -e "const m=require('./imports/V27A-MANIFEST.json');if(m.baseline+m.staged!==26697)throw Error('V27 prerequisite not reconciled')"
+      - run: python -m pip install beautifulsoup4==4.14.3
+      - name: Acquire original licensed public domain pages
+        run: python scripts/import-passpup-v28a.py .build/v28a
+      - name: Validate and reconcile entire runtime
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v28a-coverage.json
+          node tests/v26-depth.cjs > docs/acquisition/V28A-depth.json
+          node -e "const m=require('./imports/V28A-MANIFEST.json'),c=require('./v28a-coverage.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407||m.examEligibleCandidates!==0)throw Error('Unexpected totals');console.log('V28A_RECONCILIATION',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v28a-passpup-acquisition
+          path: |
+            .build/v28a/report.json
+            v28a-coverage.json
+            imports/V28A-MANIFEST.json
+            questions-licensed-v28a-*.js
+            docs/acquisition/V28A-depth.json
+      - name: Publish validated release candidate
+        run: |
+          git add catalog.js index.html docs/SOURCES.md docs/licenses/passpup-v28a-CC-BY-NC-4.0.txt imports/BULK-REGISTRY.json imports/V28A-MANIFEST.json questions-licensed-v28a-*.js docs/acquisition/V28A-depth.json
+          git commit -m "V28A: add additional licensed PassPup practice material with version disclosure"
+          git push origin HEAD:refs/heads/release/v28-passpup-depth
