@@ -35,7 +35,7 @@ jobs:
       - name: Integrate 48 original forensic questions
         run: |
           python - <<'PY'
-          import collections,hashlib,json,pathlib,re,subprocess,tempfile,unicodedata,yaml
+          import collections,hashlib,json,pathlib,re,subprocess,unicodedata
           P=pathlib.Path
           def write(p,o):P(p).write_text(json.dumps(o,indent=2,ensure_ascii=True)+"\n",encoding="utf8")
           def norm(s):return re.sub(r"\W+"," ",unicodedata.normalize("NFKC",s).casefold()).strip()
@@ -73,7 +73,7 @@ jobs:
           P("catalog.js").write_text("window.CATALOG = "+json.dumps(catalog,indent=2,ensure_ascii=True)+";\n",encoding="utf8")
           reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());assert not any(b["id"]=="V29A" for b in d["batches"]);d["batches"].append(dict(id="V29A",manifest="imports/V29A-MANIFEST.json",staged=48,files=files));write(reg,d)
           idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=27b">';assert s.count(anchor)==1
-          idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=27a"></script>' for f in files)+anchor).replace("catalog.js?v=27a","catalog.js?v=29a"),encoding="utf8")
+          idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=29a"></script>' for f in files)+anchor).replace("catalog.js?v=27a","catalog.js?v=29a"),encoding="utf8")
           with P("docs/SOURCES.md").open("a") as f:f.write("\n## V29A original packet analysis and forensic practice\n\n48 original AI-assisted draft questions: GCIA 30 and GCFA 18 across their published objective areas. Includes synthetic packet headers, timestamps, log interpretation and artifact reasoning. Each has a rationale and public reference. Study-only pending independent review. GIAC domain weights are not inferred, and CyberLive is not represented as validated by MCQs. See imports/V29A-MANIFEST.json.\n")
           p=P("tests/validate.cjs");p.write_text(p.read_text()+"\nrequire('./v29a-parity.cjs');\n",encoding="utf8")
           print(json.dumps(manifest,indent=2))
