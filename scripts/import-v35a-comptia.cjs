@@ -19,7 +19,7 @@ for(const p of plans){
  const profile=catalog.find(c=>c.id===p.track);assert(profile.name.includes(p.code));const meta=await fetchFile('content/'+p.folder+'/01-meta.js');assets.push({path:meta.path,sha256:meta.sha256,bytes:meta.bytes});
  const ast=acorn.parse(meta.text,{ecmaVersion:'latest'}),decl=ast.body.find(x=>x.type==='VariableDeclaration'&&x.declarations.some(d=>d.id.name==='EXAM')).declarations.find(d=>d.id.name==='EXAM');assert(decl.init.type==='ObjectExpression');
  const prop=k=>literal(decl.init.properties.find(x=>(x.key.name||x.key.value)===k).value);
- assert.equal(prop('code'),p.code);const sourceDomains=prop('domains'),objectiveMap=new Map(prop('objs'));assert.deepEqual(Object.fromEntries(Object.values(sourceDomains)),profile.weights);
+ assert.equal(prop('code'),p.code);const sourceDomains=prop('domains'),objectiveMap=new Map(prop('objs'));assert.deepEqual(Object.fromEntries(Object.values(sourceDomains)),JSON.parse(JSON.stringify(profile.weights)));
  const report={track:p.track,code:p.code,baseline:b[p.track].length,raw:0,accepted:0,multipleResponse:0,exhibits:0,domainCounts:{},objectiveCounts:{},exclusions:0,unsupported:0,sourceFiles:[]},items=[];
  for(const filename of p.paths){
   const f=await fetchFile('content/'+p.folder+'/'+filename);assets.push({path:f.path,sha256:f.sha256,bytes:f.bytes});const data=parseRows(f.text);report.sourceFiles.push({path:f.path,raw:data.length,sha256:f.sha256});
