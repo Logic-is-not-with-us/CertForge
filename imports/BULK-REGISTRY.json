@@ -593,6 +593,21 @@
         "questions-original-v25b-pfmp-1.js",
         "questions-original-v25b-pfmp-2.js"
       ]
+    },
+    {
+      "id": "V25C",
+      "manifest": "imports/V25C-MANIFEST.json",
+      "staged": 613,
+      "files": [
+        "questions-licensed-v25c-acp-1.js",
+        "questions-licensed-v25c-acp-2.js",
+        "questions-licensed-v25c-acp-3.js",
+        "questions-licensed-v25c-acp-4.js",
+        "questions-licensed-v25c-acp-5.js",
+        "questions-licensed-v25c-acp-6.js",
+        "questions-licensed-v25c-acp-7.js",
+        "questions-licensed-v25c-acp-8.js"
+      ]
     }
   ]
 }

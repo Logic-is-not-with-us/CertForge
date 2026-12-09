@@ -239,3 +239,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V25B PfMP original study questions
 
 100 new CertForge AI-assisted questions based on PMI's public PfMP examination outline, covering all five domains with 25/20/25/15/15 distribution. The questions are independently authored practice drafts, not copied, recalled, or paraphrased from restricted exam banks. They are study-only pending independent review. Official format: 170 questions, 240 minutes. See imports/authored/V25B-pfmp.json and imports/V25B-MANIFEST.json.
+
+## V25C PMI-ACP supplemental study dataset
+
+613 structurally screened questions from Haszeli Ahmad, GPL-3.0-only, original upstream Gemini-generation disclosure retained. Source uses older seven-domain classification; no claims of current exam alignment. Adapted question data remains GPL-3.0-only, original preferred source and copyright notice distributed in docs/source-data/v25c-pmi-acp/ and full license in docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt. No upstream program code incorporated. See imports/V25C-MANIFEST.json.

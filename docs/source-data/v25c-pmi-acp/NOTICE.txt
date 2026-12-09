@@ -1,0 +1,2 @@
+Copyright (c) 2026 Haszeli Ahmad. Source: https://github.com/masteramuk/mock-pmiagile/tree/16af37681456e9284ebd54eab22850958b5c6dcb
+Question dataset licensed GPL-3.0-only. The independently distributed source data and CertForge's adapted question data remain GPL-3.0-only. Original source and full license included. Transformations: whitespace cleanup, duplicate filtering, ID prefix, answer letter to option text, provenance and study-only metadata. Source explicitly AI-generated and not independently validated. No upstream application code imported. Not official PMI material.
