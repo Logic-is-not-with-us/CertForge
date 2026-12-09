@@ -255,11 +255,21 @@ window.CATALOG = [
     "note": "Official exam uses computerized adaptive testing; CertForge offers non-adaptive, forward-only diagnostics.",
     "practice": null,
     "format": "adaptive",
-    "versionNote": null,
+    "versionNote": "Current official CAT outline; fixed diagnostic practice is not adaptive scoring. Supplemental AI-source items are study-only.",
     "minCount": 100,
     "maxCount": 150,
     "navigation": "forward",
-    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing",
+    "weights": {
+      "Cloud Concepts, Architecture and Design": 17,
+      "Cloud Data Security": 20,
+      "Cloud Platform & Infrastructure Security": 17,
+      "Cloud Application Security": 16,
+      "Cloud Security Operations": 17,
+      "Legal, Risk and Compliance": 13
+    },
+    "blueprintSource": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+    "formatVerified": "2026-12-09"
   },
   {
     "id": "iso27001",
@@ -626,13 +636,22 @@ window.CATALOG = [
     "name": "PfMP",
     "provider": "PMI",
     "category": "Management",
-    "count": null,
-    "minutes": null,
+    "count": 170,
+    "minutes": 240,
     "pass": null,
     "source": "https://www.pmi.org/certifications/portfolio-management-pfmp",
     "format": "fixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Official 170-question, 240-minute format. Supplemental original drafts are study-only; full exam simulation is not yet available.",
+    "weights": {
+      "Strategic Alignment": 25,
+      "Governance": 20,
+      "Portfolio Performance": 25,
+      "Portfolio Risk Management": 15,
+      "Communications Management": 15
+    },
+    "blueprintSource": "https://www.pmi.org/certifications/portfolio-management-pfmp",
+    "formatVerified": "2026-12-09"
   },
   {
     "id": "scrum",
@@ -716,7 +735,19 @@ window.CATALOG = [
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",
-    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing"
+    "formatSource": "https://www.isc2.org/certifications/computerized-adaptive-testing",
+    "weights": {
+      "Security Concepts and Practices": 16,
+      "Access Controls": 15,
+      "Risk Identification, Monitoring and Analysis": 15,
+      "Incident Response and Recovery": 14,
+      "Cryptography": 9,
+      "Network and Communications Security": 16,
+      "Systems and Application Security": 15
+    },
+    "blueprintSource": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+    "formatVerified": "2026-12-09",
+    "versionNote": "Current official CAT outline; fixed diagnostic practice is not adaptive scoring. Supplemental AI-source items are study-only."
   },
   {
     "id": "csslp",
@@ -743,7 +774,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",

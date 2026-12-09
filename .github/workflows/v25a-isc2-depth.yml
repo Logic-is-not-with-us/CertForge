@@ -1,0 +1,105 @@
+name: V25A licensed ISC2 supplemental depth
+on:
+  push:
+    branches: [release/v25-depth]
+    paths: ['.github/workflows/v25a-isc2-depth.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-acquisition-report-writer
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v25-depth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Screen and normalize licensed ISC2 source material
+        run: |
+          python - <<'PY'
+          import collections,hashlib,json,pathlib,re,subprocess,unicodedata
+          P=pathlib.Path
+          def write(p,d):P(p).write_text(json.dumps(d,ensure_ascii=True,indent=2)+"\n",encoding="utf8")
+          def norm(s):return re.sub(r"\W+"," ",unicodedata.normalize("NFKC",s).casefold()).strip()
+          def osig(o):return tuple(sorted(map(norm,o)))
+          js=r"""const fs=require('fs'),vm=require('vm'),box={window:{}};for(const m of fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"?]+)\?[^"]*"/g))if(m[1]==='catalog.js'||/^questions(?:-[\w-]+)?\.js$/.test(m[1]))vm.runInNewContext(fs.readFileSync(m[1],'utf8'),box,{filename:m[1]});console.log(JSON.stringify({banks:box.window.BANKS,catalog:box.window.CATALOG}));"""
+          d=json.loads(subprocess.check_output(["node","-e",js],text=True));banks=d["banks"];baseline=sum(map(len,banks.values()));assert baseline==24900
+          seen={norm(q["question"]) for a in banks.values() for q in a};opts={osig(q["options"]) for a in banks.values() for q in a if isinstance(q.get("options"),list)}
+          domains={
+          "sscp":["Security Concepts and Practices","Access Controls","Risk Identification, Monitoring and Analysis","Incident Response and Recovery","Cryptography","Network and Communications Security","Systems and Application Security"],
+          "ccsp":["Cloud Concepts, Architecture and Design","Cloud Data Security","Cloud Platform & Infrastructure Security","Cloud Application Security","Cloud Security Operations","Legal, Risk and Compliance"]}
+          weights={"sscp":[16,15,15,14,9,16,15],"ccsp":[17,20,17,16,17,13]}
+          sources={"sscp":"https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline","ccsp":"https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline"}
+          notice="docs/licenses/larrypeseckis-v17b-MIT.txt";assert "MIT License" in P(notice).read_text() and "Lawrence Peseckis" in P(notice).read_text()
+          files=[];reports=[];rejected=[]
+          wrapper=";const normalize=s=>s.toLowerCase().trim().replace(/\\s+/g,' ');const seen=new Set(Object.values(window.BANKS).flat().map(q=>normalize(q.question)));for(const [id,items] of Object.entries(packs)){for(const item of items){const key=normalize(item.question);if(!seen.has(key)){window.BANKS[id].push(item);seen.add(key);}}}})();\n"
+          for track,expected in [("sscp",500),("ccsp",253)]:
+              path=f"imports/review/V17B-{track}-ai-quarantine.json";raw=json.loads(P(path).read_text());assert raw["rawCount"]==expected==len(raw["records"])
+              rows=[];stats=collections.Counter();domain_counts=collections.Counter();source_domains=collections.Counter()
+              for rec in raw["records"]:
+                  assert rec["sourceLicense"]=="MIT" and rec["sourceAuthor"]=="Lawrence Peseckis" and "AI-generated" in rec["reason"]
+                  q=rec["item"];stats["raw"]+=1;source_domains[q["domain"]]+=1
+                  stem=q["question"].strip();o=[x.strip() for x in q["options"]];a=q["answer"];e=q["explanation"].strip()
+                  md=re.match(r"^\s*([1-9])\s*:",q["domain"])
+                  reason=None
+                  if not md or int(md[1])>len(domains[track]):reason="unknown domain"
+                  elif not(3<=len(o)<=8 and len(set(map(norm,o)))==len(o) and all(o) and isinstance(a,int) and not isinstance(a,bool) and 0<=a<len(o) and len(stem)>20 and len(e)>35):reason="invalid structure or insufficient rationale"
+                  elif norm(stem) in seen:reason="duplicate normalized question"
+                  elif osig(o) in opts:reason="repeated option set"
+                  elif re.search(r"\b(?:actual exam question|exam dump|recalled exam question)\b",stem,re.I):reason="provenance warning"
+                  if reason:stats[reason]+=1;rejected.append({"track":track,"sourceId":rec["sourceId"],"reason":reason});continue
+                  domain=domains[track][int(md[1])-1]
+                  item=dict(id=track+"-ext-v25a-peseckis-"+hashlib.sha256(str(rec["sourceId"]).encode()).hexdigest()[:16],domain=domain,question=stem,options=o,answer=o[a],explanation=e,sourceAuthor=rec["sourceAuthor"],sourceId=str(rec["sourceId"]),sourceRevision=rec["sourceRevision"],sourceURL=rec["sourceURL"],sourceLicense="MIT",sourceLicenseURL="https://github.com/Logic-is-not-with-us/CertForge/blob/main/"+notice,sourceChanges="Normalized whitespace and mapped source domain number to current outline headings. Source explicitly AI-generated; no independent technical, item-family or difficulty review.",sourceObjective=q["domain"],sourceGeneration="AI-generated (upstream disclosed)",origin="licensed practice draft",reviewStatus="external-unreviewed",studyOnly=True,versionStatus="Study only: upstream AI-generated material; version and technical accuracy not independently reviewed.",references=[rec["sourceURL"],sources[track]])
+                  rows.append(item);seen.add(norm(stem));opts.add(osig(o));stats["accepted"]+=1;domain_counts[domain]+=1
+              assert stats["raw"]==sum(v for k,v in stats.items() if k!="raw")
+              for start in range(0,len(rows),80):
+                  file=f"questions-licensed-v25a-{track}-{start//80+1}.js";files.append(file);P(file).write_text("/* Lawrence Peseckis, MIT; disclosed upstream AI-generated content, study-only. */\n(function(){const packs="+json.dumps({track:rows[start:start+80]},ensure_ascii=True,separators=(",",":"))+wrapper,encoding="utf8")
+              reports.append(dict(track=track,baseline=len(banks[track]),**stats,domainCounts=domain_counts,sourceDomains=source_domains,currentOfficialWeights=dict(zip(domains[track],weights[track])),officialOutline=sources[track],maxExamItems=125 if track=="sscp" else 150))
+          staged=sum(t.get("accepted",0) for t in reports);assert staged>300
+          # Update current outline facts without asserting AI-source questions are version-matched.
+          cat=P("catalog.js");c=json.loads(re.sub(r";\s*$","",re.sub(r"^window\.CATALOG\s*=\s*","",cat.read_text())))
+          for p in c:
+              if p["id"] not in domains:continue
+              t=p["id"];p["weights"]=dict(zip(domains[t],weights[t]));p["blueprintSource"]=sources[t];p["formatVerified"]="2026-12-09";p["versionNote"]="Current official CAT outline; fixed diagnostic practice is not adaptive scoring. Supplemental AI-source items are study-only."
+          cat.write_text("window.CATALOG = "+json.dumps(c,ensure_ascii=True,indent=2)+";\n",encoding="utf8")
+          manifest=dict(batch="V25A",baseline=baseline,staged=staged,files=files,tracks=reports,sourceGeneration="AI-generated, independently unreviewed",activation="study-only; not counted as timed candidates or disjoint replica forms",rejected=len(rejected))
+          write("imports/V25A-MANIFEST.json",manifest);write("imports/review/V25A-EXCLUSIONS.json",rejected)
+          reg=P("imports/BULK-REGISTRY.json");d=json.loads(reg.read_text());d["batches"].append(dict(id="V25A",manifest="imports/V25A-MANIFEST.json",staged=staged,files=files));write(reg,d)
+          idx=P("index.html");s=idx.read_text();anchor='<script src="labs.js?v=11">';assert s.count(anchor)==1;idx.write_text(s.replace(anchor,"".join(f'<script src="{f}?v=25a"></script>' for f in files)+anchor).replace("catalog.js?v=15b-sources","catalog.js?v=25a"),encoding="utf8")
+          # Expose declared AI provenance in feedback, no blanket promotion.
+          app=P("app-v2.js");s=app.read_text();old="esc(q.sourceLicense)+' · Not independently reviewed.";new="esc(q.sourceLicense)+(q.sourceGeneration?' · '+esc(q.sourceGeneration):'')+' · Not independently reviewed."
+          assert s.count(old)==1;app.write_text(s.replace(old,new),encoding="utf8")
+          with P("docs/SOURCES.md").open("a") as f:f.write(f"\n## V25A licensed ISC2 supplemental depth\n\n{staged} structurally valid, deduplicated SSCP and CCSP questions from Lawrence Peseckis (MIT), with original upstream AI-generation disclosure retained. Current official domain headings mapped by number, not independently validated against detailed objectives. Study-only, excluded from timed exam capacity. See imports/V25A-MANIFEST.json.\n")
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Reconcile library and build optimized delivery
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v25a-coverage.json
+          node -e "const m=require('./imports/V25A-MANIFEST.json'),c=require('./v25a-coverage.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected eligibility or count');console.log('V25A_RECONCILED',c.total,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v25a-depth
+          path: |
+            imports/V25A-MANIFEST.json
+            imports/review/V25A-EXCLUSIONS.json
+            questions-licensed-v25a-*.js
+            v25a-coverage.json
+      - name: Publish validated candidate
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.js index.html app-v2.js imports/BULK-REGISTRY.json imports/V25A-MANIFEST.json imports/review/V25A-EXCLUSIONS.json questions-licensed-v25a-*.js docs/SOURCES.md
+          git commit -m "V25A: activate licensed ISC2 supplemental questions with disclosed source provenance"
+          git push origin HEAD:refs/heads/release/v25-depth

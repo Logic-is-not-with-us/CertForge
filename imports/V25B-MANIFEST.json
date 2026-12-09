@@ -1,0 +1,37 @@
+{
+  "batch": "V25B",
+  "baseline": 25593,
+  "staged": 100,
+  "files": [
+    "questions-original-v25b-pfmp-1.js",
+    "questions-original-v25b-pfmp-2.js"
+  ],
+  "tracks": [
+    {
+      "track": "pfmp",
+      "baseline": 10,
+      "accepted": 100,
+      "domainCounts": {
+        "Strategic Alignment": 25,
+        "Governance": 20,
+        "Portfolio Performance": 25,
+        "Portfolio Risk Management": 15,
+        "Communications Management": 15
+      },
+      "official": {
+        "questions": 170,
+        "minutes": 240,
+        "weights": {
+          "Strategic Alignment": 25,
+          "Governance": 20,
+          "Portfolio Performance": 25,
+          "Portfolio Risk Management": 15,
+          "Communications Management": 15
+        },
+        "url": "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      }
+    }
+  ],
+  "authorship": "Original AI-assisted questions, not independently reviewed; no protected exam bank used",
+  "activation": "Study-only; excluded from timed candidate depth"
+}
