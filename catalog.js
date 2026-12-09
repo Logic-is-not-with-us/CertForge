@@ -632,13 +632,22 @@ window.CATALOG = [
     "name": "PgMP",
     "provider": "PMI",
     "category": "Management",
-    "count": null,
-    "minutes": null,
+    "count": 170,
+    "minutes": 240,
     "pass": null,
     "source": "https://www.pmi.org/certifications/program-management-pgmp",
     "format": "fixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Published examination length and duration verified. Supplemental original questions are study-only; full fidelity has not been validated.",
+    "blueprintSource": "https://www.pmi.org/certifications/program-management-pgmp",
+    "formatVerified": "2026-12-09",
+    "weights": {
+      "Strategic Program Alignment": 15,
+      "Program Life Cycle Management": 44,
+      "Benefits Alignment": 11,
+      "Stakeholder Engagement": 16,
+      "Governance": 14
+    }
   },
   {
     "id": "pfmp",
@@ -849,26 +858,32 @@ window.CATALOG = [
     "name": "GSEC",
     "provider": "GIAC",
     "category": "Security",
-    "count": null,
-    "minutes": null,
-    "pass": null,
+    "count": 106,
+    "minutes": 240,
+    "pass": 72,
     "source": "https://www.giac.org/certifications/security-essentials-gsec/",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Published examination length and duration verified. Supplemental original questions are study-only; full fidelity has not been validated.",
+    "blueprintSource": "https://www.giac.org/certifications/security-essentials-gsec/",
+    "formatVerified": "2026-12-09",
+    "versionNote": "Includes CyberLive performance tasks; CertForge knowledge practice does not reproduce the official practical environment or scoring. Attempt-specific parameters may differ."
   },
   {
     "id": "gcih",
     "name": "GCIH",
     "provider": "GIAC",
     "category": "Security",
-    "count": null,
-    "minutes": null,
-    "pass": null,
+    "count": 106,
+    "minutes": 240,
+    "pass": 69,
     "source": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Published examination length and duration verified. Supplemental original questions are study-only; full fidelity has not been validated.",
+    "blueprintSource": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+    "formatVerified": "2026-12-09",
+    "versionNote": "Includes CyberLive performance tasks; CertForge knowledge practice does not reproduce the official practical environment or scoring. Attempt-specific parameters may differ."
   },
   {
     "id": "gcfa",
