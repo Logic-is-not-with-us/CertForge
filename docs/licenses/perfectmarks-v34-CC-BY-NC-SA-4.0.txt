@@ -1,0 +1,5 @@
+Perfectmarks.ca, copyright 2026, original ITIL 4 Foundation practice material.
+Source: https://perfectmarks.ca/itil4/
+License statement: https://perfectmarks.ca/professional/
+CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptations: structured data conversion, source LO tags and form identity preserved; study-only legacy ITIL 4, not ITIL Foundation Version 5. Adapted source question content remains CC BY-NC-SA 4.0.

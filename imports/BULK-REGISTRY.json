@@ -713,6 +713,31 @@
         "questions-licensed-v33a-gcpca-1.js",
         "questions-licensed-v33a-gcpsec-1.js"
       ]
+    },
+    {
+      "id": "V34A",
+      "manifest": "imports/V34A-MANIFEST.json",
+      "staged": 1145,
+      "files": [
+        "questions-licensed-v34a-itil-1.js",
+        "questions-licensed-v34a-itil-2.js",
+        "questions-licensed-v34a-itil-3.js",
+        "questions-licensed-v34a-itil-4.js",
+        "questions-licensed-v34a-itil-5.js",
+        "questions-licensed-v34a-gcpdev-1.js",
+        "questions-licensed-v34a-gcpdev-2.js",
+        "questions-licensed-v34a-gcpnet-1.js",
+        "questions-licensed-v34a-gcpnet-2.js",
+        "questions-licensed-v34a-awsdevops-1.js",
+        "questions-licensed-v34a-awsdevops-2.js",
+        "questions-licensed-v34a-awsdevops-3.js",
+        "questions-licensed-v34a-awsassoc-1.js",
+        "questions-licensed-v34a-awspro-1.js",
+        "questions-licensed-v34a-awssec-1.js",
+        "questions-licensed-v34a-gcpeng-1.js",
+        "questions-licensed-v34a-gcpca-1.js",
+        "questions-licensed-v34a-gcpsec-1.js"
+      ]
     }
   ]
 }

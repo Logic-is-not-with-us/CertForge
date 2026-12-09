@@ -1,0 +1,57 @@
+name: V34A recover complete public mock forms and legacy ITIL source
+on:
+  push:
+    branches: [release/v34-source-recovery]
+    paths: ['.github/workflows/v34a-acquire.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v34-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v34-source-recovery
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.14.3 json5==0.12.1
+      - run: python -m py_compile scripts/import-v34a.py
+      - name: Retrieve and integrate licensed question sources
+        run: python scripts/import-v34a.py
+      - name: Verify runtime and optimized delivery
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v34a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V34A-depth.json
+          node -e "const c=require('./v34a-coverage.json'),m=require('./imports/V34A-MANIFEST.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V34A_RECONCILIATION',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v34a-acquisition
+          path: |
+            imports/V34A-MANIFEST.json
+            imports/review/V34A-EXCLUSIONS.json
+            questions-licensed-v34a-*.js
+            docs/acquisition/V34A-depth.json
+            v34a-coverage.json
+      - name: Publish verified candidate
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html docs/SOURCES.md docs/licenses/*-v34-*.txt imports/BULK-REGISTRY.json imports/V34A-MANIFEST.json imports/review/V34A-EXCLUSIONS.json questions-licensed-v34a-*.js tests/validate.cjs tests/bulk-acquisition.cjs docs/acquisition/V34A-depth.json
+          git commit -m "V34A: recover screened licensed mock forms and legacy ITIL questions"
+          git push origin HEAD:refs/heads/release/v34-source-recovery
