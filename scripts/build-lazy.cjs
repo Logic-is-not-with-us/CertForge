@@ -20,7 +20,7 @@ assert.equal(Object.keys(BANKS).length,CATALOG.length);
 for(const name of ['catalog.js','engine.js','app-v2.js','styles-v2.css','labs.js','pwa.js','sw.js','manifest.webmanifest','bank-loader.js'])fs.copyFileSync(path.join(root,name),path.join(out,name));
 fs.cpSync(path.join(root,'icons'),path.join(out,'icons'),{recursive:true});
 // Retain source acknowledgements and license notices in the distributable artifact.
-fs.mkdirSync(path.join(out,'docs'),{recursive:true});fs.cpSync(path.join(root,'docs','licenses'),path.join(out,'docs','licenses'),{recursive:true});fs.copyFileSync(path.join(root,'docs','SOURCES.md'),path.join(out,'docs','SOURCES.md'));
+fs.mkdirSync(path.join(out,'docs'),{recursive:true});fs.cpSync(path.join(root,'docs','licenses'),path.join(out,'docs','licenses'),{recursive:true});fs.copyFileSync(path.join(root,'docs','SOURCES.md'),path.join(out,'docs','SOURCES.md'));if(fs.existsSync(path.join(root,'docs','source-data')))fs.cpSync(path.join(root,'docs','source-data'),path.join(out,'docs','source-data'),{recursive:true});
 const payload='window.BANKS='+JSON.stringify(metadata)+';window.CF_BANK_FILES='+JSON.stringify(files)+';\n',version=crypto.createHash('sha256').update(payload).digest('hex').slice(0,16);
 const manifestName='bank-manifest.'+version+'.json';fs.writeFileSync(path.join(out,'bank-index.js'),payload);fs.writeFileSync(path.join(out,manifestName),JSON.stringify({version:1,files:Object.values(files)}));
 const first=tags[0][0];let generated=html.replace(first,'<script src="bank-index.js?v='+version+'"></script><script src="bank-loader.js?v=1"></script>');

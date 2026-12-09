@@ -610,13 +610,22 @@ window.CATALOG = [
     "name": "PMI-ACP",
     "provider": "PMI",
     "category": "Management",
-    "count": null,
-    "minutes": null,
+    "count": 120,
+    "minutes": 180,
     "pass": null,
     "source": "https://www.pmi.org/certifications/agile-acp",
     "format": "mixed",
     "practice": null,
-    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification."
+    "note": "Original short diagnostic bank available. Exam format and comprehensive syllabus mapping still require verification.",
+    "weights": {
+      "Mindset": 28,
+      "Leadership": 25,
+      "Product": 19,
+      "Delivery": 28
+    },
+    "blueprintSource": "https://www.pmi.org/certifications/agile-acp",
+    "formatVerified": "2026-12-09",
+    "versionNote": "Current four-domain exam outline; supplemental legacy-domain source drafts are study-only pending remapping. Full replica not validated."
   },
   {
     "id": "pgmp",
@@ -774,7 +783,7 @@ window.CATALOG = [
     "source": "https://www.isc2.org/certifications/cc",
     "format": "adaptive",
     "practice": null,
-    "note": "Official CAT, 100–125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
+    "note": "Official CAT, 100\u2013125 items in 120 minutes, multiple-choice and advanced items. CertForge offers non-adaptive forward-only diagnostics, not official CAT or scaled scoring.",
     "minCount": 100,
     "maxCount": 125,
     "navigation": "forward",

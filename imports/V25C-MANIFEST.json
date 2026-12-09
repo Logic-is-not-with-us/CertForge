@@ -1,0 +1,64 @@
+{
+  "batch": "V25C",
+  "baseline": 25693,
+  "staged": 613,
+  "files": [
+    "questions-licensed-v25c-acp-1.js",
+    "questions-licensed-v25c-acp-2.js",
+    "questions-licensed-v25c-acp-3.js",
+    "questions-licensed-v25c-acp-4.js",
+    "questions-licensed-v25c-acp-5.js",
+    "questions-licensed-v25c-acp-6.js",
+    "questions-licensed-v25c-acp-7.js",
+    "questions-licensed-v25c-acp-8.js"
+  ],
+  "track": "acp",
+  "source": "masteramuk/mock-pmiagile",
+  "revision": "16af37681456e9284ebd54eab22850958b5c6dcb",
+  "sha256": "c965dba0ec78d2b4136b31fe0e244554a0918d5c35083546ea8ca3de92d4637b",
+  "license": "GPL-3.0-only",
+  "licenseNotice": "docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt",
+  "preferredSource": "docs/source-data/v25c-pmi-acp/questions-list.json",
+  "sourceGeneration": "AI-generated, upstream disclosed",
+  "counts": {
+    "raw": 625,
+    "accepted": 613,
+    "repeated option set": 12
+  },
+  "legacyDomainCounts": {
+    "Agile Principles and Mindset": 73,
+    "Stakeholder Engagement": 57,
+    "Team Performance": 107,
+    "Continuous Improvement": 51,
+    "Value-Driven Delivery": 85,
+    "Problem Detection and Resolution": 69,
+    "Adaptive Planning": 80,
+    "Agile Leadership": 22,
+    "Agile Metrics": 14,
+    "Agile Mindset & Principles": 6,
+    "Distributed Teams": 7,
+    "Scaling Frameworks": 18,
+    "Hybrid Agile/Waterfall environments": 6,
+    "Continuous Improvement (Product, Process, People)": 18
+  },
+  "sourceDifficulty": {
+    "easy": 199,
+    "medium": 302,
+    "hard": 97,
+    "low": 13,
+    "high": 2
+  },
+  "official": {
+    "count": 120,
+    "minutes": 180,
+    "weights": {
+      "Mindset": 28,
+      "Leadership": 25,
+      "Product": 19,
+      "Delivery": 28
+    },
+    "source": "https://www.pmi.org/certifications/agile-acp",
+    "verified": "2026-12-09"
+  },
+  "activation": "Study-only; no current domain mapping or timed eligibility inferred"
+}
