@@ -1,0 +1,89 @@
+{
+  "batch": "V26A",
+  "baseline": 26306,
+  "staged": 200,
+  "files": [
+    "questions-original-v26a-csslp-1.js",
+    "questions-original-v26a-csslp-2.js",
+    "questions-original-v26a-issmp-1.js",
+    "questions-original-v26a-issmp-2.js"
+  ],
+  "tracks": [
+    {
+      "track": "csslp",
+      "baseline": 10,
+      "accepted": 100,
+      "domainCounts": {
+        "Secure Software Concepts": 12,
+        "Secure Software Lifecycle Management": 11,
+        "Secure Software Requirements": 13,
+        "Secure Software Architecture and Design": 15,
+        "Secure Software Implementation": 14,
+        "Secure Software Testing": 14,
+        "Secure Software Deployment, Operations, Maintenance": 11,
+        "Secure Software Supply Chain": 10
+      },
+      "answerPositionCounts": {
+        "0": 25,
+        "1": 25,
+        "2": 25,
+        "3": 25
+      },
+      "official": {
+        "questions": 125,
+        "minutes": 180,
+        "weights": {
+          "Secure Software Concepts": 12,
+          "Secure Software Lifecycle Management": 11,
+          "Secure Software Requirements": 13,
+          "Secure Software Architecture and Design": 15,
+          "Secure Software Implementation": 14,
+          "Secure Software Testing": 14,
+          "Secure Software Deployment, Operations, Maintenance": 11,
+          "Secure Software Supply Chain": 10
+        },
+        "url": "https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline",
+        "effective": "2023-09-15"
+      },
+      "sourceFile": "imports/authored/V26A-csslp.json",
+      "sourceSha256": "55295c525bfc537b23b44abea566c42f5217b085d12777ebf852c525c81726bb"
+    },
+    {
+      "track": "issmp",
+      "baseline": 10,
+      "accepted": 100,
+      "domainCounts": {
+        "Leadership and Organizational Management": 21,
+        "Systems Lifecycle Management": 15,
+        "Risk Management": 20,
+        "Security Operations": 18,
+        "Contingency Management": 12,
+        "Law, Ethics, and Security Compliance Management": 14
+      },
+      "answerPositionCounts": {
+        "0": 25,
+        "1": 25,
+        "2": 25,
+        "3": 25
+      },
+      "official": {
+        "questions": 125,
+        "minutes": 180,
+        "weights": {
+          "Leadership and Organizational Management": 21,
+          "Systems Lifecycle Management": 15,
+          "Risk Management": 20,
+          "Security Operations": 18,
+          "Contingency Management": 12,
+          "Law, Ethics, and Security Compliance Management": 14
+        },
+        "url": "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "effective": "2025-08-01"
+      },
+      "sourceFile": "imports/authored/V26A-issmp.json",
+      "sourceSha256": "14b0de681eca8fc2a54c44cdb2fc98f13d0a975477a6785dae17c41509fb8bb6"
+    }
+  ],
+  "authorship": "Original AI-assisted practice drafts; no restricted question banks used",
+  "activation": "Study-only; no change to timed candidates; independent technical review and calibration outstanding"
+}

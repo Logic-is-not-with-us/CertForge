@@ -243,3 +243,7 @@ Firas Ben Nacib, RHCSA Simulator, MIT, revision 3f0ad3679305caeb4851fdf5262c1b0f
 ## V25C PMI-ACP supplemental study dataset
 
 613 structurally screened questions from Haszeli Ahmad, GPL-3.0-only, original upstream Gemini-generation disclosure retained. Source uses older seven-domain classification; no claims of current exam alignment. Adapted question data remains GPL-3.0-only, original preferred source and copyright notice distributed in docs/source-data/v25c-pmi-acp/ and full license in docs/licenses/haszeli-ahmad-v25c-GPL-3.0-only.txt. No upstream program code incorporated. See imports/V25C-MANIFEST.json.
+
+## V26A CSSLP and ISSMP original practice drafts
+
+200 original AI-assisted questions, 100 per certification, distributed exactly in proportion to the publicly published domain weights. References: official ISC2 outlines, NIST SP 800-218 and SP 800-37 Rev. 2. No third-party questions copied. Study-only pending independent review; advanced item types and official difficulty not yet calibrated. See imports/V26A-MANIFEST.json and imports/authored/V26A-*.json.
