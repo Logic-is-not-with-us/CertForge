@@ -1,0 +1,67 @@
+name: V35A current CompTIA exhibits and explained questions
+on:
+  push:
+    branches: [release/v35-comptia-exhibits]
+    paths: ['.github/workflows/v35a-comptia.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v35-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v35-comptia-exhibits
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Incorporate validated V34 recovery if published
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in $(seq 1 25); do
+            git fetch origin refs/heads/release/v34-source-recovery:refs/remotes/origin/release/v34-source-recovery
+            if git cat-file -e origin/release/v34-source-recovery:imports/V34A-MANIFEST.json 2>/dev/null; then
+              git merge --no-edit origin/release/v34-source-recovery
+              exit 0
+            fi
+            sleep 30
+          done
+          echo 'V34A not yet published; stopping to avoid divergent acquisition totals.' >&2
+          exit 1
+      - run: npm install --no-save acorn@8.15.0
+      - run: node --check scripts/import-v35a-comptia.cjs
+      - name: Retrieve and parse 874 pinned source questions without execution
+        run: node scripts/import-v35a-comptia.cjs
+      - name: Validate entire runtime and source counts
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v35a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V35A-depth.json
+          node -e "const c=require('./v35a-coverage.json'),m=require('./imports/V35A-MANIFEST.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407)throw Error('Unexpected totals');console.log('V35A_RUNTIME',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v35a-comptia
+          path: |
+            imports/V35A-MANIFEST.json
+            imports/review/V35A-*.json
+            questions-licensed-v35a-*.js
+            docs/acquisition/V35A-depth.json
+            v35a-coverage.json
+      - name: Publish verified candidate
+        run: |
+          git add index.html docs/SOURCES.md docs/licenses/exam-forge-v35a-CC-BY-SA-4.0.txt imports/BULK-REGISTRY.json imports/V35A-MANIFEST.json imports/review/V35A-*.json questions-licensed-v35a-*.js docs/acquisition/V35A-depth.json
+          git commit -m "V35A: integrate current-version CompTIA question banks with exhibits and distractor explanations"
+          git push origin HEAD:refs/heads/release/v35-comptia-exhibits

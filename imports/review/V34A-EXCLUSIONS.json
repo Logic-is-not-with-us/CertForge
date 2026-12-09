@@ -1,0 +1,1940 @@
+[
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "1-1",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "1-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "1-13",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "1-24",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "1-35",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-9",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-12",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-18",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-24",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-30",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "2-37",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-12",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-13",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-15",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-16",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-23",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-26",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-31",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-35",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-38",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "3-40",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-6",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-9",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-11",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-18",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-19",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-20",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-24",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-26",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-27",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-30",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-33",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-35",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-36",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "4-40",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-8",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-10",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-11",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-13",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-16",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-19",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-25",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "5-33",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-1",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-5",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-6",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-12",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-2",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-3",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-4",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-6",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-10",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-11",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-13",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-14",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-1",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-2",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-3",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-4",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d4-3",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-1",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-2",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-4",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-3",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-4",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-5",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-6",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-8",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-14",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-16",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-5",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-9",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-14",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-18",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-21",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-24",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-30",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-31",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-32",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-33",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d1-36",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-18",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-19",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-20",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-21",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-22",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-26",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-31",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-32",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-36",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-37",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-38",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-39",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-41",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-42",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-43",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-45",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-50",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-51",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d2-52",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-9",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-10",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-11",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-14",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d3-17",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d4-7",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-9",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-11",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-12",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-13",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d5-21",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-30",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-31",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-35",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-36",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-42",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-43",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-44",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-45",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-47",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-49",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-50",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-53",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-58",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-59",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d6-60",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-28",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-29",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-33",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-42",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-43",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-44",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-54",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-58",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-65",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-75",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-76",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-91",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-92",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-106",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-109",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-117",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-120",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-121",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "perfectmarks",
+    "track": "itil",
+    "sourceId": "d7-124",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gke_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_sec_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_sqlspn_b2_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gke_b3_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cb_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_log_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_iap_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gke_b3_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_iac_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cache_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_run_b3_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gae_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_apig_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_log_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cep_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_psub_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cf_b3_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_msa_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cnd_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_run_b3_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_dmtf_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_fsbt_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cache_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cnd_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_dmtf_b3_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_cep_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_msa_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_sqlspn_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_ar_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_iam_b3_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_iam_b2_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_psub_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gke_b2_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_test_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_gae_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_psub_b2_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpdev",
+    "sourceId": "gcp/pcd-q_pcd_app_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_tier_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_armor_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpn_b3_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_armor_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpcsc_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_nat_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_cdn_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_router_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_pm_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ic_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_nat_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_cdn_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_fw_b3_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ip_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpcsc_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ic_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_tier_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_bgp_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_tier_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_armor_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpcsc_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_lb_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_cdn_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_pga_b3_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_lb_b2_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_bgp_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpc_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_svp_b3_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ic_b2_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpc_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_tier_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_tier_b3_007",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_dns_b3_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_pm_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ic_b3_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ip_b3_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_vpcsc_b2_003",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_ip_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpnet",
+    "sourceId": "gcp/pcne-q_pcne_armor_b2_002",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCWEB002RULEDISABLEPROD",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CECDS002VPCSGECSPOD",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCWMLI002DASHBOARDIAC",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPR53001MULTIVALUE",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPSMIM001PAGINGTIER",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CPCAR001S3BUCKETPOLICY",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCTGD202GUARDDUTYTRUSTEDIPS",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPIFPB011LASTACCESSED",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPSMIM002CTRACKER",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CECDS001EKSPDB",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CECDS001ECSBGCANARY",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CPCAR002CFNCHANGESETXACT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPSMIM001ROOMACCESS",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CAMC002CAEVENT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCFG208RECORDFREQDAILY",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCFN002UPDATEPOLICYASG",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCWMLI001ANOMALYDETECT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CBCIB002VPCENDPOINT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CBCIB001IMAGEHARDENING",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPDR002BACKUPSCHEDULESHIFT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPIFPB003SCPVSBOUNDARY",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCWMLI001ANOMALYDETECT",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCT002SCPSTRATEGYWHICHOU",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CPCAR002REGIONSCOPEDKMS",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPIFPB002PERMBOUNDARYDELEG",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCWMLI001EMBEDDEDMETRIC",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPXRAY002LAMBDACOLDSTART",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCTGD205CTLOGGROUPS",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPCFG105RECORDINGFREQ",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPIFPB004OIDCGITHUBACTIONS",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPSC001PORTFOLIOSHARING",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JDOPELB001LAMBDARESERVED",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsdevops",
+    "sourceId": "aws/dop-c02-q_01JS5CECDS001EKSPDB",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsassoc",
+    "sourceId": "aws/saa-c03-q_01HSAA0HAMULTIAZAURORARR0013",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsassoc",
+    "sourceId": "aws/saa-c03-q_01HAPIEDGE0APIGWCACHINGTTL11",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awsassoc",
+    "sourceId": "aws/saa-c03-q_01HECS002MIXEDINSTANCESPOLICY04",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awspro",
+    "sourceId": "aws/sap-c02-q_01JSAP7RS005RELOCATE",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awspro",
+    "sourceId": "aws/sap-c02-q_01JSAPCCO002DEEPARCHIVE",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awspro",
+    "sourceId": "aws/sap-c02-q_01JSAPICS006DELEGATEDADMIN",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSAIP001ROOTUSER15",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSDLR001ROOTDELETE13",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSAIP001SIMULATOR08",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCDD001DATAEVTOFF02",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSMAS00205",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSAIP001EXPDENY01",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSAIP00206",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCTD00212MULTIRFUTURE",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSDLR002BYPASSMFA02",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCTD00215LAKERETENTION",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCTD00202LAMBDADATA",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_serverless_018",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_213",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_sa_119",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_206",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_210",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_iam_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_212",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_205",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_215",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_201",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_217",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_rel_115",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hier_130",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hyb_122",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_ehr_007",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_108",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hyb_109",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_rel_102",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_vpc_108",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_112",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_ehr_027",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_rel_106",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hyb_129",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hadr_113",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_117",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_104",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_rel_101",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_hadr_104",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_116",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_cymbal_003",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_cymbal_005",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_cymbal_030",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_rel_120",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_iam_130",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_knight_003",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpsec",
+    "sourceId": "gcp/pse-q_pse_irf_006",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpsec",
+    "sourceId": "gcp/pse-q_pse_secops_b2_001",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpsec",
+    "sourceId": "gcp/pse-q_pse_vpcsc_b2_004",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpsec",
+    "sourceId": "gcp/pse-q_pse_enc_b2_005",
+    "reason": "existing source ID"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpsec",
+    "sourceId": "gcp/pse-q_pse_dp_b2_005",
+    "reason": "existing source ID"
+  }
+]
