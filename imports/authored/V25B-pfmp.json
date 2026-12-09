@@ -1,0 +1,2019 @@
+{
+  "batch": "V25B",
+  "track": "pfmp",
+  "official": {
+    "questions": 170,
+    "minutes": 240,
+    "weights": {
+      "Strategic Alignment": 25,
+      "Governance": 20,
+      "Portfolio Performance": 25,
+      "Portfolio Risk Management": 15,
+      "Communications Management": 15
+    },
+    "url": "https://www.pmi.org/certifications/portfolio-management-pfmp"
+  },
+  "authorship": "New CertForge AI-assisted practice content written from public blueprint concepts, not from protected questions. Study only until technical review.",
+  "items": [
+    {
+      "domain": "Strategic Alignment",
+      "question": "A hospital network must cut emergency waiting time by 20% while complying with a mandatory medical-records deadline. Its proposed patient portal has the highest standalone NPV but does not affect either objective. What should the portfolio manager recommend before authorizing new components?",
+      "options": [
+        "Rank the portal against the agreed strategic and regulatory criteria, then compare feasible portfolio mixes",
+        "Approve the portal because its NPV is highest",
+        "Cancel all optional investments until the records project closes",
+        "Give the portal the same priority as the mandatory project"
+      ],
+      "answer": "Rank the portal against the agreed strategic and regulatory criteria, then compare feasible portfolio mixes",
+      "explanation": "Financial attractiveness is one criterion. The decision must also reflect strategic fit, mandatory constraints and the relative value of the complete mix.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "The board replaces a growth strategy with a cash-preservation strategy. Three expansion programs are already underway. What should the portfolio manager do first?",
+      "options": [
+        "Assess the impact of the new strategy on current and proposed components",
+        "Stop all expansion programs immediately",
+        "Leave the approved roadmap unchanged until year end",
+        "Ask program managers to lower their original benefit commitments"
+      ],
+      "answer": "Assess the impact of the new strategy on current and proposed components",
+      "explanation": "A strategy change triggers reassessment of fit, commitments, cost to complete and consequences. Governance then decides changes rather than automatic cancellation.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "Two acquisition options have similar financial returns. One depends on an integration platform that cannot be delivered for 18 months; the other can operate on existing infrastructure. How should this difference enter selection?",
+      "options": [
+        "Model sequencing and dependency constraints in portfolio scenarios",
+        "Assign both identical scores because returns are equal",
+        "Authorize both and let project managers resolve the dependency",
+        "Rank the first higher because it includes new technology"
+      ],
+      "answer": "Model sequencing and dependency constraints in portfolio scenarios",
+      "explanation": "Dependencies change timing, feasibility and risk of realizing value; comparable scenarios must include them.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A business unit submits an initiative whose strategic contribution is asserted but not evidenced. The scoring meeting is tomorrow. What is the best response?",
+      "options": [
+        "Request evidence against the established selection criteria and mark unsupported assumptions",
+        "Award an average strategic-fit score to avoid delaying the meeting",
+        "Exclude the initiative solely because the sponsor is new",
+        "Accept the sponsor's score and adjust it after launch"
+      ],
+      "answer": "Request evidence against the established selection criteria and mark unsupported assumptions",
+      "explanation": "Comparable evidence and transparent uncertainty protect the integrity of the decision.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A portfolio has $12m available. Mandatory compliance consumes $4m. Initiative A costs $5m and produces 9 units of strategic value; B costs $4m and produces 8; C costs $3m and produces 6. A and C are mutually dependent. Which feasible combination maximizes optional value?",
+      "options": [
+        "A and C",
+        "A and B",
+        "B and C",
+        "A alone"
+      ],
+      "answer": "A and C",
+      "explanation": "A+C costs $8m and produces 15 units. B+C costs $7m and produces 14. A+B exceeds the optional budget and omits C.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A regulator announces a deadline affecting several portfolio components. The board has not yet approved a new funding envelope. What should the portfolio manager prepare?",
+      "options": [
+        "Alternative mixes and roadmap impacts that satisfy the deadline under different funding constraints",
+        "A revised baseline assuming unlimited funding",
+        "An instruction to all project teams to accelerate equally",
+        "A request to postpone the regulatory requirement without analysis"
+      ],
+      "answer": "Alternative mixes and roadmap impacts that satisfy the deadline under different funding constraints",
+      "explanation": "Scenario analysis allows governance to compare compliance, capacity, tradeoffs and funding choices.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A technology roadmap includes replacement of a shared identity service, on which six launches depend. A strategic priority shifts toward early launch revenue. Which action best preserves alignment?",
+      "options": [
+        "Evaluate whether staged identity capabilities can enable the earliest valuable launches safely",
+        "Remove the identity replacement because it produces no direct revenue",
+        "Move every launch before the identity milestone",
+        "Keep all milestones unchanged and report missed benefits afterward"
+      ],
+      "answer": "Evaluate whether staged identity capabilities can enable the earliest valuable launches safely",
+      "explanation": "An enabling component may be essential to value realization. Adjust sequencing based on dependencies and viable increments.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "The chief executive asks why a low-return resilience investment is ranked above a high-return advertising campaign. Which evidence is most persuasive?",
+      "options": [
+        "The agreed risk, continuity and strategic-fit criteria and the comparative portfolio scenario",
+        "The resilience team's historical spending",
+        "The portfolio manager's personal preference for resilience",
+        "The number of people assigned to each initiative"
+      ],
+      "answer": "The agreed risk, continuity and strategic-fit criteria and the comparative portfolio scenario",
+      "explanation": "The rationale should trace selection to agreed organizational priorities, risk exposure and portfolio-level alternatives.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A business case projects $6m benefit from a customer data platform. Two other initiatives each claim $4m from using the same customer data. What should happen before comparing proposed mixes?",
+      "options": [
+        "Reconcile benefit ownership and overlapping value assumptions",
+        "Add all three benefits because each has a separate sponsor",
+        "Exclude the platform from strategic scoring because it is shared",
+        "Assign the total $14m benefit to the platform alone"
+      ],
+      "answer": "Reconcile benefit ownership and overlapping value assumptions",
+      "explanation": "Shared enabling capabilities can cause double counting; selection must use incremental, attributable benefits.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "The organization has a fixed annual investment ceiling and a scarcity of experienced architects. Which selection technique is most appropriate?",
+      "options": [
+        "Compare combinations subject to both budget and architect-capacity constraints",
+        "Rank by ROI and fund until the monetary ceiling is reached",
+        "Rank by staffing availability only",
+        "Fund all proposed initiatives with positive ROI"
+      ],
+      "answer": "Compare combinations subject to both budget and architect-capacity constraints",
+      "explanation": "Portfolio selection is constrained optimization; financial feasibility alone does not establish deliverability.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A planned product is intended to serve a market the company has just decided to exit. Its remaining work is inexpensive. What should the portfolio manager recommend?",
+      "options": [
+        "Evaluate residual benefits, exit obligations and alternative uses of resources before a governance decision",
+        "Finish it automatically because most cost has already been incurred",
+        "Immediately redeploy every assigned person without assessing contracts",
+        "Retain it because the initial business case passed"
+      ],
+      "answer": "Evaluate residual benefits, exit obligations and alternative uses of resources before a governance decision",
+      "explanation": "Sunk cost is not a reason to continue. Future value, termination consequences and strategic fit determine the recommendation.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A strategic initiative scores highly for growth but has a material environmental impact contrary to a newly adopted sustainability objective. What should happen?",
+      "options": [
+        "Reassess it using the updated multi-criteria framework, including mitigation alternatives",
+        "Ignore sustainability until next year's planning cycle",
+        "Cancel it regardless of mitigation options",
+        "Replace financial criteria with sustainability alone"
+      ],
+      "answer": "Reassess it using the updated multi-criteria framework, including mitigation alternatives",
+      "explanation": "Alignment is ongoing and multidimensional. An updated evaluation should identify whether a modified option is viable.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A portfolio office is asked to identify new components to close a strategic capability gap. Which activity is most useful initially?",
+      "options": [
+        "Map the gap to existing capabilities and proposals before soliciting additional investments",
+        "Issue identical procurement requests to each department",
+        "List all projects that completed last year",
+        "Select the lowest-cost vendor first"
+      ],
+      "answer": "Map the gap to existing capabilities and proposals before soliciting additional investments",
+      "explanation": "Capability and component mapping identifies whether the gap can be addressed by current investments, new proposals or operational changes.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "Two strategic goals compete for the same scarce resources, and executives disagree on their relative priority. What should the portfolio manager facilitate?",
+      "options": [
+        "A documented decision on relative criteria and weights with authorized stakeholders",
+        "A unilateral weighting decision based on prior year's budget",
+        "A vote by project team members",
+        "Separate scorecards that cannot be compared"
+      ],
+      "answer": "A documented decision on relative criteria and weights with authorized stakeholders",
+      "explanation": "A shared prioritization framework establishes comparable tradeoffs and governance ownership.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A utility can fund one of three investments. Option X has expected annual savings of $2m but requires a permit unlikely before next year; Y saves $1.4m immediately; Z saves $1.8m after a critical supplier dependency resolves. What comparison is best?",
+      "options": [
+        "Risk-adjusted time-phased value under feasible delivery scenarios",
+        "Annual savings alone",
+        "Initial project duration alone",
+        "The largest vendor discount"
+      ],
+      "answer": "Risk-adjusted time-phased value under feasible delivery scenarios",
+      "explanation": "Timing and uncertainty determine realized value. Scenario comparisons should reflect dependencies and timing, not merely steady-state savings.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A portfolio roadmap shows all approved projects as parallel bars. Sponsors cannot determine which operational changes depend on which releases. What is missing?",
+      "options": [
+        "A strategic sequencing and interdependency view with benefit milestones",
+        "Additional details of individual task assignments",
+        "A larger color palette",
+        "A list of each project's daily stand-up agenda"
+      ],
+      "answer": "A strategic sequencing and interdependency view with benefit milestones",
+      "explanation": "A portfolio roadmap should communicate key dependencies, strategic outcomes, constraints and sequencing.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "An initiative is legally mandatory but offers no positive direct financial return. How should it be handled in selection?",
+      "options": [
+        "Treat compliance as a binding constraint and compare the feasible delivery alternatives",
+        "Reject it for negative NPV",
+        "Assign a fictitious revenue benefit to make its score positive",
+        "Approve every proposal submitted by the compliance department"
+      ],
+      "answer": "Treat compliance as a binding constraint and compare the feasible delivery alternatives",
+      "explanation": "Mandatory requirements constrain the portfolio; governance can still evaluate scope, timing, cost and risk of compliant options.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A new digital offering fits two objectives but conflicts with another objective protecting customer privacy. The sponsor suggests averaging the scores. What should the manager assess?",
+      "options": [
+        "Whether privacy is a non-negotiable constraint or a tradeable criterion before scoring",
+        "Whether the sponsor can increase the growth score",
+        "Whether other projects have worse privacy scores",
+        "Whether the privacy objective can be omitted from the calculation"
+      ],
+      "answer": "Whether privacy is a non-negotiable constraint or a tradeable criterion before scoring",
+      "explanation": "A binding policy or legal constraint must not be offset by unrelated high scores; determine the decision rule before aggregation.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "An organization's strategic objectives are expressed only as broad slogans. Which step should precede portfolio ranking?",
+      "options": [
+        "Work with accountable stakeholders to define measurable outcomes and priorities",
+        "Score projects using team size",
+        "Rank investments by proposal date",
+        "Allow each sponsor to define unrelated measures"
+      ],
+      "answer": "Work with accountable stakeholders to define measurable outcomes and priorities",
+      "explanation": "Operationalizing strategy produces meaningful selection and monitoring criteria.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A manufacturing company has a growing backlog and customer churn. It considers a new factory, predictive maintenance and process redesign. What is the most useful early analysis?",
+      "options": [
+        "Compare the expected contribution of alternative combinations to throughput, retention and constraints",
+        "Select the factory because it has the largest capital budget",
+        "Launch all three without considering interactions",
+        "Select only the fastest initiative without considering strategic effect"
+      ],
+      "answer": "Compare the expected contribution of alternative combinations to throughput, retention and constraints",
+      "explanation": "Different components can address a shared problem with complementary or substitutable effects; compare the whole mix.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A finance committee prefers the project with the largest benefit-cost ratio, but a lower-ratio investment unlocks several subsequent programs. How should the portfolio manager respond?",
+      "options": [
+        "Model the incremental value of the enabling investment and dependent programs as a feasible combination",
+        "Ignore the dependency because the ratio already accounts for everything",
+        "Change the lower-ratio project's costs to improve the result",
+        "Rank every dependent program as a mandatory compliance item"
+      ],
+      "answer": "Model the incremental value of the enabling investment and dependent programs as a feasible combination",
+      "explanation": "Value must be assessed at the portfolio level where enabling dependencies create options.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A proposed regional expansion matches last year's strategy but customer demand has since shifted to another region. What is the best decision input?",
+      "options": [
+        "Current market evidence and revised strategic-fit assumptions",
+        "The signed charter alone",
+        "The number of months spent preparing the old proposal",
+        "The initial procurement plan"
+      ],
+      "answer": "Current market evidence and revised strategic-fit assumptions",
+      "explanation": "Strategic alignment must be reassessed against current priorities and assumptions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A financial services group has an innovation objective and a strict annual regulatory allocation. How can the selection process protect innovation without violating regulatory obligations?",
+      "options": [
+        "Reserve mandatory capacity and compare innovation investments within remaining feasible capacity",
+        "Divide funding equally among every business unit",
+        "Fund innovation first and cover compliance if money remains",
+        "Require innovation projects to promise regulatory benefits"
+      ],
+      "answer": "Reserve mandatory capacity and compare innovation investments within remaining feasible capacity",
+      "explanation": "Explicit constraints preserve mandatory obligations while enabling strategic allocation of discretionary resources.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "The strategy office requests a portfolio view that shows which objectives lack funded components. Which artifact best meets the need?",
+      "options": [
+        "A mapping of components and expected outcomes to strategic objectives",
+        "A detailed timesheet report",
+        "A project issue log sorted alphabetically",
+        "A vendor contact register"
+      ],
+      "answer": "A mapping of components and expected outcomes to strategic objectives",
+      "explanation": "Mapping funded components to objectives reveals gaps, overlap and misalignment.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Strategic Alignment",
+      "question": "A sponsor proposes adding a small initiative outside the annual cycle. Which consideration is most important before approving it?",
+      "options": [
+        "Its strategic value and opportunity cost relative to the currently authorized mix",
+        "Its size relative to the sponsor's operating budget alone",
+        "Whether the request uses the same presentation template",
+        "The number of existing team meetings it would create"
+      ],
+      "answer": "Its strategic value and opportunity cost relative to the currently authorized mix",
+      "explanation": "Even small additions consume scarce capacity and can displace other strategic benefits.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A portfolio manager is asked to authorize a new program above their delegated spending limit because the next board meeting is three weeks away. What is the best action?",
+      "options": [
+        "Use the documented escalation or exceptional decision route to obtain authorized approval",
+        "Approve it now and seek retroactive ratification",
+        "Split the request into smaller approvals",
+        "Ask the program manager to sign instead"
+      ],
+      "answer": "Use the documented escalation or exceptional decision route to obtain authorized approval",
+      "explanation": "Delegation limits protect decision rights and cannot be bypassed by timing or artificial fragmentation.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A sponsor repeatedly bypasses the formal intake process and directly assigns resources to favored projects. What should the portfolio manager do?",
+      "options": [
+        "Raise the governance exception and reinforce the agreed intake and authorization rules",
+        "Hide the projects from portfolio reports",
+        "Create an unofficial queue for that sponsor",
+        "Accept the practice because the sponsor is senior"
+      ],
+      "answer": "Raise the governance exception and reinforce the agreed intake and authorization rules",
+      "explanation": "Unauthorized commitments distort portfolio allocation; governance must enforce transparent decisions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "The steering body asks for a recommendation on terminating an underperforming program. Which information should accompany it?",
+      "options": [
+        "Future value, remaining costs, obligations, dependencies and risks of continuation versus termination",
+        "Only the amount already spent",
+        "The project manager's performance rating",
+        "The original approval date"
+      ],
+      "answer": "Future value, remaining costs, obligations, dependencies and risks of continuation versus termination",
+      "explanation": "Governance needs the consequences of alternatives, not sunk costs or personal assessments.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "Two committees independently approve changes that compete for the same resources. Which governance improvement is most appropriate?",
+      "options": [
+        "Clarify decision rights and coordinate portfolio-level impact assessment before authorization",
+        "Increase the frequency of both committees without changing their authority",
+        "Permit each committee to assume resources are unlimited",
+        "Assign all decisions to individual project teams"
+      ],
+      "answer": "Clarify decision rights and coordinate portfolio-level impact assessment before authorization",
+      "explanation": "Overlapping authority creates inconsistent commitments. Explicit roles and integrated impact review resolve the problem.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "An audit finds that approved projects are not consistently evaluated at agreed decision points. What should the portfolio manager establish?",
+      "options": [
+        "Standard decision gates with evidence requirements, accountable owners and escalation rules",
+        "A rule requiring every project to use identical task schedules",
+        "A weekly meeting with no decision records",
+        "A requirement for sponsors to approve their own performance exceptions"
+      ],
+      "answer": "Standard decision gates with evidence requirements, accountable owners and escalation rules",
+      "explanation": "Consistent evidence and decision rights enable oversight while allowing different delivery methods.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A committee wants to make decisions based solely on a portfolio dashboard's red/amber/green status. What should the manager advise?",
+      "options": [
+        "Use the status as a trigger and examine material causes, forecasts and decision options",
+        "Treat all red items as automatic terminations",
+        "Ask every project to report green if it has a recovery plan",
+        "Remove the dashboard from governance entirely"
+      ],
+      "answer": "Use the status as a trigger and examine material causes, forecasts and decision options",
+      "explanation": "Summary indicators support triage, not substitute for decision-quality evidence.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A newly acquired subsidiary has different governance practices. What is the best initial step before integrating its projects?",
+      "options": [
+        "Assess decision rights, controls and reporting requirements against enterprise governance",
+        "Require every subsidiary project to stop immediately",
+        "Copy the parent process without assessing legal or operational obligations",
+        "Exempt all subsidiary work indefinitely"
+      ],
+      "answer": "Assess decision rights, controls and reporting requirements against enterprise governance",
+      "explanation": "Integration should reconcile requirements and authority while accounting for legitimate local constraints.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "An initiative is approved but its sponsor leaves before funding is released. What is the most appropriate action?",
+      "options": [
+        "Confirm accountable sponsorship and authorization conditions before releasing resources",
+        "Assign the portfolio manager as permanent sponsor automatically",
+        "Release funding because approval once existed",
+        "Delete the initiative from the register without informing governance"
+      ],
+      "answer": "Confirm accountable sponsorship and authorization conditions before releasing resources",
+      "explanation": "Authorization conditions and benefit accountability must remain satisfied.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A portfolio change has been approved verbally by an authorized committee but no decision record exists. What should the manager do?",
+      "options": [
+        "Capture the decision, rationale, conditions and affected baselines in the approved governance record",
+        "Treat the verbal approval as confidential and omit it",
+        "Ask teams to implement first and reconstruct evidence later",
+        "Require a new vote even if documented approval can be confirmed"
+      ],
+      "answer": "Capture the decision, rationale, conditions and affected baselines in the approved governance record",
+      "explanation": "Traceability supports accountability, implementation and future audit.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "The governance board requests that a project continue despite failing a stated exit criterion. What is the best response?",
+      "options": [
+        "Document the authorized exception, rationale, revised conditions and monitoring requirements",
+        "Alter the criterion retrospectively so no exception appears",
+        "Conceal the failure from future reporting",
+        "Terminate the project without regard to the board's authority"
+      ],
+      "answer": "Document the authorized exception, rationale, revised conditions and monitoring requirements",
+      "explanation": "An authorized exception can be valid, but must be transparent and monitored.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A program manager requests an increase in scope that improves a local KPI but reduces portfolio benefits. Who should decide?",
+      "options": [
+        "The authorized governance body after receiving portfolio-level impact analysis",
+        "The program manager alone",
+        "The supplier because it estimates the work",
+        "The project team by majority vote"
+      ],
+      "answer": "The authorized governance body after receiving portfolio-level impact analysis",
+      "explanation": "A change affecting strategic benefits or resource commitments requires the appropriate portfolio decision authority.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A sponsor asks the portfolio manager to approve benefits forecasts without independent challenge. What should be done?",
+      "options": [
+        "Apply established evidence and assurance requirements consistently",
+        "Accept the forecast because the sponsor owns the benefit",
+        "Replace the forecast with a favorable historical average",
+        "Reject all sponsor forecasts automatically"
+      ],
+      "answer": "Apply established evidence and assurance requirements consistently",
+      "explanation": "Accountability for benefits does not remove the need for credible, comparable evidence.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "The board wants to reduce oversight burden for low-risk maintenance work. How should governance be adjusted?",
+      "options": [
+        "Define proportionate thresholds and delegated controls while retaining escalation and records",
+        "Remove all approvals for maintenance",
+        "Apply the full strategic investment process to every minor task",
+        "Allow each team to invent its own decision rights"
+      ],
+      "answer": "Define proportionate thresholds and delegated controls while retaining escalation and records",
+      "explanation": "Risk-based governance should be proportionate without losing accountability.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "An investment request is submitted with confidential commercially sensitive assumptions. A board member has a conflict of interest. What should the portfolio manager ensure?",
+      "options": [
+        "Follow conflict-of-interest and access-control procedures before the decision",
+        "Send the assumptions to all staff for transparency",
+        "Let the conflicted member decide alone",
+        "Remove the conflict from the meeting minutes"
+      ],
+      "answer": "Follow conflict-of-interest and access-control procedures before the decision",
+      "explanation": "Governance requires appropriate disclosure, recusal and protected handling of sensitive data.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "Several projects were approved with conditions that no one tracks after authorization. What should be introduced?",
+      "options": [
+        "A register of approval conditions, responsible owners and review dates",
+        "An additional project name field",
+        "A requirement to reauthorize the entire portfolio weekly",
+        "An informal reminder from the original sponsor"
+      ],
+      "answer": "A register of approval conditions, responsible owners and review dates",
+      "explanation": "Approval conditions need explicit follow-through to remain effective.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A decision board lacks quorum when an urgent regulatory change is proposed. What is the best action?",
+      "options": [
+        "Invoke the established emergency authority process and document the decision",
+        "Record the absent members as approving by default",
+        "Allow the portfolio analyst to approve all urgent changes",
+        "Delay any response regardless of regulatory deadlines"
+      ],
+      "answer": "Invoke the established emergency authority process and document the decision",
+      "explanation": "Emergency governance routes preserve authorized decisions while addressing urgency.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A portfolio office discovers that a component has exceeded a tolerance but the project manager says the benefit will recover. What should happen?",
+      "options": [
+        "Escalate according to the agreed threshold with a credible recovery forecast and options",
+        "Wait for final delivery before reporting",
+        "Reset the tolerance to match current performance",
+        "Approve additional funding solely on the assertion"
+      ],
+      "answer": "Escalate according to the agreed threshold with a credible recovery forecast and options",
+      "explanation": "Tolerance breaches require transparent escalation and an evidence-based decision.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "Executives ask for an annual governance review. Which outcome is most valuable?",
+      "options": [
+        "Evidence that decision processes, delegations and controls support strategic outcomes and timely oversight",
+        "A count of the number of meetings held",
+        "A list of every project team member",
+        "A rule that no decisions change after annual planning"
+      ],
+      "answer": "Evidence that decision processes, delegations and controls support strategic outcomes and timely oversight",
+      "explanation": "Governance effectiveness is measured by quality and accountability of decisions, not meeting volume.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A major portfolio component changes delivery approach from predictive to iterative. What should governance focus on?",
+      "options": [
+        "Continued compliance with decision rights, evidence, funding limits and outcome reviews appropriate to the new approach",
+        "Requiring identical phase documentation regardless of context",
+        "Removing oversight because iterations are short",
+        "Transferring all benefit accountability to developers"
+      ],
+      "answer": "Continued compliance with decision rights, evidence, funding limits and outcome reviews appropriate to the new approach",
+      "explanation": "Delivery methods can vary while portfolio controls and value accountability remain effective.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Governance",
+      "question": "A governance committee approves two competing investment scenarios but never identifies which one is authorized for implementation. What should the manager do?",
+      "options": [
+        "Seek clarification and record a single actionable authorization with conditions",
+        "Start both scenarios to preserve flexibility",
+        "Let teams select whichever has easier tasks",
+        "Assume the more expensive scenario is authorized"
+      ],
+      "answer": "Seek clarification and record a single actionable authorization with conditions",
+      "explanation": "Ambiguous authorization cannot establish legitimate funding or resource commitments.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "Three programs each forecast the same cost saving from a shared procurement contract. How should portfolio performance report the saving?",
+      "options": [
+        "Reconcile attribution and count the realized saving once at portfolio level",
+        "Add the three forecasts together",
+        "Credit the full amount to every program once realized",
+        "Report no savings because attribution is complex"
+      ],
+      "answer": "Reconcile attribution and count the realized saving once at portfolio level",
+      "explanation": "Portfolio benefit reporting must avoid double counting while identifying accountable contributors.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio has a forecast cost overrun but a projected increase in strategic benefits. What should the manager provide to governance?",
+      "options": [
+        "A revised value forecast with cost, benefit, risk and alternative resource-use impacts",
+        "A request to cancel every over-budget component",
+        "A favorable benefit report omitting costs",
+        "A request to increase every project's budget"
+      ],
+      "answer": "A revised value forecast with cost, benefit, risk and alternative resource-use impacts",
+      "explanation": "Portfolio performance balances value and constraints, requiring integrated alternatives.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A project has delivered all planned outputs, yet the business owner reports no improvement in the intended outcome. What should the manager investigate?",
+      "options": [
+        "Benefit realization assumptions, adoption and operational ownership",
+        "Only whether the project delivered on schedule",
+        "Whether the project manager's timesheets are complete",
+        "Whether the scope document has enough signatures"
+      ],
+      "answer": "Benefit realization assumptions, adoption and operational ownership",
+      "explanation": "Outputs do not guarantee outcomes. Benefits depend on adoption, conditions and accountable operational owners.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio includes five initiatives needing one specialist at the same time. No extra specialist is available. Which action best protects value?",
+      "options": [
+        "Compare resequencing and reallocation alternatives against benefits, dependencies and commitments",
+        "Assign the specialist simultaneously to all initiatives",
+        "Allocate the specialist to the project with the loudest sponsor",
+        "Freeze the entire portfolio indefinitely"
+      ],
+      "answer": "Compare resequencing and reallocation alternatives against benefits, dependencies and commitments",
+      "explanation": "Capacity constraints require portfolio-level tradeoffs and feasible sequencing.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A strategic program's schedule slips by two months, delaying benefits of two dependent programs. What should performance reporting show?",
+      "options": [
+        "The impact on aggregate benefit timing and dependent components, with recovery options",
+        "Only the slipping program's schedule variance",
+        "A reduction in all unrelated programs' budgets",
+        "The original benefit dates until delivery completes"
+      ],
+      "answer": "The impact on aggregate benefit timing and dependent components, with recovery options",
+      "explanation": "Portfolio performance considers dependencies and total time-phased value.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio has budget at completion $20m, earned value $8m and actual cost $10m. Assuming the current cost efficiency continues, what is the approximate estimate at completion?",
+      "options": [
+        "$25m",
+        "$18m",
+        "$20m",
+        "$16m"
+      ],
+      "answer": "$25m",
+      "explanation": "CPI is 8/10 = 0.8; BAC/CPI is $25m. This is a conditional forecast, not a guarantee.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio manager sees that average schedule performance is acceptable, but a single strategic dependency is severely late. What should the manager do?",
+      "options": [
+        "Report the critical dependency and its outcome impact rather than relying on the aggregate average",
+        "Report green because the average is acceptable",
+        "Remove the delayed component from the report",
+        "Average the schedule indicator again with cost performance"
+      ],
+      "answer": "Report the critical dependency and its outcome impact rather than relying on the aggregate average",
+      "explanation": "Averages can hide a critical bottleneck. Material exceptions and dependency impact must be visible.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A new capability reduces customer onboarding time from 10 days to 7 days. The target was 6 days. How much of the planned reduction has been achieved?",
+      "options": [
+        "75%",
+        "70%",
+        "30%",
+        "116.7%"
+      ],
+      "answer": "75%",
+      "explanation": "The planned reduction is 4 days, actual reduction 3 days, so achievement is 3/4 or 75%.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A sponsor argues that a project should continue because $9m has already been spent. The remaining cost is $4m and expected future benefit is $2m. What analysis is most relevant?",
+      "options": [
+        "Compare future incremental value and termination consequences with alternative uses of $4m",
+        "Compare $9m sunk cost with $2m future benefit only",
+        "Continue because stopping would waste past spending",
+        "Add sunk cost to the expected benefit"
+      ],
+      "answer": "Compare future incremental value and termination consequences with alternative uses of $4m",
+      "explanation": "Sunk expenditures are irrecoverable; the decision depends on future alternatives and obligations.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "The portfolio's benefits dashboard includes only financial savings, although strategic goals include patient safety and regulatory compliance. What is the best improvement?",
+      "options": [
+        "Include outcome measures that reflect all material strategic objectives",
+        "Convert every outcome into an unsupported monetary amount",
+        "Remove financial metrics entirely",
+        "Use the number of completed projects as the sole performance measure"
+      ],
+      "answer": "Include outcome measures that reflect all material strategic objectives",
+      "explanation": "Measures should reflect the portfolio's strategic objectives, including nonfinancial outcomes.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "An operations team cannot support three new systems launching in the same month. What should the portfolio manager do?",
+      "options": [
+        "Model operational readiness and reschedule releases or increase capacity through authorized decisions",
+        "Launch all systems and rely on overtime without assessment",
+        "Ask each project manager to define readiness independently",
+        "Move all releases to the same later date"
+      ],
+      "answer": "Model operational readiness and reschedule releases or increase capacity through authorized decisions",
+      "explanation": "Portfolio delivery includes operational absorption capacity and coordinated transitions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "Two programs report benefits using different baseline periods and exchange-rate assumptions. How should the manager compare them?",
+      "options": [
+        "Reconcile to a documented common basis and disclose material assumptions",
+        "Compare their raw numbers directly",
+        "Choose the higher reported figure",
+        "Discard all benefit forecasts"
+      ],
+      "answer": "Reconcile to a documented common basis and disclose material assumptions",
+      "explanation": "Comparability requires consistent measurement bases and transparent assumptions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A component achieves its output milestone but the benefits will materialize over three years. Which performance approach is appropriate?",
+      "options": [
+        "Transfer benefits monitoring to accountable owners and continue tracking realized outcomes",
+        "Close all benefits records when the project closes",
+        "Count the full forecast as realized immediately",
+        "Keep the project team permanently assigned until all benefits accrue"
+      ],
+      "answer": "Transfer benefits monitoring to accountable owners and continue tracking realized outcomes",
+      "explanation": "Benefits can continue after delivery; operational ownership and ongoing measurement are needed.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "The portfolio office uses monthly utilization targets of 100% for specialist staff. Delivery delays increase as urgent requests arrive. What should the manager evaluate?",
+      "options": [
+        "Capacity buffers, queueing effects and prioritization to improve throughput",
+        "Whether every specialist can be assigned more work",
+        "Whether project managers can hide unplanned work",
+        "Whether to remove prioritization criteria"
+      ],
+      "answer": "Capacity buffers, queueing effects and prioritization to improve throughput",
+      "explanation": "High utilization can worsen waiting and flow under variability; portfolio performance includes throughput and resilience.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A supplier offers a discount if three programs procure together, but one is likely to be cancelled. What should the portfolio manager analyze?",
+      "options": [
+        "Net value and contractual exposure under continuation and cancellation scenarios",
+        "Accept the discount regardless of commitments",
+        "Reject any joint procurement arrangement",
+        "Evaluate only the unit price difference"
+      ],
+      "answer": "Net value and contractual exposure under continuation and cancellation scenarios",
+      "explanation": "Savings may be outweighed by inflexible commitments or cancellation costs. Evaluate the portfolio consequences.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "An initiative's leading indicators show adoption declining while current realized revenue remains on target. What should the manager do?",
+      "options": [
+        "Investigate adoption trends and update the benefit forecast before the lagging metric deteriorates",
+        "Wait until revenue falls below target",
+        "Remove adoption from reporting",
+        "Increase the revenue target to motivate users"
+      ],
+      "answer": "Investigate adoption trends and update the benefit forecast before the lagging metric deteriorates",
+      "explanation": "Leading indicators provide early warning of future benefit erosion.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio contains a strategic experiment that has disproved its initial market hypothesis. What is the most valuable performance response?",
+      "options": [
+        "Capture validated learning and assess whether further investment is justified",
+        "Treat the experiment as failure because it produced no product",
+        "Continue the original scope to satisfy schedule metrics",
+        "Report full commercial benefit because learning occurred"
+      ],
+      "answer": "Capture validated learning and assess whether further investment is justified",
+      "explanation": "Experiments deliver learning and option value; new evidence should guide funding decisions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A shared platform upgrade is behind schedule. Each dependent project proposes a workaround requiring additional cost. Which approach is best?",
+      "options": [
+        "Compare centralized recovery and local workarounds at portfolio level before approving changes",
+        "Approve every workaround independently",
+        "Reject all workarounds to protect the platform's budget",
+        "Let the cheapest project implement first without coordination"
+      ],
+      "answer": "Compare centralized recovery and local workarounds at portfolio level before approving changes",
+      "explanation": "Independent workarounds may duplicate cost, introduce risks or create conflicting dependencies.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio performance report shows a $3m favorable cost variance caused by postponing essential work. How should it be interpreted?",
+      "options": [
+        "Assess deferred scope and benefit impacts before treating the variance as savings",
+        "Recognize $3m realized savings immediately",
+        "Increase the project's benefit forecast by $3m",
+        "Release all reserved funds to unrelated components"
+      ],
+      "answer": "Assess deferred scope and benefit impacts before treating the variance as savings",
+      "explanation": "Underspending due to delay is not necessarily efficiency or savings.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A program's forecast benefits decrease from $12m to $9m, while cost increases from $6m to $7m. What happens to forecast net benefit?",
+      "options": [
+        "It decreases from $6m to $2m",
+        "It decreases from $12m to $9m only",
+        "It increases by $1m",
+        "It remains $6m"
+      ],
+      "answer": "It decreases from $6m to $2m",
+      "explanation": "Net benefit is benefit less cost; the original $6m falls to $2m, a $4m deterioration.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio manager is asked to improve forecast accuracy. Which action is most useful?",
+      "options": [
+        "Track forecast error over time, investigate systematic bias and calibrate assumptions",
+        "Replace all forecasts with the original baselines",
+        "Require every program to forecast identical growth",
+        "Reward only forecasts that show positive variances"
+      ],
+      "answer": "Track forecast error over time, investigate systematic bias and calibrate assumptions",
+      "explanation": "Measurement of bias and learning from outcomes improve forecasting quality.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A division reports increased throughput by completing many small low-value tasks while strategic milestones slip. What metric adjustment is best?",
+      "options": [
+        "Combine throughput with strategic outcome and milestone measures",
+        "Increase the reward for the raw count of completed tasks",
+        "Remove all throughput measurement",
+        "Count only hours worked by specialists"
+      ],
+      "answer": "Combine throughput with strategic outcome and milestone measures",
+      "explanation": "Metrics should incentivize value rather than optimizing local activity counts.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A portfolio needs to release $2m after an unexpected funding reduction. Which method is most appropriate?",
+      "options": [
+        "Compare marginal benefit lost, contractual costs and risk for feasible reductions or deferrals",
+        "Cut every project budget by the same percentage",
+        "Cut the largest project regardless of strategic contribution",
+        "Cancel the newest component automatically"
+      ],
+      "answer": "Compare marginal benefit lost, contractual costs and risk for feasible reductions or deferrals",
+      "explanation": "Marginal impact and constraints determine which reductions preserve the most portfolio value.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A planned merger changes how realized cost savings will be recorded by finance. What should the manager ensure?",
+      "options": [
+        "Align benefit measurement and accountability with the new operating structure and baseline",
+        "Keep measuring savings in obsolete business units indefinitely",
+        "Stop benefit measurement for all affected components",
+        "Count the merger as a realized benefit of each program"
+      ],
+      "answer": "Align benefit measurement and accountability with the new operating structure and baseline",
+      "explanation": "Changes in organization structure require reconciled definitions and benefit ownership.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Performance",
+      "question": "A strategic portfolio review finds a component achieving its KPIs but no longer contributing to a required organizational objective. What should be recommended?",
+      "options": [
+        "Evaluate continuation or reallocation based on current portfolio value, not local KPI success alone",
+        "Continue because all local KPIs are green",
+        "Replace the strategic objective with the component's KPI",
+        "Increase its budget as a reward for good performance"
+      ],
+      "answer": "Evaluate continuation or reallocation based on current portfolio value, not local KPI success alone",
+      "explanation": "Local delivery efficiency does not establish current strategic relevance.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "Three unrelated projects depend on a single critical cloud region. Each rates its own outage risk as low. What should the portfolio manager assess?",
+      "options": [
+        "Common-cause exposure and aggregate impact of a regional failure",
+        "The arithmetic average of their individual probability scores only",
+        "Whether each project has different project managers",
+        "Whether the cloud region offers a volume discount"
+      ],
+      "answer": "Common-cause exposure and aggregate impact of a regional failure",
+      "explanation": "Shared dependencies can create correlated losses that individual registers underestimate.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A portfolio risk has a 20% probability of a $5m loss. A mitigation costing $300k reduces probability to 5% with the same impact. What is its expected net benefit?",
+      "options": [
+        "$450k",
+        "$750k",
+        "$1m",
+        "$50k"
+      ],
+      "answer": "$450k",
+      "explanation": "Expected loss falls from $1m to $250k, saving $750k; subtract $300k mitigation cost to get $450k.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "The board's risk appetite permits moderate innovation risk, but a proposed experiment violates a strict safety tolerance. What should the manager recommend?",
+      "options": [
+        "Redesign the experiment within safety constraints or seek authorized reconsideration before proceeding",
+        "Proceed because innovation risk is accepted",
+        "Average safety risk with financial opportunities",
+        "Transfer safety accountability to the supplier"
+      ],
+      "answer": "Redesign the experiment within safety constraints or seek authorized reconsideration before proceeding",
+      "explanation": "Specific tolerances and binding constraints are not overridden by broad appetite statements.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A portfolio is highly concentrated in a single supplier. What response best addresses concentration exposure?",
+      "options": [
+        "Evaluate alternate sourcing, contractual exit provisions and viable transition options",
+        "Ask each project to maintain a separate supplier contact list",
+        "Increase the supplier's workload to improve economies of scale",
+        "Reduce reporting on supplier dependency"
+      ],
+      "answer": "Evaluate alternate sourcing, contractual exit provisions and viable transition options",
+      "explanation": "Concentration risk requires reducing or managing systemic dependency, not just separate administrative tracking.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A positive regulatory change may enable earlier market entry for several programs. How should portfolio risk management handle it?",
+      "options": [
+        "Evaluate the opportunity and prepare coordinated actions to exploit it if confirmed",
+        "Exclude it because risk management covers only threats",
+        "Record the benefit as realized immediately",
+        "Authorize every program to accelerate without review"
+      ],
+      "answer": "Evaluate the opportunity and prepare coordinated actions to exploit it if confirmed",
+      "explanation": "Opportunities are uncertainty with potential upside; evaluate triggers, costs and coordinated responses.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A program risk is accepted locally, but its occurrence would exceed enterprise tolerance because of downstream effects. What should happen?",
+      "options": [
+        "Escalate the aggregate exposure to the appropriate portfolio governance authority",
+        "Keep the risk local because its register already records acceptance",
+        "Remove it from the portfolio register",
+        "Ask the downstream program to absorb all losses"
+      ],
+      "answer": "Escalate the aggregate exposure to the appropriate portfolio governance authority",
+      "explanation": "Local acceptance does not authorize enterprise-level exposure beyond tolerance.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A portfolio simulation assumes all project outcomes are independent, although several use the same technology and teams. What is the key concern?",
+      "options": [
+        "The model may understate joint downside by ignoring correlation",
+        "The simulation necessarily overstates each project's cost",
+        "All project probabilities must be set to 100%",
+        "The model is valid whenever there are more than five projects"
+      ],
+      "answer": "The model may understate joint downside by ignoring correlation",
+      "explanation": "Common drivers produce correlated outcomes and alter the distribution of portfolio risk.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A risk response delays one initiative but frees scarce resources for a higher-priority program. How should the response be evaluated?",
+      "options": [
+        "Assess the combined residual risk, value and capacity effects across components",
+        "Assess only the original initiative's completion date",
+        "Reject it because any delay is unacceptable",
+        "Approve it solely because one team has free capacity"
+      ],
+      "answer": "Assess the combined residual risk, value and capacity effects across components",
+      "explanation": "A response may be desirable at portfolio level even if it worsens a local metric.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A risk register has many entries without named response owners. What improvement is most important?",
+      "options": [
+        "Assign accountable owners, triggers, actions and review dates for material risks",
+        "Sort risks alphabetically",
+        "Assign every risk to the portfolio manager personally",
+        "Close unowned risks to reduce the register size"
+      ],
+      "answer": "Assign accountable owners, triggers, actions and review dates for material risks",
+      "explanation": "Ownership and response plans turn identification into actionable risk management.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A project manager reports a critical regulatory risk only after it materializes. What control could reduce recurrence?",
+      "options": [
+        "Clear portfolio escalation thresholds and timely reporting of emerging risks",
+        "Require risk reports only at final project closure",
+        "Reward teams for reporting fewer risks",
+        "Replace risk analysis with budget tracking"
+      ],
+      "answer": "Clear portfolio escalation thresholds and timely reporting of emerging risks",
+      "explanation": "Early escalation and consistent thresholds enable coordinated response before impacts occur.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A portfolio's risk-adjusted value model is extremely sensitive to a disputed demand assumption. What should be done?",
+      "options": [
+        "Run sensitivity and scenario analysis, validate the assumption and disclose decision uncertainty",
+        "Hide the sensitivity because forecasts may confuse executives",
+        "Use the most optimistic value for every scenario",
+        "Discard all quantitative analysis"
+      ],
+      "answer": "Run sensitivity and scenario analysis, validate the assumption and disclose decision uncertainty",
+      "explanation": "Sensitivity reveals assumptions that drive decisions and where further evidence is valuable.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A mitigation transfers some financial exposure to insurance but cannot restore lost customer trust. How should residual risk be treated?",
+      "options": [
+        "Identify remaining reputational and operational exposure after transfer",
+        "Mark the entire risk eliminated",
+        "Remove the risk owner because an insurer is involved",
+        "Ignore nonfinancial impacts because a policy exists"
+      ],
+      "answer": "Identify remaining reputational and operational exposure after transfer",
+      "explanation": "Risk transfer covers specified consequences; other material exposures can remain.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "An initiative requires a new technology with an uncertain performance ceiling. Which investment structure reduces irreversible exposure?",
+      "options": [
+        "A staged commitment with evidence-based continuation decisions",
+        "A full upfront commitment before testing",
+        "A fixed benefit forecast without assumptions",
+        "A permanent exemption from governance"
+      ],
+      "answer": "A staged commitment with evidence-based continuation decisions",
+      "explanation": "Staged funding preserves flexibility and limits losses while reducing uncertainty.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "Portfolio managers identify a regulatory deadline risk shared by four programs. Each proposes a different contingency. What is most effective?",
+      "options": [
+        "Coordinate a common response with clear dependencies, triggers and accountabilities",
+        "Approve unrelated contingency budgets without checking overlap",
+        "Assign all risk to the smallest program",
+        "Wait until each contingency is activated independently"
+      ],
+      "answer": "Coordinate a common response with clear dependencies, triggers and accountabilities",
+      "explanation": "Shared risks benefit from coordinated responses, avoiding duplicated effort and inconsistent actions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Portfolio Risk Management",
+      "question": "A portfolio has a risk reserve and several components request access after minor overruns. What should the portfolio manager verify?",
+      "options": [
+        "Whether requests meet reserve policy, authorized triggers and remaining aggregate exposure needs",
+        "Whether requests were submitted first",
+        "Whether the component with largest budget wants the funds",
+        "Whether all reserves can be distributed equally"
+      ],
+      "answer": "Whether requests meet reserve policy, authorized triggers and remaining aggregate exposure needs",
+      "explanation": "Reserve allocation should reflect established conditions and protect the portfolio's remaining uncertainty.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A board requires strategic benefit forecasts, while delivery leads need detailed dependency information. What communication approach is most appropriate?",
+      "options": [
+        "Tailor views and cadence to each audience while maintaining a common underlying data source",
+        "Send every audience the same full project schedule",
+        "Give the board only raw task completion counts",
+        "Let each team create incompatible data definitions"
+      ],
+      "answer": "Tailor views and cadence to each audience while maintaining a common underlying data source",
+      "explanation": "Communication should be audience-specific while preserving consistent information and traceability.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A sensitive acquisition initiative cannot be disclosed to the full delivery organization, but its dependency affects several teams. What should the manager communicate?",
+      "options": [
+        "Authorized dependency and planning information at the necessary level without disclosing restricted details",
+        "The entire confidential business case to all teams",
+        "Nothing until the acquisition is publicly announced",
+        "Only rumors about possible future work"
+      ],
+      "answer": "Authorized dependency and planning information at the necessary level without disclosing restricted details",
+      "explanation": "Need-to-know communication balances confidentiality with actionable planning.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A sponsor disputes a negative portfolio report and asks the manager to remove the variance. What should the manager do?",
+      "options": [
+        "Validate the evidence, retain accurate reporting and document any disputed interpretation",
+        "Remove the variance until the sponsor agrees",
+        "Replace the report with a positive anecdote",
+        "Suppress the entire portfolio dashboard"
+      ],
+      "answer": "Validate the evidence, retain accurate reporting and document any disputed interpretation",
+      "explanation": "Accurate and transparent reporting supports sound governance; disputes should be resolved through evidence.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "Stakeholders receive status reports but repeatedly misunderstand which decisions are required. What change would help?",
+      "options": [
+        "Clearly distinguish information, requested decisions, deadlines, options and accountable decision makers",
+        "Increase report length without changing its structure",
+        "Remove all decision requests from reports",
+        "Send the same report twice daily"
+      ],
+      "answer": "Clearly distinguish information, requested decisions, deadlines, options and accountable decision makers",
+      "explanation": "Decision-oriented communication makes the required action explicit.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "Portfolio metrics differ between finance and delivery systems. What should the manager establish?",
+      "options": [
+        "Agreed definitions, reconciliation ownership and reporting cutoffs",
+        "Choose whichever system reports better results",
+        "Publish both without explaining differences",
+        "Require all staff to manually recreate figures each day"
+      ],
+      "answer": "Agreed definitions, reconciliation ownership and reporting cutoffs",
+      "explanation": "Shared definitions and reconciliation establish trust and comparability.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "An executive asks why benefits have shifted between two quarters. Which reporting practice best answers the question?",
+      "options": [
+        "Provide a time-phased variance explanation linking changed assumptions and dependencies",
+        "Provide only the current cumulative total",
+        "Refer the executive to individual timesheets",
+        "Remove the prior forecast from all records"
+      ],
+      "answer": "Provide a time-phased variance explanation linking changed assumptions and dependencies",
+      "explanation": "Changes should be traceable to their causes and consequences for decisions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A geographically dispersed portfolio has stakeholders in multiple time zones. Which approach supports timely decisions?",
+      "options": [
+        "Use asynchronous decision packages with explicit deadlines and targeted meetings for unresolved issues",
+        "Require every stakeholder to attend daily meetings at one local time",
+        "Avoid written decision records",
+        "Delay all decisions until everyone is in the same office"
+      ],
+      "answer": "Use asynchronous decision packages with explicit deadlines and targeted meetings for unresolved issues",
+      "explanation": "Asynchronous preparation and clear deadlines reduce coordination friction while preserving participation.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A new regulatory stakeholder must receive specific evidence at each major release. What should the manager update?",
+      "options": [
+        "The stakeholder analysis and communication plan, including required content, owner and timing",
+        "Only the project's mailing list",
+        "The risk appetite statement without changing reporting",
+        "The portfolio's financial targets"
+      ],
+      "answer": "The stakeholder analysis and communication plan, including required content, owner and timing",
+      "explanation": "Communication requirements must be identified, assigned and built into delivery and governance.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A dashboard displays a single aggregate score that hides a failing strategic objective. What should the manager add?",
+      "options": [
+        "Objective-level performance and material exception reporting with context",
+        "More colors to the same aggregate score",
+        "A larger font for the overall score",
+        "An unrelated count of completed tasks"
+      ],
+      "answer": "Objective-level performance and material exception reporting with context",
+      "explanation": "Strategic outcome visibility prevents aggregate measures from concealing critical shortfalls.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "Stakeholders repeatedly request the same clarification after governance meetings. What should the manager investigate?",
+      "options": [
+        "Whether decision records, rationale and follow-up actions are clear and accessible",
+        "Whether meetings can be made longer without changing documentation",
+        "Whether questions can be prohibited after meetings",
+        "Whether all stakeholders should receive unrestricted confidential records"
+      ],
+      "answer": "Whether decision records, rationale and follow-up actions are clear and accessible",
+      "explanation": "Clear, accessible records and responsibilities improve shared understanding.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A portfolio communication plan lists channels but not which stakeholders must approve or receive decisions. What is missing?",
+      "options": [
+        "Accountability, audience requirements, escalation paths and decision responsibilities",
+        "A list of presentation colors",
+        "A record of office locations",
+        "Individual project task estimates"
+      ],
+      "answer": "Accountability, audience requirements, escalation paths and decision responsibilities",
+      "explanation": "A communication plan should identify who needs which information, when and why, including decision interfaces.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A strategic change will cause several program teams to lose funding. What communication practice best supports transition?",
+      "options": [
+        "Coordinate authorized messaging on rationale, impacts, timing and next steps, with feedback channels",
+        "Announce cancellations before governance decides",
+        "Tell teams only that funding is reduced without explaining changes",
+        "Leave each team to infer the decision from accounting records"
+      ],
+      "answer": "Coordinate authorized messaging on rationale, impacts, timing and next steps, with feedback channels",
+      "explanation": "Planned, accurate communication reduces uncertainty and supports coordinated change.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A performance report uses forecasts that have not been validated and presents them as realized benefits. What should the manager correct?",
+      "options": [
+        "Separate forecast, approved target and realized results with their evidence status",
+        "Remove the distinction because all values are positive",
+        "Count forecast benefits as realized until challenged",
+        "Report only realized results and eliminate all forecasting"
+      ],
+      "answer": "Separate forecast, approved target and realized results with their evidence status",
+      "explanation": "Different evidence states have distinct meanings; transparent reporting enables informed decisions.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "The CEO asks for a one-page view of a complex portfolio before a funding decision. What should be prioritized?",
+      "options": [
+        "Strategic outcomes, material variances, tradeoffs, risks and decisions required",
+        "Every individual activity and meeting record",
+        "A full list of project resource names",
+        "Only a visually attractive cover page"
+      ],
+      "answer": "Strategic outcomes, material variances, tradeoffs, risks and decisions required",
+      "explanation": "Executive information should be concise, decision-focused and supported by drill-down evidence.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    },
+    {
+      "domain": "Communications Management",
+      "question": "A stakeholder is affected by a portfolio decision but was not included in the original communications plan. What should the manager do?",
+      "options": [
+        "Update stakeholder analysis, assess information needs and include the stakeholder through the authorized channels",
+        "Wait for the next annual plan revision",
+        "Give the stakeholder access to every portfolio document",
+        "Treat the stakeholder as responsible for all future decisions"
+      ],
+      "answer": "Update stakeholder analysis, assess information needs and include the stakeholder through the authorized channels",
+      "explanation": "Stakeholder engagement is dynamic and should adapt to changed impacts and information requirements.",
+      "references": [
+        "https://www.pmi.org/certifications/portfolio-management-pfmp"
+      ],
+      "sourceGeneration": "CertForge original AI-assisted draft; not copied or paraphrased from a restricted bank",
+      "origin": "original draft",
+      "studyOnly": true,
+      "reviewStatus": "internal-unreviewed",
+      "versionStatus": "Study only: original blueprint-based question; independent review and difficulty calibration pending."
+    }
+  ]
+}
