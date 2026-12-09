@@ -7,12 +7,12 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: certforge-acquisition-report-writer
+  group: certforge-v35-acquisition
   cancel-in-progress: false
 jobs:
   acquire:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,10 +25,16 @@ jobs:
         run: |
           git config user.name "CertForge acquisition"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin refs/heads/release/v34-source-recovery:refs/remotes/origin/release/v34-source-recovery
-          if git cat-file -e origin/release/v34-source-recovery:imports/V34A-MANIFEST.json 2>/dev/null; then
-            git merge --no-edit origin/release/v34-source-recovery
-          fi
+          for attempt in $(seq 1 25); do
+            git fetch origin refs/heads/release/v34-source-recovery:refs/remotes/origin/release/v34-source-recovery
+            if git cat-file -e origin/release/v34-source-recovery:imports/V34A-MANIFEST.json 2>/dev/null; then
+              git merge --no-edit origin/release/v34-source-recovery
+              exit 0
+            fi
+            sleep 30
+          done
+          echo 'V34A not yet published; stopping to avoid divergent acquisition totals.' >&2
+          exit 1
       - run: npm install --no-save acorn@8.15.0
       - run: node --check scripts/import-v35a-comptia.cjs
       - name: Retrieve and parse 874 pinned source questions without execution
