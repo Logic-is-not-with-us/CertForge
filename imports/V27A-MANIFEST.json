@@ -1,0 +1,136 @@
+{
+  "batch": "V27A",
+  "baseline": 26606,
+  "staged": 91,
+  "files": [
+    "questions-original-v27a-pgmp-1.js",
+    "questions-original-v27a-gsec-1.js",
+    "questions-original-v27a-gcih-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "pgmp",
+      "baseline": 40,
+      "accepted": 50,
+      "domainCounts": {
+        "Strategic Program Alignment": 8,
+        "Program Life Cycle Management": 22,
+        "Benefits Alignment": 5,
+        "Stakeholder Engagement": 8,
+        "Governance": 7
+      },
+      "answerPositionCounts": {
+        "3": 13,
+        "0": 13,
+        "1": 12,
+        "2": 12
+      },
+      "official": {
+        "questions": 170,
+        "minutes": 240,
+        "weights": {
+          "Strategic Program Alignment": 15,
+          "Program Life Cycle Management": 44,
+          "Benefits Alignment": 11,
+          "Stakeholder Engagement": 16,
+          "Governance": 14
+        },
+        "url": "https://www.pmi.org/certifications/program-management-pgmp"
+      }
+    },
+    {
+      "track": "gsec",
+      "baseline": 10,
+      "accepted": 26,
+      "domainCounts": {
+        "Access Control & Password Management": 1,
+        "Container and MacOS Security": 1,
+        "Cryptography": 1,
+        "Cryptography Application": 1,
+        "Data Loss Prevention and Mobile Device Security": 1,
+        "Defense in Depth": 1,
+        "Defensible Network Architecture": 1,
+        "Endpoint Security": 1,
+        "Enforcing Windows Security Policy": 1,
+        "Incident Handling & Response": 1,
+        "Linux Fundamentals": 1,
+        "Linux Security and Hardening": 1,
+        "Log Management & SIEM": 1,
+        "Malicious Code & Exploit Mitigation": 1,
+        "Network Security Devices": 1,
+        "Networking & Protocols": 1,
+        "Security Frameworks and CIS Controls": 1,
+        "Virtualization, Cloud Security, and AI Essentials": 1,
+        "Vulnerability Scanning and Penetration Testing": 1,
+        "Web Communication Security": 1,
+        "Windows Access Controls": 1,
+        "Windows as a Service": 1,
+        "Windows Automation, Auditing, and Forensics": 1,
+        "Windows Security Infrastructure": 1,
+        "Windows Services and Microsoft Cloud": 1,
+        "Wireless Network Security": 1
+      },
+      "answerPositionCounts": {
+        "3": 7,
+        "0": 7,
+        "1": 6,
+        "2": 6
+      },
+      "official": {
+        "questions": 106,
+        "minutes": 240,
+        "pass": 72,
+        "weights": null,
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ],
+        "url": "https://www.giac.org/certifications/security-essentials-gsec/",
+        "effective": "2026-04-06"
+      }
+    },
+    {
+      "track": "gcih",
+      "baseline": 10,
+      "accepted": 15,
+      "domainCounts": {
+        "Attacking Passwords": 1,
+        "Detecting Evasive and Post-Exploitation Techniques": 1,
+        "Detecting Exploitation and Covert Communications Tools": 1,
+        "Endpoint Attack and Pivoting": 1,
+        "Exploiting Insecure Web Application References": 1,
+        "Incident Response and Cyber Investigation": 1,
+        "Integrating LLMs with Offensive Operations": 1,
+        "Malware and AI Assisted Investigations": 1,
+        "Network and Log Investigations": 1,
+        "Scanning and Mapping": 1,
+        "Securing Credentials and Data in the Cloud": 1,
+        "SMB Security": 1,
+        "Understanding Passwords": 1,
+        "Web Application API Attacks": 1,
+        "Web Application Injection Attacks": 1
+      },
+      "answerPositionCounts": {
+        "3": 4,
+        "0": 4,
+        "1": 4,
+        "2": 3
+      },
+      "official": {
+        "questions": 106,
+        "minutes": 240,
+        "pass": 69,
+        "weights": null,
+        "types": [
+          "knowledge questions",
+          "CyberLive hands-on tasks"
+        ],
+        "url": "https://www.giac.org/certifications/certified-incident-handler-gcih/",
+        "effective": "2025-05-10"
+      }
+    }
+  ],
+  "sourceFile": "imports/authored/V27A-pgmp-giac.json",
+  "sourceSha256": "22d2ae1b152150f339e9bf00dc4a4f847093ceca477c5558df62c25fe31374b6",
+  "activation": "Original AI-assisted study-only; no change in timed eligibility"
+}

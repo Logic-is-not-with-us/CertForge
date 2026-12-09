@@ -1,0 +1,102 @@
+version: 1
+title: Call a Service from a Pod
+difficulty: beginner
+minutes: 5
+xp: 20
+topology: k3s
+objectives:
+  - Reach a Service by its DNS name from inside a pod with kubectl exec
+  - Redirect the output of kubectl exec into a file on your terminal
+concepts:
+  - k8s.service.dns
+  - k8s.pod.exec
+params:
+  ns: { pick: [lottery-red, lottery-green, lottery-blue] }
+  port: { int: [1200, 1299] }
+namespaces: ['{{ns}}']
+setup:
+  # The server picks its number at start, so the pod spec does not reveal it. It also
+  # answers with the caller's address, so only a request from client gives the right line.
+  manifests: |
+    apiVersion: v1
+    kind: Pod
+    metadata:
+      name: server
+      namespace: {{ns}}
+      labels:
+        app: server
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: server
+          image: busybox:1.37
+          command:
+            - sh
+            - -c
+            - |
+              mkdir -p /www/cgi-bin
+              od -An -N2 -tu2 /dev/urandom | tr -d ' ' > /n
+              cat > /www/cgi-bin/index.cgi <<'CGI'
+              #!/bin/sh
+              a=${REMOTE_ADDR#[}; a=${a%]}; a=${a#::ffff:}
+              printf 'Content-Type: text/plain\r\n\r\n%s for %s\n' "$(cat /n)" "$a"
+              CGI
+              chmod +x /www/cgi-bin/index.cgi
+              exec httpd -f -p {{port}} -h /www
+          ports:
+            - containerPort: {{port}}
+    ---
+    apiVersion: v1
+    kind: Pod
+    metadata:
+      name: client
+      namespace: {{ns}}
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: client
+          image: busybox:1.37
+          command: ["sleep", "86400"]
+    ---
+    apiVersion: v1
+    kind: Service
+    metadata:
+      name: server
+      namespace: {{ns}}
+    spec:
+      selector:
+        app: server
+      ports:
+        - port: {{port}}
+          targetPort: {{port}}
+  script: rm -f /root/output.txt
+checks:
+  - id: output
+    title: /root/output.txt holds the answer the server gave to the pod client
+    command:
+      run: |
+        n=$(kubectl exec server -n {{ns}} -- cat /n 2>/dev/null | tr -d '[:space:]')
+        ip=$(kubectl get pod client -n {{ns}} -o jsonpath='{.status.podIP}')
+        [ -n "$n" ] && [ -n "$ip" ] || { echo "The pods server and client do not run. Run the setup again."; exit 1; }
+        [ -f /root/output.txt ] || { echo "/root/output.txt does not exist."; exit 1; }
+        got=$(head -1 /root/output.txt | sed 's/[[:space:]]*$//')
+        [ "$got" = "$n for $ip" ] && exit 0
+        echo "/root/output.txt holds '$got'. The server answers the pod client ($ip) with '$n for $ip'. If the address differs, the request came from somewhere else."
+        exit 1
+    fail: '{{stdout}}'
+hints:
+  - Inside a namespace, a pod reaches a Service by its name through DNS. `kubectl exec` runs a command inside a pod.
+  - 'The busybox image in `client` has `wget`. `wget -qO- http://server:{{port}}` prints the response body. A redirect with `>` after the `kubectl exec` command writes to your terminal, not into the pod.'
+  - |
+    ```bash
+    kubectl exec client -n {{ns}} -- wget -qO- http://server:{{port}} > /root/output.txt
+    ```
+solution:
+  run: |
+    kubectl wait --for=condition=Ready pod/server pod/client -n {{ns}} --timeout=120s
+    # Right after a reset, traffic to the Service can take a few seconds to flow.
+    # busybox wget has no timeout of its own, so give it one and try again.
+    for i in $(seq 20); do
+      kubectl exec client -n {{ns}} -- wget -T 3 -qO- http://server:{{port}} > /root/output.txt && break
+      sleep 2
+    done

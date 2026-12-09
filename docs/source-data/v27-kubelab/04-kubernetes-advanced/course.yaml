@@ -1,0 +1,8 @@
+title: Kubernetes advanced
+summary: "Autoscaling, StorageClasses, scheduling, the Gateway API and broken clusters to repair, in the style of the CKA exam."
+level: advanced
+certificate: true
+track: cka
+icon: cluster
+color: violet
+after: [kubernetes-basics]
