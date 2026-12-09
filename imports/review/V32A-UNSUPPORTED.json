@@ -1,0 +1,481 @@
+[
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-fundamentals.json",
+    "sourceId": "fundamentals-051",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "FUNDAMENTALS",
+      "difficulty": "MEDIUM",
+      "ecoTask": "1.1.2 Distinguish between project life cycle phases and project management process groups",
+      "questionText": "On the diagram of process groups, click the group where the project charter is developed.",
+      "options": {
+        "imageUrl": "/hotspots/process-groups.svg",
+        "regions": [
+          {
+            "id": "initiating",
+            "label": "Initiating",
+            "x": 5,
+            "y": 30,
+            "w": 16,
+            "h": 25
+          },
+          {
+            "id": "planning",
+            "label": "Planning",
+            "x": 24,
+            "y": 30,
+            "w": 16,
+            "h": 25
+          },
+          {
+            "id": "executing",
+            "label": "Executing",
+            "x": 43,
+            "y": 30,
+            "w": 16,
+            "h": 25
+          },
+          {
+            "id": "monitoring",
+            "label": "Monitoring & Controlling",
+            "x": 62,
+            "y": 30,
+            "w": 22,
+            "h": 25
+          },
+          {
+            "id": "closing",
+            "label": "Closing",
+            "x": 86,
+            "y": 30,
+            "w": 12,
+            "h": 25
+          }
+        ]
+      },
+      "correctAnswer": "initiating",
+      "explanation": "Develop Project Charter is the first process in the Initiating group and authorizes the project. Planning, Executing, M&C, and Closing all occur after the project is chartered.",
+      "reference": "Process Groups Practice Guide, Section 2 (Initiating)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-fundamentals.json",
+    "sourceId": "fundamentals-052",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "FUNDAMENTALS",
+      "difficulty": "HARD",
+      "ecoTask": "1.3.3 Explain importance of role of stakeholders in general",
+      "questionText": "On the power/interest grid, click the quadrant where you would place a senior executive sponsor with high decision authority and active interest in the project.",
+      "options": {
+        "imageUrl": "/hotspots/power-interest-grid.svg",
+        "regions": [
+          {
+            "id": "manage_closely",
+            "label": "High power, high interest — Manage closely",
+            "x": 50,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          {
+            "id": "keep_satisfied",
+            "label": "High power, low interest — Keep satisfied",
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 50
+          },
+          {
+            "id": "keep_informed",
+            "label": "Low power, high interest — Keep informed",
+            "x": 50,
+            "y": 50,
+            "w": 50,
+            "h": 50
+          },
+          {
+            "id": "monitor",
+            "label": "Low power, low interest — Monitor",
+            "x": 0,
+            "y": 50,
+            "w": 50,
+            "h": 50
+          }
+        ]
+      },
+      "correctAnswer": "manage_closely",
+      "explanation": "High power AND high interest → Manage closely. Keep satisfied is for high power but low interest. Keep informed fits high interest but low power. Monitor is for low/low.",
+      "reference": "PMBOK Guide 7th Ed., Section 4.2.2 (Power/Interest Grid)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-fundamentals.json",
+    "sourceId": "fundamentals-053",
+    "item": {
+      "type": "FILL_BLANK",
+      "domain": "FUNDAMENTALS",
+      "difficulty": "EASY",
+      "ecoTask": "1.4.1 Demonstrate an understanding of communication",
+      "questionText": "On a project with n stakeholders, the number of potential two-way communication channels is given by the formula __________ . (Use lowercase n; spaces are ignored.)",
+      "options": null,
+      "correctAnswer": [
+        "n(n-1)/2",
+        "n*(n-1)/2",
+        "(n*(n-1))/2",
+        "n(n-1)/2."
+      ],
+      "explanation": "The standard channels formula is n(n-1)/2. Acceptable variations include n*(n-1)/2 and (n*(n-1))/2. Memorize this — multiple CAPM questions use it directly.",
+      "reference": "PMBOK Guide 7th Ed., Section 2.1.4 (Communication Channels)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-fundamentals.json",
+    "sourceId": "fundamentals-054",
+    "item": {
+      "type": "FILL_BLANK",
+      "domain": "FUNDAMENTALS",
+      "difficulty": "MEDIUM",
+      "ecoTask": "1.1.4 Identify the purpose of project documents",
+      "questionText": "The document that formally authorizes the project and gives the project manager authority is the project __________ .",
+      "options": null,
+      "correctAnswer": [
+        "charter",
+        "Charter",
+        "project charter",
+        "Project Charter"
+      ],
+      "explanation": "The project charter formally authorizes the project and the project manager. Common wrong answers include 'plan' (built later in planning) and 'scope statement' (which documents deliverables but does not grant authority).",
+      "reference": "PMBOK Guide 7th Ed., Section 4.6.1 (Project Charter)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-predictive.json",
+    "sourceId": "predictive-025",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "PREDICTIVE",
+      "difficulty": "MEDIUM",
+      "ecoTask": "2.2 Demonstrate understanding of a project management plan schedule",
+      "questionText": "On the diagram of a project network, click the activity that lies on the critical path.",
+      "options": {
+        "imageUrl": "/hotspots/network-diagram.svg",
+        "regions": [
+          {
+            "id": "A",
+            "label": "A (3 days)",
+            "x": 5,
+            "y": 40,
+            "w": 12,
+            "h": 18
+          },
+          {
+            "id": "B",
+            "label": "B (5 days, critical)",
+            "x": 25,
+            "y": 20,
+            "w": 14,
+            "h": 18
+          },
+          {
+            "id": "C",
+            "label": "C (2 days)",
+            "x": 25,
+            "y": 60,
+            "w": 14,
+            "h": 18
+          },
+          {
+            "id": "D",
+            "label": "D (4 days, critical)",
+            "x": 50,
+            "y": 40,
+            "w": 14,
+            "h": 18
+          },
+          {
+            "id": "E",
+            "label": "E (1 day)",
+            "x": 75,
+            "y": 60,
+            "w": 12,
+            "h": 18
+          }
+        ]
+      },
+      "correctAnswer": "B",
+      "explanation": "On this network, A → B → D is the critical path (3 + 5 + 4 = 12). Activity B (5 days) is the longest of the three intermediate options. Path A-C-D = 9, A-C-E = 6, so C and E carry float. Always sum durations across each path to identify the longest.",
+      "reference": "PMBOK Guide 7th Ed., Section 2.4.1 (Critical Path Method)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-predictive.json",
+    "sourceId": "predictive-026",
+    "item": {
+      "type": "FILL_BLANK",
+      "domain": "PREDICTIVE",
+      "difficulty": "EASY",
+      "ecoTask": "2.3 Determine how to document project controls of predictive, plan-based projects",
+      "questionText": "The earned value formula for cost performance index (CPI) is __________ . (Use uppercase letters; spaces ignored.)",
+      "options": null,
+      "correctAnswer": [
+        "EV/AC",
+        "EV / AC",
+        "ev/ac",
+        "EV÷AC"
+      ],
+      "explanation": "CPI = EV / AC. CPI > 1 indicates under budget; CPI < 1 indicates over budget. Common mistake: writing AC/EV (inverted). Memorize together with SPI = EV/PV.",
+      "reference": "PMBOK Guide 7th Ed., Section 4.6.6 (CPI)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-agile.json",
+    "sourceId": "agile-029",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "AGILE",
+      "difficulty": "MEDIUM",
+      "ecoTask": "3.6 Determine how to prepare and execute task management steps",
+      "questionText": "On the Kanban board diagram, click the column where the team should focus to fix a flow problem caused by items piling up before the testing stage.",
+      "options": {
+        "imageUrl": "/hotspots/kanban-board.svg",
+        "regions": [
+          {
+            "id": "todo",
+            "label": "To Do",
+            "x": 2,
+            "y": 20,
+            "w": 22,
+            "h": 70
+          },
+          {
+            "id": "in_progress",
+            "label": "In Progress",
+            "x": 26,
+            "y": 20,
+            "w": 22,
+            "h": 70
+          },
+          {
+            "id": "ready_for_test",
+            "label": "Ready for Test (queue)",
+            "x": 50,
+            "y": 20,
+            "w": 22,
+            "h": 70
+          },
+          {
+            "id": "testing",
+            "label": "Testing",
+            "x": 74,
+            "y": 20,
+            "w": 22,
+            "h": 70
+          }
+        ]
+      },
+      "correctAnswer": "ready_for_test",
+      "explanation": "Items accumulating in the 'Ready for Test' queue indicate a downstream bottleneck — that queue is where flow is breaking down. Moving more items into 'In Progress' worsens it. The team should drain the queue, possibly by reducing WIP upstream and helping testing.",
+      "reference": "Agile Practice Guide, Section 4.4.2 (Bottleneck Identification)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-agile.json",
+    "sourceId": "agile-030",
+    "item": {
+      "type": "FILL_BLANK",
+      "domain": "AGILE",
+      "difficulty": "EASY",
+      "ecoTask": "3.4 Determine how to document project controls for an adaptive project",
+      "questionText": "A team's __________ is the average amount of work (typically in story points) it completes per sprint, and is used to forecast future delivery.",
+      "options": null,
+      "correctAnswer": [
+        "velocity",
+        "Velocity",
+        "team velocity",
+        "Team velocity"
+      ],
+      "explanation": "Velocity is average completed work per sprint, used for forecasting. Common confusions: 'capacity' (planned available work-hours) and 'throughput' (count of items finished per period in flow systems).",
+      "reference": "Agile Practice Guide, Section 5.4.2 (Velocity)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-business-analysis.json",
+    "sourceId": "business-analysis-038",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "BUSINESS_ANALYSIS",
+      "difficulty": "MEDIUM",
+      "ecoTask": "4.3 Determine how to gather requirements",
+      "questionText": "On the requirements traceability matrix below, click the cell that links a business requirement to its corresponding test case.",
+      "options": {
+        "imageUrl": "/hotspots/rtm-grid.svg",
+        "regions": [
+          {
+            "id": "biz_to_design",
+            "label": "Business → Design",
+            "x": 25,
+            "y": 20,
+            "w": 22,
+            "h": 18
+          },
+          {
+            "id": "biz_to_test",
+            "label": "Business → Test",
+            "x": 50,
+            "y": 20,
+            "w": 22,
+            "h": 18
+          },
+          {
+            "id": "func_to_design",
+            "label": "Functional → Design",
+            "x": 25,
+            "y": 50,
+            "w": 22,
+            "h": 18
+          },
+          {
+            "id": "func_to_test",
+            "label": "Functional → Test",
+            "x": 50,
+            "y": 50,
+            "w": 22,
+            "h": 18
+          }
+        ]
+      },
+      "correctAnswer": "biz_to_test",
+      "explanation": "Linking a business requirement to a test case ensures the business need is verifiable end-to-end. The other cells link different artifact pairs. RTM cells are not interchangeable — pick the row/column that matches the requirement type and the target artifact.",
+      "reference": "Business Analysis for Practitioners, Section 4.6 (RTM Layout)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-business-analysis.json",
+    "sourceId": "business-analysis-039",
+    "item": {
+      "type": "HOTSPOT",
+      "domain": "BUSINESS_ANALYSIS",
+      "difficulty": "HARD",
+      "ecoTask": "4.2 Determine how to conduct stakeholder communication",
+      "questionText": "On the stakeholder salience model (Power × Legitimacy × Urgency), click the segment representing a 'Definitive' stakeholder.",
+      "options": {
+        "imageUrl": "/hotspots/stakeholder-salience.svg",
+        "regions": [
+          {
+            "id": "dormant",
+            "label": "Dormant (Power only)",
+            "x": 5,
+            "y": 5,
+            "w": 25,
+            "h": 25
+          },
+          {
+            "id": "discretionary",
+            "label": "Discretionary (Legitimacy only)",
+            "x": 35,
+            "y": 5,
+            "w": 25,
+            "h": 25
+          },
+          {
+            "id": "demanding",
+            "label": "Demanding (Urgency only)",
+            "x": 65,
+            "y": 5,
+            "w": 25,
+            "h": 25
+          },
+          {
+            "id": "dominant",
+            "label": "Dominant (Power + Legitimacy)",
+            "x": 5,
+            "y": 40,
+            "w": 30,
+            "h": 25
+          },
+          {
+            "id": "dependent",
+            "label": "Dependent (Legitimacy + Urgency)",
+            "x": 40,
+            "y": 40,
+            "w": 30,
+            "h": 25
+          },
+          {
+            "id": "dangerous",
+            "label": "Dangerous (Power + Urgency)",
+            "x": 75,
+            "y": 40,
+            "w": 22,
+            "h": 25
+          },
+          {
+            "id": "definitive",
+            "label": "Definitive (Power + Legitimacy + Urgency)",
+            "x": 35,
+            "y": 70,
+            "w": 35,
+            "h": 25
+          }
+        ]
+      },
+      "correctAnswer": "definitive",
+      "explanation": "Definitive stakeholders combine all three attributes — power, legitimacy, urgency — and demand the highest engagement. Dominant has power+legitimacy but lacks urgency; Dangerous has power+urgency but lacks legitimacy; Dependent has legitimacy+urgency but lacks power.",
+      "reference": "Business Analysis for Practitioners, Section 2.3 (Salience Model)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  },
+  {
+    "source": "aalamkh/capm-prep",
+    "revision": "a76ef24cc13c70158d45a8305094fefbcdaa460a",
+    "path": "data/questions-business-analysis.json",
+    "sourceId": "business-analysis-040",
+    "item": {
+      "type": "FILL_BLANK",
+      "domain": "BUSINESS_ANALYSIS",
+      "difficulty": "EASY",
+      "ecoTask": "4.6 Validate requirements through product delivery",
+      "questionText": "The activity that confirms the right product was built — that the solution actually meets stakeholder needs — is called __________ .",
+      "options": null,
+      "correctAnswer": [
+        "validation",
+        "Validation",
+        "requirements validation",
+        "Requirements validation"
+      ],
+      "explanation": "Validation = right product (meets need). Verification = product right (meets specs). The two terms are commonly confused; remember: V_alidation = V_alue.",
+      "reference": "Business Analysis for Practitioners, Section 6.2 (Validation)"
+    },
+    "reason": "Native type not supported; retained as review material, not converted to MCQ"
+  }
+]

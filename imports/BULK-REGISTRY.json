@@ -680,6 +680,22 @@
       "files": [
         "questions-original-v30a-aaia-1.js"
       ]
+    },
+    {
+      "id": "V32A",
+      "manifest": "imports/V32A-MANIFEST.json",
+      "staged": 653,
+      "files": [
+        "questions-licensed-v32a-capm-1.js",
+        "questions-licensed-v32a-capm-2.js",
+        "questions-licensed-v32a-capm-3.js",
+        "questions-licensed-v32a-capm-4.js",
+        "questions-licensed-v32a-capm-5.js",
+        "questions-licensed-v32a-capm-6.js",
+        "questions-licensed-v32a-capm-7.js",
+        "questions-licensed-v32a-capm-8.js",
+        "questions-licensed-v32a-capm-9.js"
+      ]
     }
   ]
 }
