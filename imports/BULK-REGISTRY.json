@@ -757,6 +757,29 @@
         "questions-licensed-v35a-network-6.js",
         "questions-licensed-v35a-network-7.js"
       ]
+    },
+    {
+      "id": "V36A",
+      "manifest": "imports/V36A-MANIFEST.json",
+      "staged": 771,
+      "files": [
+        "questions-licensed-v36a-cissp-d1-1.js",
+        "questions-licensed-v36a-cissp-d1-2.js",
+        "questions-licensed-v36a-cissp-d2-1.js",
+        "questions-licensed-v36a-cissp-d2-2.js",
+        "questions-licensed-v36a-cissp-d3-1.js",
+        "questions-licensed-v36a-cissp-d3-2.js",
+        "questions-licensed-v36a-cissp-d4-1.js",
+        "questions-licensed-v36a-cissp-d4-2.js",
+        "questions-licensed-v36a-cissp-d5-1.js",
+        "questions-licensed-v36a-cissp-d5-2.js",
+        "questions-licensed-v36a-cissp-d6-1.js",
+        "questions-licensed-v36a-cissp-d6-2.js",
+        "questions-licensed-v36a-cissp-d7-1.js",
+        "questions-licensed-v36a-cissp-d7-2.js",
+        "questions-licensed-v36a-cissp-d8-1.js",
+        "questions-licensed-v36a-cissp-d8-2.js"
+      ]
     }
   ]
 }

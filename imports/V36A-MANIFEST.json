@@ -1,0 +1,251 @@
+{
+  "batch": "V36A",
+  "baseline": 31234,
+  "staged": 771,
+  "raw": 800,
+  "source": "prof-rizwan/cissp",
+  "revision": "7010ef9191da272e05ecacd50d7e19272f0500ec",
+  "credit": "Rizwan Virani",
+  "license": "CC-BY-NC-SA-4.0",
+  "notice": "docs/licenses/rizwan-cissp-v36a-CC-BY-NC-SA-4.0.txt",
+  "files": [
+    "questions-licensed-v36a-cissp-d1-1.js",
+    "questions-licensed-v36a-cissp-d1-2.js",
+    "questions-licensed-v36a-cissp-d2-1.js",
+    "questions-licensed-v36a-cissp-d2-2.js",
+    "questions-licensed-v36a-cissp-d3-1.js",
+    "questions-licensed-v36a-cissp-d3-2.js",
+    "questions-licensed-v36a-cissp-d4-1.js",
+    "questions-licensed-v36a-cissp-d4-2.js",
+    "questions-licensed-v36a-cissp-d5-1.js",
+    "questions-licensed-v36a-cissp-d5-2.js",
+    "questions-licensed-v36a-cissp-d6-1.js",
+    "questions-licensed-v36a-cissp-d6-2.js",
+    "questions-licensed-v36a-cissp-d7-1.js",
+    "questions-licensed-v36a-cissp-d7-2.js",
+    "questions-licensed-v36a-cissp-d8-1.js",
+    "questions-licensed-v36a-cissp-d8-2.js"
+  ],
+  "tracks": [
+    {
+      "domain": 1,
+      "raw": 100,
+      "accepted": 88,
+      "excluded": 12,
+      "difficulty": {
+        "easy": 24,
+        "medium": 41,
+        "hard": 23
+      },
+      "objectiveCounts": {
+        "1.1": 7,
+        "1.2": 7,
+        "1.3": 11,
+        "1.4": 7,
+        "1.5": 5,
+        "1.6": 5,
+        "1.7": 9,
+        "1.8": 6,
+        "1.9": 12,
+        "1.10": 5,
+        "1.11": 6,
+        "1.12": 8
+      }
+    },
+    {
+      "domain": 2,
+      "raw": 100,
+      "accepted": 97,
+      "excluded": 3,
+      "difficulty": {
+        "easy": 25,
+        "medium": 51,
+        "hard": 21
+      },
+      "objectiveCounts": {
+        "2.1": 20,
+        "2.2": 14,
+        "2.6": 18,
+        "2.3": 14,
+        "2.4": 17,
+        "2.5": 14
+      }
+    },
+    {
+      "domain": 3,
+      "raw": 100,
+      "accepted": 100,
+      "excluded": 0,
+      "difficulty": {
+        "easy": 30,
+        "medium": 46,
+        "hard": 24
+      },
+      "objectiveCounts": {
+        "3.1": 11,
+        "3.2": 11,
+        "3.3": 8,
+        "3.4": 9,
+        "3.5": 14,
+        "3.9": 7,
+        "3.6": 22,
+        "3.8": 7,
+        "3.7": 8,
+        "3.10": 3
+      }
+    },
+    {
+      "domain": 4,
+      "raw": 100,
+      "accepted": 96,
+      "excluded": 4,
+      "difficulty": {
+        "easy": 20,
+        "medium": 50,
+        "hard": 26
+      },
+      "objectiveCounts": {
+        "4.1": 43,
+        "4.2": 28,
+        "4.3": 25
+      }
+    },
+    {
+      "domain": 5,
+      "raw": 100,
+      "accepted": 95,
+      "excluded": 5,
+      "difficulty": {
+        "easy": 29,
+        "medium": 45,
+        "hard": 21
+      },
+      "objectiveCounts": {
+        "5.1": 14,
+        "5.2": 22,
+        "5.5": 16,
+        "5.3": 14,
+        "5.4": 19,
+        "5.6": 10
+      }
+    },
+    {
+      "domain": 6,
+      "raw": 100,
+      "accepted": 99,
+      "excluded": 1,
+      "difficulty": {
+        "easy": 30,
+        "medium": 43,
+        "hard": 26
+      },
+      "objectiveCounts": {
+        "6.1": 18,
+        "6.2": 33,
+        "6.3": 18,
+        "6.4": 16,
+        "6.5": 14
+      }
+    },
+    {
+      "domain": 7,
+      "raw": 100,
+      "accepted": 96,
+      "excluded": 4,
+      "difficulty": {
+        "easy": 27,
+        "medium": 49,
+        "hard": 20
+      },
+      "objectiveCounts": {
+        "7.1": 9,
+        "7.15": 5,
+        "7.2": 10,
+        "7.14": 7,
+        "7.3": 6,
+        "7.4": 8,
+        "7.5": 6,
+        "7.6": 10,
+        "7.7": 7,
+        "7.8": 6,
+        "7.9": 5,
+        "7.10": 5,
+        "7.11": 5,
+        "7.12": 4,
+        "7.13": 3
+      }
+    },
+    {
+      "domain": 8,
+      "raw": 100,
+      "accepted": 100,
+      "excluded": 0,
+      "difficulty": {
+        "easy": 27,
+        "medium": 48,
+        "hard": 25
+      },
+      "objectiveCounts": {
+        "8.1": 24,
+        "8.2": 24,
+        "8.3": 14,
+        "8.4": 14,
+        "8.5": 24
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/js/content/quiz1.js",
+      "sourceBlob": "14ca941029abb24509628633f4e3946ec996c2ef",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz2.js",
+      "sourceBlob": "dee1f53af7e25d924987a0e282f58b660675e0e7",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz3.js",
+      "sourceBlob": "ac55dafb8f1720841b861e7d4662b2777f925522",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz4.js",
+      "sourceBlob": "17e22572a2b7a9b0fe53ea7dbcdf5bb5c122284e",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz5.js",
+      "sourceBlob": "cd5e2a1bf03753238f9dcc3fe6cc3113b41f9b31",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz6.js",
+      "sourceBlob": "8c1d7b748622c354aeeb57caac91a5bc457dcb4f",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz7.js",
+      "sourceBlob": "d1b82265ee793debc8b253b0f54af5a9089b06af",
+      "raw": 100
+    },
+    {
+      "path": "assets/js/content/quiz8.js",
+      "sourceBlob": "4550edc393f5baadecd8cc3703f83c21f1a730cc",
+      "raw": 100
+    }
+  ],
+  "staging": [
+    {
+      "path": "imports/staging/V36A/cissp-1.json",
+      "sha256": "6fc9445b386541ec0ea37211bf1ce70d26aff9d89a2dd87dd0372d630a283269"
+    },
+    {
+      "path": "imports/staging/V36A/cissp-2.json",
+      "sha256": "9565fbdc1fe1a093d4cba22d7d9172dd6cc36e87586eda5654ae6402eebcc87a"
+    }
+  ],
+  "excluded": 29,
+  "activation": "Study-only; no CAT replica, official scoring or independent calibration claim"
+}

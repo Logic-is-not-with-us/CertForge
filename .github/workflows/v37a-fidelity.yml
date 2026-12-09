@@ -1,0 +1,58 @@
+name: V37A reconcile CISSP and audit actual examination fidelity
+on:
+  push:
+    branches: [release/v37-fidelity]
+    paths: ['.github/workflows/v37a-fidelity.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v37-fidelity
+  cancel-in-progress: false
+jobs:
+  fidelity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v37-fidelity
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Restore V36A source evidence without overwriting the newer library
+        run: |
+          git fetch origin refs/heads/release/v36-cissp-source:refs/remotes/origin/release/v36-cissp-source
+          git checkout e9b4fe3532fbcc0affc86c8c26bfd46674d062e5 -- imports/staging/V36A/cissp-1.json imports/staging/V36A/cissp-2.json docs/licenses/rizwan-cissp-v36a-CC-BY-NC-SA-4.0.txt scripts/import-v36a-cissp.cjs
+      - run: npm install --no-save he@1.2.0
+      - run: node --check tests/fidelity-v37.cjs
+      - name: Reconcile CISSP on the V35A baseline
+        run: node scripts/import-v36a-cissp.cjs
+      - name: Execute the new fidelity audit and existing checks
+        run: |
+          node tests/fidelity-v37.cjs > docs/acquisition/V37A-fidelity.json
+          node -e "const r=require('./docs/acquisition/V37A-fidelity.json'),m=require('./imports/V36A-MANIFEST.json');if(r.total!==m.baseline+m.staged||m.baseline!==31234||r.tracks!==74||r.timed!==17407||r.replicaReady!==0)throw Error('Unexpected totals');console.log('V37A_AUDIT',JSON.stringify({...r,rows:undefined}));console.log('V37A_QUOTA_VIOLATIONS',JSON.stringify(r.rows.filter(x=>x.runtimeSimulation?.quotaViolated>0).map(x=>({track:x.track,simulation:x.runtimeSimulation}))))"
+          node tests/validate.cjs
+          node tests/v30-depth.cjs > docs/acquisition/V37A-depth.json
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v37a-fidelity
+          path: |
+            docs/acquisition/V37A-*.json
+            docs/acquisition/V37A-FIDELITY-REVIEW.md
+            imports/V36A-MANIFEST.json
+            imports/review/V36A-EXCLUSIONS.json
+      - name: Publish combined candidate after all checks
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html docs/SOURCES.md docs/licenses/rizwan-cissp-v36a-CC-BY-NC-SA-4.0.txt imports/staging/V36A/ scripts/import-v36a-cissp.cjs imports/BULK-REGISTRY.json imports/V36A-MANIFEST.json imports/review/V36A-EXCLUSIONS.json questions-licensed-v36a-*.js docs/acquisition/V37A-*.json
+          git commit -m "V37A: reconcile CISSP source bank and publish measured fidelity audit"
+          git push origin HEAD:refs/heads/release/v37-fidelity
