@@ -270,21 +270,28 @@
           "minutes": 240,
           "scored": 150,
           "unscored": 20,
-          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/program-management-professional-handbook.pdf",
+          "source": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pgmp-exam-content-outline-english.pdf",
           "weights": {
-            "Strategic Program Management": 15,
-            "Program Life Cycle": 44,
-            "Benefits Management": 11,
-            "Stakeholder Management": 16,
+            "Strategic Program Alignment": 15,
+            "Program Life Cycle Management": 44,
+            "Benefits Alignment": 11,
+            "Stakeholder Engagement": 16,
             "Governance": 14
           },
           "types": [
             "multiple-choice"
           ],
           "breaks": [],
-          "version": "Handbook revised 2024-03-11; length confirmed on current certification page",
-          "verified": "2026-12-08",
-          "note": "Published domain weights apply to scored items; allocation of practice pretest items is a simulator convention, not vendor scoring."
+          "version": "March 2024 exam content outline; current website also labels domain III Business Alignment",
+          "verified": "2026-12-09",
+          "note": "Published domain weights apply to scored items. Domain-label aliases support provisional coverage reporting only; they do not establish detailed objective compatibility or technical review.",
+          "domainAliases": {
+            "Strategic Program Management": "Strategic Program Alignment",
+            "Program Life Cycle": "Program Life Cycle Management",
+            "Benefits Management": "Benefits Alignment",
+            "Business Alignment": "Benefits Alignment",
+            "Stakeholder Management": "Stakeholder Engagement"
+          }
         }
       ]
     },

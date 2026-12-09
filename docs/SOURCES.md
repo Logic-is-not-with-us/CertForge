@@ -267,3 +267,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V29A original packet analysis and forensic practice
 
 48 original AI-assisted draft questions: GCIA 30 and GCFA 18 across their published objective areas. Includes synthetic packet headers, timestamps, log interpretation and artifact reasoning. Each has a rationale and public reference. Study-only pending independent review. GIAC domain weights are not inferred, and CyberLive is not represented as validated by MCQs. See imports/V29A-MANIFEST.json.
+
+## V30A original AI audit practice
+
+60 original AI-assisted AAIA practice drafts across all three ISACA domains. Includes realistic risk, data quality, quantitative model evaluation and audit evidence decisions. Study-only pending independent review. Domain allocation 20/28/12 approximates published 33/46/21 percent weights. See imports/V30A-MANIFEST.json.

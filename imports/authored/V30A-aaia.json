@@ -1,0 +1,981 @@
+{
+  "batch": "V30A",
+  "authorship": "Original AI-assisted study drafts grounded in the public AAIA outline and AI risk management concepts. Independent technical and difficulty review pending. No protected question bank used.",
+  "tracks": [
+    {
+      "track": "aaia",
+      "official": {
+        "questions": 90,
+        "minutes": null,
+        "weights": {
+          "AI Governance and Risk": 33,
+          "AI Operations": 46,
+          "AI Auditing Tools and Techniques": 21
+        },
+        "url": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline"
+      },
+      "items": [
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An insurer plans to use a hosted language model to summarize medical claim records. The vendor's assurance report covers the hosting environment but excludes model training and prompt retention. Which additional evidence should the auditor request FIRST?",
+          "options": [
+            "The contracted processing and retention terms, model data-use policy, and evidence that the configured service meets the approved use case",
+            "A benchmark comparing the model's summarization score with competing commercial models",
+            "The insurer's existing perimeter firewall assessment and application inventory",
+            "The vendor's financial statements and insurance coverage for technology errors"
+          ],
+          "answer": "The contracted processing and retention terms, model data-use policy, and evidence that the configured service meets the approved use case",
+          "explanation": "The unresolved risks relate to how the specific AI service handles sensitive inputs and to its actual configuration. General hosting assurance does not cover these obligations.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A board approves an AI investment based on a 25% reduction in processing time. The business case assumes every output can be automatically accepted, although policy requires human review of high-impact decisions. Which assumption should the auditor challenge?",
+          "options": [
+            "The projected benefit model does not reflect the cost and capacity of mandatory human oversight",
+            "The financial benefit should be recalculated using the vendor's highest benchmark accuracy",
+            "The policy should be treated as an operational issue outside the investment decision",
+            "The model's license cost should be allocated equally across every business process"
+          ],
+          "answer": "The projected benefit model does not reflect the cost and capacity of mandatory human oversight",
+          "explanation": "Business value estimates must include required controls, operational capacity and residual risks. Review costs can materially change net benefits.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A retailer has a centrally approved AI policy, but subsidiaries independently select third-party models and negotiate different data-use terms. Which governance evidence best establishes that the policy is operating?",
+          "options": [
+            "A reconciled AI system inventory linked to actual procurement, approved use cases, accountable owners and documented exceptions",
+            "A signed copy of the policy and an annual training completion report",
+            "A list of AI vendors approved by the central procurement department",
+            "A summary of the highest risk assessment completed by each subsidiary"
+          ],
+          "answer": "A reconciled AI system inventory linked to actual procurement, approved use cases, accountable owners and documented exceptions",
+          "explanation": "Operating effectiveness requires evidence that deployments and purchasing decisions follow the governance process; a policy or vendor list alone cannot establish coverage.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A loan model has comparable overall approval rates across two demographic groups. One group experiences a significantly higher false-negative rate against verified eligibility labels. Which audit conclusion is most appropriate?",
+          "options": [
+            "Aggregate approval parity does not establish equal error outcomes; evaluate the disparity, label validity and applicable fairness requirements",
+            "The model meets fairness objectives because the two approval rates are comparable",
+            "The model must be removed because every statistical disparity is necessarily unlawful",
+            "Rebalance approvals without examining the eligibility labels or the business context"
+          ],
+          "answer": "Aggregate approval parity does not establish equal error outcomes; evaluate the disparity, label validity and applicable fairness requirements",
+          "explanation": "Fairness depends on the relevant metric, context, data quality and obligations. Comparable approval rates may coexist with unequal error rates.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A hospital's clinical triage tool is classified internally as low risk because the tool only recommends decisions. Clinicians follow its suggestions in 98% of cases. What should the auditor evaluate?",
+          "options": [
+            "Whether actual reliance and potential patient consequences require a higher risk classification and effective oversight",
+            "Whether the system's interface includes a disclaimer that decisions remain with clinicians",
+            "Whether the model was originally developed for research rather than deployment",
+            "Whether clinicians have signed the general acceptable-use policy"
+          ],
+          "answer": "Whether actual reliance and potential patient consequences require a higher risk classification and effective oversight",
+          "explanation": "Risk classification should reflect actual use and impact. A nominal human-in-the-loop designation does not establish meaningful oversight.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An AI program steering committee is considering a tool that generates legal correspondence. Which decision right should be defined before approving production?",
+          "options": [
+            "Who is accountable for final correspondence, risk acceptance, use-case changes and suspension when thresholds are exceeded",
+            "Which team can modify the model temperature to improve response diversity",
+            "Which vendor will provide the next annual product demonstration",
+            "Which department will administer the shared project budget"
+          ],
+          "answer": "Who is accountable for final correspondence, risk acceptance, use-case changes and suspension when thresholds are exceeded",
+          "explanation": "Clear accountability and authority for consequential outputs, risk and suspension are fundamental governance controls.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A model supplier states that customers own all inputs but reserves the right to use service telemetry for product improvement. The proposed use involves confidential mergers. What should the auditor prioritize?",
+          "options": [
+            "Determine precisely what telemetry includes, its permitted use, retention, subprocessors and applicable confidentiality restrictions",
+            "Confirm that the supplier has assigned an account manager with security clearance",
+            "Check that the application has TLS enabled and a current certificate",
+            "Compare the supplier's standard output accuracy with public benchmarks"
+          ],
+          "answer": "Determine precisely what telemetry includes, its permitted use, retention, subprocessors and applicable confidentiality restrictions",
+          "explanation": "Ownership of inputs does not determine rights over telemetry or derived data. The relevant processing scope and contractual restrictions must be verified.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A government agency proposes a model to prioritize inspection targets. Its objective is to increase detected violations, but training labels reflect historical inspection choices rather than all violations. What risk should be raised at governance review?",
+          "options": [
+            "Historical selection bias can reinforce past inspection patterns and obscure unobserved violations",
+            "The model's predictions cannot be biased if all historical labels came from an official system",
+            "The model must use a larger neural network to remove the bias",
+            "Only cybersecurity risk remains because inspection selection is a business decision"
+          ],
+          "answer": "Historical selection bias can reinforce past inspection patterns and obscure unobserved violations",
+          "explanation": "Historical labels may reflect who was inspected, not the underlying population. Governance must address representativeness and feedback effects.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An AI risk register assigns every deployed system a single risk score based on model size. Which improvement best aligns risk evaluation with organizational objectives?",
+          "options": [
+            "Classify risk using intended use, affected populations, autonomy, information sensitivity, exposure and plausible consequences",
+            "Use parameter count and training compute as the only quantitative risk indicators",
+            "Rate each model according to the number of employees using it",
+            "Assign the same risk level to every model supplied by an approved vendor"
+          ],
+          "answer": "Classify risk using intended use, affected populations, autonomy, information sensitivity, exposure and plausible consequences",
+          "explanation": "Risk depends on the deployment context and impact as well as technical properties; model size alone cannot characterize exposure.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An enterprise plans to replace a manual fraud-review process with automated scoring. The control owner argues that a high-performing validation result transfers accountability to the model vendor. What should the auditor advise?",
+          "options": [
+            "The enterprise retains responsibility for the use decision, oversight, monitoring and applicable obligations; supplier responsibilities must be explicitly allocated",
+            "The vendor becomes the risk owner once the model passes the customer's acceptance test",
+            "The control owner is accountable only for access management after deployment",
+            "The external auditor should accept all residual model risk before the system goes live"
+          ],
+          "answer": "The enterprise retains responsibility for the use decision, oversight, monitoring and applicable obligations; supplier responsibilities must be explicitly allocated",
+          "explanation": "Outsourcing technology does not automatically transfer accountability for organizational decisions and regulatory obligations.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An AI committee uses a policy requiring all exceptions to be reviewed after 90 days. A high-risk model's exception expires while its underlying issue remains. What is the appropriate audit recommendation?",
+          "options": [
+            "Reassess residual risk and obtain a new authorized decision or suspend the affected use under the defined policy",
+            "Extend the exception automatically because the model remains in use",
+            "Remove the exception from the register because its approval period ended",
+            "Allow the developer to accept the remaining risk until the next release"
+          ],
+          "answer": "Reassess residual risk and obtain a new authorized decision or suspend the affected use under the defined policy",
+          "explanation": "Expiry triggers reassessment. Continued exposure needs valid authorization and documented treatment rather than administrative closure.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A model trained on customer records is scheduled for retirement. The vendor will delete the hosted endpoint but retains training checkpoints and backups. Which governance requirement is most relevant?",
+          "options": [
+            "Determine the required disposition of model artifacts, derived data, backups and retained records, including contractual and lawful exceptions",
+            "Confirm deletion of the customer-facing endpoint alone",
+            "Require destruction of every backup regardless of legal preservation obligations",
+            "Transfer ownership of all trained artifacts to the support team without further review"
+          ],
+          "answer": "Determine the required disposition of model artifacts, derived data, backups and retained records, including contractual and lawful exceptions",
+          "explanation": "Retirement must cover relevant artifacts and information lifecycle obligations, not just disabling an endpoint.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A company evaluates a foundation model using the vendor's general-purpose benchmark score. Its intended task involves interpreting highly specialized safety procedures. What should the auditor recommend before risk acceptance?",
+          "options": [
+            "Require evidence from representative task-specific evaluation, including foreseeable failure modes and acceptable error thresholds",
+            "Select the model with the highest average score across general-purpose benchmarks",
+            "Use the vendor's model card as a substitute for testing the intended use",
+            "Compare only the number of languages each model supports"
+          ],
+          "answer": "Require evidence from representative task-specific evaluation, including foreseeable failure modes and acceptable error thresholds",
+          "explanation": "General benchmarks provide limited evidence for a specific consequential use case. Representative evaluation and acceptance thresholds are needed.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A company has three separately approved AI tools. All rely on the same external model API, and no business continuity plan covers its outage. What should the enterprise risk owner assess?",
+          "options": [
+            "Common supplier concentration, correlated interruption and viable fallback or transition arrangements",
+            "The arithmetic mean of each tool's individual availability rating",
+            "Whether all three tools use the same user interface",
+            "Whether each tool has its own independent project manager"
+          ],
+          "answer": "Common supplier concentration, correlated interruption and viable fallback or transition arrangements",
+          "explanation": "Shared dependencies can create correlated and concentrated risk that isolated assessments understate.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A privacy review confirms that an AI search service does not use prompts for training. However, its retrieval system returns documents outside a user's assigned permissions. Which conclusion is warranted?",
+          "options": [
+            "The no-training assurance addresses one processing concern but does not establish access-control effectiveness",
+            "No additional privacy risk exists because prompts are excluded from model training",
+            "The system only needs to increase the prompt retention period for investigation",
+            "The enterprise should replace all authentication mechanisms with document encryption"
+          ],
+          "answer": "The no-training assurance addresses one processing concern but does not establish access-control effectiveness",
+          "explanation": "Data-use assurances and runtime access authorization are different controls. Unauthorized retrieval remains a material security and privacy issue.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A fraud model improves expected loss avoidance by $900,000 per year but increases manual review cost by $260,000, licensing by $210,000 and customer remediation cost by $150,000. What is the estimated incremental annual net financial benefit?",
+          "options": [
+            "$280,000",
+            "$430,000",
+            "$640,000",
+            "$690,000"
+          ],
+          "answer": "$280,000",
+          "explanation": "Subtract all three incremental annual costs from the expected loss avoidance: 900,000 − 260,000 − 210,000 − 150,000 = 280,000. Nonfinancial impacts may still affect approval.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An organization establishes an AI ethics committee, but product owners can override its decisions without documentation. What should the auditor evaluate first?",
+          "options": [
+            "Whether formal governance authority, escalation paths and exception procedures align with actual approval and override practices",
+            "Whether the committee includes enough machine learning specialists to review model architecture",
+            "Whether every committee member has completed the same training course",
+            "Whether the committee meets more often than the general risk committee"
+          ],
+          "answer": "Whether formal governance authority, escalation paths and exception procedures align with actual approval and override practices",
+          "explanation": "Formal governance cannot be relied on if actual decision rights and overrides are uncontrolled. Assess the authority and its operation.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A vendor changes its model's terms to allow additional processing of customer interactions. The organization has a contractual renewal window in 30 days. What should governance require?",
+          "options": [
+            "Reassess the change against approved purposes and obligations before accepting the revised terms, with authorized alternatives if needed",
+            "Keep the original risk approval because the model identifier is unchanged",
+            "Wait until the next scheduled annual supplier assessment",
+            "Accept the change if the model's benchmark performance has improved"
+          ],
+          "answer": "Reassess the change against approved purposes and obligations before accepting the revised terms, with authorized alternatives if needed",
+          "explanation": "A contractual change can invalidate the assumptions supporting prior approval. Reassess before the new terms become binding.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "An enterprise introduces AI-generated performance summaries for employee evaluations. Its risk assessment considers accuracy but not whether employees can challenge materially incorrect statements. What governance issue is missing?",
+          "options": [
+            "Accountability and recourse for affected individuals, including correction and review of consequential outputs",
+            "The need to use a model with a larger token context window",
+            "The requirement to centralize every employee's historical records in training data",
+            "The need to measure output generation speed separately for each department"
+          ],
+          "answer": "Accountability and recourse for affected individuals, including correction and review of consequential outputs",
+          "explanation": "High-impact decisions can require meaningful review, correction and recourse. Accuracy metrics alone do not establish accountable use.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Governance and Risk",
+          "question": "A portfolio contains an AI system whose risk treatment requires an external audit. The same consulting firm designs the controls, manages production and proposes performing the assurance engagement. What should governance consider?",
+          "options": [
+            "Whether the assurance arrangement preserves required independence and objectivity, including management of self-review threats",
+            "Whether the consulting firm already understands the technology better than other firms",
+            "Whether the proposed audit price is lower than the cost of engaging a new firm",
+            "Whether the consultants have enough access to make corrections during the audit"
+          ],
+          "answer": "Whether the assurance arrangement preserves required independence and objectivity, including management of self-review threats",
+          "explanation": "Expertise and access do not resolve a self-review threat. Independence requirements and safeguards must be assessed for the intended assurance.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A training data set contains records collected after the outcomes that the model is intended to predict. Validation shows unusually strong results. What is the most useful test?",
+          "options": [
+            "Reconstruct a time-valid feature set and repeat evaluation using an out-of-time holdout with no future information",
+            "Randomly repartition the existing records while retaining all features",
+            "Increase regularization without changing the availability of input data",
+            "Compare only the accuracy of two different model architectures"
+          ],
+          "answer": "Reconstruct a time-valid feature set and repeat evaluation using an out-of-time holdout with no future information",
+          "explanation": "Temporal leakage occurs when features available after prediction time inform training or evaluation. A time-valid split and features address the actual issue.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A medical image classifier's test set contains separate images from patients also represented in the training set. What should the evaluator change?",
+          "options": [
+            "Split the data by patient rather than by individual image and assess performance on independent patients",
+            "Randomize the order of images within each existing partition",
+            "Increase the number of augmented copies in the test set",
+            "Use a different image compression format for evaluation"
+          ],
+          "answer": "Split the data by patient rather than by individual image and assess performance on independent patients",
+          "explanation": "Patient-level dependence can inflate performance through leakage. Group-level splitting provides a more independent assessment.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model has 96% accuracy on a dataset where 95% of cases are negative. Which evaluation provides a better view of rare positive detection?",
+          "options": [
+            "Confusion matrix, sensitivity, precision and relevant error costs at the chosen threshold",
+            "Accuracy alone, compared with the previous model's average accuracy",
+            "The number of parameters in the trained model",
+            "Training loss measured on a randomly selected batch"
+          ],
+          "answer": "Confusion matrix, sensitivity, precision and relevant error costs at the chosen threshold",
+          "explanation": "A trivial always-negative classifier achieves 95% accuracy. Class-specific measures and business costs reveal performance on rare events.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A fraud detector identifies 80 of 100 actual fraudulent transactions and generates 40 false alarms. What are recall and precision respectively?",
+          "options": [
+            "80% and approximately 66.7%",
+            "66.7% and 80%",
+            "80% and 40%",
+            "Approximately 57.1% and 80%"
+          ],
+          "answer": "80% and approximately 66.7%",
+          "explanation": "Recall = TP/(TP+FN) = 80/100. Precision = TP/(TP+FP) = 80/120, approximately 66.7%.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model's false-positive rate remains stable, but the underlying fraud prevalence falls sharply. With sensitivity and specificity unchanged, which effect should operations anticipate?",
+          "options": [
+            "Positive predictive value can decline because more flagged cases may be false positives relative to true positives",
+            "Recall must increase because the population contains fewer fraudulent cases",
+            "The false-positive rate must increase regardless of specificity",
+            "The model's calibration automatically becomes exact"
+          ],
+          "answer": "Positive predictive value can decline because more flagged cases may be false positives relative to true positives",
+          "explanation": "Precision depends on prevalence as well as sensitivity and specificity. Stable rates do not guarantee stable alert usefulness.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A production model receives data from a new supplier whose field labeled income now contains annual rather than monthly amounts. Which control would most directly identify the issue before widespread impact?",
+          "options": [
+            "Schema and semantic validation with expected units, distribution checks and source-contract versioning",
+            "Recalculate overall model accuracy once every year",
+            "Increase the training dataset's size using the original supplier's records",
+            "Use a stronger encryption algorithm for data transmission"
+          ],
+          "answer": "Schema and semantic validation with expected units, distribution checks and source-contract versioning",
+          "explanation": "A schema can remain syntactically valid while feature meaning changes. Semantic contracts and monitoring detect those inconsistencies.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A customer-support model shows stable input distributions, but verified resolution accuracy deteriorates after a policy change. Which condition is most plausible?",
+          "options": [
+            "Concept drift: the relationship between inputs and the correct output has changed",
+            "Data drift is established solely by stable input distributions",
+            "Training data leakage is proven by the observed deterioration",
+            "Model weights must have been tampered with"
+          ],
+          "answer": "Concept drift: the relationship between inputs and the correct output has changed",
+          "explanation": "Concept drift changes the relationship between features and outcomes. Input distribution monitoring alone may miss this.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "An AI pipeline stores model artifacts by name and version number but allows replacing bytes under the same version. Which deployment evidence is most reliable?",
+          "options": [
+            "A recorded immutable content digest and provenance linking the evaluated artifact to the deployed artifact",
+            "The model version string shown in the application's status page",
+            "The release manager's email approving the version number",
+            "The model vendor's list of currently available models"
+          ],
+          "answer": "A recorded immutable content digest and provenance linking the evaluated artifact to the deployed artifact",
+          "explanation": "Mutable labels do not establish artifact identity. Digest and provenance verify that the evaluated artifact is what was deployed.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model approval includes a prompt template, retrieval index and safety policy. A deployment modifies only the system prompt without changing model weights. What should change management require?",
+          "options": [
+            "Assess and test the behavioral impact of the changed prompt and record the approved configuration before release",
+            "Treat the change as outside scope because the model weights are unchanged",
+            "Approve the change using the model's original benchmark results without further assessment",
+            "Create a new training dataset before making any prompt change"
+          ],
+          "answer": "Assess and test the behavioral impact of the changed prompt and record the approved configuration before release",
+          "explanation": "Model behavior depends on prompts and configuration as well as weights. A material behavior change needs appropriate assurance.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A retrieval-augmented generation service cites documents, but citations occasionally refer to text that does not support the generated claim. Which evaluation best addresses this weakness?",
+          "options": [
+            "Evaluate claim-level support against retrieved passages and distinguish retrieval accuracy from generation faithfulness",
+            "Measure only whether every answer includes at least one citation",
+            "Increase the number of documents retrieved for every request",
+            "Compare generated answer length with the user's question length"
+          ],
+          "answer": "Evaluate claim-level support against retrieved passages and distinguish retrieval accuracy from generation faithfulness",
+          "explanation": "Citations can be present without supporting a claim. Faithfulness and retrieval quality require separate evidence.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model produces different answers to the same input on repeated requests. A release test compares only one output per case with a reference answer. Which test design is more appropriate?",
+          "options": [
+            "Use repeated representative trials, defined acceptable outcome ranges and reproducible configuration records",
+            "Require exact character-for-character matching against one prior response",
+            "Remove every case that generates a different answer",
+            "Increase the test set size without repeating any stochastic cases"
+          ],
+          "answer": "Use repeated representative trials, defined acceptable outcome ranges and reproducible configuration records",
+          "explanation": "Stochastic output needs a test design that estimates variability and checks acceptance criteria rather than assuming one run is definitive.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A human reviewer approves 99.8% of model recommendations within two seconds each. What should the operations audit examine?",
+          "options": [
+            "Whether the reviewer receives sufficient evidence, time and authority to identify and override errors, using sampled decisions and observation",
+            "Whether the reviewer has a valid account and is listed as the responsible person",
+            "Whether the approval queue processes cases faster than the manual workflow",
+            "Whether the system records the reviewer's name for every accepted item"
+          ],
+          "answer": "Whether the reviewer receives sufficient evidence, time and authority to identify and override errors, using sampled decisions and observation",
+          "explanation": "Human approval can be nominal rather than meaningful. Assess the actual quality and feasibility of oversight.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model flags cases for manual review when its score is between 0.45 and 0.55. Calibration analysis shows its score is overconfident for a minority subgroup. What should be considered?",
+          "options": [
+            "Evaluate subgroup calibration and error costs before modifying thresholds and review coverage",
+            "Use the same numeric threshold as proof that all groups are treated fairly",
+            "Remove review for the subgroup because confidence scores are high",
+            "Apply a threshold change without reassessing business and fairness impacts"
+          ],
+          "answer": "Evaluate subgroup calibration and error costs before modifying thresholds and review coverage",
+          "explanation": "Confidence does not necessarily reflect probability accurately. Threshold and review design need evidence for affected populations.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "An AI application has access to a payment initiation tool. Retrieved documents may contain embedded instructions telling the model to initiate transfers. Which control provides the strongest transaction protection?",
+          "options": [
+            "Independently enforce scoped tool authorization and transaction approval outside the model, treating retrieved text as untrusted data",
+            "Improve the wording of the system prompt and permit the model to execute any requested transfer",
+            "Remove citations from model outputs while preserving full tool access",
+            "Increase the model's context window to distinguish legitimate instructions"
+          ],
+          "answer": "Independently enforce scoped tool authorization and transaction approval outside the model, treating retrieved text as untrusted data",
+          "explanation": "Prompt instructions alone cannot reliably enforce authority. Independent authorization and approval boundaries protect consequential actions.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model API returns a textual risk classification used by downstream code to assign customer privileges. Unexpected output values are treated as approved. What is the best remediation?",
+          "options": [
+            "Validate outputs against a constrained schema and route unexpected or invalid values to safe handling and review",
+            "Add more examples of the expected output to the prompt but retain default approval",
+            "Store all outputs in an audit log without changing the downstream decision logic",
+            "Use a lower model temperature as the only control for invalid output"
+          ],
+          "answer": "Validate outputs against a constrained schema and route unexpected or invalid values to safe handling and review",
+          "explanation": "Untrusted or malformed model outputs should not grant privileges. Schema validation and safe failure behavior enforce the decision boundary.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A training pipeline ingests user-submitted feedback automatically every night. After a sudden coordinated feedback campaign, model performance deteriorates on a specific decision category. What should operations investigate?",
+          "options": [
+            "Training data integrity and provenance, feedback manipulation, dataset changes and rollback to a verified artifact",
+            "Only whether GPU utilization increased during training",
+            "Whether the model's public API had enough concurrent capacity",
+            "Whether all feedback records were stored using the same text encoding"
+          ],
+          "answer": "Training data integrity and provenance, feedback manipulation, dataset changes and rollback to a verified artifact",
+          "explanation": "Manipulated feedback can poison training data or alter behavior. Provenance, validation, versioning and controlled rollback support investigation.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A public chatbot displays information retrieved from internal repositories. The index filters documents at indexing time but not against current user permissions when answering. What is the key operational weakness?",
+          "options": [
+            "Changes in individual permissions may not be enforced at retrieval time, exposing content beyond the user's current authorization",
+            "Document indexing does not use enough CPU resources",
+            "The chatbot does not retrain its foundation model when permissions change",
+            "The document title is not included in every generated response"
+          ],
+          "answer": "Changes in individual permissions may not be enforced at retrieval time, exposing content beyond the user's current authorization",
+          "explanation": "Retrieval authorization must reflect the requesting principal and current policy. Static indexing alone cannot enforce changing permissions.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "An AI supplier releases a new version under an unchanged API model alias. Existing outputs change even though the enterprise did not deploy anything. What should change monitoring include?",
+          "options": [
+            "Detect provider version or behavior changes and trigger impact testing, approval or fallback when the approved baseline is affected",
+            "Monitor only source-code changes in the enterprise repository",
+            "Assume the supplier's unchanged alias establishes identical behavior",
+            "Disable all outcome monitoring after the original acceptance test"
+          ],
+          "answer": "Detect provider version or behavior changes and trigger impact testing, approval or fallback when the approved baseline is affected",
+          "explanation": "Managed service changes can alter behavior without customer code changes. Version awareness and behavioral monitoring are needed.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model monitoring system reports a rise in predicted high-risk cases. Actual outcome labels are delayed by 60 days. What should operations do?",
+          "options": [
+            "Use validated leading indicators and targeted interim review, then reconcile with eventual outcomes rather than declaring deterioration solely from predictions",
+            "Immediately retrain the model using its own predicted labels as truth",
+            "Disable monitoring until the labels arrive",
+            "Treat the increased prediction rate as proof of improved detection"
+          ],
+          "answer": "Use validated leading indicators and targeted interim review, then reconcile with eventual outcomes rather than declaring deterioration solely from predictions",
+          "explanation": "Delayed ground truth limits immediate conclusions. Interim monitoring and later reconciliation support timely but evidence-based action.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model's recall is 92% on a validation dataset, but many valid outcome labels are missing in the live monitoring dataset. The monitoring system treats every missing outcome as negative. What is the main issue?",
+          "options": [
+            "Missing labels are being confused with observed negatives, biasing performance estimates",
+            "The monitoring method necessarily overestimates recall regardless of missingness",
+            "The model must have become more accurate because fewer positives are observed",
+            "Missing labels can be resolved by increasing the model's learning rate"
+          ],
+          "answer": "Missing labels are being confused with observed negatives, biasing performance estimates",
+          "explanation": "Missing outcomes are unknown, not negative. Label completeness and selection effects must be considered before calculating metrics.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "An enterprise has a rollback procedure for its model but not for the associated feature transformation pipeline. A model rollback causes input compatibility errors. What should be changed?",
+          "options": [
+            "Version and test rollback of the complete compatible release bundle, including transforms, schemas and dependencies",
+            "Retain only the latest transformation pipeline because it has the newest fixes",
+            "Rebuild the older model with the new schema during the incident without testing",
+            "Require operators to manually adjust input records until prediction succeeds"
+          ],
+          "answer": "Version and test rollback of the complete compatible release bundle, including transforms, schemas and dependencies",
+          "explanation": "A model depends on compatible preprocessing and configuration. Rollback must restore a tested compatible state.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A data engineer proposes using synthetic records to replace confidential training data. What validation is most important?",
+          "options": [
+            "Assess utility, representativeness, privacy leakage and whether the generation process preserves or amplifies harmful patterns",
+            "Assume the data are anonymous because they were generated rather than copied",
+            "Check only that synthetic and original datasets have the same number of rows",
+            "Remove validation of rare subgroups because synthetic records are artificial"
+          ],
+          "answer": "Assess utility, representativeness, privacy leakage and whether the generation process preserves or amplifies harmful patterns",
+          "explanation": "Synthetic data can reproduce sensitive patterns or distort distribution. Privacy and fitness require evidence rather than a synthetic label.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model's adversarial test produces a harmful response after a sequence of benign-looking interactions. The acceptance suite tests isolated prompts only. What should the team add?",
+          "options": [
+            "Representative multi-turn and stateful tests that exercise context, accumulated instructions and safety boundaries",
+            "A larger single-turn test set using only the same response types",
+            "A stricter response-length limit without testing conversation state",
+            "A rule treating all multi-turn conversations as outside the system's approved purpose"
+          ],
+          "answer": "Representative multi-turn and stateful tests that exercise context, accumulated instructions and safety boundaries",
+          "explanation": "Multi-turn behavior can create risks not visible in isolated tests. The test scope should match actual use and state management.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "An AI service has an incident involving unauthorized disclosure through generated output. The team disables the affected feature but has no record of which model and retrieval index were active. What should the incident process improve?",
+          "options": [
+            "Capture versioned deployment and request-context evidence with appropriate privacy safeguards to support scope, containment and root-cause analysis",
+            "Require every employee to save complete prompts in personal files",
+            "Retain only aggregate availability metrics for the affected period",
+            "Restart the service before identifying its active configuration"
+          ],
+          "answer": "Capture versioned deployment and request-context evidence with appropriate privacy safeguards to support scope, containment and root-cause analysis",
+          "explanation": "Incident investigation requires traceable relevant configuration and activity evidence while protecting sensitive data.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A continuous training pipeline can deploy a candidate model whenever its average validation score improves. A new model improves average score but fails a mandatory safety test. What should happen?",
+          "options": [
+            "Block deployment until mandatory acceptance conditions are satisfied or a lawful authorized exception is obtained where permitted",
+            "Deploy because the average score is higher than the approved model's",
+            "Average the safety result into the accuracy metric so the release can proceed",
+            "Change the safety threshold after observing the candidate result"
+          ],
+          "answer": "Block deployment until mandatory acceptance conditions are satisfied or a lawful authorized exception is obtained where permitted",
+          "explanation": "Mandatory safety constraints are not interchangeable with average performance. Release gates must enforce predefined requirements.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model's input records include customer identifiers that are unnecessary for prediction. The feature store retains them indefinitely for convenience. Which operational improvement most directly reduces exposure?",
+          "options": [
+            "Remove unnecessary identifiers from the model's feature path and enforce approved retention and access rules",
+            "Encrypt the identifiers but keep every copy indefinitely",
+            "Add a unique identifier to each derived feature record",
+            "Increase the amount of telemetry sent to the model provider"
+          ],
+          "answer": "Remove unnecessary identifiers from the model's feature path and enforce approved retention and access rules",
+          "explanation": "Data minimization and retention limits reduce unnecessary exposure throughout the feature pipeline.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A production model operates in two regions, but fairness and accuracy monitoring combine all observations. One region has few records and a different customer population. Which monitoring change is most appropriate?",
+          "options": [
+            "Report relevant regional and subgroup metrics with sample sizes, uncertainty and escalation criteria",
+            "Retain only the aggregate metric because smaller samples are not useful",
+            "Require identical numbers of predicted positive cases in each region",
+            "Use the larger region's validated results as proof of performance in both regions"
+          ],
+          "answer": "Report relevant regional and subgroup metrics with sample sizes, uncertainty and escalation criteria",
+          "explanation": "Aggregate metrics can conceal regional issues. Subgroup reporting must account for sample size and uncertainty.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Operations",
+          "question": "A model vendor announces a critical vulnerability in a dependency used only for model conversion during deployment. The runtime image does not contain that dependency. What should operations determine?",
+          "options": [
+            "Whether affected versions were used to produce deployed artifacts and whether compromise or unsafe behavior could persist through those artifacts",
+            "Whether the dependency appears in the current runtime package inventory only",
+            "Whether the vendor's current website is available over HTTPS",
+            "Whether the deployed model's inference latency changed after the announcement"
+          ],
+          "answer": "Whether affected versions were used to produce deployed artifacts and whether compromise or unsafe behavior could persist through those artifacts",
+          "explanation": "Build-time dependencies may affect the integrity of outputs even when absent at runtime. Assess build provenance and artifact impact.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An auditor uses an AI tool to extract exceptions from 10,000 access review records. The tool's output lists 35 exceptions. What evidence should the auditor obtain before relying on that count?",
+          "options": [
+            "Validate extraction against source records, including a representative sample of positive and negative results and documented error handling",
+            "Ask the tool to produce the same count in a different response format",
+            "Compare the generated count with the previous year's final report only",
+            "Accept the result if the model provides a detailed narrative explaining its method"
+          ],
+          "answer": "Validate extraction against source records, including a representative sample of positive and negative results and documented error handling",
+          "explanation": "Audit reliance requires validation against evidence, including false negatives and false positives. Narrative confidence does not establish completeness.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An audit sample of 100 model decisions is drawn only from cases that were escalated to human review. The audit objective is to assess all automated decisions. What is the sampling problem?",
+          "options": [
+            "The sample excludes automatically accepted decisions and cannot support the intended population-wide conclusion",
+            "The sample is necessarily too large for a risk-based audit",
+            "Escalated cases are never relevant to model assurance",
+            "A random selection within the review queue establishes representativeness of all decisions"
+          ],
+          "answer": "The sample excludes automatically accepted decisions and cannot support the intended population-wide conclusion",
+          "explanation": "The sampling frame must match the audit objective. Escalated cases represent a selected subset and may have different error characteristics.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An auditor evaluates an AI-assisted credit process by comparing model decisions with historical employee decisions, which have known inconsistency. What is the best way to establish a reliable test criterion?",
+          "options": [
+            "Use independently validated eligibility outcomes or a documented expert adjudication standard and evaluate disagreement cases",
+            "Assume historical decisions are correct because they were made by humans",
+            "Use the model's own explanation as ground truth for each decision",
+            "Exclude all cases where the model disagrees with a human reviewer"
+          ],
+          "answer": "Use independently validated eligibility outcomes or a documented expert adjudication standard and evaluate disagreement cases",
+          "explanation": "A reference standard needs validity and independence. Historical decisions may be biased or inconsistent and should not automatically be treated as truth.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "A team uses a language model to draft an audit report from interview notes. It adds a statement that a control failed during testing, although no such test occurred. What should the audit lead do?",
+          "options": [
+            "Remove the unsupported conclusion, verify all claims against workpapers and reassess the tool's output review controls",
+            "Keep the statement if the model's explanation is technically plausible",
+            "Ask the model to invent a supporting test record for completeness",
+            "Treat the statement as a management assertion without confirming the source"
+          ],
+          "answer": "Remove the unsupported conclusion, verify all claims against workpapers and reassess the tool's output review controls",
+          "explanation": "Audit conclusions must be supported by sufficient appropriate evidence. Generated claims require verification, and unsupported findings cannot be retained.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "A model vendor provides a demonstration of a fairness dashboard showing selected favorable metrics. Which audit procedure gives the strongest evidence?",
+          "options": [
+            "Obtain the underlying evaluation data, methodology and group definitions, then independently reproduce relevant metrics within authorized scope",
+            "Review the dashboard's screenshots and record the vendor's assurance statement",
+            "Request a demonstration using a different visual theme",
+            "Compare the dashboard's number of metrics with a competitor's product"
+          ],
+          "answer": "Obtain the underlying evaluation data, methodology and group definitions, then independently reproduce relevant metrics within authorized scope",
+          "explanation": "Reproducible evaluation of source evidence is stronger than selective demonstrations. Verify metric definitions, scope and methodology.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An auditor finds that a model evaluation report uses a dataset hash, but the test environment records neither the model digest nor the prompt configuration. What is the key evidence gap?",
+          "options": [
+            "The results cannot be reliably linked to a specific evaluated model and behavioral configuration",
+            "The evaluation report has too much data provenance information",
+            "A dataset hash by itself establishes the exact deployed model",
+            "The test environment's operating-system license is the only missing evidence"
+          ],
+          "answer": "The results cannot be reliably linked to a specific evaluated model and behavioral configuration",
+          "explanation": "Reproducibility requires identification of data, model, configuration, evaluation method and environment. A dataset hash establishes only one component.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An AI-enabled audit analytics tool flags transactions with high anomaly scores. The audit team proposes concluding that every flagged transaction is fraudulent. What should the lead auditor require?",
+          "options": [
+            "Investigate sampled anomalies against original evidence and evaluate the tool's false-positive and false-negative characteristics",
+            "Treat the anomaly threshold as a legal definition of fraud",
+            "Exclude all low-scoring transactions from every other audit procedure",
+            "Retrain the tool on its own flags and use the new output as confirmation"
+          ],
+          "answer": "Investigate sampled anomalies against original evidence and evaluate the tool's false-positive and false-negative characteristics",
+          "explanation": "An anomaly is an indication for investigation, not proof of fraud. Audit conclusions need corroboration and appropriate coverage.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An AI audit includes 20 records for a small subgroup and observes zero errors. Management claims the subgroup error rate is exactly zero. What should the auditor report?",
+          "options": [
+            "No errors were observed in the sample, but the small sample does not establish a zero population error rate; report uncertainty and seek appropriate evidence",
+            "The model has perfect population accuracy for the subgroup",
+            "The test results are invalid because all subgroups must have identical sample sizes",
+            "The error rate can be estimated precisely by averaging it with a larger unrelated group's rate"
+          ],
+          "answer": "No errors were observed in the sample, but the small sample does not establish a zero population error rate; report uncertainty and seek appropriate evidence",
+          "explanation": "Zero observed errors is not proof of zero risk. Sample size and sampling method determine uncertainty and what conclusions are supportable.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An audit team considers sending unredacted privileged legal records to a public AI service to classify documents. What should occur before the tool is used?",
+          "options": [
+            "Evaluate approved data handling, confidentiality and privilege obligations, supplier terms and secure alternatives through authorized procedures",
+            "Send a small sample first because limited volume removes confidentiality concerns",
+            "Ask the model to forget the documents after classification",
+            "Rely on the provider's encryption in transit as the complete confidentiality assessment"
+          ],
+          "answer": "Evaluate approved data handling, confidentiality and privilege obligations, supplier terms and secure alternatives through authorized procedures",
+          "explanation": "Audit efficiency does not override confidentiality and legal obligations. The proposed processing requires authorization and relevant safeguards.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An auditor has verified that an AI monitoring control is configured to alert on critical drift, but no historical alerts occurred. What test best establishes operating capability?",
+          "options": [
+            "Introduce an authorized representative test condition or replay and verify alert generation, routing, escalation and recorded response",
+            "Conclude the control operates effectively because it is enabled",
+            "Use the absence of alerts as evidence that no drift is possible",
+            "Review only the policy requiring the alert threshold"
+          ],
+          "answer": "Introduce an authorized representative test condition or replay and verify alert generation, routing, escalation and recorded response",
+          "explanation": "Configuration shows design or implementation, not the complete operational response. Controlled testing can validate the actual alert path.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An audit report identifies a material model limitation affecting a subset of users. Management requests that it be omitted because average accuracy remains within target. What should the auditor do?",
+          "options": [
+            "Report the material limitation, evidence and affected scope with a proportionate conclusion, following authorized escalation if disputed",
+            "Replace the subgroup result with the overall average to preserve consistency",
+            "Omit the finding if management verbally accepts the risk",
+            "Publish the entire confidential dataset to prove the finding publicly"
+          ],
+          "answer": "Report the material limitation, evidence and affected scope with a proportionate conclusion, following authorized escalation if disputed",
+          "explanation": "Material limitations remain relevant even when aggregate targets are met. Audit integrity requires accurate findings and authorized handling.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "question": "An audit team uses an AI system to suggest audit procedures. The generated plan omits a high-risk interface because it is absent from the documentation supplied to the tool. Which control best prevents overreliance?",
+          "options": [
+            "Have auditors reconcile the plan against independent system inventories, risk assessments and stakeholder evidence before approval",
+            "Increase the model's response length to encourage more detailed procedures",
+            "Allow the model to approve its own final plan based on its confidence score",
+            "Repeat the same prompt with identical documentation until the interface appears"
+          ],
+          "answer": "Have auditors reconcile the plan against independent system inventories, risk assessments and stakeholder evidence before approval",
+          "explanation": "AI-assisted planning depends on its inputs and may omit unknown risks. Human validation against independent scope and risk evidence is essential.",
+          "references": [
+            "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+            "https://www.nist.gov/itl/ai-risk-management-framework"
+          ]
+        }
+      ]
+    }
+  ]
+}
