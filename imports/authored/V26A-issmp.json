@@ -1,0 +1,1621 @@
+{
+  "batch": "V26A",
+  "track": "issmp",
+  "official": {
+    "questions": 125,
+    "minutes": 180,
+    "weights": {
+      "Leadership and Organizational Management": 21,
+      "Systems Lifecycle Management": 15,
+      "Risk Management": 20,
+      "Security Operations": 18,
+      "Contingency Management": 12,
+      "Law, Ethics, and Security Compliance Management": 14
+    },
+    "url": "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+    "effective": "2025-08-01"
+  },
+  "authorship": "Original AI-assisted practice drafts using public examination objectives and risk management concepts; not copied from a question bank. Not independently reviewed.",
+  "items": [
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A company's security team reports to infrastructure operations, whose director can prevent findings about their own service from reaching executives. What should the security manager recommend?",
+      "options": [
+        "Establish an escalation route to appropriate independent governance with clear reporting authority",
+        "Move all infrastructure decisions to the security team",
+        "Publish raw technical findings to all employees",
+        "Keep the structure and ask the director for more frequent approvals"
+      ],
+      "answer": "Establish an escalation route to appropriate independent governance with clear reporting authority",
+      "explanation": "Governance should preserve management accountability while ensuring significant security risks can reach authorized decision makers without inappropriate suppression.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A board approves a digital expansion strategy but the security program remains focused on protecting a shrinking on-premises estate. What should the CISO do first?",
+      "options": [
+        "Identify changes in business objectives, assets, risk exposure and security capability needs",
+        "Purchase a new cloud security platform immediately",
+        "Retain the existing program until all legacy systems are retired",
+        "Transfer responsibility for cloud security to the vendor"
+      ],
+      "answer": "Identify changes in business objectives, assets, risk exposure and security capability needs",
+      "explanation": "Security strategy must follow organizational objectives and changing exposure; technology selection follows requirements and capability analysis.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "Two business units have incompatible data classification schemes and exchange sensitive information. Which governance change should be prioritized?",
+      "options": [
+        "Define enterprise classification and handling rules with documented crosswalks and accountable information owners",
+        "Force each unit to rename every existing classification label immediately",
+        "Allow recipients to choose the less restrictive classification",
+        "Create a shared file-transfer service without resolving classifications"
+      ],
+      "answer": "Define enterprise classification and handling rules with documented crosswalks and accountable information owners",
+      "explanation": "Consistent handling decisions and ownership are essential across organizational boundaries; crosswalks can preserve legitimate local distinctions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security awareness program reports 100% training completion, while simulated phishing reporting has fallen and credential incidents have increased. What is the best management response?",
+      "options": [
+        "Assess behavioral outcomes and role-specific needs, then revise training and measure effectiveness",
+        "Increase mandatory training frequency without investigating the trend",
+        "Report success because attendance reached the target",
+        "Eliminate simulations because they generate negative metrics"
+      ],
+      "answer": "Assess behavioral outcomes and role-specific needs, then revise training and measure effectiveness",
+      "explanation": "Completion is an activity measure; behavior and risk outcomes better indicate effectiveness and guide improvement.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A chief operating officer requests a new production service before security acceptance criteria have been satisfied. What should the CISO provide?",
+      "options": [
+        "A documented risk assessment, available mitigations and the appropriate authorized exception decision",
+        "An unconditional rejection based on the security team's preference",
+        "A technical approval with no disclosure of remaining risks",
+        "A recommendation to remove acceptance criteria for the business unit"
+      ],
+      "answer": "A documented risk assessment, available mitigations and the appropriate authorized exception decision",
+      "explanation": "The security function advises and enforces delegated controls. Material residual risk decisions require the right authority and transparent evidence.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A small security team is asked to implement ten new controls simultaneously. Which planning approach best supports the business?",
+      "options": [
+        "Prioritize by risk reduction, obligations, dependencies, available capacity and measurable milestones",
+        "Allocate identical staff time to every control regardless of impact",
+        "Start whichever controls have the shortest vendor implementation estimate",
+        "Delay all initiatives until the team can complete them together"
+      ],
+      "answer": "Prioritize by risk reduction, obligations, dependencies, available capacity and measurable milestones",
+      "explanation": "A feasible roadmap connects risk and strategic value to capacity and dependencies rather than maximizing simultaneous activity.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A managed security provider's contract measures alert volume but not triage timeliness or escalation quality. What should management change?",
+      "options": [
+        "Specify outcome-oriented service levels, evidence, escalation responsibilities and periodic review",
+        "Require the provider to generate a greater number of alerts",
+        "Replace all service measures with the number of licenses purchased",
+        "Make the provider solely responsible for accepting all enterprise risks"
+      ],
+      "answer": "Specify outcome-oriented service levels, evidence, escalation responsibilities and periodic review",
+      "explanation": "Service management should measure meaningful performance, clarify accountability and preserve the customer's risk ownership.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security policy exception is requested by an influential executive. The policy assigns approval to a specific risk committee. What is the best response?",
+      "options": [
+        "Apply the same documented exception process and obtain the committee's decision",
+        "Allow the executive's verbal approval to substitute for the committee",
+        "Refuse to document the request because it is sensitive",
+        "Remove the affected system from the policy's scope"
+      ],
+      "answer": "Apply the same documented exception process and obtain the committee's decision",
+      "explanation": "Consistent decision rights and recorded residual risk protect governance from informal overrides.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A CISO requests increased funding after discovering a material external dependency. Which justification is most useful to the board?",
+      "options": [
+        "Compare the current exposure, treatment alternatives, costs and expected effect on business risk",
+        "List the products competitors have recently bought",
+        "Provide the number of open technical tickets alone",
+        "Request the same percentage increase as every other department"
+      ],
+      "answer": "Compare the current exposure, treatment alternatives, costs and expected effect on business risk",
+      "explanation": "A defensible security investment case connects spending to material risk, obligations and business outcomes.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A business merger introduces duplicate tools, incompatible access controls and uncertain ownership. What is the best initial management step?",
+      "options": [
+        "Establish a security integration inventory, accountable owners and prioritized risk and dependency assessment",
+        "Replace every acquired tool with the parent company's preferred solution",
+        "Combine administrator directories before assessing trust boundaries",
+        "Delay security integration until all business processes are merged"
+      ],
+      "answer": "Establish a security integration inventory, accountable owners and prioritized risk and dependency assessment",
+      "explanation": "Integration planning should reveal exposures, obligations and dependencies before irreversible access or tooling changes.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A board wants a single security rating for all subsidiaries. Which approach best supports oversight?",
+      "options": [
+        "Use comparable metrics with contextualized material exceptions and risk thresholds",
+        "Average the number of vulnerabilities without considering size or severity",
+        "Use each subsidiary's preferred rating and compare them directly",
+        "Rank subsidiaries solely by their security spending"
+      ],
+      "answer": "Use comparable metrics with contextualized material exceptions and risk thresholds",
+      "explanation": "Comparable definitions and context prevent a simplified score from hiding important differences in risk.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security officer discovers that analysts are delaying incident escalation to maintain favorable response-time statistics. What should management do?",
+      "options": [
+        "Redesign incentives and reporting to reward accurate detection, timely escalation and outcome quality",
+        "Reduce the target to a shorter response time",
+        "Remove analysts from incident reporting entirely",
+        "Keep the metric but prohibit discussion of delayed escalations"
+      ],
+      "answer": "Redesign incentives and reporting to reward accurate detection, timely escalation and outcome quality",
+      "explanation": "Metrics can create unintended incentives. Effective management measures behavior aligned with the actual security objective.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A company adopts generative AI tools for internal work. Departments independently upload confidential documents to public services. Which management action should be prioritized?",
+      "options": [
+        "Establish approved use cases, data-handling rules, vendor assessment and practical secure alternatives",
+        "Ban discussion of AI while retaining unrestricted network access",
+        "Require every employee to use one public service without reviewing its terms",
+        "Defer governance until the company develops its own foundation model"
+      ],
+      "answer": "Establish approved use cases, data-handling rules, vendor assessment and practical secure alternatives",
+      "explanation": "AI adoption needs policy, risk assessment and workable authorized alternatives that address information protection and accountability.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A business owner insists a security control is unnecessary because an insurer covers the associated event. What should the CISO explain?",
+      "options": [
+        "Insurance transfers specified financial consequences but may leave operational, regulatory and reputational exposure",
+        "Insurance makes the control unnecessary once premiums are paid",
+        "The insurer automatically becomes the business risk owner",
+        "Security controls cannot affect insured losses"
+      ],
+      "answer": "Insurance transfers specified financial consequences but may leave operational, regulatory and reputational exposure",
+      "explanation": "Risk transfer is partial and contract-specific. The organization retains residual risk and relevant obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A role-based training initiative is being designed for developers, finance personnel and system administrators. What is the most useful input?",
+      "options": [
+        "Role-specific threat exposure, responsibilities, common errors and required control behavior",
+        "Each department's preferred presentation template",
+        "The number of hours available for the same generic course",
+        "The average salary of each audience"
+      ],
+      "answer": "Role-specific threat exposure, responsibilities, common errors and required control behavior",
+      "explanation": "Training should be tailored to risks and responsibilities, with outcomes measured for the intended behavior.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security steering group has no business representatives, and its control priorities frequently conflict with operational requirements. Which change is most appropriate?",
+      "options": [
+        "Include accountable business and technology stakeholders in risk prioritization and decisions",
+        "Expand the steering group only with additional security engineers",
+        "Let each security analyst approve business exceptions independently",
+        "Remove control prioritization from the steering group agenda"
+      ],
+      "answer": "Include accountable business and technology stakeholders in risk prioritization and decisions",
+      "explanation": "Cross-functional governance connects controls to business requirements and enables appropriate risk ownership.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A company has policies, standards and procedures that sometimes contradict one another. What should management establish?",
+      "options": [
+        "A controlled document hierarchy with ownership, approval, review and conflict-resolution rules",
+        "A requirement that the most recently edited document always prevails",
+        "A separate security policy for each vendor",
+        "An informal repository of obsolete and current instructions without status labels"
+      ],
+      "answer": "A controlled document hierarchy with ownership, approval, review and conflict-resolution rules",
+      "explanation": "A managed policy framework clarifies authoritative requirements and supporting implementation guidance.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A cloud service contract promises security incident notice only after the supplier completes its investigation. The organization has time-sensitive reporting duties. What should management negotiate?",
+      "options": [
+        "Early notification of relevant suspected or confirmed events, agreed updates and cooperation aligned with applicable obligations",
+        "A clause allowing notification at the next annual review",
+        "A longer service availability guarantee instead of incident obligations",
+        "A requirement that the supplier publish all customer incident details publicly"
+      ],
+      "answer": "Early notification of relevant suspected or confirmed events, agreed updates and cooperation aligned with applicable obligations",
+      "explanation": "Contracts must enable the customer to meet its reporting and response responsibilities without waiting for complete certainty.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A new security program has a large budget but no agreed accountability for benefits or control effectiveness. What is the most important correction?",
+      "options": [
+        "Assign accountable owners and define outcome and risk measures linked to program objectives",
+        "Increase spending on security products before the budget expires",
+        "Measure only the number of controls deployed",
+        "Create a weekly status meeting without decision responsibilities"
+      ],
+      "answer": "Assign accountable owners and define outcome and risk measures linked to program objectives",
+      "explanation": "Program accountability and outcome measures establish whether resources actually improve security.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security policy revision affects a regulated business process. Which sequence provides the strongest governance?",
+      "options": [
+        "Assess requirements and stakeholder impacts, obtain appropriate approval, communicate changes and monitor adoption",
+        "Publish the draft immediately and obtain approval at the next review",
+        "Allow each department to choose when or whether to implement the policy",
+        "Update technical configurations without informing process owners"
+      ],
+      "answer": "Assess requirements and stakeholder impacts, obtain appropriate approval, communicate changes and monitor adoption",
+      "explanation": "Policy changes need authorized approval, implementation planning and evidence of effective adoption.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Leadership and Organizational Management",
+      "question": "A security project is on schedule but will not deliver the agreed reduction in privileged-access exposure. Which action should the manager take?",
+      "options": [
+        "Reassess the solution and its benefits with the sponsor, then seek an authorized scope or investment decision",
+        "Declare success because schedule and budget targets were met",
+        "Increase the project's schedule reporting frequency",
+        "Remove the exposure measure from the business case"
+      ],
+      "answer": "Reassess the solution and its benefits with the sponsor, then seek an authorized scope or investment decision",
+      "explanation": "Program management should evaluate security outcomes and strategic benefits, not just delivery performance.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "An application is purchased using a standard procurement process that evaluates features and cost but not security requirements. What should the security manager introduce?",
+      "options": [
+        "Risk-based security requirements and evidence criteria at procurement and acceptance gates",
+        "A review of the vendor's logo and market presence",
+        "An annual scan after every purchased application is deployed",
+        "A requirement for the vendor to use the customer's preferred ticket system"
+      ],
+      "answer": "Risk-based security requirements and evidence criteria at procurement and acceptance gates",
+      "explanation": "Security lifecycle controls should begin before acquisition commitments, with requirements verified at acceptance.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A development team moves from annual releases to continuous delivery. How should the security approval process change?",
+      "options": [
+        "Automate repeatable controls and use risk-based decision gates for material changes and exceptions",
+        "Require the full annual approval meeting for every commit",
+        "Exempt continuous delivery teams from security approval",
+        "Review only the total number of releases each quarter"
+      ],
+      "answer": "Automate repeatable controls and use risk-based decision gates for material changes and exceptions",
+      "explanation": "Security assurance should match delivery cadence while retaining evidence and appropriate decision authority.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A new production system passed assessment, but a major infrastructure change is planned before launch. What must be done?",
+      "options": [
+        "Evaluate security impact and reassess affected controls before relying on prior assurance",
+        "Treat the original assessment as valid for any infrastructure",
+        "Require a new full assessment regardless of the actual change",
+        "Proceed and record the changed infrastructure after the next audit"
+      ],
+      "answer": "Evaluate security impact and reassess affected controls before relying on prior assurance",
+      "explanation": "Change impact analysis determines which assurance evidence remains valid and which controls require renewed testing.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A development environment uses production credentials to access confidential data. Which lifecycle control should management enforce?",
+      "options": [
+        "Segregate environments and identities, minimize test data, and verify separation before release",
+        "Rename the development environment without changing its access",
+        "Encrypt the shared credential in a file accessible to both environments",
+        "Require developers to work only during business hours"
+      ],
+      "answer": "Segregate environments and identities, minimize test data, and verify separation before release",
+      "explanation": "Environment segregation reduces cross-environment compromise and inappropriate use of production information.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "An organization has no reliable inventory of software versions deployed across its facilities. Which lifecycle capability should be established?",
+      "options": [
+        "Authoritative configuration and asset records linked to actual deployment and change evidence",
+        "A list of vendors that provided annual support",
+        "A quarterly count of purchase orders without deployed-version information",
+        "A requirement that users report versions from memory"
+      ],
+      "answer": "Authoritative configuration and asset records linked to actual deployment and change evidence",
+      "explanation": "Accurate configuration knowledge enables vulnerability management, change assessment and lifecycle support decisions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A critical application has reached end of vendor support. Its business owner wants to retain it for five more years. What should the security manager do?",
+      "options": [
+        "Present lifecycle risk, replacement or containment alternatives, and time-bound authorized treatment",
+        "Automatically approve continued use because the application is stable",
+        "Disable it immediately without considering business continuity",
+        "Mark its risk accepted permanently without an owner"
+      ],
+      "answer": "Present lifecycle risk, replacement or containment alternatives, and time-bound authorized treatment",
+      "explanation": "Unsupported systems need accountable treatment, feasible transition plans and periodic reassessment of residual risk.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "An enterprise is retiring a service processing personal records. What should its lifecycle exit gate verify?",
+      "options": [
+        "Dependencies, lawful retention or disposal, revocation of access, and evidence of completed decommissioning",
+        "Only that the public URL no longer loads",
+        "That the retired system remains in the vulnerability scanner forever",
+        "That all backups are destroyed regardless of obligations"
+      ],
+      "answer": "Dependencies, lawful retention or disposal, revocation of access, and evidence of completed decommissioning",
+      "explanation": "Secure retirement addresses access, information disposition and dependencies, with evidence against applicable obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A project manager requests permission to outsource code development to a supplier not covered by existing controls. What is the most appropriate management response?",
+      "options": [
+        "Assess supplier and delivery-chain risks, define security obligations and acceptance evidence before approval",
+        "Approve because the prime contractor remains responsible for delivery",
+        "Review the code only after the supplier's contract expires",
+        "Require the supplier to use the same project management software"
+      ],
+      "answer": "Assess supplier and delivery-chain risks, define security obligations and acceptance evidence before approval",
+      "explanation": "New outsourcing relationships alter the trust boundary and need risk assessment, contractual requirements and verification.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A change request updates a shared authentication service used by many applications. Which review is most important before implementation?",
+      "options": [
+        "Evaluate downstream security and availability impacts and coordinate testing and rollback across dependent services",
+        "Validate only the authentication service's user interface",
+        "Approve based on the number of files modified",
+        "Ask downstream owners to report failures after production deployment"
+      ],
+      "answer": "Evaluate downstream security and availability impacts and coordinate testing and rollback across dependent services",
+      "explanation": "Shared services create dependencies that must be included in security impact analysis and coordinated change.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A project has a security requirement to retain audit trails, but no linked acceptance test exists. What should the lifecycle manager require?",
+      "options": [
+        "Trace the requirement to verifiable controls and acceptance evidence before closure",
+        "Mark it complete because developers implemented logging",
+        "Accept a verbal assurance from the supplier",
+        "Move the requirement to an unrelated operations backlog"
+      ],
+      "answer": "Trace the requirement to verifiable controls and acceptance evidence before closure",
+      "explanation": "Requirement traceability and verification establish whether the implemented behavior satisfies the requirement.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A system's risk acceptance was issued for a limited deployment, but the business now proposes extending it to a new region. What should happen?",
+      "options": [
+        "Reassess scope, local obligations and changed exposure before extending the authorization",
+        "Assume the original acceptance covers all future locations",
+        "Reuse the old assessment while changing only the deployment name",
+        "Transfer the decision to the hosting provider"
+      ],
+      "answer": "Reassess scope, local obligations and changed exposure before extending the authorization",
+      "explanation": "Risk acceptance is scoped and conditional; expansion may introduce new obligations or threats.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A team repeatedly introduces security misconfigurations during deployment despite passing code review. Which process improvement best addresses this pattern?",
+      "options": [
+        "Establish versioned secure deployment baselines and automated configuration verification",
+        "Increase code review duration without examining deployment configuration",
+        "Require developers to change passwords before every release",
+        "Perform security testing only before source code is merged"
+      ],
+      "answer": "Establish versioned secure deployment baselines and automated configuration verification",
+      "explanation": "The source of failures is deployment state. Baselines and verification must cover that lifecycle stage.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A security control relies on a commercial component whose update mechanism is no longer trusted after a supplier incident. What should the manager coordinate?",
+      "options": [
+        "Identify affected deployments, validate trusted update alternatives and assess interim exposure and change risk",
+        "Apply the newest available update without provenance checks",
+        "Disable all future updates permanently",
+        "Close the issue because the component previously passed acceptance"
+      ],
+      "answer": "Identify affected deployments, validate trusted update alternatives and assess interim exposure and change risk",
+      "explanation": "Supplier trust changes can invalidate prior assumptions; secure update provenance and risk-based recovery are necessary.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "A system architecture decision changes a service from local to a shared public cloud. Which security lifecycle activity is most useful immediately?",
+      "options": [
+        "Update the trust boundary, responsibilities and security requirements, then validate the revised controls",
+        "Keep all prior control assumptions because the application is unchanged",
+        "Move every risk to the cloud provider",
+        "Approve solely because the provider has a certification"
+      ],
+      "answer": "Update the trust boundary, responsibilities and security requirements, then validate the revised controls",
+      "explanation": "Lifecycle assurance must account for changed responsibilities, deployment conditions and data processing.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Systems Lifecycle Management",
+      "question": "An operations team wants to retain undocumented emergency configuration changes indefinitely because they resolved an outage. What should the lifecycle manager require?",
+      "options": [
+        "Reconcile emergency changes through formal review, baseline updates, testing and risk disposition",
+        "Treat emergency status as a permanent exemption from change management",
+        "Restore every previous setting without evaluating the outage cause",
+        "Delete records of the changes to simplify the baseline"
+      ],
+      "answer": "Reconcile emergency changes through formal review, baseline updates, testing and risk disposition",
+      "explanation": "Emergency changes can be necessary, but must be reviewed and incorporated or reversed through accountable change control.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A threat scenario has annual occurrence frequency 0.4 and an estimated loss per event of $750,000. A proposed control costs $90,000 annually and reduces frequency to 0.1. What is the estimated annual net benefit?",
+      "options": [
+        "$135,000",
+        "$225,000",
+        "$210,000",
+        "$15,000"
+      ],
+      "answer": "$135,000",
+      "explanation": "Expected loss drops from $300,000 to $75,000, a $225,000 reduction. Subtract annual control cost of $90,000 to obtain $135,000.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A vulnerability has a high severity score on a disconnected test server and a lower-scored defect is exploitable on a public revenue-critical service. Which should be prioritized?",
+      "options": [
+        "Assess both using exposure, exploitability, business impact and compensating controls",
+        "Fix the higher severity score first regardless of context",
+        "Prioritize the test server because it is easier to patch",
+        "Treat both as equal because they are software vulnerabilities"
+      ],
+      "answer": "Assess both using exposure, exploitability, business impact and compensating controls",
+      "explanation": "Technical severity is a useful input but does not alone determine business risk or remediation priority.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A business unit accepts a low-probability outage risk. A portfolio assessment shows the same dependency supports four critical processes. What should the risk manager do?",
+      "options": [
+        "Reassess shared exposure and aggregate impact against enterprise tolerance",
+        "Retain the local risk rating as the enterprise rating",
+        "Assign the risk entirely to the smallest business unit",
+        "Average all unit ratings without analyzing dependence"
+      ],
+      "answer": "Reassess shared exposure and aggregate impact against enterprise tolerance",
+      "explanation": "Shared dependencies may create concentrated and correlated exposure that local assessments understate.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk owner proposes accepting a risk above the authority delegated to their role. What is the correct next step?",
+      "options": [
+        "Escalate to the authority empowered to accept that residual risk",
+        "Record the acceptance because the business owner requested it",
+        "Have the security analyst countersign the decision",
+        "Reduce the risk rating to fit delegated limits"
+      ],
+      "answer": "Escalate to the authority empowered to accept that residual risk",
+      "explanation": "Risk acceptance must follow established authority and accurately reflect remaining exposure.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A security investment is expected to reduce annual loss by $120,000, but also adds $40,000 annual operational disruption costs and $100,000 annual licensing. What is the estimated net annual benefit?",
+      "options": [
+        "Negative $20,000",
+        "Positive $20,000",
+        "Positive $80,000",
+        "Positive $120,000"
+      ],
+      "answer": "Negative $20,000",
+      "explanation": "Subtract both licensing and operational impact from avoided losses: 120,000 minus 40,000 minus 100,000 equals negative 20,000. Other requirements may still justify the control.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A supplier presents a certification report whose scope excludes the service processing the organization's data. What is the best risk assessment response?",
+      "options": [
+        "Obtain relevant scope-specific assurance and evaluate remaining gaps",
+        "Accept the report as evidence for all supplier services",
+        "Reject the supplier solely because it has more than one service",
+        "Ignore independent assurance and rely on a sales presentation"
+      ],
+      "answer": "Obtain relevant scope-specific assurance and evaluate remaining gaps",
+      "explanation": "Assurance must cover the actual service, control responsibilities and period relevant to the customer's risk.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk assessment uses a single numerical loss estimate despite large uncertainty in demand and recovery time. Which improvement most strengthens decision quality?",
+      "options": [
+        "Use plausible ranges and sensitivity or scenario analysis to identify assumptions driving the outcome",
+        "Increase the number of decimal places in the estimate",
+        "Replace all uncertain estimates with the worst conceivable loss",
+        "Use the average of unrelated risk ratings"
+      ],
+      "answer": "Use plausible ranges and sensitivity or scenario analysis to identify assumptions driving the outcome",
+      "explanation": "Quantifying uncertainty and sensitivity makes limitations visible and supports proportionate treatment decisions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk is mitigated through a control that has never been tested under realistic conditions. How should residual risk be reported?",
+      "options": [
+        "Distinguish assumed from evidenced effectiveness and plan validation before relying on the estimated reduction",
+        "Rate residual risk as zero because the control has been installed",
+        "Report only inherent risk and ignore potential mitigation",
+        "Declare the control ineffective without assessing it"
+      ],
+      "answer": "Distinguish assumed from evidenced effectiveness and plan validation before relying on the estimated reduction",
+      "explanation": "Risk estimates should reflect uncertainty in control effectiveness, with evidence gathered to justify reductions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "An enterprise has two high-risk suppliers with a common fourth-party hosting service. What is the most useful next analysis?",
+      "options": [
+        "Map the common dependency and evaluate concentration and correlated disruption exposure",
+        "Assess the two direct suppliers as fully independent",
+        "Require separate procurement contacts for the suppliers",
+        "Treat the fourth party as outside the enterprise's risk scope"
+      ],
+      "answer": "Map the common dependency and evaluate concentration and correlated disruption exposure",
+      "explanation": "Fourth-party dependencies may create common-mode risks across nominally distinct providers.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk assessment finds that a proposed process is prohibited by an applicable legal requirement. What treatment is appropriate?",
+      "options": [
+        "Avoid or redesign the prohibited activity rather than accept noncompliance as ordinary discretionary risk",
+        "Accept the risk if expected penalties are lower than expected revenue",
+        "Transfer all legal responsibility through an insurance policy",
+        "Reduce the impact score because the activity is profitable"
+      ],
+      "answer": "Avoid or redesign the prohibited activity rather than accept noncompliance as ordinary discretionary risk",
+      "explanation": "Risk appetite does not override binding legal obligations. A lawful alternative or appropriate legal resolution is required.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "An organization plans to replace a legacy control with a more efficient alternative. Which evidence should be required before removing the original control?",
+      "options": [
+        "Evidence that the replacement satisfies the required control objective and that transition risk is acceptable",
+        "A vendor claim that the replacement uses newer technology",
+        "Proof that the replacement costs less than the existing control",
+        "An approval from the implementation team alone"
+      ],
+      "answer": "Evidence that the replacement satisfies the required control objective and that transition risk is acceptable",
+      "explanation": "Control equivalence and safe transition must be established against the security objective and relevant requirements.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk register lists threats and impact ratings but does not identify affected assets or business processes. What should the manager improve?",
+      "options": [
+        "Link risks to assets, business objectives, vulnerabilities, owners and relevant controls",
+        "Add more threat categories without asset context",
+        "Replace impact ratings with a count of risk entries",
+        "Rank entries by the date they were created"
+      ],
+      "answer": "Link risks to assets, business objectives, vulnerabilities, owners and relevant controls",
+      "explanation": "Risk context is needed to assess consequence, ownership, dependencies and effective treatments.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A control owner argues that an existing annual test proves a control remains effective despite a recent major system change. What is the best response?",
+      "options": [
+        "Assess whether the change invalidates prior evidence and retest affected control behavior",
+        "Accept the prior test until its scheduled expiration",
+        "Treat every unchanged control as failed",
+        "Change the test date in the risk register"
+      ],
+      "answer": "Assess whether the change invalidates prior evidence and retest affected control behavior",
+      "explanation": "Evidence must be relevant to the actual configuration and conditions; material changes may require reassessment.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A company transfers some breach-response costs to an insurance provider. Which risk-related activity remains necessary?",
+      "options": [
+        "Assess coverage exclusions, limits, residual impacts and response obligations",
+        "Remove breach risk from the register entirely",
+        "Stop investing in preventive controls",
+        "Assign all incident decisions to the insurer"
+      ],
+      "answer": "Assess coverage exclusions, limits, residual impacts and response obligations",
+      "explanation": "Insurance transfers only specified consequences, leaving other exposures and operational responsibilities with the organization.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "The risk committee prioritizes every issue labeled critical regardless of whether it affects a critical asset. What should management propose?",
+      "options": [
+        "A consistent risk model combining credible likelihood, business consequences, context and applicable obligations",
+        "A policy to downgrade every technical critical rating",
+        "A model based only on asset acquisition cost",
+        "A first-come-first-served treatment queue"
+      ],
+      "answer": "A consistent risk model combining credible likelihood, business consequences, context and applicable obligations",
+      "explanation": "Prioritization should translate technical findings into contextual business risk without discarding relevant severity information.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A data processing service could be disrupted by a rare event with consequences exceeding organizational survival capacity. Which decision measure should complement expected annual loss?",
+      "options": [
+        "Tail-risk and maximum credible impact relative to tolerance and resilience requirements",
+        "Only the median annual loss",
+        "Average historical ticket volume",
+        "The number of controls associated with the service"
+      ],
+      "answer": "Tail-risk and maximum credible impact relative to tolerance and resilience requirements",
+      "explanation": "Expected loss may obscure catastrophic exposure; resilience and tolerance must consider severe plausible outcomes.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A business owner proposes reducing risk by outsourcing a process, but the supplier requires broad access to internal data. What should be assessed?",
+      "options": [
+        "The resulting residual and newly introduced risks, including supplier access and contractual controls",
+        "Only the operational savings from outsourcing",
+        "Whether the supplier's office is closer to headquarters",
+        "The original risk score without changes in the threat model"
+      ],
+      "answer": "The resulting residual and newly introduced risks, including supplier access and contractual controls",
+      "explanation": "Treatments may introduce new risks; the decision should compare overall exposure before and after the change.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A control assessment reveals that 20 of 100 privileged accounts lack the required review. What should be reported?",
+      "options": [
+        "The 20% coverage gap with affected access, risk significance and remediation ownership",
+        "An 80% reduction in privileged-access risk",
+        "A 20% likelihood of compromise",
+        "A fully effective control because most accounts were reviewed"
+      ],
+      "answer": "The 20% coverage gap with affected access, risk significance and remediation ownership",
+      "explanation": "Coverage is measurable, but cannot be directly equated to risk reduction or probability of compromise.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A risk owner requests closure of an accepted risk because the exception period ended. The underlying vulnerability remains. What is the appropriate response?",
+      "options": [
+        "Reassess current exposure and renew or change the treatment through authorized decision-making",
+        "Close the risk automatically when the date expires",
+        "Extend the exception indefinitely without review",
+        "Transfer the risk to the technical team and remove the owner"
+      ],
+      "answer": "Reassess current exposure and renew or change the treatment through authorized decision-making",
+      "explanation": "Expiration is a review trigger, not evidence that the underlying risk has been resolved.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Risk Management",
+      "question": "A threat intelligence report identifies increased targeting of the organization's sector. Which risk-management action is most appropriate?",
+      "options": [
+        "Assess relevance to organizational assets and controls and update likelihood assumptions and treatment priorities",
+        "Assign the highest likelihood to every recorded risk",
+        "Buy every tool mentioned in the report",
+        "Replace the existing risk assessment with the intelligence feed alone"
+      ],
+      "answer": "Assess relevance to organizational assets and controls and update likelihood assumptions and treatment priorities",
+      "explanation": "Threat intelligence informs risk estimates when relevant to exposure and existing controls.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A SOC receives thousands of low-value alerts each day and misses a confirmed intrusion. Which improvement should the security manager prioritize?",
+      "options": [
+        "Tune detections against high-priority threat scenarios and validate coverage, triage capacity and escalation performance",
+        "Disable all low-severity detections without assessment",
+        "Increase the number of alerts to improve visibility",
+        "Measure analysts solely by total tickets closed"
+      ],
+      "answer": "Tune detections against high-priority threat scenarios and validate coverage, triage capacity and escalation performance",
+      "explanation": "Operations should optimize actionable detection and response, not raw alert counts, while maintaining verified coverage.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A third-party SOC identifies suspected credential theft but the customer contract gives no authority to isolate endpoints. What should the manager clarify?",
+      "options": [
+        "Preauthorized containment actions, escalation conditions and accountable decision makers",
+        "That the SOC should always isolate systems without approval",
+        "That no containment can occur until the annual contract review",
+        "That the provider owns all customer business risk"
+      ],
+      "answer": "Preauthorized containment actions, escalation conditions and accountable decision makers",
+      "explanation": "Incident authority must be defined in advance so urgent response is both timely and accountable.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "During incident response, an engineer wants to rebuild an affected server before investigators collect available evidence. The service is not safety-critical and a clean failover exists. What is the best management action?",
+      "options": [
+        "Coordinate containment, evidence preservation and continuity through the incident process before rebuilding",
+        "Rebuild immediately and discard all potentially relevant records",
+        "Keep the compromised server publicly accessible until every investigation is complete",
+        "Require the engineer to complete a root-cause report before containment"
+      ],
+      "answer": "Coordinate containment, evidence preservation and continuity through the incident process before rebuilding",
+      "explanation": "Incident decisions should balance evidence and continuity; isolated preservation plus failover can avoid unnecessary evidence destruction.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A SOC outsources threat intelligence collection but has no process to determine whether reported indicators apply to its environment. What should management establish?",
+      "options": [
+        "Relevance assessment, intelligence requirements, enrichment and actionable feedback linked to monitored assets",
+        "Automatic blocking of every indicator from every feed",
+        "A metric counting all downloaded threat reports",
+        "A rule that external intelligence replaces internal telemetry"
+      ],
+      "answer": "Relevance assessment, intelligence requirements, enrichment and actionable feedback linked to monitored assets",
+      "explanation": "Intelligence is useful when contextualized and translated into defensible detection or response actions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A major incident is contained, but the organization has no evidence that the original entry path was eliminated. What should the incident manager require before normal recovery?",
+      "options": [
+        "Validate eradication and remediation, verify recovery conditions and monitor for recurrence",
+        "Restore systems based only on the absence of new alerts",
+        "Close the case because containment succeeded",
+        "Delete the timeline to avoid reprocessing old events"
+      ],
+      "answer": "Validate eradication and remediation, verify recovery conditions and monitor for recurrence",
+      "explanation": "Containment limits immediate impact; eradication and recovery validation establish conditions for safer restoration.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "An organization introduces an automated incident-response rule that disables accounts on a single anomaly. Legitimate administrators are repeatedly locked out. What should management revise?",
+      "options": [
+        "Calibrate triggers, approval thresholds and safeguards according to response risk and evidence",
+        "Remove all automated response capabilities permanently",
+        "Increase the number of accounts disabled per alert",
+        "Suppress incident records involving privileged users"
+      ],
+      "answer": "Calibrate triggers, approval thresholds and safeguards according to response risk and evidence",
+      "explanation": "Automation should use proportional controls and appropriate guardrails to avoid harmful false positives.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A SOC reports declining mean time to detect because it changed the definition of incident start time. Which improvement is needed?",
+      "options": [
+        "Standardize metric definitions, data quality and comparable measurement periods",
+        "Report the new metric without noting the definition change",
+        "Measure only average time to close low-severity tickets",
+        "Stop recording incident start information"
+      ],
+      "answer": "Standardize metric definitions, data quality and comparable measurement periods",
+      "explanation": "Consistent definitions and trustworthy timestamps are necessary to compare operational performance.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A supplier informs the organization that an incident may affect customer data, but the exact records are unknown. Which management response is best?",
+      "options": [
+        "Activate incident and privacy assessment, preserve evidence and coordinate timely decisions under applicable obligations",
+        "Wait for the supplier to provide a complete final report before beginning assessment",
+        "Publish all unverified claims immediately",
+        "Classify the event as harmless because data loss is unconfirmed"
+      ],
+      "answer": "Activate incident and privacy assessment, preserve evidence and coordinate timely decisions under applicable obligations",
+      "explanation": "Early assessment and coordination are required even while uncertainty remains; notifications depend on applicable thresholds and deadlines.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A SOC lacks visibility into a newly adopted cloud service. Which action best addresses the operational gap?",
+      "options": [
+        "Identify relevant events and access paths, integrate appropriate telemetry, and test detections and escalation",
+        "Install the existing endpoint agent on unrelated servers",
+        "Rely exclusively on the provider's certification report",
+        "Add a dashboard displaying the number of cloud accounts"
+      ],
+      "answer": "Identify relevant events and access paths, integrate appropriate telemetry, and test detections and escalation",
+      "explanation": "Monitoring coverage must be tied to actual assets, threat scenarios and response capabilities.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A security analyst has access to modify both detection rules and the audit records tracking their changes. Which management improvement reduces the control weakness?",
+      "options": [
+        "Separate change approval and protect attributable audit records from unauthorized modification",
+        "Require the analyst to use a more complex password",
+        "Schedule rule changes during the least busy shift",
+        "Remove logging for routine rule modifications"
+      ],
+      "answer": "Separate change approval and protect attributable audit records from unauthorized modification",
+      "explanation": "Separation of duties and tamper-resistant evidence preserve accountability for security-sensitive changes.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "An incident review identifies repeated delays because staff cannot determine who owns affected systems. Which systemic improvement is most valuable?",
+      "options": [
+        "Maintain reliable asset ownership records and incorporate them into triage and escalation workflows",
+        "Increase the length of every incident meeting",
+        "Require the SOC to own all business systems",
+        "Rename the incident severity categories"
+      ],
+      "answer": "Maintain reliable asset ownership records and incorporate them into triage and escalation workflows",
+      "explanation": "Ownership information enables coordinated decisions and remediation, reducing repeated escalation delays.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A threat hunting team identifies suspicious behavior with no known malicious indicator match. What should the SOC manager support?",
+      "options": [
+        "Evidence-led investigation using hypotheses, baselines and relevant correlated telemetry",
+        "Close the finding because there is no signature match",
+        "Treat all baseline deviations as confirmed attacks",
+        "Disable threat hunting until a vendor publishes a signature"
+      ],
+      "answer": "Evidence-led investigation using hypotheses, baselines and relevant correlated telemetry",
+      "explanation": "Behavioral investigation can identify previously unknown threats; deviations require contextual evaluation rather than automatic conclusions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A production incident requires immediate communication to external customers. Multiple teams are preparing conflicting statements. What should management establish?",
+      "options": [
+        "Coordinated incident communications with authorized messaging, verified facts and clear update responsibilities",
+        "Permit each technical team to publish independently",
+        "Withhold all customer communication until every detail is known",
+        "Require the SOC to decide legal disclosure obligations alone"
+      ],
+      "answer": "Coordinated incident communications with authorized messaging, verified facts and clear update responsibilities",
+      "explanation": "Incident communications need accountable coordination and reliable facts while meeting applicable obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A security incident case management system allows investigators to edit historical evidence entries without recording revisions. What should the manager prioritize?",
+      "options": [
+        "Protect original evidence and implement attributable, auditable change history and retention",
+        "Allow unrestricted editing to improve investigation flexibility",
+        "Delete the original record when a revised entry is submitted",
+        "Export only the final incident summary"
+      ],
+      "answer": "Protect original evidence and implement attributable, auditable change history and retention",
+      "explanation": "Evidence integrity and traceability support reliable investigations, accountability and possible legal use.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A SOC has a documented response playbook but no one has exercised it with the network, legal and business teams. What assurance activity is most valuable?",
+      "options": [
+        "Conduct coordinated exercises and measure decision, communication and escalation performance",
+        "Ask each SOC analyst to read the playbook annually",
+        "Increase the number of documented playbook pages",
+        "Perform only isolated antivirus scans"
+      ],
+      "answer": "Conduct coordinated exercises and measure decision, communication and escalation performance",
+      "explanation": "Exercises test operational readiness and cross-functional coordination, revealing gaps that documentation alone cannot establish.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "An incident caused by a configuration error is remediated, but equivalent configurations exist across other services. What should the incident manager ensure?",
+      "options": [
+        "Root-cause analysis and systemic corrective actions covering similarly exposed services",
+        "Close the incident after restoring the first affected service",
+        "Treat every equivalent service as compromised without evidence",
+        "Remove the configuration standard from change management"
+      ],
+      "answer": "Root-cause analysis and systemic corrective actions covering similarly exposed services",
+      "explanation": "Lessons learned should address the recurring control failure across the organization, not just the initial symptom.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "An endpoint detection service is unavailable during a critical incident. What should the SOC manager do?",
+      "options": [
+        "Activate documented alternative telemetry and investigation procedures and assess the visibility gap",
+        "Declare that no investigation is possible until service returns",
+        "Disable all other monitoring to prevent inconsistent data",
+        "Assume the outage proves the incident has ended"
+      ],
+      "answer": "Activate documented alternative telemetry and investigation procedures and assess the visibility gap",
+      "explanation": "Operational resilience requires alternate evidence and response methods, with limitations clearly recorded.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security Operations",
+      "question": "A security operations provider proposes measuring success by the percentage of alerts automatically closed. What alternative measure is more meaningful?",
+      "options": [
+        "Combine verified detection coverage, response effectiveness, false-negative review and business impact measures",
+        "Maximize automatic closure without evaluating outcomes",
+        "Measure only the volume of automated actions",
+        "Set every alert severity to low to improve closure rates"
+      ],
+      "answer": "Combine verified detection coverage, response effectiveness, false-negative review and business impact measures",
+      "explanation": "Operations metrics should reflect actual protection and response quality, not simply process throughput.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A recovery plan restores servers in technical dependency order but does not consider which business processes must resume first. What should management use to establish priorities?",
+      "options": [
+        "Business impact analysis with process dependencies, recovery objectives and accountable owners",
+        "Server acquisition cost and hardware age alone",
+        "Alphabetical application names",
+        "The order in which IT teams submitted recovery requests"
+      ],
+      "answer": "Business impact analysis with process dependencies, recovery objectives and accountable owners",
+      "explanation": "Recovery priorities follow business impact and dependency requirements, informed by technical feasibility.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A process has a maximum tolerable outage of eight hours. Its technology team sets an RTO of ten hours. What should the security manager do?",
+      "options": [
+        "Reconcile recovery capability and business tolerance, then address the gap through investment or authorized business redesign",
+        "Approve the RTO because the technology team owns restoration",
+        "Increase the tolerable outage in documentation without consulting the process owner",
+        "Set RPO to ten hours to match the RTO"
+      ],
+      "answer": "Reconcile recovery capability and business tolerance, then address the gap through investment or authorized business redesign",
+      "explanation": "Recovery objectives must support business tolerance. A ten-hour recovery objective cannot satisfy an eight-hour maximum interruption.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A disaster recovery test restores a database in two hours from a backup taken six hours before the failure. Required RTO is four hours and RPO is one hour. Which conclusion is correct?",
+      "options": [
+        "RTO met, RPO missed",
+        "Both objectives met",
+        "RTO missed, RPO met",
+        "Both objectives missed"
+      ],
+      "answer": "RTO met, RPO missed",
+      "explanation": "Restoration took two hours, within four. The data recovery point is six hours old, exceeding the allowable one-hour data loss.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A business continuity plan assumes employees can access the corporate identity service during a regional outage. The recovery site depends on the same unavailable service. What should be addressed?",
+      "options": [
+        "The shared identity dependency and independently tested recovery access",
+        "The number of seats available at the recovery site only",
+        "The frequency of employee password changes",
+        "The formatting of the continuity plan"
+      ],
+      "answer": "The shared identity dependency and independently tested recovery access",
+      "explanation": "Recovery capability must account for common dependencies and avoid circular or unavailable authorization paths.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A supplier promises four-hour restoration, while the organization's end-to-end business service requires recovery in two hours. What should management do?",
+      "options": [
+        "Assess the dependency gap and negotiate, redesign or introduce alternatives to meet business requirements",
+        "Accept the supplier's SLA as the organization's RTO automatically",
+        "Remove the supplier from the continuity dependency register",
+        "Change the business RTO without stakeholder approval"
+      ],
+      "answer": "Assess the dependency gap and negotiate, redesign or introduce alternatives to meet business requirements",
+      "explanation": "Supplier objectives must support end-to-end business recovery; a contractual promise may be insufficient.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A ransomware exercise reveals that backup administrators use the same privileged identity system as production. Which improvement is most significant?",
+      "options": [
+        "Provide independently protected recovery copies and access controls with tested restoration",
+        "Increase backup frequency while retaining the shared privileged identity",
+        "Store additional backup logs in the production system",
+        "Run more backup jobs without restoration tests"
+      ],
+      "answer": "Provide independently protected recovery copies and access controls with tested restoration",
+      "explanation": "Resilient recovery must survive compromise of production administration; independent protection and testing are essential.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "The continuity plan identifies primary response leaders but lacks alternates if those individuals are unavailable. What should management add?",
+      "options": [
+        "Succession, delegated authority, contact procedures and tested handover arrangements",
+        "More detailed biographies of the primary leaders",
+        "A rule delaying activation until the primary leaders return",
+        "A list of technical staff without defined responsibilities"
+      ],
+      "answer": "Succession, delegated authority, contact procedures and tested handover arrangements",
+      "explanation": "Continuity depends on executable authority and responsibilities even when key personnel are unavailable.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A tabletop exercise passes, but recovery personnel have never restored a complete service from backups. What should management conclude?",
+      "options": [
+        "The exercise validates coordination only; technical recovery capability still needs a realistic restoration test",
+        "The recovery objectives are verified because the tabletop succeeded",
+        "The backup vendor's support contract substitutes for restoration testing",
+        "Technical testing is unnecessary if the plan is reviewed annually"
+      ],
+      "answer": "The exercise validates coordination only; technical recovery capability still needs a realistic restoration test",
+      "explanation": "Different exercises provide different evidence. Demonstrating actual restoration is necessary to verify technical objectives.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A continuity plan restores the application but omits payment processing and external settlement dependencies. What should the next test verify?",
+      "options": [
+        "End-to-end business transactions and dependent service recovery under realistic conditions",
+        "Only the application server's startup time",
+        "The number of backup files restored",
+        "The recovery team's ability to log into the dashboard"
+      ],
+      "answer": "End-to-end business transactions and dependent service recovery under realistic conditions",
+      "explanation": "Business continuity is achieved when required processes operate, not merely when individual systems start.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A recovery procedure requires emergency access to sensitive information. Which design balances resilience and accountability?",
+      "options": [
+        "Predefined, restricted and audited emergency access with controlled activation and review",
+        "Permanent unrestricted administrator access for every responder",
+        "Removal of logging during emergencies",
+        "Reliance on an unavailable ordinary approval route for every emergency action"
+      ],
+      "answer": "Predefined, restricted and audited emergency access with controlled activation and review",
+      "explanation": "Emergency controls should preserve usable access while constraining and recording privileged actions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A business moves a critical service to another facility after its last continuity test. What should the manager do?",
+      "options": [
+        "Reevaluate changed dependencies and assumptions and retest affected recovery capabilities",
+        "Keep the old test result as definitive until the annual schedule",
+        "Repeat only the documentation review without checking the new facility",
+        "Retire the continuity plan because the facility has changed"
+      ],
+      "answer": "Reevaluate changed dependencies and assumptions and retest affected recovery capabilities",
+      "explanation": "Material changes can invalidate prior recovery evidence and require targeted reassessment.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Contingency Management",
+      "question": "A crisis communication plan assumes corporate email will remain available. An outage disables email and collaboration services. Which preparedness measure is most appropriate?",
+      "options": [
+        "Prearrange secure alternative communication channels and test contact and activation procedures",
+        "Print only the list of email addresses",
+        "Require employees to obtain instructions from unverified public messages",
+        "Wait until corporate email returns before activating crisis response"
+      ],
+      "answer": "Prearrange secure alternative communication channels and test contact and activation procedures",
+      "explanation": "Contingency communications need independently available, trusted channels and practiced responsibilities.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A forensic investigation requires review of employee communications that may be subject to privacy and labor obligations. What should the security manager do before expanding collection?",
+      "options": [
+        "Coordinate with authorized legal and privacy stakeholders, define necessary scope and preserve evidence under applicable rules",
+        "Collect all employee communications because a security event occurred",
+        "Ask investigators to delete anything unrelated after unrestricted collection",
+        "Rely solely on the investigators' technical ability to access the data"
+      ],
+      "answer": "Coordinate with authorized legal and privacy stakeholders, define necessary scope and preserve evidence under applicable rules",
+      "explanation": "Investigation authority, necessity, proportionality and evidence handling must be established under applicable law and policy.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "An organization receives a deletion request for records subject to an active legal preservation obligation. What is the most appropriate response?",
+      "options": [
+        "Verify the preservation requirement and coordinate a lawful, documented disposition decision",
+        "Delete all records immediately because the individual requested it",
+        "Retain every unrelated record indefinitely",
+        "Transfer the decision to the storage administrator alone"
+      ],
+      "answer": "Verify the preservation requirement and coordinate a lawful, documented disposition decision",
+      "explanation": "Conflicting obligations must be resolved by the proper authorities; preservation scope should be documented and limited to what is required.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A vendor contract claims the provider is responsible for all compliance associated with a hosted application. What should management clarify?",
+      "options": [
+        "Actual legal and contractual responsibilities, shared controls and evidence obligations",
+        "That the organization can stop monitoring its own regulatory obligations",
+        "That the vendor's marketing statement overrides applicable law",
+        "That all user access decisions should be made by the provider"
+      ],
+      "answer": "Actual legal and contractual responsibilities, shared controls and evidence obligations",
+      "explanation": "Outsourcing does not automatically transfer accountability or legal duties; responsibilities must reflect applicable requirements.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A security officer discovers a material compliance failure just before an external audit and is asked to conceal it until remediation is complete. What should the officer do?",
+      "options": [
+        "Follow ethical and authorized reporting processes, accurately document the failure and remediation status",
+        "Omit the failure because it may soon be corrected",
+        "Change the control's historical test results",
+        "Disclose confidential details publicly without following authorized channels"
+      ],
+      "answer": "Follow ethical and authorized reporting processes, accurately document the failure and remediation status",
+      "explanation": "Ethical conduct and accurate assurance evidence prohibit concealment; reporting should follow lawful and authorized channels.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A company operates in multiple jurisdictions with different data handling requirements. What should its security manager establish?",
+      "options": [
+        "A maintained obligations register and context-specific control mapping with legal guidance and ownership",
+        "A single policy based only on the least restrictive jurisdiction",
+        "A rule that the headquarters' jurisdiction always controls all processing",
+        "A separate set of undocumented exceptions for every country"
+      ],
+      "answer": "A maintained obligations register and context-specific control mapping with legal guidance and ownership",
+      "explanation": "Applicable obligations depend on jurisdiction and processing context; control mapping and ownership support consistent compliance.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A security assessor is asked to attest to controls they designed and operate without independent evaluation. What is the principal concern?",
+      "options": [
+        "Impaired objectivity and insufficient independent assurance for the intended attestation",
+        "The assessor's lack of knowledge of the controls",
+        "The cost of documenting their own work",
+        "The absence of a separate vendor contract"
+      ],
+      "answer": "Impaired objectivity and insufficient independent assurance for the intended attestation",
+      "explanation": "Assurance requirements may require independent assessment; self-review creates an objectivity risk even when technical expertise is strong.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A contractor reports a possible vulnerability in good faith through the approved disclosure channel. What should the security manager ensure?",
+      "options": [
+        "Authorized triage, protected handling, appropriate communication and responsible remediation",
+        "Immediate public disclosure of the contractor's identity",
+        "Rejection because the contractor is not an employee",
+        "Automatic legal action without evaluating scope or authorization"
+      ],
+      "answer": "Authorized triage, protected handling, appropriate communication and responsible remediation",
+      "explanation": "Responsible disclosure processes should evaluate reports fairly and coordinate remediation while protecting appropriate confidentiality.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A regulator requests evidence of access reviews for a defined period. The organization has current screenshots but no historical records. What should management do?",
+      "options": [
+        "Provide accurate available evidence, disclose limitations and plan improvement to evidence retention",
+        "Recreate historical approvals with backdated signatures",
+        "Claim current screenshots prove all prior reviews occurred",
+        "Remove the affected systems from the audit scope without authorization"
+      ],
+      "answer": "Provide accurate available evidence, disclose limitations and plan improvement to evidence retention",
+      "explanation": "Assurance evidence must be truthful and relevant to the period assessed; missing historical records cannot be fabricated.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A marketing team proposes sharing customer data with a new analytics partner for a purpose not previously assessed. What is the appropriate security-management action?",
+      "options": [
+        "Coordinate assessment of the new purpose, applicable authority, contractual safeguards and minimization before sharing",
+        "Approve because the partner has an information security certification",
+        "Permit the transfer after encrypting it without evaluating purpose",
+        "Treat existing customer consent as automatically covering every future use"
+      ],
+      "answer": "Coordinate assessment of the new purpose, applicable authority, contractual safeguards and minimization before sharing",
+      "explanation": "Security measures alone do not establish lawful or appropriate processing; assess purpose and relevant obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "An internal investigation includes digital evidence that may be used in proceedings. What should the manager require?",
+      "options": [
+        "Document evidence provenance, custody transfers, integrity checks and authorized access",
+        "Allow investigators to alter original evidence for easier analysis",
+        "Store evidence in a shared location accessible to all staff",
+        "Retain only screenshots of the final conclusions"
+      ],
+      "answer": "Document evidence provenance, custody transfers, integrity checks and authorized access",
+      "explanation": "Chain of custody and integrity controls support authenticity and traceability of evidence.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "An executive asks the security team to monitor a competitor's private systems to learn its security weaknesses. What is the correct response?",
+      "options": [
+        "Decline unauthorized activity and propose lawful competitive intelligence or authorized assessments",
+        "Approve the activity if it is technically possible",
+        "Delegate it to a third party to avoid internal accountability",
+        "Proceed if the competitor has no public vulnerability disclosure policy"
+      ],
+      "answer": "Decline unauthorized activity and propose lawful competitive intelligence or authorized assessments",
+      "explanation": "Security professionals must respect authorization, law and ethical boundaries regardless of business pressure.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A compliance dashboard maps one control to several standards. An auditor finds that its implementation covers only part of one standard's requirement. What should management do?",
+      "options": [
+        "Evaluate the control against each distinct requirement and document gaps or supplementary controls",
+        "Mark all mapped requirements satisfied because one control exists",
+        "Remove the stricter requirement from the mapping",
+        "Use the same evidence for every mapped requirement without assessing applicability"
+      ],
+      "answer": "Evaluate the control against each distinct requirement and document gaps or supplementary controls",
+      "explanation": "Control crosswalks assist efficiency but do not prove complete satisfaction of different obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A service provider's annual assurance report covers a period ending six months ago. A material incident occurred afterward. What is the best response?",
+      "options": [
+        "Seek relevant subsequent-event information and reassess the current assurance gap",
+        "Treat the report as proof that the later incident had no impact",
+        "Ignore the incident because the audit period ended",
+        "Reject all historical evidence regardless of relevance"
+      ],
+      "answer": "Seek relevant subsequent-event information and reassess the current assurance gap",
+      "explanation": "Assurance is period- and scope-specific; later material events require updated evidence and risk assessment.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Law, Ethics, and Security Compliance Management",
+      "question": "A security professional discovers a conflict between their personal financial interests and a supplier selection decision. What should they do?",
+      "options": [
+        "Disclose the conflict through the applicable process and recuse or manage it under authorized governance",
+        "Participate without disclosure if they believe they can remain objective",
+        "Ask the supplier to keep the relationship confidential",
+        "Select the supplier before reporting the conflict"
+      ],
+      "answer": "Disclose the conflict through the applicable process and recuse or manage it under authorized governance",
+      "explanation": "Transparency and appropriate conflict management preserve integrity and impartiality of professional decisions.",
+      "references": [
+        "https://www.isc2.org/certifications/issmp/issmp-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    }
+  ]
+}
