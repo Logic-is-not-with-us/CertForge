@@ -1,0 +1,1622 @@
+{
+  "batch": "V26B",
+  "track": "cgrc",
+  "official": {
+    "questions": 125,
+    "minutes": 180,
+    "weights": {
+      "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+      "Scope of the System": 10,
+      "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+      "Implementation of Security and Privacy Controls": 17,
+      "Assessment/Audit of Security and Privacy Controls": 16,
+      "System Compliance": 14,
+      "Compliance Maintenance": 13
+    },
+    "url": "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+    "effective": "2024-06-15"
+  },
+  "authorship": "Original AI-assisted practice drafts using public examination objectives and NIST RMF concepts; not copied from a question bank. Not independently reviewed.",
+  "items": [
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "An organization using the NIST RMF has established a risk executive function, but individual system owners use unrelated risk tolerance criteria. Which corrective action should be taken at the organization level?",
+      "options": [
+        "Establish consistent risk-management strategy and decision thresholds, then communicate them to system owners",
+        "Assign the risk executive responsibility for implementing every system control",
+        "Permit each system owner to set thresholds based solely on available funds",
+        "Require an identical control implementation on every system regardless of impact"
+      ],
+      "answer": "Establish consistent risk-management strategy and decision thresholds, then communicate them to system owners",
+      "explanation": "Organization-level risk strategy provides consistency and escalation criteria while system-level decisions remain contextual and accountable.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A contractor operates a federal system under an agreement that specifies security controls. A newly applicable requirement conflicts with one of the agreed practices. What should the GRC lead do first?",
+      "options": [
+        "Determine applicability with legal and contracting stakeholders and evaluate the affected requirements and controls",
+        "Treat the contract as overriding subsequent applicable law",
+        "Apply every new requirement without determining its scope",
+        "Wait for the next authorization expiration before reviewing the conflict"
+      ],
+      "answer": "Determine applicability with legal and contracting stakeholders and evaluate the affected requirements and controls",
+      "explanation": "Compliance governance must identify applicable obligations and reconcile them through authorized processes before deciding implementation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A privacy program assesses only unauthorized disclosures. A proposed analytics system uses authorized access to infer sensitive characteristics for a new purpose. What gap should the program address?",
+      "options": [
+        "Privacy risks arising from data processing and its effects on individuals, even when security controls operate correctly",
+        "Only the strength of network encryption",
+        "Only whether analysts have valid credentials",
+        "Whether the new analysis increases storage costs"
+      ],
+      "answer": "Privacy risks arising from data processing and its effects on individuals, even when security controls operate correctly",
+      "explanation": "Privacy risk is not limited to breaches; authorized processing can create adverse consequences for individuals.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A system owner and a common-control provider disagree about who tests an inherited identity control. What should be established?",
+      "options": [
+        "Documented allocation of responsibilities, evidence obligations and escalation paths for inherited and system-specific portions",
+        "A rule that inheritance removes every system-owner responsibility",
+        "Separate uncoordinated tests with no evidence exchange",
+        "Automatic acceptance of the provider's controls without assessment"
+      ],
+      "answer": "Documented allocation of responsibilities, evidence obligations and escalation paths for inherited and system-specific portions",
+      "explanation": "Common-control inheritance requires clear boundaries and evidence; the system owner still accounts for applicability and residual system risk.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "An organization selects a control framework because a peer company uses it. Its own contracts impose additional assurance requirements not covered by that framework. What should the governance team do?",
+      "options": [
+        "Map applicable obligations, determine framework coverage and supplement remaining requirements",
+        "Replace the framework with the peer company's complete policy set",
+        "Treat the selected framework as overriding contractual obligations",
+        "Remove uncovered contractual requirements from compliance reports"
+      ],
+      "answer": "Map applicable obligations, determine framework coverage and supplement remaining requirements",
+      "explanation": "A framework supports control organization but does not eliminate requirements outside its coverage. Document and address gaps.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A governance committee has approved a risk appetite statement, but no defined process for approving risks above tolerance. Which program improvement is most important?",
+      "options": [
+        "Define escalation, decision authorities, risk treatment documentation and monitoring requirements",
+        "Reduce all risk scores to remain within appetite",
+        "Transfer risk acceptance to every individual control implementer",
+        "Require the assessment team to accept risks it identifies"
+      ],
+      "answer": "Define escalation, decision authorities, risk treatment documentation and monitoring requirements",
+      "explanation": "Risk governance translates strategic appetite into accountable decisions, thresholds and follow-up.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A service's information owner determines that its records require restricted handling, but the system owner believes the controls would be too costly. Who should resolve the conflict?",
+      "options": [
+        "The appropriate authorized governance process informed by information requirements, risk analysis and feasible treatments",
+        "The system administrator who can implement the cheapest control",
+        "The application supplier without involvement of the information owner",
+        "The assessor by changing the recorded information category"
+      ],
+      "answer": "The appropriate authorized governance process informed by information requirements, risk analysis and feasible treatments",
+      "explanation": "Control decisions require alignment with information requirements and authorized risk decisions rather than unilateral technical or cost preferences.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A risk register records only possible financial penalties and excludes harms to individuals. What is the most important correction for a privacy-aware GRC program?",
+      "options": [
+        "Identify privacy-related adverse consequences and assess their likelihood and impact alongside organizational risk",
+        "Increase the estimated value of every financial penalty",
+        "Exclude privacy risks until a breach has occurred",
+        "Classify every personal record as having the same consequence"
+      ],
+      "answer": "Identify privacy-related adverse consequences and assess their likelihood and impact alongside organizational risk",
+      "explanation": "Risk management must account for relevant impacts to individuals, not merely regulatory or financial harm to the enterprise.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A system has a documented compliance policy, but no procedures or assigned control owners. Which evidence best demonstrates an operational governance program?",
+      "options": [
+        "Approved responsibility assignments, implemented procedures, control evidence and monitoring results",
+        "A signed policy alone",
+        "A list of proposed controls with no implementation status",
+        "A presentation showing that the policy exists"
+      ],
+      "answer": "Approved responsibility assignments, implemented procedures, control evidence and monitoring results",
+      "explanation": "A policy expresses intent; accountability, implementation and monitoring evidence demonstrate operation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A department claims that a system meeting a cybersecurity standard automatically satisfies all privacy laws. What should a GRC professional explain?",
+      "options": [
+        "Assess privacy obligations separately and map them to applicable controls; cybersecurity conformance alone is insufficient",
+        "Accept the claim if the standard includes confidentiality controls",
+        "Replace privacy assessment with an annual penetration test",
+        "Treat all privacy requirements as voluntary once security controls are implemented"
+      ],
+      "answer": "Assess privacy obligations separately and map them to applicable controls; cybersecurity conformance alone is insufficient",
+      "explanation": "Security and privacy objectives overlap but are not interchangeable. Determine applicability and evidence for each obligation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A risk assessment indicates a control gap in a shared service that is used by twelve authorized systems. Which governance approach is strongest?",
+      "options": [
+        "Coordinate the common-control provider and affected system owners, assess aggregate risk and inform relevant authorizing officials",
+        "Record the gap only in the shared service's ticket system",
+        "Assume prior authorizations eliminate the need to communicate the gap",
+        "Require each system to independently recreate the shared service without analysis"
+      ],
+      "answer": "Coordinate the common-control provider and affected system owners, assess aggregate risk and inform relevant authorizing officials",
+      "explanation": "A common-control deficiency can affect every inheriting system. Coordinated risk communication and treatment are necessary.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A software project reaches acceptance with no updated data flow documentation or security requirements traceability. Which lifecycle governance change is most appropriate?",
+      "options": [
+        "Integrate requirements, risk review and evidence checkpoints into the system lifecycle before acceptance",
+        "Require documentation only during decommissioning",
+        "Accept the project because it passed functional tests",
+        "Replace lifecycle evidence with a supplier's general certification"
+      ],
+      "answer": "Integrate requirements, risk review and evidence checkpoints into the system lifecycle before acceptance",
+      "explanation": "Risk management activities should be integrated throughout the lifecycle, not added after implementation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "An organization has limited compliance resources and proposes assessing every control with equal frequency regardless of changes or risk. Which approach is more defensible?",
+      "options": [
+        "Establish risk-informed assessment frequencies consistent with applicable mandatory requirements",
+        "Assess only controls that are easy to test automatically",
+        "Use the lowest frequency allowed by any one standard for every control",
+        "Allow control owners to choose frequencies without governance review"
+      ],
+      "answer": "Establish risk-informed assessment frequencies consistent with applicable mandatory requirements",
+      "explanation": "Monitoring intensity should reflect risk, volatility and binding obligations, with approved frequencies and accountability.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "A system owner wants to remove a control because no incidents have been observed. The control has never been assessed for effectiveness. What should governance require?",
+      "options": [
+        "Evaluate the control objective, exposure, effectiveness evidence and alternatives before authorizing any removal",
+        "Remove it because historical incident absence demonstrates unnecessary protection",
+        "Keep it permanently without evaluating its cost or risk",
+        "Authorize removal if it is expensive regardless of its requirement"
+      ],
+      "answer": "Evaluate the control objective, exposure, effectiveness evidence and alternatives before authorizing any removal",
+      "explanation": "An absence of detected incidents does not establish that risk is absent or that a control is unnecessary.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "An AI service provider reports strong security assurance but refuses to disclose how training-data provenance and model behavior risks are governed. What should the GRC team do?",
+      "options": [
+        "Assess the unresolved governance and privacy risks and obtain relevant assurance or restrict the proposed use",
+        "Accept the security assurance as complete evidence for all AI risks",
+        "Rely solely on the model's benchmark score",
+        "Assume all training data is lawful because the model is commercially available"
+      ],
+      "answer": "Assess the unresolved governance and privacy risks and obtain relevant assurance or restrict the proposed use",
+      "explanation": "AI governance requires relevant evidence for data provenance, intended use and model-related risk, beyond general security assurance.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+      "question": "An enterprise acquires a subsidiary whose systems use a different compliance framework. What is the best initial integration activity?",
+      "options": [
+        "Inventory applicable obligations, compare control objectives and evidence, identify gaps and establish accountable transition decisions",
+        "Immediately declare all subsidiary controls compliant with the parent framework",
+        "Discard all prior evidence and require complete redevelopment of every control",
+        "Retain both programs without a common risk-reporting process"
+      ],
+      "answer": "Inventory applicable obligations, compare control objectives and evidence, identify gaps and establish accountable transition decisions",
+      "explanation": "Cross-framework integration should retain relevant evidence while resolving obligations, gaps and governance responsibilities.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A federal system processes two information types. Type A has confidentiality Moderate, integrity Low, availability Low. Type B has confidentiality Low, integrity High, availability Moderate. Under the FIPS 199 high-water-mark approach, before contextual adjustments, what is the system security category?",
+      "options": [
+        "Confidentiality Moderate, integrity High, availability Moderate",
+        "Confidentiality High, integrity High, availability High",
+        "Confidentiality Moderate, integrity Moderate, availability Moderate",
+        "Confidentiality Low, integrity High, availability Low"
+      ],
+      "answer": "Confidentiality Moderate, integrity High, availability Moderate",
+      "explanation": "Determine the maximum potential impact separately for each security objective. The resulting category is Moderate, High, Moderate; a high overall impact baseline does not make each objective High.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "An authorization boundary includes an application and database but excludes a shared identity provider. The provider authenticates all administrative users. How should the boundary documentation treat it?",
+      "options": [
+        "Identify the external dependency, interfaces, control inheritance and applicable responsibilities",
+        "Remove all references because the provider is outside the boundary",
+        "Automatically add every system using the provider to the boundary",
+        "Classify the provider's controls as system-specific without agreement"
+      ],
+      "answer": "Identify the external dependency, interfaces, control inheritance and applicable responsibilities",
+      "explanation": "An external service can affect risk and control implementation even when outside the authorization boundary.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A system stores public documents but also processes sensitive approval records containing employee identifiers. What should categorization consider?",
+      "options": [
+        "All relevant information types and potential impacts, including aggregation and processing context",
+        "Only the public documents because they constitute most of the storage",
+        "Only the most frequently accessed information type",
+        "The data store's physical size"
+      ],
+      "answer": "All relevant information types and potential impacts, including aggregation and processing context",
+      "explanation": "Categorization must account for information processed, stored and transmitted, not just the dominant volume.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A cloud application migrates from a single region to multiple jurisdictions. Which scope artifact should be reviewed first?",
+      "options": [
+        "System boundary and data-flow documentation identifying processing locations, interfaces and responsibilities",
+        "Only the application's source-code repository name",
+        "The prior assessment report's page count",
+        "The supplier's general service brochure"
+      ],
+      "answer": "System boundary and data-flow documentation identifying processing locations, interfaces and responsibilities",
+      "explanation": "Scope and data flows establish which components, locations and obligations are relevant to risk and compliance.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A program manager proposes combining three systems into one authorization boundary to reduce paperwork. Which factor is most relevant to determining whether that is appropriate?",
+      "options": [
+        "Common mission, management control, trust relationships, component dependencies and risk implications",
+        "Whether the three system names share a prefix",
+        "Whether the systems have the same purchase date",
+        "Whether the combined documentation would use fewer pages"
+      ],
+      "answer": "Common mission, management control, trust relationships, component dependencies and risk implications",
+      "explanation": "Boundary decisions should reflect coherent management and risk responsibility, not administrative convenience alone.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "An inventory lists application servers but omits administrative workstations that can modify production configurations. What should the GRC analyst assess?",
+      "options": [
+        "Whether those workstations are inside the boundary or external dependencies and how their access is controlled",
+        "Exclude them automatically because they do not host the application",
+        "Include every employee's workstation regardless of access",
+        "Categorize the system using only server operating-system versions"
+      ],
+      "answer": "Whether those workstations are inside the boundary or external dependencies and how their access is controlled",
+      "explanation": "Privileged management paths affect system risk. Boundary and dependency decisions need explicit rationale and control coverage.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A system processes no customer records at rest but transmits them to an external service. The owner asserts that privacy requirements do not apply. What should the analyst determine?",
+      "options": [
+        "The information types, processing activities, transmission paths, purposes and applicable obligations",
+        "Only whether local disk encryption is enabled",
+        "Whether the network connection is faster than the previous service",
+        "Whether the external service uses the same database software"
+      ],
+      "answer": "The information types, processing activities, transmission paths, purposes and applicable obligations",
+      "explanation": "Processing and transmission can trigger obligations even when data is not stored locally.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "An authorization package describes a system as a web application but omits its external batch interfaces and privileged support functions. What should be corrected?",
+      "options": [
+        "Document actual functions, interfaces, information exchanges and supporting components relevant to the authorization scope",
+        "Retain the description if the public web interface is accurate",
+        "Add only interface names without responsibilities or data flows",
+        "Reduce the assessment to the login page"
+      ],
+      "answer": "Document actual functions, interfaces, information exchanges and supporting components relevant to the authorization scope",
+      "explanation": "Accurate system characterization supports control selection and assessment of relevant attack surfaces and dependencies.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A system combines several individually low-impact data sets into a consolidated analytical repository. The information owner identifies a greater consequence from disclosure of the combined data. What should be done?",
+      "options": [
+        "Reassess potential impact in the aggregation context and document the adjusted categorization rationale",
+        "Keep the original low impact because no source record changed",
+        "Categorize solely by the number of records",
+        "Assign the highest possible rating without evaluating consequence"
+      ],
+      "answer": "Reassess potential impact in the aggregation context and document the adjusted categorization rationale",
+      "explanation": "Aggregation can increase sensitivity or impact; categorization should reflect the actual system and use context.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Scope of the System",
+      "question": "A development environment connects to the production database for troubleshooting. How should system scoping address this connection?",
+      "options": [
+        "Document the cross-environment data and access path and assess applicable boundary, control and risk implications",
+        "Treat the development environment as unrelated because it is not production",
+        "Include the environment only after an incident occurs",
+        "Ignore the connection when database traffic is encrypted"
+      ],
+      "answer": "Document the cross-environment data and access path and assess applicable boundary, control and risk implications",
+      "explanation": "An interface carrying privileged access or production data is relevant to scope and control allocation regardless of its environment label.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/fips/199/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A system has a Moderate impact categorization under the organization's RMF process. The team identifies a high-value administrative interface exposed to a distinct threat. What should happen during control selection?",
+      "options": [
+        "Start with the applicable baseline and tailor or supplement controls based on documented risk and requirements",
+        "Use only Low baseline controls because the interface is a small part of the system",
+        "Adopt every High baseline control without assessing relevance",
+        "Select controls solely from the assessor's previous system"
+      ],
+      "answer": "Start with the applicable baseline and tailor or supplement controls based on documented risk and requirements",
+      "explanation": "Baselines are starting points. Tailoring and supplementation address system-specific risks and obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A baseline control assumes a capability that cannot be used safely in a legacy operational environment. Which selection action is appropriate?",
+      "options": [
+        "Document the constraint and select an alternative meeting the objective, with required approvals and residual risk assessment",
+        "Mark the control not applicable solely because implementation is difficult",
+        "Delete the requirement from the baseline without recording the change",
+        "Declare compliance based on the planned replacement alone"
+      ],
+      "answer": "Document the constraint and select an alternative meeting the objective, with required approvals and residual risk assessment",
+      "explanation": "Compensating controls require objective-based justification, approval and assessment of residual risk.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A system inherits physical access protection from a hosting facility but implements its own application authorization. How should the plan allocate controls?",
+      "options": [
+        "Identify inherited and system-specific responsibilities with evidence and interfaces for each",
+        "Treat all access controls as inherited from the facility",
+        "Assign all physical controls to the application development team",
+        "Record inheritance without identifying the providing organization"
+      ],
+      "answer": "Identify inherited and system-specific responsibilities with evidence and interfaces for each",
+      "explanation": "Control allocation must accurately reflect who implements and assesses each part.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "An organization uses a control catalog with an organization-defined parameter for access-review frequency. What should the selection team establish?",
+      "options": [
+        "A defined frequency consistent with applicable obligations and risk, documented in the selected control",
+        "An unspecified frequency to be determined by the assessor during testing",
+        "The lowest frequency chosen by any system owner",
+        "A frequency that changes automatically without approval whenever workload increases"
+      ],
+      "answer": "A defined frequency consistent with applicable obligations and risk, documented in the selected control",
+      "explanation": "Organization-defined parameters must be specified so implementation and assessment are verifiable.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "Two compliance requirements map to the same access-control family, but one requires separate approval for privileged access. What should the selection team do?",
+      "options": [
+        "Identify the additional requirement and select or tailor controls that satisfy both objectives",
+        "Assume the family-level mapping proves both requirements satisfied",
+        "Remove the stricter requirement because a mapping exists",
+        "Create duplicate controls without determining their specific requirements"
+      ],
+      "answer": "Identify the additional requirement and select or tailor controls that satisfy both objectives",
+      "explanation": "Crosswalks indicate relationships, not automatic equivalence. Select controls against actual requirements.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A system owner wants to designate an authentication control as inherited from a corporate identity provider, although the application implements its own local administrator accounts. What is the correct allocation?",
+      "options": [
+        "Treat provider-supported and local-account portions separately, including applicable system-specific controls",
+        "Inherit the whole control because the provider authenticates most users",
+        "Remove the local accounts from the authorization package",
+        "Assign all identity controls to the assessor"
+      ],
+      "answer": "Treat provider-supported and local-account portions separately, including applicable system-specific controls",
+      "explanation": "Hybrid control allocation must cover both inherited and independently implemented portions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "An approved baseline is selected for a system. The organization receives a new applicable privacy obligation affecting data retention. What action is appropriate?",
+      "options": [
+        "Evaluate the new obligation and supplement or tailor controls with documented approvals",
+        "Keep the baseline unchanged because it was already approved",
+        "Replace all security controls with privacy controls",
+        "Wait until the next scheduled audit regardless of the effective date"
+      ],
+      "answer": "Evaluate the new obligation and supplement or tailor controls with documented approvals",
+      "explanation": "Selection is not a one-time decision. New obligations can require approved updates and assessment.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A supplier offers a certificate for its data center. The customer's control requirement also depends on how customer-managed encryption keys are protected. What should the selection team do?",
+      "options": [
+        "Allocate key-management requirements to the relevant responsible party and evaluate evidence beyond the facility certificate",
+        "Inherit encryption controls from the facility certificate automatically",
+        "Assume no additional controls apply because the provider is certified",
+        "Replace key-management controls with physical access controls"
+      ],
+      "answer": "Allocate key-management requirements to the relevant responsible party and evaluate evidence beyond the facility certificate",
+      "explanation": "A certificate's scope does not establish every control objective or cover customer responsibilities.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A high-impact system requires strong availability, but an authentication dependency has no independently tested recovery route. Which tailoring action is most relevant?",
+      "options": [
+        "Select resilience and contingency requirements addressing the dependency and testable recovery conditions",
+        "Remove authentication requirements during all normal operations",
+        "Use only confidentiality-enhancing controls",
+        "Increase password length without assessing dependency availability"
+      ],
+      "answer": "Select resilience and contingency requirements addressing the dependency and testable recovery conditions",
+      "explanation": "Control selection should address all applicable security objectives, including availability and critical dependencies.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A system's business owner asks to remove an audit control because the implementation produces sensitive logs. What is the appropriate response?",
+      "options": [
+        "Evaluate privacy and security requirements and tailor log content, access and retention while preserving required accountability",
+        "Eliminate all audit evidence to reduce privacy risk",
+        "Collect more sensitive information than necessary to maximize audit detail",
+        "Declare the audit control irrelevant because it creates a privacy concern"
+      ],
+      "answer": "Evaluate privacy and security requirements and tailor log content, access and retention while preserving required accountability",
+      "explanation": "Tailoring should reconcile objectives through data minimization and protected audit evidence rather than dropping requirements automatically.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A system plans to use a common incident-response capability. Which documentation is most important before approving control inheritance?",
+      "options": [
+        "Provider commitment, covered services, evidence availability, notification interfaces and system-specific responsibilities",
+        "Only the provider's name and contact phone number",
+        "An assumption that all incidents will be handled centrally",
+        "A statement that the system owner has no response obligations"
+      ],
+      "answer": "Provider commitment, covered services, evidence availability, notification interfaces and system-specific responsibilities",
+      "explanation": "Inheritance requires a defined service scope and responsibility boundaries that allow the system to meet its own obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A control enhancement is recommended after a threat assessment, but the program cannot fund it in the current release. What should the selection record contain?",
+      "options": [
+        "The selected treatment, rationale, planned implementation, interim measures and authorized risk disposition",
+        "Only the control enhancement name",
+        "A statement that planned funding establishes full implementation",
+        "A removal of the threat assessment from the package"
+      ],
+      "answer": "The selected treatment, rationale, planned implementation, interim measures and authorized risk disposition",
+      "explanation": "Planned controls and residual exposure need traceable decisions and remediation commitments.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "An assessor discovers a control was tailored out for a previous configuration that no longer applies. Which action is appropriate?",
+      "options": [
+        "Reevaluate the tailoring rationale against the current configuration and reinstate or replace the control if required",
+        "Retain the prior exception indefinitely because it was approved",
+        "Mark the control implemented without changing the system",
+        "Reclassify all system information as Low to retain the exception"
+      ],
+      "answer": "Reevaluate the tailoring rationale against the current configuration and reinstate or replace the control if required",
+      "explanation": "Tailoring rationales must remain valid for the actual system and relevant requirements.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+      "question": "A continuous-monitoring strategy proposes checking all control indicators annually, including frequently changing privileged access. What should the control selection team specify?",
+      "options": [
+        "Risk-informed monitoring parameters and evidence requirements consistent with mandatory frequencies",
+        "An annual frequency for every control regardless of volatility",
+        "No monitoring parameters until a deficiency occurs",
+        "Monitoring only for controls implemented by suppliers"
+      ],
+      "answer": "Risk-informed monitoring parameters and evidence requirements consistent with mandatory frequencies",
+      "explanation": "Monitoring requirements should be established in the control selection and tailoring process based on risk and applicable obligations.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A security plan states that privileged access is reviewed quarterly. The team has installed an access-reporting tool but no person is assigned to perform reviews. What implementation gap remains?",
+      "options": [
+        "The operational procedure, accountable reviewer, review evidence and exception-handling process",
+        "The presence of an automated reporting tool",
+        "The absence of a longer password requirement",
+        "The lack of an additional encryption algorithm"
+      ],
+      "answer": "The operational procedure, accountable reviewer, review evidence and exception-handling process",
+      "explanation": "A tool does not itself implement the complete control. The required review process and accountability must operate.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A selected control requires encryption of backups, and the system uses an encrypted storage service. Which implementation detail is most important to document?",
+      "options": [
+        "Which backups are protected, key-management responsibilities and configuration evidence for the actual storage path",
+        "Only the storage provider's marketing statement",
+        "Only the name of the encryption algorithm without deployment details",
+        "The number of database tables backed up"
+      ],
+      "answer": "Which backups are protected, key-management responsibilities and configuration evidence for the actual storage path",
+      "explanation": "Implementation documentation must describe how the requirement is satisfied in context and who manages relevant dependencies.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A planned access-control implementation cannot be completed before assessment. What should the system owner record?",
+      "options": [
+        "Current implementation status, remaining tasks, responsible owner, milestones, interim measures and residual risk",
+        "Mark the control fully implemented because funding exists",
+        "Omit it from the control implementation narrative",
+        "Assign the assessor responsibility for completing the implementation"
+      ],
+      "answer": "Current implementation status, remaining tasks, responsible owner, milestones, interim measures and residual risk",
+      "explanation": "Incomplete implementation must be disclosed and tracked, rather than equating planning with operation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A compensating control uses a restricted gateway instead of direct application changes. What should implementation evidence demonstrate?",
+      "options": [
+        "That actual gateway policy and deployment enforce the required objective for all relevant access paths",
+        "That the gateway vendor has a security certificate",
+        "That the gateway is installed on one nonrepresentative test system",
+        "That the compensating control costs less than application modification"
+      ],
+      "answer": "That actual gateway policy and deployment enforce the required objective for all relevant access paths",
+      "explanation": "A compensating control must satisfy the intended objective within scope; verify implementation and coverage.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A common-control provider updates its authentication service. The system inherits authentication but also has a separate fallback path. What should the implementation owner verify?",
+      "options": [
+        "Inherited control integration and locally managed fallback authorization behavior remain consistent with the selected control",
+        "Only that the provider completed its update",
+        "That the fallback can bypass the provider for every user",
+        "That the system's data classification has not changed"
+      ],
+      "answer": "Inherited control integration and locally managed fallback authorization behavior remain consistent with the selected control",
+      "explanation": "Control implementation includes the system's integration and locally managed parts, not just the provider's service.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A system implements centralized logs but excludes administrative actions in its database because they occur outside the application. What should the implementation team do?",
+      "options": [
+        "Implement coverage for required database administrative events and document collection, protection and retention",
+        "Treat the application log as complete evidence for database actions",
+        "Remove database administration from the scope because the logs are inconvenient",
+        "Increase application log verbosity without collecting relevant database events"
+      ],
+      "answer": "Implement coverage for required database administrative events and document collection, protection and retention",
+      "explanation": "Control implementation must cover required events throughout the relevant system boundary.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A security control requires timely account removal following termination. The HR system generates an email but no verification that downstream access was removed. What is missing?",
+      "options": [
+        "An implemented workflow with accountable revocation, confirmation and exception escalation",
+        "A faster email template",
+        "A longer session lifetime for former employees",
+        "A periodic report counting emails regardless of outcome"
+      ],
+      "answer": "An implemented workflow with accountable revocation, confirmation and exception escalation",
+      "explanation": "The objective is removal of access. Implementation must link triggering events to verified actions and exceptions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A system has a technical configuration baseline but changes are performed manually without recorded approvals. Which implementation action addresses the governance control?",
+      "options": [
+        "Establish the change approval, version tracking and deployment evidence process in addition to the technical baseline",
+        "Add another copy of the baseline without changing the process",
+        "Rely on staff memory for emergency changes",
+        "Disable configuration versioning to prevent conflicting records"
+      ],
+      "answer": "Establish the change approval, version tracking and deployment evidence process in addition to the technical baseline",
+      "explanation": "Configuration control includes authorized changes and traceability, not merely a baseline document.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A privacy requirement limits retention of a specific record type. The team configures deletion of primary records but not search indexes and exported reports. What should implementation cover?",
+      "options": [
+        "All relevant retained copies and authorized exceptions across the documented information lifecycle",
+        "Only the primary database table",
+        "The user interface's delete button without backend changes",
+        "The encryption settings for unrelated data types"
+      ],
+      "answer": "All relevant retained copies and authorized exceptions across the documented information lifecycle",
+      "explanation": "Retention controls must account for copies and derivatives in scope, with lawful preservation exceptions handled separately.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A project implements a control using a third-party service whose contract does not cover the system's required retention period. Which implementation action is appropriate?",
+      "options": [
+        "Resolve the service obligation or implement another compliant means, then document actual responsibility and evidence",
+        "Record the desired retention period as implemented regardless of the contract",
+        "Remove the retention requirement from the selected controls",
+        "Assume the provider follows the system owner's policy without confirmation"
+      ],
+      "answer": "Resolve the service obligation or implement another compliant means, then document actual responsibility and evidence",
+      "explanation": "Implementation must align contractual and technical capabilities with requirements; document and resolve gaps.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A deployed system uses a configuration different from the one described in its security plan. What should the control owner do?",
+      "options": [
+        "Reconcile actual implementation with the approved configuration, assess impact and update documentation through change control",
+        "Update the plan to claim the expected configuration without checking actual state",
+        "Maintain separate contradictory plans indefinitely",
+        "Wait until authorization expires before addressing the discrepancy"
+      ],
+      "answer": "Reconcile actual implementation with the approved configuration, assess impact and update documentation through change control",
+      "explanation": "Implementation documentation must reflect actual state and authorized deviations so assessment evidence is meaningful.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A control is shared by five application teams. Each team reports that the central platform performs all required actions, but the central team denies ownership of local access approvals. What should be corrected?",
+      "options": [
+        "Establish and document operational ownership for each shared and local control activity",
+        "Assign all activities to the central platform without agreement",
+        "Remove local access approvals because they are duplicated",
+        "Ask each team to independently authorize the entire platform"
+      ],
+      "answer": "Establish and document operational ownership for each shared and local control activity",
+      "explanation": "Allocation needs operationally accepted responsibilities, not unsupported assumptions about inheritance.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "An application begins processing a new sensitive information type after its selected controls were implemented. What is the most appropriate implementation response?",
+      "options": [
+        "Determine new requirements and modify affected controls and documentation through the lifecycle process",
+        "Assume the existing implementation applies because the application name did not change",
+        "Require every control to be rebuilt from scratch without analysis",
+        "Change only the public system description"
+      ],
+      "answer": "Determine new requirements and modify affected controls and documentation through the lifecycle process",
+      "explanation": "Changes to information processing can affect control requirements and need targeted implementation and evidence updates.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A patch procedure requires verification of installation and service function. The implementation reports only that deployment commands were sent. What should be added?",
+      "options": [
+        "Evidence that the approved patch is actually installed and required security and service behavior remain valid",
+        "A count of commands issued without checking outcomes",
+        "A list of machines where the patch was intended",
+        "A rule to mark deployment complete immediately after scheduling"
+      ],
+      "answer": "Evidence that the approved patch is actually installed and required security and service behavior remain valid",
+      "explanation": "Control implementation should verify actual outcomes rather than intended actions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A system uses an external identity provider for standard users and a local emergency account. The emergency account has no activation log or access review. What should be implemented?",
+      "options": [
+        "Controlled emergency activation, scoped privileges, attributable evidence and periodic review",
+        "Remove the account from documentation because it is rarely used",
+        "Exempt emergency access from all accountability",
+        "Use the same emergency password across all systems"
+      ],
+      "answer": "Controlled emergency activation, scoped privileges, attributable evidence and periodic review",
+      "explanation": "Emergency access must be usable while preserving appropriate authorization and accountability.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A security plan describes a protective control as implemented through a policy. Staff interviews reveal no implementation procedure or enforcement. What should the implementer do?",
+      "options": [
+        "Translate the policy into concrete assigned procedures or technical mechanisms and collect implementation evidence",
+        "Rely on the signed policy as proof of enforcement",
+        "Ask the assessor to change the required control objective",
+        "Document the control as inherited from management without evidence"
+      ],
+      "answer": "Translate the policy into concrete assigned procedures or technical mechanisms and collect implementation evidence",
+      "explanation": "Policies are part of implementation but may need operational and technical mechanisms to satisfy the objective.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Implementation of Security and Privacy Controls",
+      "question": "A system's control implementation narrative refers to a supplier report without identifying the affected control or period. What should be improved?",
+      "options": [
+        "Document relevant supplier evidence, applicable scope and dates, and any customer-side responsibilities",
+        "Link to the supplier's home page instead",
+        "Remove references to the supplier because it is external",
+        "Describe the supplier as fully compliant with all requirements"
+      ],
+      "answer": "Document relevant supplier evidence, applicable scope and dates, and any customer-side responsibilities",
+      "explanation": "Traceable implementation narratives establish how external services contribute to control objectives and where responsibility remains.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessor is evaluating a privileged access review control. The owner provides a signed policy and a report of current privileged accounts, but no completed reviews. Which assessment action best addresses the evidence gap?",
+      "options": [
+        "Examine review records, interview responsible personnel and test a sample of required review outcomes",
+        "Mark the control satisfied because the policy is signed",
+        "Use a vulnerability scan as the sole evidence for access review",
+        "Request the policy be signed by one more executive"
+      ],
+      "answer": "Examine review records, interview responsible personnel and test a sample of required review outcomes",
+      "explanation": "Assessment methods should establish whether the required review actually operates, not just whether a policy and inventory exist.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessment plan lists every selected control but does not identify the system boundary, test methods or evidence requirements. What should be corrected?",
+      "options": [
+        "Define assessment scope, objectives, methods, depth, coverage and evidence logistics before execution",
+        "Proceed because control identifiers alone establish sufficient scope",
+        "Allow assessors to choose unrelated methods after results are known",
+        "Remove test methods to preserve assessor flexibility"
+      ],
+      "answer": "Define assessment scope, objectives, methods, depth, coverage and evidence logistics before execution",
+      "explanation": "Assessment planning should specify relevant scope and procedures so results can be interpreted and reproduced.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A control is implemented through a common provider. The assessment team has a provider report from a prior year and knows the provider changed its infrastructure. What should it do?",
+      "options": [
+        "Determine whether the report remains applicable and obtain updated or supplementary evidence for affected portions",
+        "Reuse the old report because common controls are always accepted",
+        "Mark every inherited control failed without reviewing evidence",
+        "Reassess only unrelated customer-side controls"
+      ],
+      "answer": "Determine whether the report remains applicable and obtain updated or supplementary evidence for affected portions",
+      "explanation": "Evidence must be current and relevant; changes may require additional assessment rather than blind reuse.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessor observes that a control operates correctly for selected test accounts but not for a privileged service account. What should the assessment report show?",
+      "options": [
+        "The exception, affected scope and associated risk, even if most tested accounts passed",
+        "A fully satisfied finding because the majority passed",
+        "A pass for all service accounts because human accounts were sampled",
+        "A revised test sample excluding the failed account"
+      ],
+      "answer": "The exception, affected scope and associated risk, even if most tested accounts passed",
+      "explanation": "A failed determination or exception must be accurately reported in relation to the assessed objective and scope.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessment discovers a deficiency that the implementation team fixes before the final report. Which action provides reliable closure evidence?",
+      "options": [
+        "Reassess the corrected control and document the original finding, corrective action and verified result",
+        "Remove the finding based on the implementation team's verbal confirmation",
+        "Change the original observation date to after remediation",
+        "Report only that the fix was scheduled"
+      ],
+      "answer": "Reassess the corrected control and document the original finding, corrective action and verified result",
+      "explanation": "Reassessment establishes whether correction satisfies the objective and preserves a truthful history.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A system owner wants the assessor to approve residual risk because the assessor identified the deficiency. Which response is appropriate?",
+      "options": [
+        "The assessor reports findings and risk evidence; the appropriate authorized risk decision maker accepts or rejects residual risk",
+        "The assessor accepts the risk automatically to close the assessment",
+        "The control implementer authorizes the whole system",
+        "The finding is excluded until the assessor agrees to own the risk"
+      ],
+      "answer": "The assessor reports findings and risk evidence; the appropriate authorized risk decision maker accepts or rejects residual risk",
+      "explanation": "Assessment and authorization are distinct responsibilities. The assessor provides evidence for the decision.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A control requires annual security training for all in-scope personnel. The population is 240 people, and the team tests a sample selected solely from staff known to be compliant. What is the key weakness?",
+      "options": [
+        "Biased sample selection that cannot support the intended conclusion about the in-scope population",
+        "The sample contains personnel who completed training",
+        "The assessment uses examine rather than network scanning",
+        "The control requires a larger number of training slides"
+      ],
+      "answer": "Biased sample selection that cannot support the intended conclusion about the in-scope population",
+      "explanation": "Sampling should be appropriate to the assessment objective and avoid systematically excluding likely exceptions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessment uses screenshots of successful logins to demonstrate multifactor enforcement. What additional test is most relevant?",
+      "options": [
+        "Attempt authorized negative cases that establish access is denied when the required factor is absent or invalid",
+        "Collect more screenshots of successful logins using the same account",
+        "Check the size of the authentication application",
+        "Review only the visual appearance of the login page"
+      ],
+      "answer": "Attempt authorized negative cases that establish access is denied when the required factor is absent or invalid",
+      "explanation": "Positive tests demonstrate functionality; negative tests verify that enforcement cannot be bypassed within the authorized scope.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A system owner provides a vulnerability scan with no target inventory or scan timestamp. What should an assessor request?",
+      "options": [
+        "Evidence of scope, timing, configuration, coverage and the relationship of results to in-scope assets",
+        "A larger PDF containing the same scan results",
+        "Only the scanner's vendor name",
+        "A statement that the scan is recent without supporting records"
+      ],
+      "answer": "Evidence of scope, timing, configuration, coverage and the relationship of results to in-scope assets",
+      "explanation": "Assessment evidence must be traceable to the relevant assets, period and method.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An auditor examines an access removal control and finds the procedure is well designed, but terminated personnel remain active. Which conclusion is most accurate?",
+      "options": [
+        "The design may be adequate, but operating effectiveness is deficient",
+        "The control is fully effective because a procedure exists",
+        "The issue is unrelated because account removal is an operational task",
+        "Only the training control should be assessed"
+      ],
+      "answer": "The design may be adequate, but operating effectiveness is deficient",
+      "explanation": "Design adequacy and actual operating effectiveness are different; the observed exception indicates implementation failure.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessment plan specifies an independent assessor, but the proposed assessor also maintains the control being tested. What should the assessment lead do?",
+      "options": [
+        "Resolve the independence requirement with an appropriately independent evaluator or approved assurance arrangement",
+        "Allow self-assessment without disclosing the conflict",
+        "Assume technical expertise guarantees independence",
+        "Remove the affected control from scope"
+      ],
+      "answer": "Resolve the independence requirement with an appropriately independent evaluator or approved assurance arrangement",
+      "explanation": "Assessment independence should be consistent with the required assurance and disclosed conflicts.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A control assessment produces a failed result for an organization-defined parameter that was never specified. What should the assessor do?",
+      "options": [
+        "Document the undefined parameter and resulting assessment limitation or deficiency, then obtain authorized clarification",
+        "Choose a favorable value retroactively to report a pass",
+        "Treat the parameter as automatically satisfied",
+        "Ignore all tests related to the control"
+      ],
+      "answer": "Document the undefined parameter and resulting assessment limitation or deficiency, then obtain authorized clarification",
+      "explanation": "Undefined requirements cannot support a meaningful compliance determination; clarification and assessment evidence are needed.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A risk response plan assigns a critical control deficiency to an owner but lists no milestones or funding needs. What should the assessor recommend?",
+      "options": [
+        "Document prioritized corrective actions, resources, milestones, interim controls and tracking responsibility",
+        "Close the deficiency because an owner was identified",
+        "Record only the due date of the next external audit",
+        "Transfer the finding to the supplier without agreement"
+      ],
+      "answer": "Document prioritized corrective actions, resources, milestones, interim controls and tracking responsibility",
+      "explanation": "Actionable remediation planning requires defined work, resources and tracking in addition to ownership.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An automated assessment tool checks that audit logging is enabled. The control also requires review of suspicious events and escalation. What should the assessment include?",
+      "options": [
+        "Additional evidence of review and escalation behavior beyond the configuration check",
+        "Accept the automated check as proof of the entire control",
+        "Disable the automated test and rely solely on policy review",
+        "Change the control objective to require logging only"
+      ],
+      "answer": "Additional evidence of review and escalation behavior beyond the configuration check",
+      "explanation": "Automated tests can verify selected aspects but do not necessarily establish all assessment objectives.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "An assessor identifies a privacy control that is marked not applicable because the system owner claims no personal information is processed. Data flow analysis shows identifiable employee records. What should happen?",
+      "options": [
+        "Challenge the applicability rationale and assess relevant privacy requirements using the actual processing scope",
+        "Accept the not-applicable marking because it was entered by the owner",
+        "Remove the employee records from the assessment report",
+        "Treat all employee data as public information"
+      ],
+      "answer": "Challenge the applicability rationale and assess relevant privacy requirements using the actual processing scope",
+      "explanation": "Applicability conclusions require evidence; actual processing can contradict a prior rationale.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "Assessment/Audit of Security and Privacy Controls",
+      "question": "A final assessment report provides a pass/fail result for each control but omits the rationale, evidence references and identified residual deficiencies. What should be added?",
+      "options": [
+        "Traceable determination evidence, scope limitations, findings and risk-related recommendations where appropriate",
+        "More decorative summary charts without underlying evidence",
+        "Only the names of the assessment staff",
+        "The organization's procurement history"
+      ],
+      "answer": "Traceable determination evidence, scope limitations, findings and risk-related recommendations where appropriate",
+      "explanation": "Decision makers need sufficient evidence and limitations to understand the findings and make defensible risk decisions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "An authorization package includes the security plan and assessment report but omits the tracked remediation plan for unresolved deficiencies. What should the coordinator do?",
+      "options": [
+        "Complete the package with current unresolved findings, planned actions and required supporting evidence",
+        "Submit the package as complete because the assessment report is present",
+        "Remove open findings to simplify authorization",
+        "Authorize operation on behalf of the system owner"
+      ],
+      "answer": "Complete the package with current unresolved findings, planned actions and required supporting evidence",
+      "explanation": "The authorizing official needs relevant implementation, assessment and remediation evidence to make a risk decision.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A system has successfully passed most selected control assessments, but one unresolved deficiency could cause consequences above the organization's risk tolerance. What should the compliance coordinator recommend?",
+      "options": [
+        "Present the residual risk and available treatments for an authorized decision rather than infer approval from the pass rate",
+        "Automatically authorize because most controls passed",
+        "Average all control scores and approve if above 70%",
+        "Exclude the material deficiency from the final package"
+      ],
+      "answer": "Present the residual risk and available treatments for an authorized decision rather than infer approval from the pass rate",
+      "explanation": "Authorization is a risk decision, not a simple percentage of passed controls.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "An authorizing official receives a package stating that a system inherits controls from a shared provider. Several provider assessment findings remain unresolved. What should be included in the risk decision?",
+      "options": [
+        "The inherited control deficiencies, affected system exposure, provider treatment plans and system-specific compensations",
+        "Only the system-specific findings because inherited controls are external",
+        "The provider's total number of employees",
+        "A statement that inherited controls are risk free"
+      ],
+      "answer": "The inherited control deficiencies, affected system exposure, provider treatment plans and system-specific compensations",
+      "explanation": "Inherited control findings can materially affect system risk and must be considered in authorization.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A business sponsor asks the GRC coordinator to begin operations before the required authorization decision because the submission is nearly complete. What is the appropriate response?",
+      "options": [
+        "Follow the required authorization and exception process; do not treat submission as permission to operate",
+        "Approve operation because the documents have been uploaded",
+        "Allow the sponsor to sign on behalf of the authorizing official without delegated authority",
+        "Change the system's recorded start date after deployment"
+      ],
+      "answer": "Follow the required authorization and exception process; do not treat submission as permission to operate",
+      "explanation": "Submitting an authorization package does not grant permission to operate. The appropriate authority must make the decision.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "An authorization decision permits operation under specified conditions and a time-bound remediation requirement. What should the coordinator ensure?",
+      "options": [
+        "Communicate conditions to responsible stakeholders, track deadlines and monitor compliance with the decision",
+        "Store the decision letter without informing control owners",
+        "Treat conditions as optional because the system is authorized",
+        "Remove the conditions from stakeholder reports"
+      ],
+      "answer": "Communicate conditions to responsible stakeholders, track deadlines and monitor compliance with the decision",
+      "explanation": "Authorization conditions define the accepted operating constraints and must be communicated and tracked.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A system owner argues that an authorization from another organization can be reused without reviewing the environment. What should the receiving organization do?",
+      "options": [
+        "Evaluate evidence reciprocity, scope, current applicability and its own residual risk before the authorized decision",
+        "Accept the authorization automatically for every deployment",
+        "Reject all external evidence regardless of relevance",
+        "Rely solely on the prior organization's name"
+      ],
+      "answer": "Evaluate evidence reciprocity, scope, current applicability and its own residual risk before the authorized decision",
+      "explanation": "Reciprocity can reduce duplication, but evidence and authorization must be applicable to the receiving context and responsibilities.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A security assessment identifies risk treatments accepted by the system owner but not approved at the required organizational authority. What is the compliance gap?",
+      "options": [
+        "Formal acceptance by the appropriate decision authority is still outstanding",
+        "The assessment automatically authorizes the risk",
+        "The risk is eliminated because a treatment is proposed",
+        "The control owner can approve every risk regardless of delegation"
+      ],
+      "answer": "Formal acceptance by the appropriate decision authority is still outstanding",
+      "explanation": "Documented agreement by a stakeholder does not replace the required authorization or delegated risk acceptance.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "An authorization package contains conflicting implementation descriptions in the security plan and assessment report. What should the coordinator do before submission?",
+      "options": [
+        "Reconcile differences against actual configuration, retain accurate evidence and document unresolved limitations",
+        "Choose the more favorable description without investigation",
+        "Remove the assessment report from the package",
+        "Submit both and assume the authorizing official will identify every discrepancy"
+      ],
+      "answer": "Reconcile differences against actual configuration, retain accurate evidence and document unresolved limitations",
+      "explanation": "The package should present consistent, traceable system facts and disclose unresolved discrepancies.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A system is authorized to use a common-control service. The provider has committed to notifying consumers of major changes. What should the system's authorization record specify?",
+      "options": [
+        "Applicable inherited controls, dependencies, conditions and processes for receiving and evaluating changes",
+        "Only the provider's legal company name",
+        "An unconditional exemption from future assessment",
+        "A transfer of all risk acceptance to the provider"
+      ],
+      "answer": "Applicable inherited controls, dependencies, conditions and processes for receiving and evaluating changes",
+      "explanation": "Authorization relies on specific service conditions and ongoing evidence, with responsibility for system risk retained.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A control deficiency has a technically feasible fix, but funding is unavailable until next year. What should the system risk submission include?",
+      "options": [
+        "Residual exposure, alternatives, interim controls, planned funding and milestone commitments for the authorized decision",
+        "A claim that the deficiency is fixed because a solution exists",
+        "Only the estimated date of future budget approval",
+        "No mention of the deficiency because remediation is not yet funded"
+      ],
+      "answer": "Residual exposure, alternatives, interim controls, planned funding and milestone commitments for the authorized decision",
+      "explanation": "A feasible but unimplemented fix does not remove current risk. The decision must account for interim exposure and credible commitments.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A regulator requires specific evidence of compliance beyond the organization's normal authorization package. What should the coordinator do?",
+      "options": [
+        "Determine the additional evidence requirements and submit accurate, relevant material through the authorized process",
+        "Assume the internal authorization automatically satisfies external obligations",
+        "Send every confidential system document without reviewing authority or relevance",
+        "Omit additional evidence because the system is already operational"
+      ],
+      "answer": "Determine the additional evidence requirements and submit accurate, relevant material through the authorized process",
+      "explanation": "Different compliance decisions may require distinct evidence, scope and authorized disclosures.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "An authorization decision is denied because remaining risk exceeds tolerance. Which subsequent action is appropriate?",
+      "options": [
+        "Coordinate required remediation or redesign and obtain a new decision before operating outside permitted conditions",
+        "Operate normally while waiting for the next scheduled assessment",
+        "Treat the denial as a recommendation that can be ignored",
+        "Ask the assessor to issue a substitute authorization"
+      ],
+      "answer": "Coordinate required remediation or redesign and obtain a new decision before operating outside permitted conditions",
+      "explanation": "A denied authorization requires resolution through the applicable decision process; it is not permission to operate.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A system owner proposes recording an assessment's low technical severity finding as accepted risk in the authorization package. What should the coordinator verify?",
+      "options": [
+        "That risk context, decision authority, treatment and monitoring obligations are documented and consistent with policy",
+        "That low severity automatically means accepted risk",
+        "That the control assessor has removed the finding",
+        "That the finding is excluded from all records"
+      ],
+      "answer": "That risk context, decision authority, treatment and monitoring obligations are documented and consistent with policy",
+      "explanation": "Acceptance is a deliberate authorized decision based on risk context, not an automatic consequence of technical severity.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "System Compliance",
+      "question": "A compliance decision is communicated verbally at a meeting, but conditions and scope are disputed afterward. What should the coordinator establish?",
+      "options": [
+        "A formal decision record with scope, conditions, authority, effective status and stakeholder communication",
+        "A record showing only the meeting date",
+        "An assumption that the least restrictive interpretation applies",
+        "Separate contradictory records maintained by each team"
+      ],
+      "answer": "A formal decision record with scope, conditions, authority, effective status and stakeholder communication",
+      "explanation": "Formal notification and documentation establish what operation is permitted and the conditions accountable parties must satisfy.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "An authorized system changes its authentication architecture to a new external identity provider. What is the best first compliance maintenance action?",
+      "options": [
+        "Perform security and privacy impact analysis, update affected documentation and identify required reassessment and approval",
+        "Wait until the next authorization cycle because the system remains operational",
+        "Treat the new service as automatically inherited",
+        "Replace every unaffected control without reviewing the change"
+      ],
+      "answer": "Perform security and privacy impact analysis, update affected documentation and identify required reassessment and approval",
+      "explanation": "Material changes can alter responsibilities, exposure and assurance; impact analysis guides targeted decisions.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A monitoring dashboard shows every selected control as green but relies entirely on values last entered during the prior assessment. What improvement is necessary?",
+      "options": [
+        "Define and collect current control evidence with frequencies and escalation rules tied to risk and change",
+        "Refresh the dashboard's color scheme",
+        "Copy previous values into a new reporting period",
+        "Remove control indicators that are expensive to validate"
+      ],
+      "answer": "Define and collect current control evidence with frequencies and escalation rules tied to risk and change",
+      "explanation": "Continuous monitoring requires current evidence and timely evaluation, not recycled status.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A control provider reports a significant outage affecting an inherited availability control. What should affected system owners do?",
+      "options": [
+        "Evaluate impact on their authorized systems, update risk posture and coordinate corrective actions and notifications",
+        "Assume the provider alone handles all authorization consequences",
+        "Remove the inherited control from monitoring",
+        "Declare the outage unrelated because no system code changed"
+      ],
+      "answer": "Evaluate impact on their authorized systems, update risk posture and coordinate corrective actions and notifications",
+      "explanation": "Common-control changes and failures can alter system risk; inheriting systems must assess the consequences.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A change control board approved a release with a rollback plan. After deployment, the actual configuration differs from the approved change. What should the compliance lead do?",
+      "options": [
+        "Investigate and reconcile the unauthorized deviation through change control, impact assessment and remediation",
+        "Approve the deviation retrospectively without analysis",
+        "Modify the approved record to match whatever was deployed",
+        "Wait for the next audit to determine whether the change mattered"
+      ],
+      "answer": "Investigate and reconcile the unauthorized deviation through change control, impact assessment and remediation",
+      "explanation": "Change control requires implementation traceability and evaluation of deviations against approved state.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A remediation milestone is reported complete after a configuration change. The original deficiency has not been retested. How should the compliance record be updated?",
+      "options": [
+        "Record implementation progress and retain the finding pending appropriate verification",
+        "Close the finding permanently because the change ticket is closed",
+        "Reset all original assessment results",
+        "Transfer the finding to the next system owner"
+      ],
+      "answer": "Record implementation progress and retain the finding pending appropriate verification",
+      "explanation": "Remediation completion and verified control effectiveness are different. Reassessment is needed for evidence-based closure.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "An organization updates its monitoring strategy after a new regulatory requirement takes effect. What should be included?",
+      "options": [
+        "Applicable revised frequencies, evidence requirements, responsibilities and escalation or submission processes",
+        "Only a new document version number",
+        "The previous strategy unchanged until authorization expires",
+        "A general instruction to monitor more frequently without defining obligations"
+      ],
+      "answer": "Applicable revised frequencies, evidence requirements, responsibilities and escalation or submission processes",
+      "explanation": "Monitoring strategies must adapt to changed legal, regulatory and system requirements with actionable responsibilities.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A scheduled vulnerability assessment misses a newly added production network segment. What action is most appropriate?",
+      "options": [
+        "Correct asset coverage, assess the missed segment and evaluate whether previous reports need qualification",
+        "Report full coverage because existing scanner jobs succeeded",
+        "Remove the new segment from the inventory to match the scanner",
+        "Wait for the next annual assessment without recording the gap"
+      ],
+      "answer": "Correct asset coverage, assess the missed segment and evaluate whether previous reports need qualification",
+      "explanation": "Monitoring scope must track actual system assets and disclose gaps in evidence.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A system's administrator training requirements change after a new privileged management interface is introduced. What should compliance maintenance verify?",
+      "options": [
+        "Updated role-specific training, completed training records and evidence that affected personnel meet requirements",
+        "Only that the original annual course remains available",
+        "That administrators have received the software license",
+        "That the interface was documented by the vendor"
+      ],
+      "answer": "Updated role-specific training, completed training records and evidence that affected personnel meet requirements",
+      "explanation": "Ongoing compliance includes current role-specific awareness and training evidence, not merely an unchanged course.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A supplier contract is renewed with weaker incident-notification terms. What should the GRC team do?",
+      "options": [
+        "Evaluate the changed obligations and control coverage, renegotiate or implement suitable treatment and update records",
+        "Retain the old contract in the compliance package as if it were current",
+        "Treat renewal as purely financial with no security review",
+        "Automatically remove the supplier from the authorization boundary"
+      ],
+      "answer": "Evaluate the changed obligations and control coverage, renegotiate or implement suitable treatment and update records",
+      "explanation": "Contract changes may affect security obligations and evidence, so reassess and update relevant control documentation.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A system is being decommissioned but its old administrator credentials and service connections remain active. What should be verified before closing the compliance record?",
+      "options": [
+        "Removal or justified retention of access, connections and assets, plus lawful data disposition and documented evidence",
+        "Only that the application no longer accepts new users",
+        "That all historical audit evidence has been destroyed",
+        "That the system owner has changed job roles"
+      ],
+      "answer": "Removal or justified retention of access, connections and assets, plus lawful data disposition and documented evidence",
+      "explanation": "Decommissioning must remove unnecessary access and dependencies while retaining required documentation and records.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A continuous-monitoring test finds a previously accepted exception is still present after its expiration date. What should happen?",
+      "options": [
+        "Escalate and reassess the exception, verify treatment status and obtain an updated authorized decision if necessary",
+        "Treat expiration as automatic closure",
+        "Extend the exception in the tracker without decision authority",
+        "Exclude the control from future monitoring"
+      ],
+      "answer": "Escalate and reassess the exception, verify treatment status and obtain an updated authorized decision if necessary",
+      "explanation": "Expired acceptance is a decision trigger; unresolved exposure must be reassessed and formally treated.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A monitoring program measures the number of vulnerability scans but not whether material findings are remediated. What additional evidence is most useful?",
+      "options": [
+        "Risk-prioritized findings, remediation aging, verified closure and exception status",
+        "A larger scan-count target alone",
+        "The total number of scanner licenses",
+        "A report listing unrelated completed maintenance tasks"
+      ],
+      "answer": "Risk-prioritized findings, remediation aging, verified closure and exception status",
+      "explanation": "Monitoring should track control effectiveness and risk response outcomes rather than merely activity.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    },
+    {
+      "domain": "Compliance Maintenance",
+      "question": "A system owner plans to discontinue an outsourced service and migrate the data. Which compliance maintenance action should be included?",
+      "options": [
+        "Track approved migration, verification of destination controls, supplier access termination, required data disposition and evidence retention",
+        "End the contract immediately without reviewing data and dependencies",
+        "Assume the supplier deletes every copy when billing stops",
+        "Remove the service from the inventory before validating migration"
+      ],
+      "answer": "Track approved migration, verification of destination controls, supplier access termination, required data disposition and evidence retention",
+      "explanation": "Decommissioning or transition must address information lifecycle, security responsibilities and verified closure.",
+      "references": [
+        "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline",
+        "https://csrc.nist.gov/projects/risk-management/about-rmf"
+      ]
+    }
+  ]
+}
