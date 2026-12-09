@@ -1,0 +1,176 @@
+[
+  {
+    "sourceId": "D1-008",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-012",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-030",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-031",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-032",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-033",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-044",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-046",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-048",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-065",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-072",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D1-081",
+    "domain": 1,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz1.js"
+  },
+  {
+    "sourceId": "D2-051",
+    "domain": 2,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz2.js"
+  },
+  {
+    "sourceId": "D2-052",
+    "domain": 2,
+    "reason": "duplicate normalized stem",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz2.js"
+  },
+  {
+    "sourceId": "D2-053",
+    "domain": 2,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz2.js"
+  },
+  {
+    "sourceId": "D4-001",
+    "domain": 4,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz4.js"
+  },
+  {
+    "sourceId": "D4-003",
+    "domain": 4,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz4.js"
+  },
+  {
+    "sourceId": "D4-045",
+    "domain": 4,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz4.js"
+  },
+  {
+    "sourceId": "D4-057",
+    "domain": 4,
+    "reason": "duplicate normalized stem",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz4.js"
+  },
+  {
+    "sourceId": "D5-024",
+    "domain": 5,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz5.js"
+  },
+  {
+    "sourceId": "D5-035",
+    "domain": 5,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz5.js"
+  },
+  {
+    "sourceId": "D5-057",
+    "domain": 5,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz5.js"
+  },
+  {
+    "sourceId": "D5-060",
+    "domain": 5,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz5.js"
+  },
+  {
+    "sourceId": "D5-067",
+    "domain": 5,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz5.js"
+  },
+  {
+    "sourceId": "D6-020",
+    "domain": 6,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz6.js"
+  },
+  {
+    "sourceId": "D7-029",
+    "domain": 7,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz7.js"
+  },
+  {
+    "sourceId": "D7-077",
+    "domain": 7,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz7.js"
+  },
+  {
+    "sourceId": "D7-085",
+    "domain": 7,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz7.js"
+  },
+  {
+    "sourceId": "D7-094",
+    "domain": 7,
+    "reason": "duplicate option set within CISSP",
+    "sourceURL": "https://github.com/prof-rizwan/cissp/blob/7010ef9191da272e05ecacd50d7e19272f0500ec/assets/js/content/quiz7.js"
+  }
+]

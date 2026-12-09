@@ -287,3 +287,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V35A current CompTIA source questions
 
 830 screened original Security+ SY0-801 and Network+ N10-009 study questions from Exam Forge by Emmanuel Davis, CC BY-SA 4.0, pinned 6a1a502942e7daa175410c538c5cc7118f2c460c. Source objective tags, literal text exhibits, multiple-response cardinality and per-distractor rationales retained. Source form and license evidence in imports/V35A-MANIFEST.json. Study-only; no official fidelity or PBQ scoring claim. Nontext exhibits preserved separately rather than degraded into MCQ. Source code was parsed as literals, never executed.
+
+## V36A CISSP licensed curriculum
+
+771 distinct screened study-only questions from Rizwan Virani (CC BY-NC-SA 4.0). All 800 source records were extracted without executing upstream JavaScript from pinned revision 7010ef9191da272e05ecacd50d7e19272f0500ec. Original answer keys, objective IDs, difficulty tags and explanations retained; HTML rationale converted to plain text, options rotated, duplicates excluded. Source JSON and source blob identities preserved under imports/staging/V36A. No CAT replica or official passing-score claim. See imports/V36A-MANIFEST.json.
