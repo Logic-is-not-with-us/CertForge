@@ -2,7 +2,7 @@ name: V30A AAIA audit gap-first expansion
 on:
   push:
     branches: [release/v30-depth]
-    paths: ['.github/workflows/v30a-forensics.yml']
+    paths: ['.github/workflows/v30a-aaia.yml']
   workflow_dispatch:
 permissions:
   contents: write
