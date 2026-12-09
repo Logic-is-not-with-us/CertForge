@@ -275,3 +275,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V32A multi-source bulk acquisition
 
 653 licensed original study questions from Sudarshan, CAPM Prep contributors and CertSherpa contributors, pinned MIT-licensed sources. CAPM sources retain source domain mapping; CertSherpa uses provisional source tags, not official weights. Unsupported hotspots and fill-blank records preserved separately. Source licenses, revisions, exact per-track counts, exclusions and source file hashes are in imports/V32A-MANIFEST.json. All additional items study-only pending independent validation.
+
+## V33A licensed multi-source acquisition
+
+254 new study-only questions of 270 retrieved candidates, from public licensed Perfectmarks ITIL 4, LibreTexts De Anza PfMP and ExamLab practice material where retrieval and validation succeeded. Explicit source-version labels; no current-version or timed-exam approval. Item source IDs, per-page hashes, source failures and duplicate exclusions are preserved in imports/V33A-MANIFEST.json and imports/review/V33A-EXCLUSIONS.json. No upstream scripts executed.

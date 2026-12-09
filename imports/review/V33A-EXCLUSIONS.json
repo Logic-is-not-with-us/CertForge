@@ -1,0 +1,98 @@
+[
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-01",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-02",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-03",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-04",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-05",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-06",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-07",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-08",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-09",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "libretexts",
+    "track": "pfmp",
+    "sourceId": "chapter-06-10",
+    "reason": "duplicate stem"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCDD001LOGINTEGRITY07",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCDD001LAKEFEDQUERY13",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSCDD001CROSSACCTBKT10",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "awssec",
+    "sourceId": "aws/scs-c02-q_01JSCSAIP001ABACTAG05",
+    "reason": "insufficient content"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpeng",
+    "sourceId": "gcp/ace-q_ace_dns_204",
+    "reason": "repeated option set"
+  },
+  {
+    "source": "examlab",
+    "track": "gcpca",
+    "sourceId": "gcp/pca-q_pca_sdlc_120",
+    "reason": "repeated option set"
+  }
+]

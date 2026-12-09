@@ -1,0 +1,12 @@
+LibreTexts (De Anza - 95L), original page attribution; CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Converted public HTML to question records, retained chapter classification, normalized whitespace, deduplicated.
+Source pages:
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/01:_Foundations-_Projects_Programs_and_Portfolios/1.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/02:_Strategic_Alignment/2.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/03:_Portfolio_Governance_Decision_Frameworks_and_Authorization/3.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/04:_Portfolio_Planning_Roadmaps_and_Capacity_Optimization/4.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/05:_Portfolio_Performance_Value_Realization_and_Information_Systems/5.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/06:_Portfolio_Risk_Management_and_Strategic_Resilience/6.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/07:_Portfolio_Communications_and_Stakeholder_Engagement/7.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/08:_Portfolio_Performance_Management/8.04:_PfMP_style_questions
+https://workforce.libretexts.org/Workbench/De_Anza_-_95L/09:_The_Human_Side_of_Strategy-_People_Ethics_and_AI/9.04:_PfMP_style_questions
