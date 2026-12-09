@@ -738,6 +738,25 @@
         "questions-licensed-v34a-gcpca-1.js",
         "questions-licensed-v34a-gcpsec-1.js"
       ]
+    },
+    {
+      "id": "V35A",
+      "manifest": "imports/V35A-MANIFEST.json",
+      "staged": 830,
+      "files": [
+        "questions-licensed-v35a-secplus-1.js",
+        "questions-licensed-v35a-secplus-2.js",
+        "questions-licensed-v35a-secplus-3.js",
+        "questions-licensed-v35a-secplus-4.js",
+        "questions-licensed-v35a-secplus-5.js",
+        "questions-licensed-v35a-network-1.js",
+        "questions-licensed-v35a-network-2.js",
+        "questions-licensed-v35a-network-3.js",
+        "questions-licensed-v35a-network-4.js",
+        "questions-licensed-v35a-network-5.js",
+        "questions-licensed-v35a-network-6.js",
+        "questions-licensed-v35a-network-7.js"
+      ]
     }
   ]
 }

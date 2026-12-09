@@ -1,0 +1,273 @@
+{
+  "batch": "V35A",
+  "baseline": 30404,
+  "staged": 830,
+  "raw": 874,
+  "source": "doonoo/exam-forge",
+  "revision": "6a1a502942e7daa175410c538c5cc7118f2c460c",
+  "credit": "Exam Forge by Emmanuel Davis",
+  "license": "CC-BY-SA-4.0",
+  "notice": "docs/licenses/exam-forge-v35a-CC-BY-SA-4.0.txt",
+  "files": [
+    "questions-licensed-v35a-secplus-1.js",
+    "questions-licensed-v35a-secplus-2.js",
+    "questions-licensed-v35a-secplus-3.js",
+    "questions-licensed-v35a-secplus-4.js",
+    "questions-licensed-v35a-secplus-5.js",
+    "questions-licensed-v35a-network-1.js",
+    "questions-licensed-v35a-network-2.js",
+    "questions-licensed-v35a-network-3.js",
+    "questions-licensed-v35a-network-4.js",
+    "questions-licensed-v35a-network-5.js",
+    "questions-licensed-v35a-network-6.js",
+    "questions-licensed-v35a-network-7.js"
+  ],
+  "tracks": [
+    {
+      "track": "secplus",
+      "code": "SY0-801",
+      "baseline": 687,
+      "raw": 355,
+      "accepted": 343,
+      "multipleResponse": 23,
+      "exhibits": 25,
+      "domainCounts": {
+        "General Security Concepts": 40,
+        "Threats, Vulnerabilities, and Attacks": 79,
+        "Security Architecture": 58,
+        "Security Operations": 100,
+        "Security Program Management and Oversight": 66
+      },
+      "objectiveCounts": {
+        "1.1": 10,
+        "1.2": 13,
+        "1.3": 17,
+        "2.1": 13,
+        "2.2": 12,
+        "2.3": 13,
+        "2.4": 13,
+        "2.5": 16,
+        "2.6": 12,
+        "3.1": 14,
+        "3.2": 16,
+        "3.3": 14,
+        "3.4": 14,
+        "4.1": 17,
+        "4.2": 11,
+        "4.3": 13,
+        "4.4": 12,
+        "4.5": 12,
+        "4.6": 12,
+        "4.7": 12,
+        "4.8": 11,
+        "5.1": 10,
+        "5.2": 10,
+        "5.3": 11,
+        "5.4": 12,
+        "5.5": 11,
+        "5.6": 12
+      },
+      "exclusions": 12,
+      "unsupported": 0,
+      "sourceFiles": [
+        {
+          "path": "content/security-plus-sy0-801/05-questions-d1.js",
+          "raw": 36,
+          "sha256": "0b3da11a873df783be7d53f69756f0fc3766fb185a4176a4657a46465635a18c"
+        },
+        {
+          "path": "content/security-plus-sy0-801/06-questions-d2.js",
+          "raw": 53,
+          "sha256": "fe5b5787e8ad252a668ff80bde8ebbac5398130abe4e1395fe2d3704c82377e2"
+        },
+        {
+          "path": "content/security-plus-sy0-801/07-questions-d3.js",
+          "raw": 42,
+          "sha256": "b0366da3f58407fef570d51a875d778f2085f4b6e99ddc73030be799ef4f8bc0"
+        },
+        {
+          "path": "content/security-plus-sy0-801/08-questions-d4a.js",
+          "raw": 33,
+          "sha256": "82c90cbf3d6b053cf644f9a515322b07ab409f24bdb89534c97a74a5b003bd9d"
+        },
+        {
+          "path": "content/security-plus-sy0-801/09-questions-d4b.js",
+          "raw": 29,
+          "sha256": "57d8e4ae5feed68e42e7405fcbf86b04d90ac5e0b1b013b22b2f48c071f2d1f0"
+        },
+        {
+          "path": "content/security-plus-sy0-801/10-questions-d5.js",
+          "raw": 35,
+          "sha256": "f21c348ca20a6c7ed39f049a9584617ee3acd9553f2f0fa863d3da57de5c155e"
+        },
+        {
+          "path": "content/security-plus-sy0-801/14-questions-exhibits.js",
+          "raw": 8,
+          "sha256": "cfb2a664ce71813e69d1d24f99a529fef36bd93064c973b8f1b111703448b0dc"
+        },
+        {
+          "path": "content/security-plus-sy0-801/24-questions-more-a.js",
+          "raw": 34,
+          "sha256": "afe124879363f5e4c03473c2ef46ea58157d6c3ddc184fdd48b651232ba8e30b"
+        },
+        {
+          "path": "content/security-plus-sy0-801/25-questions-more-b.js",
+          "raw": 33,
+          "sha256": "22e049f148e8289a67ae666512fad7640dd2e260d696a41d0589bb0af3501faa"
+        },
+        {
+          "path": "content/security-plus-sy0-801/26-questions-more-c.js",
+          "raw": 19,
+          "sha256": "e82502ce1b4b9a386e54cec9bf1a261c135bbb5cbeac2e79df27a930d6904d9e"
+        },
+        {
+          "path": "content/security-plus-sy0-801/27-questions-more-d.js",
+          "raw": 33,
+          "sha256": "55da4fb9a1581b45561fd21ea0ebf7191a74625ae251e7c3d33b1c2a1bf0c868"
+        }
+      ]
+    },
+    {
+      "track": "network",
+      "code": "N10-009",
+      "baseline": 1054,
+      "raw": 519,
+      "accepted": 487,
+      "multipleResponse": 31,
+      "exhibits": 71,
+      "domainCounts": {
+        "Networking Concepts": 144,
+        "Network Implementation": 78,
+        "Network Operations": 106,
+        "Network Security": 60,
+        "Network Troubleshooting": 99
+      },
+      "objectiveCounts": {
+        "1.7": 19,
+        "1.5": 22,
+        "1.6": 16,
+        "1.4": 16,
+        "2.1": 17,
+        "2.2": 22,
+        "2.3": 20,
+        "2.4": 19,
+        "3.2": 22,
+        "3.4": 27,
+        "3.3": 18,
+        "3.5": 19,
+        "3.1": 20,
+        "4.2": 22,
+        "4.3": 18,
+        "4.1": 20,
+        "5.5": 23,
+        "5.2": 20,
+        "5.4": 20,
+        "5.3": 17,
+        "1.2": 19,
+        "1.3": 17,
+        "1.8": 22,
+        "5.1": 19,
+        "1.1": 13
+      },
+      "exclusions": 31,
+      "unsupported": 1,
+      "sourceFiles": [
+        {
+          "path": "content/network-plus-n10-009/03-questions.js",
+          "raw": 519,
+          "sha256": "292067217372c9f78f4279fb58849b5f3febdd87a65cd226bf1e2b455069e207"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "sha256": "014fb9b9f6b943b91a3574032c0833e4872c24a53b93d90a44cf097d243849d7",
+      "bytes": 1007,
+      "path": "LICENSE-CONTENT.md"
+    },
+    {
+      "sha256": "8ff0f93b0f7c80a570a625b5381dd9ae1189ee4ece392600025cc6bdf89dbec7",
+      "bytes": 13977,
+      "path": "README.md"
+    },
+    {
+      "sha256": "83f4e9dac8e62a9ea1f2069f1f14fdef9f98fb38189ca7dc57f8b3059e6cedda",
+      "bytes": 3268,
+      "path": "CONTRIBUTING.md"
+    },
+    {
+      "path": "content/security-plus-sy0-801/01-meta.js",
+      "sha256": "b914e40889f3b9c3ed03be5b1b48e3d207cf242bcdbe3ee83bfe81e49cb5e6f7",
+      "bytes": 29831
+    },
+    {
+      "path": "content/security-plus-sy0-801/05-questions-d1.js",
+      "sha256": "0b3da11a873df783be7d53f69756f0fc3766fb185a4176a4657a46465635a18c",
+      "bytes": 27233
+    },
+    {
+      "path": "content/security-plus-sy0-801/06-questions-d2.js",
+      "sha256": "fe5b5787e8ad252a668ff80bde8ebbac5398130abe4e1395fe2d3704c82377e2",
+      "bytes": 35335
+    },
+    {
+      "path": "content/security-plus-sy0-801/07-questions-d3.js",
+      "sha256": "b0366da3f58407fef570d51a875d778f2085f4b6e99ddc73030be799ef4f8bc0",
+      "bytes": 26130
+    },
+    {
+      "path": "content/security-plus-sy0-801/08-questions-d4a.js",
+      "sha256": "82c90cbf3d6b053cf644f9a515322b07ab409f24bdb89534c97a74a5b003bd9d",
+      "bytes": 20945
+    },
+    {
+      "path": "content/security-plus-sy0-801/09-questions-d4b.js",
+      "sha256": "57d8e4ae5feed68e42e7405fcbf86b04d90ac5e0b1b013b22b2f48c071f2d1f0",
+      "bytes": 18530
+    },
+    {
+      "path": "content/security-plus-sy0-801/10-questions-d5.js",
+      "sha256": "f21c348ca20a6c7ed39f049a9584617ee3acd9553f2f0fa863d3da57de5c155e",
+      "bytes": 20078
+    },
+    {
+      "path": "content/security-plus-sy0-801/14-questions-exhibits.js",
+      "sha256": "cfb2a664ce71813e69d1d24f99a529fef36bd93064c973b8f1b111703448b0dc",
+      "bytes": 6612
+    },
+    {
+      "path": "content/security-plus-sy0-801/24-questions-more-a.js",
+      "sha256": "afe124879363f5e4c03473c2ef46ea58157d6c3ddc184fdd48b651232ba8e30b",
+      "bytes": 44236
+    },
+    {
+      "path": "content/security-plus-sy0-801/25-questions-more-b.js",
+      "sha256": "22e049f148e8289a67ae666512fad7640dd2e260d696a41d0589bb0af3501faa",
+      "bytes": 39031
+    },
+    {
+      "path": "content/security-plus-sy0-801/26-questions-more-c.js",
+      "sha256": "e82502ce1b4b9a386e54cec9bf1a261c135bbb5cbeac2e79df27a930d6904d9e",
+      "bytes": 23025
+    },
+    {
+      "path": "content/security-plus-sy0-801/27-questions-more-d.js",
+      "sha256": "55da4fb9a1581b45561fd21ea0ebf7191a74625ae251e7c3d33b1c2a1bf0c868",
+      "bytes": 36800
+    },
+    {
+      "path": "content/network-plus-n10-009/01-meta.js",
+      "sha256": "74f7e6724753eac7bf8a8b2bf8d826e7e3e5588c33734cbc3b81592015c5f8d3",
+      "bytes": 36105
+    },
+    {
+      "path": "content/network-plus-n10-009/03-questions.js",
+      "sha256": "292067217372c9f78f4279fb58849b5f3febdd87a65cd226bf1e2b455069e207",
+      "bytes": 668852
+    }
+  ],
+  "excluded": 43,
+  "unsupported": 1,
+  "activation": "Study-only; source objective tags and text exhibits retained; no PBQ or official scoring claim."
+}

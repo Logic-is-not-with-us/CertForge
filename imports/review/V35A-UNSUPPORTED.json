@@ -1,0 +1,29 @@
+[
+  {
+    "track": "network",
+    "sourceId": "network-plus-n10-009/03-questions.js#184",
+    "reason": "ambiguous options or missing distractor rationale",
+    "sourceURL": "https://github.com/doonoo/exam-forge/blob/6a1a502942e7daa175410c538c5cc7118f2c460c/content/network-plus-n10-009/03-questions.js",
+    "sourceItem": [
+      "1.8",
+      "Which is a valid shortened form of <span class='mono'>2001:0db8:0000:0000:0000:ff00:0042:8329</span>?",
+      null,
+      "2001:db8::ff00:42:8329",
+      [
+        "2001:db8::ff00::42:8329",
+        "2001:db8:0:0:ff00:42:8329",
+        "2001:db8::ff:42:8329"
+      ],
+      "IPv6 shortening has exactly two rules. 1) In each 16-bit group, leading zeros may be dropped: 0db8 → db8, 0042 → 42, 0000 → 0. Trailing zeros must stay, so ff00 can't become ff. 2) One run of consecutive all-zero groups may be replaced with ::, used only once per address, otherwise the reader couldn't tell how many zeros each :: stands for. The address 2001:0db8:0000:0000:0000:ff00:0042:8329 has three zero groups in a row, so it becomes 2001:db8::ff00:42:8329, which expands back to 8 groups. The distractors: :: used twice is illegal; writing 0:0 for three zero groups leaves only 7 groups; and ff00 → ff changes the value. Exam tip: count to 8 groups when expanding.",
+      [
+        "Using :: twice is illegal, because nobody could tell how many zeros each one replaces.",
+        "Replacing three zero groups with '0:0' leaves only 7 groups. You need 8 groups or a ::.",
+        "Only LEADING zeros can be dropped. ff00 can't become ff."
+      ]
+    ],
+    "sourceAuthor": "Exam Forge by Emmanuel Davis",
+    "sourceLicense": "CC-BY-SA-4.0",
+    "sourceRevision": "6a1a502942e7daa175410c538c5cc7118f2c460c",
+    "sourceChanges": "Preserved source record without activation"
+  }
+]

@@ -283,3 +283,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V34A licensed multi-source acquisition
 
 1145 new study-only questions of 1468 retrieved candidates, from public licensed Perfectmarks ITIL 4 and ExamLab mock/practice material where retrieval and validation succeeded. Explicit source-version labels; no current-version or timed-exam approval. Item source IDs, per-page hashes, source failures and duplicate exclusions are preserved in imports/V34A-MANIFEST.json and imports/review/V34A-EXCLUSIONS.json. No upstream scripts executed.
+
+## V35A current CompTIA source questions
+
+830 screened original Security+ SY0-801 and Network+ N10-009 study questions from Exam Forge by Emmanuel Davis, CC BY-SA 4.0, pinned 6a1a502942e7daa175410c538c5cc7118f2c460c. Source objective tags, literal text exhibits, multiple-response cardinality and per-distractor rationales retained. Source form and license evidence in imports/V35A-MANIFEST.json. Study-only; no official fidelity or PBQ scoring claim. Nontext exhibits preserved separately rather than degraded into MCQ. Source code was parsed as literals, never executed.
