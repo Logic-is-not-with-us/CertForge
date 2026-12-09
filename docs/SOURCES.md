@@ -279,3 +279,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V33A licensed multi-source acquisition
 
 254 new study-only questions of 270 retrieved candidates, from public licensed Perfectmarks ITIL 4, LibreTexts De Anza PfMP and ExamLab practice material where retrieval and validation succeeded. Explicit source-version labels; no current-version or timed-exam approval. Item source IDs, per-page hashes, source failures and duplicate exclusions are preserved in imports/V33A-MANIFEST.json and imports/review/V33A-EXCLUSIONS.json. No upstream scripts executed.
+
+## V34A licensed multi-source acquisition
+
+1145 new study-only questions of 1468 retrieved candidates, from public licensed Perfectmarks ITIL 4 and ExamLab mock/practice material where retrieval and validation succeeded. Explicit source-version labels; no current-version or timed-exam approval. Item source IDs, per-page hashes, source failures and duplicate exclusions are preserved in imports/V34A-MANIFEST.json and imports/review/V34A-EXCLUSIONS.json. No upstream scripts executed.

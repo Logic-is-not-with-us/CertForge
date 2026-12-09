@@ -1,0 +1,3 @@
+ExamLab (KY), https://examlab.net. Original educational practice content. CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+License and original-author statement: https://examlab.net/en/about
+Adaptations: public mock/practice question data converted to CertForge schema; source option explanations and source objective tags retained; independent review pending; prior exam versions explicitly marked.
