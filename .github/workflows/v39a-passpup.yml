@@ -1,0 +1,59 @@
+name: V39A SecurityX and expanded licensed banks
+on:
+  push:
+    branches: [release/v39-targeted-depth]
+    paths: ['.github/workflows/v39a-passpup.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v39-acquisition
+  cancel-in-progress: false
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v39-targeted-depth
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.14.3
+      - run: python -m py_compile scripts/import-passpup-v39a.py
+      - name: Acquire and deduplicate all five licensed banks
+        run: python scripts/import-passpup-v39a.py .build/v39a
+      - name: Reconcile runtime and measure fidelity
+        run: |
+          node tests/validate.cjs
+          node tests/coverage-report.cjs > v39a-coverage.json
+          node tests/v30-depth.cjs > docs/acquisition/V39A-depth.json
+          node tests/fidelity-v37.cjs > docs/acquisition/V39A-fidelity.json
+          node -e "const m=require('./imports/V39A-MANIFEST.json'),c=require('./v39a-coverage.json'),f=require('./docs/acquisition/V39A-fidelity.json');if(c.total!==m.baseline+m.staged||c.tracks!==74||c.examEligible!==17407||m.examEligibleCandidates!==0||f.total!==c.total)throw Error('Unexpected totals');console.log('V39A_RECONCILIATION',c.total,m.staged,c.examEligible)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v39a-licensed-acquisition
+          path: |
+            .build/v39a/report.json
+            v39a-coverage.json
+            imports/V39A-MANIFEST.json
+            questions-licensed-v39a-*.js
+            docs/acquisition/V39A-*.json
+      - name: Publish candidate only after all checks pass
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html docs/SOURCES.md docs/licenses/passpup-v39a-CC-BY-NC-4.0.txt imports/BULK-REGISTRY.json imports/V39A-MANIFEST.json questions-licensed-v39a-*.js docs/acquisition/V39A-*.json
+          git commit -m "V39A: publish screened multi-bank licensed source expansion"
+          git push origin HEAD:refs/heads/release/v39-targeted-depth
