@@ -857,6 +857,15 @@
         "questions-original-v39b-pgmp-1.js",
         "questions-original-v39b-cgeit-1.js"
       ]
+    },
+    {
+      "id": "V40",
+      "manifest": "imports/V40-MANIFEST.json",
+      "staged": 40,
+      "files": [
+        "questions-original-v40-pfmp-1.js",
+        "questions-original-v40-cgrc-1.js"
+      ]
     }
   ]
 }

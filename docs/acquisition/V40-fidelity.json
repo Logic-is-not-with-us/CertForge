@@ -1,0 +1,5976 @@
+{
+  "version": "V40",
+  "total": 36503,
+  "timed": 17407,
+  "studyOnly": 19096,
+  "tracks": 74,
+  "variants": 75,
+  "knownLengths": 46,
+  "knownWeights": 25,
+  "simulated": 21,
+  "quotaViolationVariants": 0,
+  "independentReviewEvidence": 0,
+  "replicaReady": 0,
+  "method": "Deterministic 12-form runtime simulations per feasible variant; quota comparison against actual runtime weights; planning capacities use published weights and provisional aliases. Heuristic flags are triage only, not measured difficulty or accuracy. No claim of official item mix, calibration, or pass prediction.",
+  "rows": [
+    {
+      "track": "itil",
+      "code": "ITIL Foundation v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 60,
+      "configuredMinutes": 60,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 656,
+      "timed": 269,
+      "studyOnly": 387,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 656
+      },
+      "types": {
+        "single-response": 656
+      },
+      "timedTypes": {
+        "single-response": 269
+      },
+      "versionStatus": {
+        "unlabelled": 40,
+        "Source ITIL Foundation (Version 5); independent technical review pending": 229,
+        "Study only: source exam code ITILFND-V5; item-level technical accuracy, current syllabus and difficulty require review.": 9,
+        "Study only: Legacy ITIL 4 Foundation; not Version 5; independent review pending": 378
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 36,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 26,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 13,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 5.545454545454546,
+        "maxConsecutiveOverlap": 11,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "strategy",
+      "code": "ITIL Strategy v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-strategy-version-5-4175",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 40
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 40,
+        "maxConsecutiveOverlap": 40,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "transform",
+      "code": "ITIL Transformation v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-transformation-version-5-4173",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 40
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 40,
+        "maxConsecutiveOverlap": 40,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "pmp",
+      "code": "PMP (July 2026)",
+      "planningLength": 180,
+      "configuredLength": 180,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.pmi.org/certifications/project-management-pmp",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "People": 33,
+        "Process": 41,
+        "Business environment": 26
+      },
+      "raw": 1054,
+      "timed": 629,
+      "studyOnly": 425,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 1054
+      },
+      "types": {
+        "single-response": 1025,
+        "multiple-response": 29
+      },
+      "timedTypes": {
+        "single-response": 600,
+        "multiple-response": 29
+      },
+      "versionStatus": {
+        "unlabelled": 192,
+        "source version not independently reviewed": 232,
+        "Source July 2026; independent technical review pending": 205,
+        "Study only: PMP outline mapping to July 2026 pending": 94,
+        "Study only: source exam code PMP; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "Study only: original 2026 preparation material; technical accuracy and current objective mapping require independent review.": 29,
+        "July 2026 ECO": 292
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 10,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 165,
+        "obviousDistractorCue": 39,
+        "recognitionPrompt": 43,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 10,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 95,
+        "obviousDistractorCue": 22,
+        "recognitionPrompt": 13,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 1,
+      "domainQuotas": [
+        {
+          "domain": "People",
+          "weight": 33,
+          "available": 202,
+          "needed": 59
+        },
+        {
+          "domain": "Process",
+          "weight": 41,
+          "available": 260,
+          "needed": 74
+        },
+        {
+          "domain": "Business environment",
+          "weight": 26,
+          "available": 167,
+          "needed": 47
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 58.27272727272727,
+        "maxConsecutiveOverlap": 66,
+        "firstFormTypes": {
+          "single-response": 171,
+          "multiple-response": 9
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cobit",
+      "code": "COBIT 7 Foundation",
+      "planningLength": 75,
+      "configuredLength": 75,
+      "minutes": 120,
+      "configuredMinutes": 120,
+      "officialSource": "https://www.isaca.org/store2/product/COBIT7-EXAM",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Introduction": 11,
+        "Principles": 8,
+        "Components": 31,
+        "Objectives": 25,
+        "Performance": 11,
+        "Design": 5,
+        "Business case": 1,
+        "Implementation": 8
+      },
+      "raw": 276,
+      "timed": 75,
+      "studyOnly": 201,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 276
+      },
+      "types": {
+        "single-response": 276
+      },
+      "timedTypes": {
+        "single-response": 75
+      },
+      "versionStatus": {
+        "unlabelled": 75,
+        "COBIT 7 (source stated November 2026; source weight differences pending review)": 201
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 13,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 11,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 5,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 1,
+      "domainQuotas": [
+        {
+          "domain": "Introduction",
+          "weight": 11,
+          "available": 8,
+          "needed": 8
+        },
+        {
+          "domain": "Principles",
+          "weight": 8,
+          "available": 6,
+          "needed": 6
+        },
+        {
+          "domain": "Components",
+          "weight": 31,
+          "available": 23,
+          "needed": 23
+        },
+        {
+          "domain": "Objectives",
+          "weight": 25,
+          "available": 19,
+          "needed": 19
+        },
+        {
+          "domain": "Performance",
+          "weight": 11,
+          "available": 8,
+          "needed": 8
+        },
+        {
+          "domain": "Design",
+          "weight": 5,
+          "available": 4,
+          "needed": 4
+        },
+        {
+          "domain": "Business case",
+          "weight": 1,
+          "available": 1,
+          "needed": 1
+        },
+        {
+          "domain": "Implementation",
+          "weight": 8,
+          "available": 6,
+          "needed": 6
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 75,
+        "maxConsecutiveOverlap": 75,
+        "firstFormTypes": {
+          "single-response": 75
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cism",
+      "code": "CISM",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.isaca.org/credentialing/cism/cism-exam-content-outline",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Governance": 18,
+        "Risk": 20,
+        "Programme": 33,
+        "Incident": 29
+      },
+      "raw": 785,
+      "timed": 199,
+      "studyOnly": 586,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 785
+      },
+      "types": {
+        "single-response": 775,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 189,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 150,
+        "source version not independently reviewed": 49,
+        "Study only: 2022 outline; November 2026 revision pending; independent review pending": 391,
+        "2022 job practice (legacy)": 195
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 243,
+        "obviousDistractorCue": 23,
+        "recognitionPrompt": 12,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 74,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 1,
+      "domainQuotas": [
+        {
+          "domain": "Governance",
+          "weight": 18,
+          "available": 27,
+          "needed": 27
+        },
+        {
+          "domain": "Risk",
+          "weight": 20,
+          "available": 30,
+          "needed": 30
+        },
+        {
+          "domain": "Programme",
+          "weight": 33,
+          "available": 50,
+          "needed": 50
+        },
+        {
+          "domain": "Incident",
+          "weight": 29,
+          "available": 43,
+          "needed": 43
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 150,
+        "maxConsecutiveOverlap": 150,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cgeit",
+      "code": "CGEIT",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Governance": 40,
+        "Resources": 15,
+        "Benefits": 26,
+        "Risk": 19
+      },
+      "raw": 200,
+      "timed": 180,
+      "studyOnly": 20,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 200
+      },
+      "types": {
+        "single-response": 189,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 169,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 150,
+        "source version not independently reviewed": 30,
+        "Study only: original blueprint-based scenario; independent review pending.": 20
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 67,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 63,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 1,
+      "domainQuotas": [
+        {
+          "domain": "Governance",
+          "weight": 40,
+          "available": 60,
+          "needed": 60
+        },
+        {
+          "domain": "Resources",
+          "weight": 15,
+          "available": 23,
+          "needed": 23
+        },
+        {
+          "domain": "Benefits",
+          "weight": 26,
+          "available": 39,
+          "needed": 39
+        },
+        {
+          "domain": "Risk",
+          "weight": 19,
+          "available": 28,
+          "needed": 28
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 150,
+        "maxConsecutiveOverlap": 150,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cisa",
+      "code": "CISA",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Audit process": 18,
+        "Governance": 18,
+        "Systems acquisition": 12,
+        "Operations": 26,
+        "Protection": 26
+      },
+      "raw": 1457,
+      "timed": 1208,
+      "studyOnly": 249,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 956,
+        "expert": 40,
+        "easy": 69,
+        "medium": 320,
+        "hard": 72
+      },
+      "types": {
+        "single-response": 1446,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 1197,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 150,
+        "source version not independently reviewed": 59,
+        "Source curriculum; independent review pending": 501,
+        "Source CISA August 2024; independent technical review pending": 498,
+        "Study only: original 2026 preparation material; technical accuracy and current objective mapping require independent review.": 47,
+        "2024 job practice": 202
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 579,
+        "obviousDistractorCue": 10,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 555,
+        "obviousDistractorCue": 8,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 7,
+      "domainQuotas": [
+        {
+          "domain": "Audit process",
+          "weight": 18,
+          "available": 194,
+          "needed": 27
+        },
+        {
+          "domain": "Governance",
+          "weight": 18,
+          "available": 192,
+          "needed": 27
+        },
+        {
+          "domain": "Systems acquisition",
+          "weight": 12,
+          "available": 186,
+          "needed": 18
+        },
+        {
+          "domain": "Operations",
+          "weight": 26,
+          "available": 289,
+          "needed": 39
+        },
+        {
+          "domain": "Protection",
+          "weight": 26,
+          "available": 288,
+          "needed": 39
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 19.636363636363637,
+        "maxConsecutiveOverlap": 27,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "crisc",
+      "code": "CRISC",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Governance": 26,
+        "Assessment": 22,
+        "Response": 32,
+        "Technology": 20
+      },
+      "raw": 764,
+      "timed": 559,
+      "studyOnly": 205,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 764
+      },
+      "types": {
+        "single-response": 753,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 548,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 150,
+        "source version not independently reviewed": 30,
+        "Source CRISC 2025 domain weights; independent technical review pending": 379,
+        "2025 job practice": 205
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 253,
+        "obviousDistractorCue": 16,
+        "recognitionPrompt": 15,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 250,
+        "obviousDistractorCue": 16,
+        "recognitionPrompt": 10,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 2,
+      "domainQuotas": [
+        {
+          "domain": "Governance",
+          "weight": 26,
+          "available": 139,
+          "needed": 39
+        },
+        {
+          "domain": "Assessment",
+          "weight": 22,
+          "available": 118,
+          "needed": 33
+        },
+        {
+          "domain": "Response",
+          "weight": 32,
+          "available": 142,
+          "needed": 48
+        },
+        {
+          "domain": "Technology",
+          "weight": 20,
+          "available": 130,
+          "needed": 30
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 44.45454545454545,
+        "maxConsecutiveOverlap": 55,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cissp",
+      "code": "CISSP",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+      "adaptive": true,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Security and Risk Management": 16,
+        "Asset Security": 10,
+        "Security Architecture and Engineering": 13,
+        "Communication and Network Security": 13,
+        "Identity and Access Management (IAM)": 13,
+        "Security Assessment and Testing": 12,
+        "Security Operations": 13,
+        "Software Development Security": 10
+      },
+      "raw": 1913,
+      "timed": 933,
+      "studyOnly": 980,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 1142,
+        "easy": 212,
+        "medium": 373,
+        "hard": 186
+      },
+      "types": {
+        "single-response": 1903,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 923,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 12,
+        "source version not independently reviewed": 636,
+        "Source April 2024; independent technical review pending": 285,
+        "2026 source; eight-domain CISSP outline; not independently version-mapped": 771,
+        "April 2024": 209
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 100,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 661,
+        "obviousDistractorCue": 27,
+        "recognitionPrompt": 135,
+        "hardLabelRecognitionPrompt": 10,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 100,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 308,
+        "obviousDistractorCue": 7,
+        "recognitionPrompt": 53,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": [
+        {
+          "domain": "Security and Risk Management",
+          "weight": 16,
+          "available": 108,
+          "needed": 24
+        },
+        {
+          "domain": "Asset Security",
+          "weight": 10,
+          "available": 91,
+          "needed": 15
+        },
+        {
+          "domain": "Security Architecture and Engineering",
+          "weight": 13,
+          "available": 107,
+          "needed": 20
+        },
+        {
+          "domain": "Communication and Network Security",
+          "weight": 13,
+          "available": 102,
+          "needed": 20
+        },
+        {
+          "domain": "Identity and Access Management (IAM)",
+          "weight": 13,
+          "available": 39,
+          "needed": 19
+        },
+        {
+          "domain": "Security Assessment and Testing",
+          "weight": 12,
+          "available": 93,
+          "needed": 18
+        },
+        {
+          "domain": "Security Operations",
+          "weight": 13,
+          "available": 101,
+          "needed": 19
+        },
+        {
+          "domain": "Software Development Security",
+          "weight": 10,
+          "available": 96,
+          "needed": 15
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 24.181818181818183,
+        "maxConsecutiveOverlap": 33,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "adaptive calibration and vendor stopping evidence absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ccsp",
+      "code": "CCSP",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline",
+      "adaptive": true,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Cloud Concepts, Architecture and Design": 17,
+        "Cloud Data Security": 20,
+        "Cloud Platform & Infrastructure Security": 17,
+        "Cloud Application Security": 16,
+        "Cloud Security Operations": 17,
+        "Legal, Risk and Compliance": 13
+      },
+      "raw": 1092,
+      "timed": 72,
+      "studyOnly": 1020,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 1092
+      },
+      "types": {
+        "single-response": 1081,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 61,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 12,
+        "source version not independently reviewed": 60,
+        "Study only: source uses prior domain weights; August 2026 alignment pending; independent review pending": 588,
+        "Study only: upstream AI-generated material; version and technical accuracy not independently reviewed.": 236,
+        "August 2022 (legacy)": 196
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 356,
+        "obviousDistractorCue": 4,
+        "recognitionPrompt": 42,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": [
+        {
+          "domain": "Cloud Concepts, Architecture and Design",
+          "weight": 17,
+          "available": 5,
+          "needed": 26
+        },
+        {
+          "domain": "Cloud Data Security",
+          "weight": 20,
+          "available": 6,
+          "needed": 30
+        },
+        {
+          "domain": "Cloud Platform & Infrastructure Security",
+          "weight": 17,
+          "available": 0,
+          "needed": 26
+        },
+        {
+          "domain": "Cloud Application Security",
+          "weight": 16,
+          "available": 5,
+          "needed": 24
+        },
+        {
+          "domain": "Cloud Security Operations",
+          "weight": 17,
+          "available": 5,
+          "needed": 25
+        },
+        {
+          "domain": "Legal, Risk and Compliance",
+          "weight": 13,
+          "available": 4,
+          "needed": 19
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "adaptive calibration and vendor stopping evidence absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "iso27001",
+      "code": "ISO 27001 Lead Implementer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://pecb.com/en/education-and-certification-for-individuals/iso-iec-27001/iso-iec-27001-lead-implementer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 12,
+      "timed": 12,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 12
+      },
+      "types": {
+        "single-response": 12
+      },
+      "timedTypes": {
+        "single-response": 12
+      },
+      "versionStatus": {
+        "unlabelled": 12
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 5,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 5,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "az104",
+      "code": "AZ-104 Azure Administrator",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": 100,
+      "configuredMinutes": 100,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/az-104/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 2268,
+      "timed": 1460,
+      "studyOnly": 808,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 1968,
+        "easy": 100,
+        "medium": 100,
+        "hard": 100
+      },
+      "types": {
+        "single-response": 2253,
+        "multiple-response": 15
+      },
+      "timedTypes": {
+        "single-response": 1448,
+        "multiple-response": 12
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 1410,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 300,
+        "Study only: current version alignment and independent technical review pending": 200,
+        "Study only: source exam code AZ-104; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "2026 skills outline (source stated)": 298
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 71,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 51,
+        "hardLabelRecognitionPrompt": 50,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 38,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "az305",
+      "code": "AZ-305 Azure Architect",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/az-305/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 1089,
+      "timed": 580,
+      "studyOnly": 509,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 589,
+        "easy": 140,
+        "medium": 240,
+        "hard": 120
+      },
+      "types": {
+        "single-response": 1013,
+        "multiple-response": 76
+      },
+      "timedTypes": {
+        "single-response": 504,
+        "multiple-response": 76
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Source AZ-305 bank passed upstream repeat/filler audits; independent review pending": 500,
+        "Study only: current version alignment and independent technical review pending": 200,
+        "Study only: source exam code AZ-305; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "Source outline not dated": 299
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 16,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 2,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "sc100",
+      "code": "SC-100 Cybersecurity Architect",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/sc-100/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 69,
+      "timed": 59,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 69
+      },
+      "types": {
+        "single-response": 58,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 48,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 49,
+        "Study only: source exam code SC-100; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "awspro",
+      "code": "AWS Solutions Architect Professional (SAP-C03)",
+      "planningLength": 75,
+      "configuredLength": 75,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03.html",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 456,
+      "timed": 30,
+      "studyOnly": 426,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 456
+      },
+      "types": {
+        "single-response": 455,
+        "multiple-response": 1
+      },
+      "timedTypes": {
+        "single-response": 29,
+        "multiple-response": 1
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Source version and technical accuracy not independently reviewed": 20,
+        "Study only: AWS SAP source version mapping to SAP-C03 pending": 119,
+        "Study only: source exam code SAP-C03; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "SAP-C02 legacy relative to CertForge SAP-C03": 92,
+        "SAP-C03 (source stated November 2026)": 205
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 124,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "awssec",
+      "code": "AWS Security Specialty (SCS-C03)",
+      "planningLength": 65,
+      "configuredLength": 65,
+      "minutes": 170,
+      "configuredMinutes": 170,
+      "officialSource": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03.html",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Detection": 16,
+        "Incident Response": 14,
+        "Infrastructure Security": 18,
+        "Identity and Access Management": 20,
+        "Data Protection": 18,
+        "Security Foundations and Governance": 14
+      },
+      "raw": 672,
+      "timed": 394,
+      "studyOnly": 278,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 474,
+        "hard": 78,
+        "medium": 93,
+        "easy": 27
+      },
+      "types": {
+        "single-response": 614,
+        "multiple-response": 58
+      },
+      "timedTypes": {
+        "single-response": 336,
+        "multiple-response": 58
+      },
+      "versionStatus": {
+        "unlabelled": 65,
+        "source version not independently reviewed": 29,
+        "source exam version matches catalog; technical review pending": 300,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 198,
+        "Study only: source exam code SCS-C03; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "SCS-C02 legacy relative to CertForge SCS-C03": 70
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 53,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 20,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 4,
+      "domainQuotas": [
+        {
+          "domain": "Detection",
+          "weight": 16,
+          "available": 60,
+          "needed": 10
+        },
+        {
+          "domain": "Incident Response",
+          "weight": 14,
+          "available": 59,
+          "needed": 9
+        },
+        {
+          "domain": "Infrastructure Security",
+          "weight": 18,
+          "available": 62,
+          "needed": 12
+        },
+        {
+          "domain": "Identity and Access Management",
+          "weight": 20,
+          "available": 63,
+          "needed": 13
+        },
+        {
+          "domain": "Data Protection",
+          "weight": 18,
+          "available": 62,
+          "needed": 12
+        },
+        {
+          "domain": "Security Foundations and Governance",
+          "weight": 14,
+          "available": 59,
+          "needed": 9
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 11.363636363636363,
+        "maxConsecutiveOverlap": 15,
+        "firstFormTypes": {
+          "single-response": 54,
+          "multiple-response": 11
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "secplus",
+      "code": "Security+ (SY0-801)",
+      "planningLength": 90,
+      "configuredLength": 90,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.comptia.org/certifications/security",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "General Security Concepts": 16,
+        "Threats, Vulnerabilities, and Attacks": 24,
+        "Security Architecture": 19,
+        "Security Operations": 27,
+        "Security Program Management and Oversight": 14
+      },
+      "raw": 1324,
+      "timed": 501,
+      "studyOnly": 823,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "1": 90,
+        "2": 137,
+        "3": 54,
+        "unlabelled": 1043
+      },
+      "types": {
+        "single-response": 1223,
+        "multiple-response": 101
+      },
+      "timedTypes": {
+        "single-response": 423,
+        "multiple-response": 78
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 170,
+        "SY0-801 source; independent technical review pending": 281,
+        "Source aligned to SY0-801; independent technical review pending": 40,
+        "SY0-701 (legacy bank)": 186,
+        "SY0-801": 343,
+        "SY0-701 legacy; not SY0-801": 294
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 71,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 57,
+        "obviousDistractorCue": 9,
+        "recognitionPrompt": 135,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 26
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 71,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 40,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 16,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 1
+      },
+      "strictBlueprintCapacity": 3,
+      "domainQuotas": [
+        {
+          "domain": "General Security Concepts",
+          "weight": 16,
+          "available": 53,
+          "needed": 14
+        },
+        {
+          "domain": "Threats, Vulnerabilities, and Attacks",
+          "weight": 24,
+          "available": 78,
+          "needed": 22
+        },
+        {
+          "domain": "Security Architecture",
+          "weight": 19,
+          "available": 65,
+          "needed": 17
+        },
+        {
+          "domain": "Security Operations",
+          "weight": 27,
+          "available": 93,
+          "needed": 24
+        },
+        {
+          "domain": "Security Program Management and Oversight",
+          "weight": 14,
+          "available": 55,
+          "needed": 13
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 22.09090909090909,
+        "maxConsecutiveOverlap": 26,
+        "firstFormTypes": {
+          "multiple-response": 27,
+          "single-response": 63
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cysa",
+      "code": "CySA+ (CS0-004)",
+      "planningLength": 85,
+      "configuredLength": 85,
+      "minutes": 165,
+      "configuredMinutes": 165,
+      "officialSource": "https://www.comptia.org/certifications/cybersecurity-analyst",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Security Operations": 34,
+        "Vulnerability Management": 26,
+        "Incident Response and Management": 24,
+        "Reporting and Communication": 16
+      },
+      "raw": 690,
+      "timed": 60,
+      "studyOnly": 630,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 690
+      },
+      "types": {
+        "single-response": 650,
+        "multiple-response": 10,
+        "matching": 30
+      },
+      "timedTypes": {
+        "single-response": 50,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 50,
+        "Study only: CS0-004; official current profile verification pending; independent review pending": 379,
+        "Study only: source exam code CS0-004; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "Study only: performance-based scenario; source accuracy and official-format fidelity require independent review.": 30,
+        "CS0-004": 211
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 162,
+        "obviousDistractorCue": 20,
+        "recognitionPrompt": 21,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Security Operations",
+          "weight": 34,
+          "available": 10,
+          "needed": 29
+        },
+        {
+          "domain": "Vulnerability Management",
+          "weight": 26,
+          "available": 8,
+          "needed": 22
+        },
+        {
+          "domain": "Incident Response and Management",
+          "weight": 24,
+          "available": 7,
+          "needed": 20
+        },
+        {
+          "domain": "Reporting and Communication",
+          "weight": 16,
+          "available": 5,
+          "needed": 14
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "securityx",
+      "code": "SecurityX",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.comptia.org/certifications/securityx",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 282,
+      "timed": 67,
+      "studyOnly": 215,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 282
+      },
+      "types": {
+        "single-response": 272,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 57,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 57,
+        "Study only: source exam code CAS-005; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "CAS-005, SecurityX": 205
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 9,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 8,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 9,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 4,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "togaf",
+      "code": "OGEA-101",
+      "planningLength": 40,
+      "configuredLength": null,
+      "minutes": 60,
+      "configuredMinutes": null,
+      "officialSource": "https://help.opengroup.org/hc/en-us/articles/32158230604050-What-Is-the-Exam-Plan-for-the-OGEA-101-TOGAF-Enterprise-Architecture-Part-1-Exam",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 127,
+      "timed": 0,
+      "studyOnly": 127,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 127
+      },
+      "types": {
+        "single-response": 127
+      },
+      "timedTypes": {},
+      "versionStatus": {
+        "Study only: TOGAF EA Foundation OGEA-101; independent mapping and technical review pending.": 127
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 78,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 0,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "togaf",
+      "code": "OGEA-102",
+      "planningLength": 8,
+      "configuredLength": null,
+      "minutes": 90,
+      "configuredMinutes": null,
+      "officialSource": "https://help.opengroup.org/hc/en-us/articles/32158246401042-What-Is-the-Exam-Plan-for-the-OGEA-102-TOGAF-Enterprise-Architecture-Part-2-Exam",
+      "adaptive": false,
+      "lab": false,
+      "special": true,
+      "publishedWeights": null,
+      "raw": 0,
+      "timed": 0,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {},
+      "types": {},
+      "timedTypes": {},
+      "versionStatus": {},
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 0,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 0,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "prince2",
+      "code": "PRINCE2 Practitioner",
+      "planningLength": 56,
+      "configuredLength": 56,
+      "minutes": 150,
+      "configuredMinutes": 150,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/PRINCE2-7-practitioner-3581",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 38,
+      "timed": 10,
+      "studyOnly": 28,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 38
+      },
+      "types": {
+        "single-response": 28,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: foundation export; current blueprint and difficulty review pending": 28
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 2,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ccnp",
+      "code": "CCNP Enterprise (350-401 ENCOR core)",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": 120,
+      "configuredMinutes": 120,
+      "officialSource": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 214,
+      "timed": 174,
+      "studyOnly": 40,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "2": 41,
+        "3": 48,
+        "4": 45,
+        "unlabelled": 80
+      },
+      "types": {
+        "single-response": 201,
+        "multiple-response": 11,
+        "ordering": 1,
+        "matching": 1
+      },
+      "timedTypes": {
+        "single-response": 161,
+        "multiple-response": 11,
+        "ordering": 1,
+        "matching": 1
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Source 350-401 ENCOR v1.2; original demo practice, independent review pending": 134,
+        "Study only: ENCOR 350-401; current outline and technical review pending": 30,
+        "Study only: source exam code 350-401; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 58,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 4,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 58,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "oscp",
+      "code": "OSCP / OSCP+",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.offsec.com/courses/pen-200/",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "iso22301",
+      "code": "ISO 22301 Lead Implementer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://pecb.com/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "itilproduct",
+      "code": "ITIL Product v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-product-version-5-4179",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 40
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 40,
+        "maxConsecutiveOverlap": 40,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "itilservice",
+      "code": "ITIL Service v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-service-version-5-4181",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 40
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 40,
+        "maxConsecutiveOverlap": 40,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "itilexperience",
+      "code": "ITIL Experience v5",
+      "planningLength": 40,
+      "configuredLength": 40,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-experience-version-5-4177",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 40
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 20,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 20,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 40,
+        "maxConsecutiveOverlap": 40,
+        "firstFormTypes": {
+          "single-response": 40
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "capm",
+      "code": "CAPM",
+      "planningLength": 150,
+      "configuredLength": 150,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.pmi.org/certifications/certified-associate-capm",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Project Management Fundamentals and Core Concepts": 36,
+        "Predictive, Plan-Based Methodologies": 17,
+        "Agile Frameworks and Methodologies": 20,
+        "Business Analysis Frameworks": 27
+      },
+      "raw": 880,
+      "timed": 227,
+      "studyOnly": 653,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 750,
+        "EASY": 39,
+        "MEDIUM": 64,
+        "HARD": 27
+      },
+      "types": {
+        "single-response": 840,
+        "multiple-response": 30,
+        "matching": 10
+      },
+      "timedTypes": {
+        "single-response": 220,
+        "multiple-response": 7
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 14,
+        "Source 2023 Exam Content Outline; independent technical review pending": 203,
+        "Study only: source objective and technical accuracy require independent review; not a validated timed exam.": 653
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 276,
+        "obviousDistractorCue": 10,
+        "recognitionPrompt": 70,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 18,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 8,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 1,
+      "domainQuotas": [
+        {
+          "domain": "Project Management Fundamentals and Core Concepts",
+          "weight": 36,
+          "available": 73,
+          "needed": 54
+        },
+        {
+          "domain": "Predictive, Plan-Based Methodologies",
+          "weight": 17,
+          "available": 35,
+          "needed": 26
+        },
+        {
+          "domain": "Agile Frameworks and Methodologies",
+          "weight": 20,
+          "available": 42,
+          "needed": 30
+        },
+        {
+          "domain": "Business Analysis Frameworks",
+          "weight": 27,
+          "available": 53,
+          "needed": 40
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 111.63636363636364,
+        "maxConsecutiveOverlap": 116,
+        "firstFormTypes": {
+          "single-response": 150
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "acp",
+      "code": "PMI-ACP",
+      "planningLength": 120,
+      "configuredLength": 120,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/agile-certified-exam-outline.pdf",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Mindset": 28,
+        "Leadership": 25,
+        "Product": 19,
+        "Delivery": 28
+      },
+      "raw": 855,
+      "timed": 40,
+      "studyOnly": 815,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 242,
+        "easy": 199,
+        "medium": 302,
+        "hard": 97,
+        "low": 13,
+        "high": 2
+      },
+      "types": {
+        "single-response": 845,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 30,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Study only: source uses legacy seven-domain PMI-ACP outline; current four-domain mapping and accuracy pending.": 613,
+        "November 2024 ECO (prior version, study only)": 202
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 124,
+        "obviousDistractorCue": 21,
+        "recognitionPrompt": 43,
+        "hardLabelRecognitionPrompt": 3,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 3,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Mindset",
+          "weight": 28,
+          "available": 10,
+          "needed": 34
+        },
+        {
+          "domain": "Leadership",
+          "weight": 25,
+          "available": 8,
+          "needed": 30
+        },
+        {
+          "domain": "Product",
+          "weight": 19,
+          "available": 6,
+          "needed": 23
+        },
+        {
+          "domain": "Delivery",
+          "weight": 28,
+          "available": 10,
+          "needed": 33
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "pgmp",
+      "code": "PgMP",
+      "planningLength": 170,
+      "configuredLength": 170,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/pgmp-exam-content-outline-english.pdf",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Strategic Program Alignment": 15,
+        "Program Life Cycle Management": 44,
+        "Benefits Alignment": 11,
+        "Stakeholder Engagement": 16,
+        "Governance": 14
+      },
+      "raw": 110,
+      "timed": 24,
+      "studyOnly": 86,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 110
+      },
+      "types": {
+        "single-response": 100,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 16,
+        "multiple-response": 8
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 14,
+        "Study only: foundation export; current blueprint and difficulty review pending": 16,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 50,
+        "Study only: original blueprint-based scenario; independent review pending.": 20
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 34,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 9,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Strategic Program Alignment",
+          "weight": 15,
+          "available": 0,
+          "needed": 25
+        },
+        {
+          "domain": "Program Life Cycle Management",
+          "weight": 44,
+          "available": 0,
+          "needed": 75
+        },
+        {
+          "domain": "Benefits Alignment",
+          "weight": 11,
+          "available": 0,
+          "needed": 19
+        },
+        {
+          "domain": "Stakeholder Engagement",
+          "weight": 16,
+          "available": 0,
+          "needed": 27
+        },
+        {
+          "domain": "Governance",
+          "weight": 14,
+          "available": 2,
+          "needed": 24
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "pfmp",
+      "code": "PfMP",
+      "planningLength": 170,
+      "configuredLength": 170,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/portfolio-management-professional-exam-outline.pdf",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Strategic Alignment": 25,
+        "Governance": 20,
+        "Portfolio Performance": 25,
+        "Portfolio Risk Management": 15,
+        "Communications Management": 15
+      },
+      "raw": 210,
+      "timed": 10,
+      "studyOnly": 200,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 210
+      },
+      "types": {
+        "single-response": 210
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: original blueprint-based question; independent review and difficulty calibration pending.": 100,
+        "Study only: Textbook chapter labels provisional; independent PMI objective and answer review pending": 80,
+        "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.": 20
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 89,
+        "obviousDistractorCue": 8,
+        "recognitionPrompt": 9,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Strategic Alignment",
+          "weight": 25,
+          "available": 0,
+          "needed": 43
+        },
+        {
+          "domain": "Governance",
+          "weight": 20,
+          "available": 2,
+          "needed": 34
+        },
+        {
+          "domain": "Portfolio Performance",
+          "weight": 25,
+          "available": 0,
+          "needed": 43
+        },
+        {
+          "domain": "Portfolio Risk Management",
+          "weight": 15,
+          "available": 0,
+          "needed": 25
+        },
+        {
+          "domain": "Communications Management",
+          "weight": 15,
+          "available": 0,
+          "needed": 25
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "scrum",
+      "code": "Professional Scrum Master I",
+      "planningLength": 80,
+      "configuredLength": 80,
+      "minutes": 60,
+      "configuredMinutes": 60,
+      "officialSource": "https://www.scrum.org/assessments/professional-scrum-master-i-certification",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 311,
+      "timed": 110,
+      "studyOnly": 201,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 311
+      },
+      "types": {
+        "single-response": 286,
+        "multiple-response": 14,
+        "true-false": 11
+      },
+      "timedTypes": {
+        "single-response": 85,
+        "multiple-response": 14,
+        "true-false": 11
+      },
+      "versionStatus": {
+        "unlabelled": 80,
+        "source version not independently reviewed": 30,
+        "Scrum Guide (2020)": 201
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 15,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 2,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 15,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 59.72727272727273,
+        "maxConsecutiveOverlap": 64,
+        "firstFormTypes": {
+          "single-response": 59,
+          "true-false": 9,
+          "multiple-response": 12
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "prince2f",
+      "code": "PRINCE2 Foundation",
+      "planningLength": 60,
+      "configuredLength": 60,
+      "minutes": 60,
+      "configuredMinutes": 60,
+      "officialSource": "https://www.peoplecert.org/browse-certifications/project-programme-and-portfolio-management/PRINCE2-2/prince2-7-foundation-3579/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 264,
+      "timed": 264,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 264
+      },
+      "types": {
+        "single-response": 264
+      },
+      "timedTypes": {
+        "single-response": 264
+      },
+      "versionStatus": {
+        "unlabelled": 60,
+        "Source PRINCE2 7; independent technical review pending": 204
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 42,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 42,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 13.090909090909092,
+        "maxConsecutiveOverlap": 15,
+        "firstFormTypes": {
+          "single-response": 60
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "aaia",
+      "code": "AAIA",
+      "planningLength": 90,
+      "configuredLength": 90,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.isaca.org/credentialing/aaia/aaia-exam-content-outline",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "AI Governance and Risk": 33,
+        "AI Operations": 46,
+        "AI Auditing Tools and Techniques": 21
+      },
+      "raw": 98,
+      "timed": 38,
+      "studyOnly": 60,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 98
+      },
+      "types": {
+        "single-response": 98
+      },
+      "timedTypes": {
+        "single-response": 38
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 28,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 60
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 47,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 10,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "AI Governance and Risk",
+          "weight": 33,
+          "available": 0,
+          "needed": 30
+        },
+        {
+          "domain": "AI Operations",
+          "weight": 46,
+          "available": 0,
+          "needed": 41
+        },
+        {
+          "domain": "AI Auditing Tools and Techniques",
+          "weight": 21,
+          "available": 0,
+          "needed": 19
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cgrc",
+      "code": "CGRC",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.isc2.org/certifications/cgrc",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+        "Scope of the System": 10,
+        "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+        "Implementation of Security and Privacy Controls": 17,
+        "Assessment/Audit of Security and Privacy Controls": 16,
+        "System Compliance": 14,
+        "Compliance Maintenance": 13
+      },
+      "raw": 160,
+      "timed": 40,
+      "studyOnly": 120,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 160
+      },
+      "types": {
+        "single-response": 150,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 30,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Study only: independently unreviewed; current-version alignment, difficulty and official-format fidelity require validation.": 100,
+        "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.": 20
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 81,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+          "weight": 16,
+          "available": 5,
+          "needed": 20
+        },
+        {
+          "domain": "Scope of the System",
+          "weight": 10,
+          "available": 3,
+          "needed": 13
+        },
+        {
+          "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+          "weight": 14,
+          "available": 4,
+          "needed": 18
+        },
+        {
+          "domain": "Implementation of Security and Privacy Controls",
+          "weight": 17,
+          "available": 5,
+          "needed": 21
+        },
+        {
+          "domain": "Assessment/Audit of Security and Privacy Controls",
+          "weight": 16,
+          "available": 5,
+          "needed": 20
+        },
+        {
+          "domain": "System Compliance",
+          "weight": 14,
+          "available": 4,
+          "needed": 17
+        },
+        {
+          "domain": "Compliance Maintenance",
+          "weight": 13,
+          "available": 4,
+          "needed": 16
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "sscp",
+      "code": "SSCP",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 120,
+      "configuredMinutes": 120,
+      "officialSource": "https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline",
+      "adaptive": true,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Security Concepts and Practices": 16,
+        "Access Controls": 15,
+        "Risk Identification, Monitoring and Analysis": 15,
+        "Incident Response and Recovery": 14,
+        "Cryptography": 9,
+        "Network and Communications Security": 16,
+        "Systems and Application Security": 15
+      },
+      "raw": 525,
+      "timed": 68,
+      "studyOnly": 457,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 525
+      },
+      "types": {
+        "single-response": 515,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 58,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 58,
+        "Study only: upstream AI-generated material; version and technical accuracy not independently reviewed.": 457
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 256,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 11,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 5,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": [
+        {
+          "domain": "Security Concepts and Practices",
+          "weight": 16,
+          "available": 5,
+          "needed": 20
+        },
+        {
+          "domain": "Access Controls",
+          "weight": 15,
+          "available": 4,
+          "needed": 19
+        },
+        {
+          "domain": "Risk Identification, Monitoring and Analysis",
+          "weight": 15,
+          "available": 4,
+          "needed": 19
+        },
+        {
+          "domain": "Incident Response and Recovery",
+          "weight": 14,
+          "available": 4,
+          "needed": 17
+        },
+        {
+          "domain": "Cryptography",
+          "weight": 9,
+          "available": 3,
+          "needed": 11
+        },
+        {
+          "domain": "Network and Communications Security",
+          "weight": 16,
+          "available": 5,
+          "needed": 20
+        },
+        {
+          "domain": "Systems and Application Security",
+          "weight": 15,
+          "available": 5,
+          "needed": 19
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "adaptive calibration and vendor stopping evidence absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "csslp",
+      "code": "CSSLP",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.isc2.org/certifications/csslp",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Secure Software Concepts": 12,
+        "Secure Software Lifecycle Management": 11,
+        "Secure Software Requirements": 13,
+        "Secure Software Architecture and Design": 15,
+        "Secure Software Implementation": 14,
+        "Secure Software Testing": 14,
+        "Secure Software Deployment, Operations, Maintenance": 11,
+        "Secure Software Supply Chain": 10
+      },
+      "raw": 110,
+      "timed": 10,
+      "studyOnly": 100,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 110
+      },
+      "types": {
+        "single-response": 110
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; current-version alignment, difficulty and official-format fidelity require validation.": 100
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 55,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Secure Software Concepts",
+          "weight": 12,
+          "available": 0,
+          "needed": 15
+        },
+        {
+          "domain": "Secure Software Lifecycle Management",
+          "weight": 11,
+          "available": 0,
+          "needed": 14
+        },
+        {
+          "domain": "Secure Software Requirements",
+          "weight": 13,
+          "available": 0,
+          "needed": 16
+        },
+        {
+          "domain": "Secure Software Architecture and Design",
+          "weight": 15,
+          "available": 0,
+          "needed": 19
+        },
+        {
+          "domain": "Secure Software Implementation",
+          "weight": 14,
+          "available": 0,
+          "needed": 18
+        },
+        {
+          "domain": "Secure Software Testing",
+          "weight": 14,
+          "available": 0,
+          "needed": 17
+        },
+        {
+          "domain": "Secure Software Deployment, Operations, Maintenance",
+          "weight": 11,
+          "available": 0,
+          "needed": 14
+        },
+        {
+          "domain": "Secure Software Supply Chain",
+          "weight": 10,
+          "available": 0,
+          "needed": 12
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cc",
+      "code": "CC",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 120,
+      "configuredMinutes": 120,
+      "officialSource": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+      "adaptive": true,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Security Principles": 24,
+        "Security Governance": 17.3,
+        "Identity And Access Management (IAM) Concepts": 20,
+        "Networking and Cloud Security Concepts": 21.3,
+        "Security Operations and Incident Response": 17.3
+      },
+      "raw": 736,
+      "timed": 559,
+      "studyOnly": 177,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "1": 38,
+        "2": 157,
+        "3": 54,
+        "unlabelled": 487
+      },
+      "types": {
+        "single-response": 719,
+        "multiple-response": 17
+      },
+      "timedTypes": {
+        "single-response": 542,
+        "multiple-response": 17
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 260,
+        "Source version, difficulty and technical accuracy not independently reviewed": 249,
+        "Source aligned to 2026-09-01 outline; independent technical review pending": 40,
+        "Earlier five-domain outline (source undated)": 177
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 4,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 178,
+        "obviousDistractorCue": 4,
+        "recognitionPrompt": 34,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 4,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 171,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 24,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": [
+        {
+          "domain": "Security Principles",
+          "weight": 24,
+          "available": 70,
+          "needed": 30
+        },
+        {
+          "domain": "Security Governance",
+          "weight": 17.3,
+          "available": 7,
+          "needed": 22
+        },
+        {
+          "domain": "Identity And Access Management (IAM) Concepts",
+          "weight": 20,
+          "available": 8,
+          "needed": 25
+        },
+        {
+          "domain": "Networking and Cloud Security Concepts",
+          "weight": 21.3,
+          "available": 8,
+          "needed": 27
+        },
+        {
+          "domain": "Security Operations and Incident Response",
+          "weight": 17.3,
+          "available": 7,
+          "needed": 21
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": null,
+        "quotaViolated": null,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 26.454545454545453,
+        "maxConsecutiveOverlap": 34,
+        "firstFormTypes": {
+          "single-response": 121,
+          "multiple-response": 4
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "adaptive calibration and vendor stopping evidence absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "issmp",
+      "code": "ISSMP",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.isc2.org/certifications/issmp",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Leadership and Organizational Management": 21,
+        "Systems Lifecycle Management": 15,
+        "Risk Management": 20,
+        "Security Operations": 18,
+        "Contingency Management": 12,
+        "Law, Ethics, and Security Compliance Management": 14
+      },
+      "raw": 110,
+      "timed": 10,
+      "studyOnly": 100,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 110
+      },
+      "types": {
+        "single-response": 110
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; current-version alignment, difficulty and official-format fidelity require validation.": 100
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 52,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Leadership and Organizational Management",
+          "weight": 21,
+          "available": 0,
+          "needed": 26
+        },
+        {
+          "domain": "Systems Lifecycle Management",
+          "weight": 15,
+          "available": 0,
+          "needed": 19
+        },
+        {
+          "domain": "Risk Management",
+          "weight": 20,
+          "available": 0,
+          "needed": 25
+        },
+        {
+          "domain": "Security Operations",
+          "weight": 18,
+          "available": 0,
+          "needed": 23
+        },
+        {
+          "domain": "Contingency Management",
+          "weight": 12,
+          "available": 0,
+          "needed": 15
+        },
+        {
+          "domain": "Law, Ethics, and Security Compliance Management",
+          "weight": 14,
+          "available": 0,
+          "needed": 17
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gsec",
+      "code": "GSEC",
+      "planningLength": 106,
+      "configuredLength": 106,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.giac.org/certifications/security-essentials-gsec",
+      "adaptive": false,
+      "lab": false,
+      "special": true,
+      "publishedWeights": null,
+      "raw": 36,
+      "timed": 10,
+      "studyOnly": 26,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 36
+      },
+      "types": {
+        "single-response": 36
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 26
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 2,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcih",
+      "code": "GCIH",
+      "planningLength": 106,
+      "configuredLength": 106,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.giac.org/certifications/certified-incident-handler-gcih",
+      "adaptive": false,
+      "lab": false,
+      "special": true,
+      "publishedWeights": null,
+      "raw": 25,
+      "timed": 10,
+      "studyOnly": 15,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 25
+      },
+      "types": {
+        "single-response": 25
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 15
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 10,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 3,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcfa",
+      "code": "GCFA",
+      "planningLength": 82,
+      "configuredLength": 82,
+      "minutes": 180,
+      "configuredMinutes": 180,
+      "officialSource": "https://www.giac.org/certifications/certified-forensic-analyst-gcfa",
+      "adaptive": false,
+      "lab": false,
+      "special": true,
+      "publishedWeights": null,
+      "raw": 28,
+      "timed": 10,
+      "studyOnly": 18,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 28
+      },
+      "types": {
+        "single-response": 28
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 18
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 17,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcia",
+      "code": "GCIA",
+      "planningLength": 106,
+      "configuredLength": 106,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.giac.org/certifications/certified-intrusion-analyst-gcia",
+      "adaptive": false,
+      "lab": false,
+      "special": true,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 10,
+      "studyOnly": 30,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 40
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: independently unreviewed; technical accuracy, difficulty and official-format fidelity require validation.": 30
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 19,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ceh",
+      "code": "CEH",
+      "planningLength": 125,
+      "configuredLength": 125,
+      "minutes": 240,
+      "configuredMinutes": 240,
+      "officialSource": "https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 246,
+      "timed": 40,
+      "studyOnly": 206,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 246
+      },
+      "types": {
+        "single-response": 237,
+        "multiple-response": 9
+      },
+      "timedTypes": {
+        "single-response": 31,
+        "multiple-response": 9
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "CEH v13 / 312-50 / blueprint v5.0": 206
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 5,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 25,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 3,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "pentest",
+      "code": "PenTest+ (PT0-003)",
+      "planningLength": 90,
+      "configuredLength": 90,
+      "minutes": 165,
+      "configuredMinutes": 165,
+      "officialSource": "https://www.comptia.org/certifications/pentest",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Engagement Management": 13,
+        "Reconnaissance and Enumeration": 21,
+        "Vulnerability Discovery and Analysis": 17,
+        "Attacks and Exploits": 35,
+        "Post-exploitation and Lateral Movement": 14
+      },
+      "raw": 691,
+      "timed": 39,
+      "studyOnly": 652,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 691
+      },
+      "types": {
+        "single-response": 531,
+        "multiple-response": 10,
+        "matching": 150
+      },
+      "timedTypes": {
+        "single-response": 29,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 29,
+        "Study only: PT0-003; official current profile verification pending; independent review pending": 493,
+        "Study only: source exam code PT0-003; item-level technical accuracy, current syllabus and difficulty require review.": 9,
+        "Study only: performance-based scenario; source accuracy and official-format fidelity require independent review.": 150
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 209,
+        "obviousDistractorCue": 21,
+        "recognitionPrompt": 13,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 8
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "Engagement Management",
+          "weight": 13,
+          "available": 4,
+          "needed": 12
+        },
+        {
+          "domain": "Reconnaissance and Enumeration",
+          "weight": 21,
+          "available": 6,
+          "needed": 19
+        },
+        {
+          "domain": "Vulnerability Discovery and Analysis",
+          "weight": 17,
+          "available": 5,
+          "needed": 15
+        },
+        {
+          "domain": "Attacks and Exploits",
+          "weight": 35,
+          "available": 10,
+          "needed": 31
+        },
+        {
+          "domain": "Post-exploitation and Lateral Movement",
+          "weight": 14,
+          "available": 0,
+          "needed": 13
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "network",
+      "code": "Network+ (N10-009)",
+      "planningLength": 90,
+      "configuredLength": 90,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.comptia.org/certifications/network",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Networking Concepts": 23,
+        "Network Implementation": 20,
+        "Network Operations": 19,
+        "Network Security": 14,
+        "Network Troubleshooting": 24
+      },
+      "raw": 1831,
+      "timed": 1044,
+      "studyOnly": 787,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "1": 79,
+        "2": 132,
+        "3": 51,
+        "unlabelled": 1569
+      },
+      "types": {
+        "single-response": 1739,
+        "multiple-response": 92
+      },
+      "timedTypes": {
+        "single-response": 983,
+        "multiple-response": 61
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 130,
+        "N10-009 source; independent technical review pending": 262,
+        "Source N10-009; independent technical review pending": 642,
+        "Study only: source exam code N10-009; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "N10-009": 777
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 180,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 139,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 87
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 163,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 69,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 16
+      },
+      "strictBlueprintCapacity": 10,
+      "domainQuotas": [
+        {
+          "domain": "Networking Concepts",
+          "weight": 23,
+          "available": 217,
+          "needed": 21
+        },
+        {
+          "domain": "Network Implementation",
+          "weight": 20,
+          "available": 188,
+          "needed": 18
+        },
+        {
+          "domain": "Network Operations",
+          "weight": 19,
+          "available": 174,
+          "needed": 17
+        },
+        {
+          "domain": "Network Security",
+          "weight": 14,
+          "available": 131,
+          "needed": 12
+        },
+        {
+          "domain": "Network Troubleshooting",
+          "weight": 24,
+          "available": 224,
+          "needed": 22
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 8.636363636363637,
+        "maxConsecutiveOverlap": 14,
+        "firstFormTypes": {
+          "single-response": 84,
+          "multiple-response": 6
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "linuxplus",
+      "code": "Linux+ (XK0-006)",
+      "planningLength": 90,
+      "configuredLength": 90,
+      "minutes": 90,
+      "configuredMinutes": 90,
+      "officialSource": "https://www.comptia.org/certifications/linux",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "System Management": 23,
+        "Services and User Management": 20,
+        "Security": 18,
+        "Automation, Orchestration, and Scripting": 17,
+        "Troubleshooting": 22
+      },
+      "raw": 767,
+      "timed": 30,
+      "studyOnly": 737,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 767
+      },
+      "types": {
+        "single-response": 738,
+        "matching": 29
+      },
+      "timedTypes": {
+        "single-response": 30
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Source version and technical accuracy not independently reviewed": 20,
+        "Study only: XK0-006; official current profile verification pending; independent review pending": 495,
+        "Study only: source exam code XK0-006; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "Study only: performance-based scenario; source accuracy and official-format fidelity require independent review.": 29,
+        "XK0-006": 203
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 130,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 13,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 1
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 3,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 0,
+      "domainQuotas": [
+        {
+          "domain": "System Management",
+          "weight": 23,
+          "available": 0,
+          "needed": 21
+        },
+        {
+          "domain": "Services and User Management",
+          "weight": 20,
+          "available": 0,
+          "needed": 18
+        },
+        {
+          "domain": "Security",
+          "weight": 18,
+          "available": 0,
+          "needed": 16
+        },
+        {
+          "domain": "Automation, Orchestration, and Scripting",
+          "weight": 17,
+          "available": 0,
+          "needed": 15
+        },
+        {
+          "domain": "Troubleshooting",
+          "weight": 22,
+          "available": 1,
+          "needed": 20
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ccna",
+      "code": "CCNA",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": 120,
+      "configuredMinutes": 120,
+      "officialSource": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 524,
+      "timed": 514,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "2": 51,
+        "3": 58,
+        "4": 35,
+        "unlabelled": 380
+      },
+      "types": {
+        "single-response": 508,
+        "multiple-response": 9,
+        "matching": 4,
+        "ordering": 3
+      },
+      "timedTypes": {
+        "single-response": 498,
+        "multiple-response": 9,
+        "matching": 4,
+        "ordering": 3
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 160,
+        "Source 200-301 v1.1; original demo practice, independent review pending": 144,
+        "Source 200-301 v1.1; independent technical review pending": 200,
+        "Study only: source exam code 200-301; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 75,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 75,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 14,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ccnpsec",
+      "code": "CCNP Security",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/security/ccnp-security/index.html",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 50,
+      "timed": 40,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 50
+      },
+      "types": {
+        "single-response": 41,
+        "multiple-response": 9
+      },
+      "timedTypes": {
+        "single-response": 31,
+        "multiple-response": 9
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Study only: source exam code 350-701; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ccie",
+      "code": "CCIE Enterprise Infrastructure",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccie-enterprise-infrastructure/index.html",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 40,
+      "timed": 40,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40
+      },
+      "types": {
+        "single-response": 30,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 30,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 9,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 9,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "rhce",
+      "code": "RHCE",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.redhat.com/en/services/certification/rhce",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "rhcsa",
+      "code": "RHCSA",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.redhat.com/en/services/certification/rhcsa",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 35,
+      "timed": 35,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 35
+      },
+      "types": {
+        "single-response": 35
+      },
+      "timedTypes": {
+        "single-response": 35
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Source version and technical accuracy not independently reviewed": 25
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cka",
+      "code": "Certified Kubernetes Administrator",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.cncf.io/training/certification/cka/",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 926,
+      "timed": 140,
+      "studyOnly": 786,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 629,
+        "medium": 132,
+        "hard": 110,
+        "easy": 55
+      },
+      "types": {
+        "single-response": 916,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 140
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 130,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 297,
+        "Kubernetes knowledge practice; source version undated": 191,
+        "Knowledge practice only; not executable tasks": 298
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 129,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 4,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 46,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "cks",
+      "code": "Certified Kubernetes Security Specialist",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.cncf.io/training/certification/cks/",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 327,
+      "timed": 40,
+      "studyOnly": 287,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 40,
+        "medium": 167,
+        "hard": 79,
+        "easy": 41
+      },
+      "types": {
+        "single-response": 327
+      },
+      "timedTypes": {
+        "single-response": 40
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 287
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ckad",
+      "code": "Certified Kubernetes Application Developer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.cncf.io/training/certification/ckad/",
+      "adaptive": false,
+      "lab": true,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 479,
+      "timed": 10,
+      "studyOnly": 469,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 205,
+        "easy": 63,
+        "medium": 111,
+        "hard": 100
+      },
+      "types": {
+        "single-response": 479
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 274,
+        "Kubernetes knowledge practice; source version undated": 195
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 3,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 1,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": null,
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "practical or gradient scoring not independently demonstrated",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "awsassoc",
+      "code": "AWS Solutions Architect Associate (SAA-C03)",
+      "planningLength": 65,
+      "configuredLength": 65,
+      "minutes": 130,
+      "configuredMinutes": 130,
+      "officialSource": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": {
+        "Design Secure Architectures": 30,
+        "Design Resilient Architectures": 26,
+        "Design High-Performing Architectures": 24,
+        "Design Cost-Optimized Architectures": 20
+      },
+      "raw": 1378,
+      "timed": 687,
+      "studyOnly": 691,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 1079,
+        "medium": 97,
+        "hard": 124,
+        "easy": 78
+      },
+      "types": {
+        "single-response": 1319,
+        "multiple-response": 59
+      },
+      "timedTypes": {
+        "single-response": 644,
+        "multiple-response": 43
+      },
+      "versionStatus": {
+        "unlabelled": 65,
+        "source version not independently reviewed": 150,
+        "source exam version matches catalog; technical review pending": 200,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Source aligned to SAA-C03; independent technical review pending": 32,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 299,
+        "Source SAA-C03; independent technical review pending": 200,
+        "Study only: source exam code SAA-C03; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "SAA-C03": 382
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 121,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 75,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": 7,
+      "domainQuotas": [
+        {
+          "domain": "Design Secure Architectures",
+          "weight": 30,
+          "available": 158,
+          "needed": 19
+        },
+        {
+          "domain": "Design Resilient Architectures",
+          "weight": 26,
+          "available": 137,
+          "needed": 17
+        },
+        {
+          "domain": "Design High-Performing Architectures",
+          "weight": 24,
+          "available": 120,
+          "needed": 16
+        },
+        {
+          "domain": "Design Cost-Optimized Architectures",
+          "weight": 20,
+          "available": 99,
+          "needed": 13
+        }
+      ],
+      "runtimeSimulation": {
+        "attempts": 12,
+        "quotaVerified": 12,
+        "quotaViolated": 0,
+        "firstQuotaIssue": null,
+        "meanConsecutiveOverlap": 8.090909090909092,
+        "maxConsecutiveOverlap": 14,
+        "firstFormTypes": {
+          "single-response": 63,
+          "multiple-response": 2
+        }
+      },
+      "replicaReady": false,
+      "blockers": [
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "awsdevops",
+      "code": "DOP-C02",
+      "planningLength": 75,
+      "configuredLength": null,
+      "minutes": 180,
+      "configuredMinutes": null,
+      "officialSource": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 736,
+      "timed": 80,
+      "studyOnly": 656,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 509,
+        "medium": 114,
+        "hard": 84,
+        "easy": 29
+      },
+      "types": {
+        "single-response": 726,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 70,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 227,
+        "Study only: source exam code DOP-C02; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "DOP-C02": 419
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 193,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 2,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 11,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpca",
+      "code": "Google Professional Cloud Architect",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/cloud-architect",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 803,
+      "timed": 252,
+      "studyOnly": 551,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 507,
+        "hard": 118,
+        "medium": 122,
+        "easy": 56
+      },
+      "types": {
+        "single-response": 786,
+        "multiple-response": 17
+      },
+      "timedTypes": {
+        "single-response": 235,
+        "multiple-response": 17
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Source version, difficulty and technical accuracy not independently reviewed": 212,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 296,
+        "Study only: current version alignment and independent technical review pending": 200,
+        "Study only: source exam code PCA; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "PCA": 45
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 125,
+        "obviousDistractorCue": 2,
+        "recognitionPrompt": 53,
+        "hardLabelRecognitionPrompt": 50,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 102,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpsec",
+      "code": "Google Professional Cloud Security Engineer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/cloud-security-engineer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 2654,
+      "timed": 2579,
+      "studyOnly": 75,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 2654
+      },
+      "types": {
+        "single-response": 2644,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 2569,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 2569,
+        "Study only: source exam code PCSE; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "PSE": 65
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 2186,
+        "obviousDistractorCue": 25,
+        "recognitionPrompt": 25,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 2174,
+        "obviousDistractorCue": 25,
+        "recognitionPrompt": 25,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "az900",
+      "code": "AZ-900 Azure Fundamentals",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": 45,
+      "configuredMinutes": 45,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/az-900/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 1331,
+      "timed": 836,
+      "studyOnly": 495,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 442,
+        "foundational": 243,
+        "applied": 199,
+        "review": 157,
+        "easy": 98,
+        "medium": 117,
+        "hard": 75
+      },
+      "types": {
+        "single-response": 1318,
+        "multiple-response": 13
+      },
+      "timedTypes": {
+        "single-response": 823,
+        "multiple-response": 13
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 150,
+        "source curriculum domain aligns to current published syllabus; independent review pending": 599,
+        "Source version and technical accuracy not independently reviewed": 39,
+        "Source aligned to 2026-07-20 outline; independent technical review pending": 38,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 290,
+        "Study only: current version alignment and independent technical review pending": 195,
+        "Study only: source exam code AZ-900; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 123,
+        "obviousDistractorCue": 4,
+        "recognitionPrompt": 65,
+        "hardLabelRecognitionPrompt": 50,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 107,
+        "obviousDistractorCue": 3,
+        "recognitionPrompt": 13,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "az400",
+      "code": "AZ-400 DevOps Engineer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/az-400/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 1601,
+      "timed": 1330,
+      "studyOnly": 271,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 90,
+        "foundational": 375,
+        "applied": 625,
+        "advanced": 250,
+        "medium": 176,
+        "easy": 23,
+        "hard": 62
+      },
+      "types": {
+        "single-response": 1591,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 1320,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "source aligned to July 27 2026 objectives; independent review pending": 1250,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 261,
+        "Study only: source exam code AZ-400; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 131,
+        "obviousDistractorCue": 14,
+        "recognitionPrompt": 6,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 128,
+        "obviousDistractorCue": 14,
+        "recognitionPrompt": 5,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "sc200",
+      "code": "SC-200 Security Operations Analyst",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/sc-200/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 70,
+      "timed": 60,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 70
+      },
+      "types": {
+        "single-response": 60,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 50,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 50,
+        "Study only: source exam code SC-200; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 11,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 11,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "sc300",
+      "code": "SC-300 Identity and Access Administrator",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/sc-300/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 69,
+      "timed": 59,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 69
+      },
+      "types": {
+        "single-response": 58,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 48,
+        "multiple-response": 11
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 49,
+        "Study only: source exam code SC-300; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "md102",
+      "code": "MD-102 Endpoint Administrator",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": 100,
+      "configuredMinutes": 100,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/md-102/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 167,
+      "timed": 10,
+      "studyOnly": 157,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 167
+      },
+      "types": {
+        "single-response": 159,
+        "multiple-response": 8
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Study only: source targets October 27, 2026 outline; individual correctness and exam difficulty not independently verified.": 157
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 8,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 67,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 2,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "ms102",
+      "code": "MS-102 Microsoft 365 Administrator",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://learn.microsoft.com/en-us/credentials/exams/ms-102/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "iso27001la",
+      "code": "ISO 27001 Lead Auditor",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://pecb.com/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "iso27005",
+      "code": "ISO 27005 Risk Manager",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://pecb.com/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "iso20000",
+      "code": "ISO 20000 Lead Implementer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://pecb.com/",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "isa62443",
+      "code": "ISA/IEC 62443 Cybersecurity",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://www.isa.org/certification/certificate-programs/isa-iec-62443-cybersecurity-certificate-program",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 10,
+      "timed": 10,
+      "studyOnly": 0,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 10
+      },
+      "types": {
+        "single-response": 10
+      },
+      "timedTypes": {
+        "single-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 7,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpeng",
+      "code": "Google Associate Cloud Engineer",
+      "planningLength": null,
+      "configuredLength": null,
+      "minutes": null,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/cloud-engineer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 1044,
+      "timed": 180,
+      "studyOnly": 864,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 745,
+        "easy": 44,
+        "medium": 162,
+        "hard": 93
+      },
+      "types": {
+        "single-response": 1033,
+        "multiple-response": 11
+      },
+      "timedTypes": {
+        "single-response": 170,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 130,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Study only: source answer, version and technical accuracy not independently reviewed; excluded from timed mock exams": 299,
+        "Study only: current version alignment and independent technical review pending": 200,
+        "Study only: source exam code ACE; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "ACE": 58,
+        "Source outline not dated": 297
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 87,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 53,
+        "hardLabelRecognitionPrompt": 50,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 43,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 3,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "length not established",
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpdev",
+      "code": "Professional Cloud Developer",
+      "planningLength": 60,
+      "configuredLength": null,
+      "minutes": 120,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/cloud-developer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 216,
+      "timed": 50,
+      "studyOnly": 166,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 216
+      },
+      "types": {
+        "single-response": 216
+      },
+      "timedTypes": {
+        "single-response": 50
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "Source version and technical accuracy not independently reviewed": 40,
+        "Study only: source exam code PCD; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "PCD": 156
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 57,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 1,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 0,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 6,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpnet",
+      "code": "Professional Cloud Network Engineer",
+      "planningLength": 60,
+      "configuredLength": null,
+      "minutes": 120,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/cloud-network-engineer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 241,
+      "timed": 70,
+      "studyOnly": 171,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 241
+      },
+      "types": {
+        "single-response": 231,
+        "multiple-response": 10
+      },
+      "timedTypes": {
+        "single-response": 60,
+        "multiple-response": 10
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 30,
+        "Source version and technical accuracy not independently reviewed": 30,
+        "Study only: source exam code PCNE; item-level technical accuracy, current syllabus and difficulty require review.": 10,
+        "PCNE": 161
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 46,
+        "obviousDistractorCue": 1,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 3,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 8,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    },
+    {
+      "track": "gcpops",
+      "code": "Professional Security Operations Engineer",
+      "planningLength": 60,
+      "configuredLength": null,
+      "minutes": 120,
+      "configuredMinutes": null,
+      "officialSource": "https://cloud.google.com/learn/certification/security-operations-engineer",
+      "adaptive": false,
+      "lab": false,
+      "special": false,
+      "publishedWeights": null,
+      "raw": 51,
+      "timed": 41,
+      "studyOnly": 10,
+      "independentReviewEvidence": 0,
+      "sourceDifficulty": {
+        "unlabelled": 51
+      },
+      "types": {
+        "single-response": 51
+      },
+      "timedTypes": {
+        "single-response": 41
+      },
+      "versionStatus": {
+        "unlabelled": 10,
+        "source version not independently reviewed": 31,
+        "Study only: source exam code PSOE; item-level technical accuracy, current syllabus and difficulty require review.": 10
+      },
+      "normalizedDuplicateCount": 0,
+      "duplicateSample": [],
+      "heuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "timedHeuristicFlags": {
+        "missingRationale": 1,
+        "sourceVersionMissing": 0,
+        "longestKeyCue": 4,
+        "obviousDistractorCue": 0,
+        "recognitionPrompt": 0,
+        "hardLabelRecognitionPrompt": 0,
+        "exhibits": 0
+      },
+      "strictBlueprintCapacity": null,
+      "domainQuotas": null,
+      "runtimeSimulation": {
+        "attempts": 0,
+        "reason": "insufficient timed inventory"
+      },
+      "replicaReady": false,
+      "blockers": [
+        "domain weights absent",
+        "independent item-level review and empirical difficulty calibration not demonstrated"
+      ]
+    }
+  ]
+}
