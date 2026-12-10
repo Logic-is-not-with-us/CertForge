@@ -1,0 +1,970 @@
+{
+  "batch": "V39B",
+  "authorship": "CertForge original AI-assisted scenario questions, study-only",
+  "items": {
+    "pgmp": [
+      {
+        "id": "pgmp-original-v39b-001",
+        "domain": "Strategic Program Alignment",
+        "question": "An airport modernization program was approved to reduce missed connections. A proposed passenger analytics component has a positive business case but its only quantified outcome is retail spending. The sponsor asks the program manager to add it using available contingency. What should the manager recommend?",
+        "options": [
+          "Authorize the component because it has positive NPV and contingency is available",
+          "Ask the existing components to fund it without changing their approved deliverables",
+          "Defer its benefits analysis until the next program performance review",
+          "Evaluate its contribution to program objectives and submit any revised scope and benefits case to governance"
+        ],
+        "answer": "Evaluate its contribution to program objectives and submit any revised scope and benefits case to governance",
+        "explanation": "Positive standalone value is not evidence of contribution to this program. Contingency is not discretionary funding for a new benefit. Governance needs an explicit decision on strategic fit and scope.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Strategic Program Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-002",
+        "domain": "Strategic Program Alignment",
+        "question": "A regulator postpones a compliance deadline by 18 months. A program established to meet the old date is 40% complete, and operations has identified an opportunity to combine the remaining work with a planned platform replacement. Which action best supports strategic alignment?",
+        "options": [
+          "Reassess the business case, benefits timing and dependencies before proposing an amended roadmap",
+          "Continue the approved roadmap because its charter remains valid",
+          "Suspend all components until the new statutory deadline approaches",
+          "Move every remaining deliverable into the platform replacement project"
+        ],
+        "answer": "Reassess the business case, benefits timing and dependencies before proposing an amended roadmap",
+        "explanation": "The changed constraint creates a strategic choice, not automatic authorization to change the program. Evaluate value, cost and interdependencies before proposing governance action.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Strategic Program Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-003",
+        "domain": "Strategic Program Alignment",
+        "question": "A regional healthcare program assumes that two clinics will remain open. An acquisition changes the network footprint, and one clinic is expected to close before the planned rollout. What should the program manager do before the next funding gate?",
+        "options": [
+          "Ask the clinic project team to revise its charter without changing the program case",
+          "Revalidate the strategic assumptions and affected benefits with the sponsor and operational owners",
+          "Remove the clinic from the rollout schedule and preserve the approved benefits target",
+          "Request a higher contingency reserve to cover uncertainty in clinic availability"
+        ],
+        "answer": "Revalidate the strategic assumptions and affected benefits with the sponsor and operational owners",
+        "explanation": "The business case and planned outcomes depend on a material strategic assumption. Review the impact at program level before committing resources at the gate.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Strategic Program Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-004",
+        "domain": "Program Life Cycle Management",
+        "question": "A payment migration program has three components. The ledger replacement is four weeks late, but the training project can finish its current work. The training materials depend on the final ledger workflow. Which response is best?",
+        "options": [
+          "Continue training production using the old workflow to protect its completion date",
+          "Escalate the ledger delay and wait for the next steering committee before changing any sequencing",
+          "Resequence training deliverables around confirmed workflows and update the integrated dependency plan",
+          "Extend all three component schedules by four weeks"
+        ],
+        "answer": "Resequence training deliverables around confirmed workflows and update the integrated dependency plan",
+        "explanation": "Integrated scheduling protects program outcomes rather than optimizing component dates. Work can continue where dependencies are stable, while uncertain deliverables are resequenced.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-005",
+        "domain": "Program Life Cycle Management",
+        "question": "Two vendors complete interfaces that each pass their contractual tests. End-to-end reconciliation nevertheless produces inconsistent settlement totals. Which program-level action is most appropriate?",
+        "options": [
+          "Accept both components and transfer the reconciliation defect to operations",
+          "Hold payment to both vendors until one accepts responsibility",
+          "Change the program schedule baseline to allow the discrepancy to be resolved after launch",
+          "Establish an integrated acceptance criterion and coordinate joint root-cause analysis before release"
+        ],
+        "answer": "Establish an integrated acceptance criterion and coordinate joint root-cause analysis before release",
+        "explanation": "Component acceptance does not demonstrate integrated readiness. A joint investigation against end-to-end criteria addresses the program-level dependency and prevents premature release.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-006",
+        "domain": "Program Life Cycle Management",
+        "question": "A critical shared testing environment is available for only six weeks. Component A needs four consecutive weeks before B can begin two weeks of integration tests; C needs three weeks and can use an alternative environment at additional cost. Which plan best protects the release dependency?",
+        "options": [
+          "Reserve the six-week sequence for A and B; evaluate the alternative environment cost for C",
+          "Give each component two weeks and ask A to split its work across nonconsecutive slots",
+          "Prioritize C because its separate testing activities can finish earlier",
+          "Delay B until the next environment window and leave the program release date unchanged"
+        ],
+        "answer": "Reserve the six-week sequence for A and B; evaluate the alternative environment cost for C",
+        "explanation": "A and B consume the full contiguous window and are serially dependent. C is the only stated flexible workload; the alternate environment is the feasible trade-off to evaluate.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-007",
+        "domain": "Program Life Cycle Management",
+        "question": "A systems program has delivered a new identity service. A downstream application cannot migrate until a supplier renews its support agreement, which expires after the planned identity-service transition. Who should coordinate the decision on transition timing?",
+        "options": [
+          "The application component manager because it owns the remaining migration",
+          "The program manager with the component leads, supplier owner and operations, using the integrated transition plan",
+          "The identity component manager because that component is already complete",
+          "The supplier relationship manager because the dependency is contractual"
+        ],
+        "answer": "The program manager with the component leads, supplier owner and operations, using the integrated transition plan",
+        "explanation": "The timing spans multiple components, vendor commitments and operational readiness. Program-level integration is necessary; each owner contributes evidence but cannot optimize the entire transition alone.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-008",
+        "domain": "Program Life Cycle Management",
+        "question": "A finance transformation has an approved 12-month roadmap. Midway through execution, a vendor offers to replace a custom reporting component with a supported SaaS product, reducing delivery time but increasing recurring operating costs. What should precede a decision?",
+        "options": [
+          "Reject the offer because recurring costs were not in the original baseline",
+          "Ask procurement to negotiate the purchase price and leave component plans unchanged",
+          "Compare the lifecycle cost, benefits, integration and transition impacts through program change control",
+          "Accept the offer because the delivery schedule improves"
+        ],
+        "answer": "Compare the lifecycle cost, benefits, integration and transition impacts through program change control",
+        "explanation": "The trade-off affects lifecycle value and dependencies. A comparative impact analysis is needed before approving a change, rather than optimizing schedule or purchase price in isolation.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-009",
+        "domain": "Program Life Cycle Management",
+        "question": "The program office receives status reports showing every component green. A shared migration milestone is forecast to slip because each team has assumed that another will produce test data. What is the most effective corrective action?",
+        "options": [
+          "Ask component managers to use a stricter green/amber/red threshold",
+          "Add an additional reporting cadence without changing ownership",
+          "Transfer test-data creation to whichever component has the greatest unused budget",
+          "Assign ownership of the shared deliverable and track its acceptance and dependencies in the integrated plan"
+        ],
+        "answer": "Assign ownership of the shared deliverable and track its acceptance and dependencies in the integrated plan",
+        "explanation": "The problem is an unowned interdependency, not simply reporting frequency or the color threshold. Explicit ownership and acceptance criteria resolve the coordination failure.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-010",
+        "domain": "Program Life Cycle Management",
+        "question": "A data-center consolidation component has completed relocation, but contractual support for the old facility cannot end until two application owners certify stable operation. The component manager requests immediate closure. What should the program manager do?",
+        "options": [
+          "Separate component completion from program transition acceptance and retain ownership of the outstanding dependency",
+          "Close the component and assume the application owners will certify before contract expiry",
+          "Retain the entire component team until all program benefits are achieved",
+          "Require the old facility supplier to extend the agreement at no cost"
+        ],
+        "answer": "Separate component completion from program transition acceptance and retain ownership of the outstanding dependency",
+        "explanation": "Closure can be planned without retaining unnecessary resources, but contractual and transition dependencies must have accountable ownership and acceptance criteria before release.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-011",
+        "domain": "Program Life Cycle Management",
+        "question": "The final component of a digital archive program is ready for handover. Operations confirms staffing but has no approved budget for recurring storage and retention obligations. Which action is most appropriate?",
+        "options": [
+          "Remove the storage obligation from the benefits register because it is a cost rather than a benefit",
+          "Resolve operating-cost ownership and secure acceptance of the sustainment plan before final transition",
+          "Hand over the system and request budget during the next financial cycle",
+          "Extend the component delivery budget indefinitely for operating expenditure"
+        ],
+        "answer": "Resolve operating-cost ownership and secure acceptance of the sustainment plan before final transition",
+        "explanation": "A transition requires sustainable operational ownership, not simply available staff or technical delivery. Recurring obligations should be addressed before the receiving organization accepts responsibility.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-012",
+        "domain": "Program Life Cycle Management",
+        "question": "A program has approved an incremental release strategy. A pilot detects a defect that affects only customers in a region not included in the first release. The sponsor wants to accelerate rollout nationally. Which recommendation best respects the program lifecycle?",
+        "options": [
+          "Cancel the pilot and resume the original national release plan",
+          "Ask the defect owner to resolve the issue after national deployment",
+          "Use the pilot findings and regional acceptance evidence to assess release readiness before revising the rollout plan",
+          "Accelerate rollout because the first region is unaffected"
+        ],
+        "answer": "Use the pilot findings and regional acceptance evidence to assess release readiness before revising the rollout plan",
+        "explanation": "Incremental release is designed to reduce uncertainty. The pilot has exposed a material regional risk; assess readiness and formally decide sequencing rather than generalizing limited evidence.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Program Life Cycle Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-013",
+        "domain": "Benefits Alignment",
+        "question": "A public transport program measures success by the number of installed ticket terminals. After deployment, boarding time has not improved because passengers must still validate paper receipts. Which action best addresses the gap?",
+        "options": [
+          "Increase the installation target to compensate for unchanged boarding time",
+          "Declare the benefit achieved because all terminals are operational",
+          "Reclassify boarding time as an operational metric outside the program",
+          "Review the causal link between the delivered capability and boarding outcomes with the benefits owner"
+        ],
+        "answer": "Review the causal link between the delivered capability and boarding outcomes with the benefits owner",
+        "explanation": "Installed terminals are outputs. The expected benefit depends on the changed process and adoption. The benefits owner and program manager should investigate why the capability has not produced the outcome.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-014",
+        "domain": "Benefits Alignment",
+        "question": "A customer-service automation program reports annual savings of 1.2 million. Finance reports 0.7 million in actual cost reduction; the remaining 0.5 million represents staff time redirected to handling backlogs. How should the benefits register reflect the result?",
+        "options": [
+          "Distinguish realized cash savings from released capacity and verify each against its agreed measurement method",
+          "Record 1.2 million as cash savings because the original business case valued staff time",
+          "Reduce the total benefit to 0.7 million and discard nonfinancial measures",
+          "Ask finance to recognize the redirected staff time as additional income"
+        ],
+        "answer": "Distinguish realized cash savings from released capacity and verify each against its agreed measurement method",
+        "explanation": "Cash reduction and released capacity are different benefit categories. Reporting both transparently prevents overstating financial realization and preserves the operational benefit.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-015",
+        "domain": "Stakeholder Engagement",
+        "question": "A union supports a scheduling program but opposes a pilot because shift allocation criteria are not transparent. Operations wants to proceed under existing executive approval. Which response best manages the stakeholder issue?",
+        "options": [
+          "Remove workforce scheduling from the pilot without reviewing program benefits",
+          "Engage the union and operations to establish transparent pilot criteria and assess the resulting adoption risk",
+          "Proceed because executive approval supersedes stakeholder consultation",
+          "Ask the union to submit complaints after the pilot concludes"
+        ],
+        "answer": "Engage the union and operations to establish transparent pilot criteria and assess the resulting adoption risk",
+        "explanation": "Executive approval does not eliminate adoption or workforce-relations risk. Targeted engagement addresses the legitimate concern and informs the delivery decision.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Stakeholder Engagement",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-016",
+        "domain": "Stakeholder Engagement",
+        "question": "A program's technical sponsor is enthusiastic, but frontline supervisors are discouraging use of the new workflow because performance targets penalize the learning period. What should the program manager address first?",
+        "options": [
+          "Require component managers to demonstrate technical compliance again",
+          "Add more mandatory training sessions without reviewing supervisor performance targets",
+          "Work with the business owner and supervisors to align transition measures and incentives with adoption goals",
+          "Increase the frequency of sponsor newsletters promoting the workflow"
+        ],
+        "answer": "Work with the business owner and supervisors to align transition measures and incentives with adoption goals",
+        "explanation": "The barrier is a conflicting incentive, not necessarily a lack of awareness or skill. Changing transition measures with accountable business owners addresses the cause.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Stakeholder Engagement",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-017",
+        "domain": "Stakeholder Engagement",
+        "question": "A supplier steering-group representative requests unrestricted access to the program risk register, which contains confidential commercial assumptions about another supplier. How should the program manager respond?",
+        "options": [
+          "Provide the full register because the representative is a steering-group member",
+          "Deny all risk information and exclude the supplier from future meetings",
+          "Remove commercial risks from the register to simplify stakeholder reporting",
+          "Agree a role-appropriate risk-reporting view that supports decisions while protecting sensitive information"
+        ],
+        "answer": "Agree a role-appropriate risk-reporting view that supports decisions while protecting sensitive information",
+        "explanation": "Stakeholder engagement should provide decision-relevant information without unnecessarily disclosing protected content. A tailored view preserves both transparency and confidentiality.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Stakeholder Engagement",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-018",
+        "domain": "Governance",
+        "question": "A program manager has authority to approve changes below 100,000. Three linked component changes each cost 45,000 and are necessary for the same revised outcome. How should authorization be handled?",
+        "options": [
+          "Treat them as a combined 135,000 change and refer it to the appropriate governance authority",
+          "Approve each separately because each component request is below the delegated threshold",
+          "Approve two requests and hold the third until the next reporting period",
+          "Ask component managers to allocate the costs across separate cost centers"
+        ],
+        "answer": "Treat them as a combined 135,000 change and refer it to the appropriate governance authority",
+        "explanation": "Related changes should not be fragmented to evade delegated authority. Their combined cost and outcome require assessment as one governance decision.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-019",
+        "domain": "Governance",
+        "question": "A steering committee approves a reduced release scope but meeting minutes do not specify whether deferred features remain funded. The component teams receive conflicting instructions. What should the program manager do?",
+        "options": [
+          "Let component managers negotiate the funding allocation between themselves",
+          "Seek a recorded clarification of scope, funding and decision ownership before implementing the disputed instructions",
+          "Assume all deferred features remain funded because their original budget was approved",
+          "Cancel the deferred work to protect the immediate release"
+        ],
+        "answer": "Seek a recorded clarification of scope, funding and decision ownership before implementing the disputed instructions",
+        "explanation": "The decision record is ambiguous on a material commitment. Clarification by the authorized governance body is required before execution; neither team negotiation nor unilateral interpretation substitutes for it.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "pgmp-original-v39b-020",
+        "domain": "Governance",
+        "question": "An internal audit finds that two completed component gates were approved by individuals who were not authorized under the program governance framework. No defects have yet been detected. What should the program manager recommend?",
+        "options": [
+          "Treat the finding as administrative because the delivered capabilities function",
+          "Reopen every component from initiation regardless of the affected gate evidence",
+          "Report the control exception, obtain authorized review of the gate evidence and correct the approval process",
+          "Backdate approval records after the authorized individuals confirm verbal agreement"
+        ],
+        "answer": "Report the control exception, obtain authorized review of the gate evidence and correct the approval process",
+        "explanation": "A governance breach needs transparent remediation and appropriate revalidation. Backdating misrepresents the record; restarting unrelated work is disproportionate.",
+        "references": [
+          "https://www.pmi.org/certifications/program-management-pgmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      }
+    ],
+    "cgeit": [
+      {
+        "id": "cgeit-original-v39b-001",
+        "domain": "Governance",
+        "question": "An enterprise board receives a quarterly IT scorecard containing uptime, ticket closure and budget variance. Its new strategy depends on reducing customer onboarding time, but no indicator connects technology investment to that objective. What should the governance body require?",
+        "options": [
+          "More frequent reporting of existing technical service indicators",
+          "A separate scorecard for every technology platform before reviewing strategy",
+          "An independent review of IT expenditure without introducing outcome measures",
+          "A performance framework linking IT-enabled outcomes to strategic objectives, with accountable business owners"
+        ],
+        "answer": "A performance framework linking IT-enabled outcomes to strategic objectives, with accountable business owners",
+        "explanation": "Technical service measures are useful but insufficient for assessing enterprise value. Link technology-enabled results to business outcomes and ownership.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-002",
+        "domain": "Governance",
+        "question": "A multinational has adopted an enterprise IT governance framework. Regional entities must satisfy conflicting local data-retention laws. How should the board handle implementation?",
+        "options": [
+          "Approve a common governance baseline with documented local exceptions and oversight of legal obligations",
+          "Require identical retention periods globally to simplify reporting",
+          "Delegate all policy design to regions with no enterprise-level reporting",
+          "Suspend the governance framework until local law is harmonized"
+        ],
+        "answer": "Approve a common governance baseline with documented local exceptions and oversight of legal obligations",
+        "explanation": "Governance can preserve enterprise-wide principles while allowing justified legal variations. Exception accountability and oversight prevent fragmentation without creating noncompliance.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-003",
+        "domain": "Governance",
+        "question": "A CIO proposes that the IT steering committee also perform independent assurance over its own investment decisions. Which governance arrangement is preferable?",
+        "options": [
+          "Use external assurance only when a project exceeds its approved budget",
+          "Retain decision oversight in the committee and obtain assurance from a function independent of those decisions",
+          "Allow the committee to perform assurance because it understands the decisions best",
+          "Assign assurance to the investment proposal authors and report through the committee"
+        ],
+        "answer": "Retain decision oversight in the committee and obtain assurance from a function independent of those decisions",
+        "explanation": "Assurance independence is threatened when the decision maker evaluates its own governance effectiveness. Separate oversight and assurance responsibilities while allowing the committee to provide evidence.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-004",
+        "domain": "Governance",
+        "question": "Business units repeatedly purchase SaaS products outside approved procurement channels because central reviews take three months. What should enterprise IT governance prioritize?",
+        "options": [
+          "Increase the required signatories for every purchase",
+          "Transfer SaaS procurement entirely to the business units without common controls",
+          "Assess the causes of circumvention and redesign proportionate approval paths with visibility and accountability",
+          "Block all unapproved SaaS services immediately without assessing business dependencies"
+        ],
+        "answer": "Assess the causes of circumvention and redesign proportionate approval paths with visibility and accountability",
+        "explanation": "Persistent circumvention indicates ineffective governance design. Risk-proportionate approval, visibility and clear ownership address the incentive while preserving control objectives.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-005",
+        "domain": "Governance",
+        "question": "The board approves a digital strategy, but no executive accepts responsibility for customer data quality across business units. What is the most important governance decision?",
+        "options": [
+          "Make the infrastructure operations team responsible for all data quality",
+          "Ask each application vendor to set data quality targets independently",
+          "Introduce data-quality software before assigning ownership",
+          "Assign enterprise-level data accountability and define delegated stewardship and escalation"
+        ],
+        "answer": "Assign enterprise-level data accountability and define delegated stewardship and escalation",
+        "explanation": "Data quality is a cross-enterprise business responsibility. Governance establishes accountability and stewardship before choosing tools or delegating technical tasks.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-006",
+        "domain": "Governance",
+        "question": "An enterprise introduces an AI service without updating its decision rights. Business teams authorize use cases, IT selects models, and legal reviews contracts only after deployment. Which change best strengthens governance?",
+        "options": [
+          "Define decision rights, risk-based approval gates and accountability across business, IT and legal",
+          "Transfer all AI use-case decisions to legal",
+          "Require the CIO to approve all model outputs personally",
+          "Add a retrospective quarterly AI usage report without changing authorization"
+        ],
+        "answer": "Define decision rights, risk-based approval gates and accountability across business, IT and legal",
+        "explanation": "Governance should specify who evaluates, directs and monitors consequential decisions. Shared, risk-based gates are more effective than retrospective reporting or concentrating all decisions in one function.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-007",
+        "domain": "Governance",
+        "question": "A board wants assurance that IT governance changes are effective. Management proposes counting the number of policies published and committees created. What alternative is most useful?",
+        "options": [
+          "Measure the percentage of IT staff certified in governance",
+          "Measure decision quality, compliance with decision rights and achievement of agreed enterprise outcomes",
+          "Measure only committee meeting attendance and document publication dates",
+          "Count how many employees have read the governance framework"
+        ],
+        "answer": "Measure decision quality, compliance with decision rights and achievement of agreed enterprise outcomes",
+        "explanation": "Governance effectiveness is demonstrated by actual decisions and outcomes, not solely by implementation artifacts or participation indicators.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-008",
+        "domain": "Governance",
+        "question": "A newly acquired subsidiary has a mature IT governance process suited to its regulated market. Group executives want immediate adoption of the parent framework. Which initial action is best?",
+        "options": [
+          "Keep the subsidiary entirely outside group governance indefinitely",
+          "Merge governance committees without reviewing their responsibilities",
+          "Compare decision rights, regulatory requirements and control outcomes before determining integration changes",
+          "Replace the subsidiary framework immediately to establish uniform terminology"
+        ],
+        "answer": "Compare decision rights, regulatory requirements and control outcomes before determining integration changes",
+        "explanation": "Assess fit and mandatory constraints before changing a functioning arrangement. The enterprise needs aligned accountability and outcomes, not merely identical structures.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-009",
+        "domain": "Resources",
+        "question": "Two strategic initiatives require the same specialized architects. One has an immovable regulatory milestone; the other yields greater forecast revenue but has flexible sequencing. How should enterprise IT resource governance resolve the conflict?",
+        "options": [
+          "Allocate architects according to each initiative's approved project budget",
+          "Divide architect time equally between the initiatives",
+          "Recruit immediately for both initiatives without validating long-term demand",
+          "Use enterprise prioritization criteria and capacity scenarios to allocate scarce skills while protecting the mandatory deadline"
+        ],
+        "answer": "Use enterprise prioritization criteria and capacity scenarios to allocate scarce skills while protecting the mandatory deadline",
+        "explanation": "Resource optimization considers mandatory constraints, value and availability across the enterprise. Equal or budget-proportional allocation ignores sequencing and dependency differences.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Resources",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-010",
+        "domain": "Resources",
+        "question": "An IT outsourcing contract lowers support costs but transfers knowledge of critical legacy systems to a single vendor. At renewal, what should governance require before accepting a further cost reduction?",
+        "options": [
+          "Evaluate concentration risk, knowledge transfer and exit capability alongside lifecycle cost",
+          "Accept the lower cost if the existing service levels remain unchanged",
+          "Require the vendor to increase the number of support tickets handled",
+          "Compare hourly rates with other vendors without evaluating transition feasibility"
+        ],
+        "answer": "Evaluate concentration risk, knowledge transfer and exit capability alongside lifecycle cost",
+        "explanation": "Resource optimization includes resilience and retained organizational capability. A low price can create costly dependence if exit or knowledge transfer is impractical.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Resources",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-011",
+        "domain": "Resources",
+        "question": "A portfolio review finds 30% of application licenses unused, while demand forecasts show likely growth in two business units next year. What is the most appropriate resource decision?",
+        "options": [
+          "Allocate unused licenses equally to every business unit",
+          "Validate entitlements and forecast demand, reclaim genuinely surplus capacity and preserve justified flexibility",
+          "Terminate every currently unused license before the next renewal",
+          "Keep the entire license inventory because future demand is uncertain"
+        ],
+        "answer": "Validate entitlements and forecast demand, reclaim genuinely surplus capacity and preserve justified flexibility",
+        "explanation": "Resource optimization combines current usage, contractual terms and credible future needs. Neither indiscriminate cancellation nor retention demonstrates informed allocation.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Resources",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-012",
+        "domain": "Benefits",
+        "question": "A technology program reduces processing time by 30%, but business units use the released capacity to take on additional requests rather than reduce payroll. The investment case promised cash savings. What should governance request?",
+        "options": [
+          "Remove the investment from benefits reporting because the technology worked",
+          "Require an immediate headcount reduction to match the original forecast",
+          "Reconcile the realized outcome with the approved benefit definition and revise forecasts transparently",
+          "Report the processing improvement as equivalent cash savings"
+        ],
+        "answer": "Reconcile the realized outcome with the approved benefit definition and revise forecasts transparently",
+        "explanation": "Operational efficiency is not necessarily cash realization. Governance should examine the actual outcome, account for capacity value and make decisions using transparent revised benefit forecasts.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-013",
+        "domain": "Benefits",
+        "question": "An enterprise funded two analytics systems for different departments. Each reports improved forecasting, but both calculate the same revenue improvement as an independent benefit. Which intervention best protects value reporting?",
+        "options": [
+          "Divide the claimed revenue benefit equally between the two systems without further analysis",
+          "Retain each claim because the systems serve different departments",
+          "Exclude all shared benefits from the enterprise scorecard",
+          "Establish enterprise benefit attribution rules and reconcile shared outcomes to avoid double counting"
+        ],
+        "answer": "Establish enterprise benefit attribution rules and reconcile shared outcomes to avoid double counting",
+        "explanation": "Benefit attribution requires evidence of contribution and avoidance of overlapping claims. An arbitrary split or exclusion can misrepresent value just as double counting does.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-014",
+        "domain": "Benefits",
+        "question": "A cloud modernization investment is delivering technical milestones on schedule, but the business sponsor has left and no one owns its adoption targets. What should governance do before releasing the next funding tranche?",
+        "options": [
+          "Reconfirm accountable benefit ownership and the viability of the adoption plan",
+          "Release funding because all delivery milestones have been met",
+          "Make the cloud provider responsible for business adoption benefits",
+          "Increase technical milestone reporting frequency and continue funding"
+        ],
+        "answer": "Reconfirm accountable benefit ownership and the viability of the adoption plan",
+        "explanation": "Funding should reflect continued value realization prospects, not just technical delivery. An accountable business owner and viable adoption plan are critical dependencies.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-015",
+        "domain": "Benefits",
+        "question": "An enterprise considers replacing a stable payroll system to reduce annual operating cost. The proposal excludes migration risk, retraining and the cost of maintaining parallel payroll runs. What should the investment committee request?",
+        "options": [
+          "A lower implementation bid without reassessing migration assumptions",
+          "A revised lifecycle business case including transition costs, risk and measurable benefits",
+          "Approval based on recurring savings because transition costs occur only once",
+          "A technical architecture review instead of a financial case revision"
+        ],
+        "answer": "A revised lifecycle business case including transition costs, risk and measurable benefits",
+        "explanation": "The committee needs a complete risk-adjusted lifecycle case. Excluding transition costs can distort comparative value even where recurring savings are genuine.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-016",
+        "domain": "Benefits",
+        "question": "Six months after implementation, an investment's expected customer retention benefit cannot be isolated from a simultaneous pricing change. How should governance evaluate realization?",
+        "options": [
+          "Declare the benefit unrealized because causal isolation is imperfect",
+          "Replace the retention target with system uptime",
+          "Use a credible attribution approach, acknowledge uncertainty and compare against the agreed baseline",
+          "Credit all observed retention improvement to the IT investment"
+        ],
+        "answer": "Use a credible attribution approach, acknowledge uncertainty and compare against the agreed baseline",
+        "explanation": "A credible evaluation should distinguish contribution from other factors and report uncertainty. Neither full attribution nor automatic rejection is justified by the available evidence.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Benefits",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-017",
+        "domain": "Risk",
+        "question": "A business unit accepts a cyber risk that exceeds its delegated tolerance because remediation would delay a launch. The enterprise risk appetite is unchanged. What should governance require?",
+        "options": [
+          "Approval by the business unit because it owns the revenue target",
+          "Automatic cancellation of the launch without considering treatment options",
+          "Transfer the risk to the security operations team without changing acceptance authority",
+          "Escalation to the authorized risk decision maker with documented exposure and treatment options"
+        ],
+        "answer": "Escalation to the authorized risk decision maker with documented exposure and treatment options",
+        "explanation": "Risk acceptance must respect delegated authority and enterprise appetite. The authorized decision maker evaluates exposure, alternatives and trade-offs; ownership is not unlimited acceptance authority.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Risk",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-018",
+        "domain": "Risk",
+        "question": "Several business units independently accept small service disruptions from the same cloud dependency. Aggregated exposure could exceed the enterprise's maximum disruption tolerance. Which governance action is most appropriate?",
+        "options": [
+          "Assess correlated concentration risk at enterprise level and coordinate risk treatment",
+          "Accept each local assessment because every individual exposure is below tolerance",
+          "Increase the number of local risk reviews without consolidating exposures",
+          "Require each unit to buy the same insurance policy"
+        ],
+        "answer": "Assess correlated concentration risk at enterprise level and coordinate risk treatment",
+        "explanation": "Local risk decisions may underestimate shared dependency exposure. Aggregating correlated risk reveals enterprise-level concentration and supports coordinated treatment.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Risk",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-019",
+        "domain": "Risk",
+        "question": "An executive risk dashboard reports only the number of open high-risk findings. During the last quarter the count fell because overdue findings were reclassified rather than remediated. What should governance require?",
+        "options": [
+          "Ask the audit team to manage remediation directly",
+          "Validate classification changes and report exposure, treatment progress and overdue exceptions against agreed criteria",
+          "Retain the count because the trend indicates fewer high-risk findings",
+          "Change the metric to the total number of closed findings"
+        ],
+        "answer": "Validate classification changes and report exposure, treatment progress and overdue exceptions against agreed criteria",
+        "explanation": "A declining count is not necessarily declining exposure. Transparent risk reclassification and treatment evidence are essential for informed oversight.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Risk",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      },
+      {
+        "id": "cgeit-original-v39b-020",
+        "domain": "Risk",
+        "question": "An enterprise is deciding whether to transfer critical processing to a supplier. The supplier has an assurance report covering its data center but excluding the subcontractor responsible for backups. What should governance require?",
+        "options": [
+          "Require a second report covering the same data center controls",
+          "Reject outsourcing categorically because subcontracting creates risk",
+          "Assess the excluded dependency and obtain adequate evidence or treatment before accepting residual risk",
+          "Accept the report because it covers the principal supplier"
+        ],
+        "answer": "Assess the excluded dependency and obtain adequate evidence or treatment before accepting residual risk",
+        "explanation": "Assurance scope matters. The backup subcontractor is a material dependency outside the existing evidence; evaluate the gap and risk treatment before the authorized acceptance decision.",
+        "references": [
+          "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted scenario draft, not copied or paraphrased from a restricted source.",
+        "sourceObjective": "Risk",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent review pending.",
+        "cognitiveDemand": "application (author estimate, not empirically calibrated)"
+      }
+    ]
+  }
+}
