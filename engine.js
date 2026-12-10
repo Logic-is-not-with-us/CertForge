@@ -36,6 +36,7 @@ function quotas(n,weights){const domains=Object.entries(weights||{}),sum=domains
 function select(items,n,weights,random=Math.random){if(!Number.isInteger(n)||n<1||n>items.length)throw Error('Insufficient distinct questions');if(!weights)return shuffle(items,random).slice(0,n);
  const chosen=[];for(const x of quotas(n,weights))chosen.push(...shuffle(items.filter(q=>q.domain===x.domain),random).slice(0,x.needed));const used=new Set(chosen.map(q=>q.id));chosen.push(...shuffle(items.filter(q=>!used.has(q.id)),random).slice(0,n-chosen.length));return shuffle(chosen,random);
 }
+function selectStrict(items,n,weights,random=Math.random){if(!Number.isInteger(n)||n<1||n>items.length)throw Error('Insufficient distinct questions');if(new Set(items.map(q=>q.id)).size!==items.length)throw Error('Duplicate question identities');if(!weights)return shuffle(items,random).slice(0,n);const chosen=[];for(const x of quotas(n,weights)){const pool=items.filter(q=>q.domain===x.domain);if(pool.length<x.needed)throw Error('Insufficient domain '+x.domain+': '+pool.length+'/'+x.needed);chosen.push(...shuffle(pool,random).slice(0,x.needed));}return shuffle(chosen,random)}
 function blueprint(items,n,weights){if(!weights)return null;const totals={};for(const q of items)totals[q.domain]=(totals[q.domain]||0)+1;return quotas(n,weights).map(({domain,weight,needed})=>({domain,weight,available:totals[domain]||0,needed}))}
 function examPool(items){return items.filter(q=>q.studyOnly!==true)}
 // A fixed-length practice form uses the provider's published duration. For CAT,
@@ -55,5 +56,5 @@ const result=first.concat(shuffle(rest,random));return {items:result,boundaries:
 function sectionBounds(state){const bounds=state.boundaries||[state.items.length],index=state.section||0;return {start:index?bounds[index-1]:0,end:bounds[index],index,total:bounds.length}}
 function startBreak(state,now,duration){const section=sectionBounds(state);if(section.index>=section.total-1||state.breakUntil||state.deadline<=now)return false;state.section=section.index+1;state.pos=section.end;state.breakUntil=now+duration;state.deadline+=duration;return true}
 function endBreak(state,now){if(!state.breakUntil)return false;state.deadline-=Math.max(0,state.breakUntil-now);delete state.breakUntil;return true}
-return{fieldChoices,examPool,practiceSeconds,practiceLengths,shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
+return{fieldChoices,examPool,practiceSeconds,practiceLengths,shuffle,answerSet,correct,answered,structured,validStructuredQuestion,validResponse,complete,select,selectStrict,blueprint,formCapacity,grade,caseForm,sectionBounds,startBreak,endBreak};
 });
