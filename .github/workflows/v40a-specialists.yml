@@ -1,0 +1,60 @@
+name: V40A targeted specialist scenario integration
+on:
+  push:
+    branches: [release/v40-specialist-depth]
+    paths: ['.github/workflows/v40a-specialists.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v40a-specialists
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v40-specialist-depth
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Incorporate validated V39B before generating runtime files
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in $(seq 1 30); do
+            git fetch origin refs/heads/release/v39b-management-scenarios:refs/remotes/origin/release/v39b-management-scenarios
+            if git cat-file -e origin/release/v39b-management-scenarios:imports/V39B-MANIFEST.json 2>/dev/null; then break; fi
+            sleep 30
+          done
+          git cat-file -e origin/release/v39b-management-scenarios:imports/V39B-MANIFEST.json
+          git merge --no-edit origin/release/v39b-management-scenarios
+          node -e "const m=require('./imports/V39B-MANIFEST.json');if(m.baseline+m.staged!==36463)throw Error('V39B baseline mismatch')"
+      - run: node --check scripts/import-v40a-specialists.cjs
+      - run: node scripts/import-v40a-specialists.cjs
+      - name: Reconcile complete library and fidelity
+        run: |
+          node tests/validate.cjs
+          node tests/v30-depth.cjs > docs/acquisition/V40A-depth.json
+          node tests/fidelity-v37.cjs > docs/acquisition/V40A-fidelity.json
+          node -e "const m=require('./imports/V40A-MANIFEST.json'),p=require('./imports/V39B-MANIFEST.json'),d=require('./docs/acquisition/V40A-depth.json');if(m.baseline!==p.baseline+p.staged||d.totalRuntime!==m.baseline+60||d.timedCandidates!==17407)throw Error('Unexpected count');console.log('V40A_TOTAL',d.totalRuntime)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v40a-specialists
+          path: |
+            imports/V40A-MANIFEST.json
+            docs/acquisition/V40A-*.json
+      - name: Publish validated combined release
+        run: |
+          git add imports/BULK-REGISTRY.json imports/V40A-MANIFEST.json index.html docs/SOURCES.md questions-original-v40a-*.js docs/acquisition/V40A-*.json
+          git commit -m "V40A: publish 60 original specialist practice scenarios"
+          git push origin HEAD:refs/heads/release/v40-specialist-depth
