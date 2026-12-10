@@ -1,6 +1,6 @@
 'use strict';
 const {chromium}=require('playwright'), assert=require('node:assert/strict'), http=require('node:http'), fs=require('node:fs'), path=require('node:path');
-const root=path.resolve(__dirname,'..'),shots=process.env.CF_SCREENSHOTS;
+const root=path.resolve(__dirname,'../.build/lazy'),shots=process.env.CF_SCREENSHOTS;
 if(shots)fs.mkdirSync(shots,{recursive:true});
 async function capture(page,name,viewport){if(shots)await page.screenshot({path:path.join(shots,viewport.width+'-'+name+'.png'),animations:'disabled',fullPage:false})}
 async function openNav(page){if(await page.locator('#jumpNav').isVisible()){if(!await page.locator('.navigator-sheet').count())await page.locator('#jumpNav').click()}else if(await page.locator('#navigator').getAttribute('open')===null)await page.locator('#navigator summary').click()}
@@ -20,7 +20,7 @@ const server=http.createServer((req,res)=>{
  const file=path.resolve(root,'.'+(new URL(req.url,'http://localhost').pathname==='/'?'/index.html':new URL(req.url,'http://localhost').pathname));
  if(!file.startsWith(root+path.sep))return res.writeHead(403).end();
  if(failOfflineAsset&&file===path.join(root,'catalog.js'))return res.writeHead(503).end('Simulated download failure');
- try{res.writeHead(200,{'Content-Type':({'.html':'text/html','.js':'application/javascript','.css':'text/css'})[path.extname(file)]||'text/plain'});res.end(fs.readFileSync(file))}catch{res.writeHead(404).end()}
+ try{res.writeHead(200,{'Content-Type':({'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.webmanifest':'application/manifest+json','.svg':'image/svg+xml','.png':'image/png'})[path.extname(file)]||'text/plain'});res.end(fs.readFileSync(file))}catch{res.writeHead(404).end()}
 });
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
@@ -68,7 +68,7 @@ const server=http.createServer((req,res)=>{
    const domain=await page.locator('#studyDomain option').nth(1).getAttribute('value');
    await page.locator('#studyDomain').selectOption(domain);
    await page.locator('#unseenOnly').check();
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    if(viewport.width<=780){assert(await page.locator('#quickExit').isVisible());assert(await page.locator('#jumpNav').isVisible());const next=await page.locator('#next').boundingBox();assert(next&&next.y+next.height<=viewport.height);}
    await capture(page,'study-question',viewport);
    if(viewport.width<=780){await page.locator('#jumpNav').click();assert(await page.locator('.navigator-sheet').isVisible());await capture(page,'navigator-sheet',viewport);await page.locator('.sheet-close').click();assert.equal(await page.locator('.navigator-sheet').count(),0);}
@@ -131,7 +131,7 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('.trendpanel').isVisible());
    await page.locator('[data-queue="itil"]').click();
    assert(await page.locator('input[value=due]').isChecked());
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    const due=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')).items.map(q=>q.id));
    assert.deepEqual(due,[id]);
    await exitSession(page);
@@ -193,7 +193,7 @@ const server=http.createServer((req,res)=>{
    assert.equal(await page.locator('#length').inputValue(),'10');
    assert.equal(await page.locator('[data-length="10"]').getAttribute('aria-pressed'),'true');
    await page.locator('#timeAllowance').selectOption('1.5');
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    const timed=await page.evaluate(()=>JSON.parse(localStorage.getItem('certforge.v2')));
    assert.equal(timed.timeAllowance,1.5);
    assert(Math.abs(timed.deadline-timed.started-1350000)<1000);
@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
    await page.waitForFunction(()=>document.querySelector('#offlineStatus').textContent.includes('Offline copy saved'),{},{timeout:120000});
    assert(await page.locator('#offlineRemove').isVisible());
    const snapshot=await page.evaluate(async()=>{const r=await navigator.serviceWorker.ready;return new Promise(resolve=>{const c=new MessageChannel();c.port1.onmessage=e=>resolve(e.data);r.active.postMessage({action:'status'},[c.port2])})});
-   assert(snapshot.ok&&snapshot.data.assets>=20);
+   assert(snapshot.ok&&snapshot.data.assets>=20);assert(await page.evaluate(()=>typeof window.CFLoadBank==='function'),'Production lazy loader not present');
    // Refresh failure must preserve the last complete snapshot and leave no staging cache.
    failOfflineAsset=true;
    try{await page.locator('#offlinePrepare').click();await page.waitForFunction(()=>document.querySelector('#offlineStatus').textContent.includes('Unable to cache catalog.js')||document.querySelector('#offlineStatus').textContent.includes('Unable to cache /catalog.js'),{},{timeout:120000});}finally{failOfflineAsset=false}
@@ -251,13 +251,13 @@ const server=http.createServer((req,res)=>{
    assert(await page.evaluate(()=>!!localStorage.getItem('certforge.v2')));
    // Forward-only adaptive diagnostics use the published time budget, not a generic 90s/item.
    await page.locator('#discard').click();
-   await page.evaluate(()=>{window.BANKS.cissp=Array.from({length:160},(_,i)=>({id:'qa-cat-'+i,domain:'QA',question:'Synthetic CAT fixture '+i,options:['A','B','C'],answer:'A',explanation:'A'}))});
+   await page.evaluate(()=>{window.CFLoadBank=undefined;window.BANKS.cissp=Array.from({length:160},(_,i)=>({id:'qa-cat-'+i,domain:'QA',question:'Synthetic CAT fixture '+i,options:['A','B','C'],answer:'A',explanation:'A'}))});
    await page.locator('#search').fill('CISSP');
    await page.locator('[data-cert="cissp"]').click();
    assert.equal(await page.locator('#length').inputValue(),'100');
    assert.equal(await page.locator('#length option').last().getAttribute('value'),'150');
    await page.locator('#length').selectOption('150');
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    assert(await page.locator('.exam-rule').isVisible());
    assert(await page.locator('#next').isDisabled());
    assert(await page.locator('#prev').isDisabled());
@@ -277,7 +277,7 @@ const server=http.createServer((req,res)=>{
    assert(await page.locator('.tier-details p').isHidden());
    assert(await page.locator('input[value=study]').isChecked());
    assert(await page.locator('#begin').isEnabled());
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    assert(await page.getByText('Supplemental study draft · not independently reviewed',{exact:true}).isVisible());
    await exitSession(page);
    // Synthetic engineering fixtures: not shipped to the public question banks.
@@ -288,7 +288,7 @@ const server=http.createServer((req,res)=>{
    ]});
    await page.locator('[data-cert="itil"]').click();
    await page.locator('input[value=study]').check();
-   await page.locator('#begin').click();
+   await page.locator('#begin').click();await page.locator('.questionpanel').waitFor();
    for(let i=0;i<2;i++){
     const q=await page.evaluate(()=>{const s=JSON.parse(localStorage.getItem('certforge.v2'));return s.items[s.pos]});
     if(q.kind==='ordering'){
