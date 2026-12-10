@@ -295,3 +295,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V38A PassPup noncommercial source
 
 3029 structurally screened original practice drafts (0 eligible for timed practice sampling; 3029 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V38A-MANIFEST.json.
+
+## V39A PassPup noncommercial source
+
+1389 structurally screened original practice drafts (0 eligible for timed practice sampling; 1389 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V39A-MANIFEST.json.

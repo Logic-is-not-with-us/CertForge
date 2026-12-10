@@ -1,0 +1,274 @@
+{
+  "batch": "V39A",
+  "baseline": 35034,
+  "version": "39a",
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "termsSha256": "1b6087e608f64480ccafd56a32135d7180e23b29fcd033d5b11c98feda70c58e",
+  "license": "CC-BY-NC-4.0",
+  "staged": 1389,
+  "examEligibleCandidates": 0,
+  "studyOnlyCandidates": 1389,
+  "files": [
+    "questions-licensed-v39a-securityx-1.js",
+    "questions-licensed-v39a-securityx-2.js",
+    "questions-licensed-v39a-securityx-3.js",
+    "questions-licensed-v39a-az305-1.js",
+    "questions-licensed-v39a-az305-2.js",
+    "questions-licensed-v39a-az305-3.js",
+    "questions-licensed-v39a-network-1.js",
+    "questions-licensed-v39a-network-2.js",
+    "questions-licensed-v39a-network-3.js",
+    "questions-licensed-v39a-gcpeng-1.js",
+    "questions-licensed-v39a-gcpeng-2.js",
+    "questions-licensed-v39a-gcpeng-3.js",
+    "questions-licensed-v39a-cka-1.js",
+    "questions-licensed-v39a-cka-2.js",
+    "questions-licensed-v39a-cka-3.js"
+  ],
+  "tracks": [
+    {
+      "track": "securityx",
+      "source": "https://passpup.com/exams/comptia-casp-plus/",
+      "overviewSha256": "2718ff0bc6e4acbd464695c4d20c6dd924eac1a1ece3579f9e2a50cd51e71775",
+      "version": "CAS-005, SecurityX",
+      "advertised": 205,
+      "raw": 205,
+      "accepted": 205,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Governance, Risk, and Compliance",
+          "url": "https://passpup.com/exams/comptia-casp-plus/governance-risk-and-compliance/",
+          "sha256": "df2a62c5a94e3ff9b79eeeeb8ca0141b47e299492e38eb9768a6027a4373692f",
+          "raw": 41,
+          "accepted": 41
+        },
+        {
+          "domain": "Security Architecture",
+          "url": "https://passpup.com/exams/comptia-casp-plus/security-architecture/",
+          "sha256": "fafb0670e94a6b044932ae955893a58b3d5cd7a34d829153a9ece37e0ada1e0d",
+          "raw": 55,
+          "accepted": 55
+        },
+        {
+          "domain": "Security Engineering",
+          "url": "https://passpup.com/exams/comptia-casp-plus/security-engineering/",
+          "sha256": "6d8e392db03d76b0a90e6945c30ba1c8b654b0c4b2a1c52d5cd9b2fa98dedb79",
+          "raw": 64,
+          "accepted": 64
+        },
+        {
+          "domain": "Security Operations",
+          "url": "https://passpup.com/exams/comptia-casp-plus/security-operations/",
+          "sha256": "18e26183363ffe058628d30e38b2b0f88f9703b51a9b70898e5e424673bf4c96",
+          "raw": 45,
+          "accepted": 45
+        }
+      ]
+    },
+    {
+      "track": "az305",
+      "source": "https://passpup.com/exams/az-305/",
+      "overviewSha256": "ff4bb6aff1713fda155d1be6a051ec8a404499f447c6bcc2e877f1013ff362ba",
+      "version": "Source outline not dated",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 299,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Design Identity, Governance, and Monitoring Solutions",
+          "url": "https://passpup.com/exams/az-305/design-identity-governance-and-monitoring-solutions/",
+          "sha256": "708748d1fb618ef6f69f31592b602f8ef05056f5f8b5771dab0930fda4bdb8d3",
+          "raw": 140,
+          "duplicate": 56,
+          "accepted": 84
+        },
+        {
+          "domain": "Design Data Storage Solutions",
+          "url": "https://passpup.com/exams/az-305/design-data-storage-solutions/",
+          "sha256": "1d38c99d5fda28cf3de7b55ad3d6d86eb4d86b75eb5ee7437ae6719f761ac1ae",
+          "raw": 110,
+          "duplicate": 44,
+          "accepted": 65,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Design Business Continuity Solutions",
+          "url": "https://passpup.com/exams/az-305/design-business-continuity-solutions/",
+          "sha256": "6321e928173480af1f24f509485d0f2ae44136ad1bea423627488debe711341d",
+          "raw": 85,
+          "duplicate": 34,
+          "accepted": 51
+        },
+        {
+          "domain": "Design Infrastructure Solutions",
+          "url": "https://passpup.com/exams/az-305/design-infrastructure-solutions/",
+          "sha256": "a75327ab6de91d899d7def344e15a025860fe94d5509176aaa134a048ce9754c",
+          "raw": 165,
+          "duplicate": 66,
+          "accepted": 99
+        }
+      ]
+    },
+    {
+      "track": "network",
+      "source": "https://passpup.com/exams/comptia-network-plus/",
+      "overviewSha256": "4d9b6482d416d8724e561c3e592621cfd6c50ee0bd626a9213615dea374efcb7",
+      "version": "N10-009",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 290,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Networking Concepts",
+          "url": "https://passpup.com/exams/comptia-network-plus/networking-concepts/",
+          "sha256": "d47a218c67f196f9f1cf63d5c92905e2a23cd8814d40da88ccbb7b80a21117c8",
+          "raw": 123,
+          "duplicate": 54,
+          "repeated_option_set": 4,
+          "accepted": 65
+        },
+        {
+          "domain": "Network Implementation",
+          "url": "https://passpup.com/exams/comptia-network-plus/network-implementation/",
+          "sha256": "3aad4964c91f56f60a91e16c2a9686423e70256b2830f2a462a94e4fd8d17c6c",
+          "raw": 100,
+          "duplicate": 40,
+          "accepted": 60
+        },
+        {
+          "domain": "Network Operations",
+          "url": "https://passpup.com/exams/comptia-network-plus/network-operations/",
+          "sha256": "8d5463b5251199a0575c1538cb9d67254c2543709f0819c9cae3afc6620aafa6",
+          "raw": 95,
+          "duplicate": 38,
+          "accepted": 55,
+          "repeated_option_set": 2
+        },
+        {
+          "domain": "Network Security",
+          "url": "https://passpup.com/exams/comptia-network-plus/network-security/",
+          "sha256": "17246c57f6d29f3c68570a1358f2ec5035d4f1f024f2d7d41f76ab181e5484af",
+          "raw": 70,
+          "duplicate": 28,
+          "repeated_option_set": 4,
+          "accepted": 38
+        },
+        {
+          "domain": "Network Troubleshooting",
+          "url": "https://passpup.com/exams/comptia-network-plus/network-troubleshooting/",
+          "sha256": "ab01483fa4215abf2389d7554e08fe57fe38cf5ed541c5ff883cbebe6b7f941e",
+          "raw": 112,
+          "duplicate": 40,
+          "accepted": 72
+        }
+      ]
+    },
+    {
+      "track": "gcpeng",
+      "source": "https://passpup.com/exams/gcp-ace/",
+      "overviewSha256": "843e6d6863b322d062050f03f12e65b9867bb60e508dd6f9f9c5502b5169f01b",
+      "version": "Source outline not dated",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 297,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Setting Up a Cloud Solution Environment",
+          "url": "https://passpup.com/exams/gcp-ace/setting-up-a-cloud-solution-environment/",
+          "sha256": "505c2f308ac98c0978be9bbfb9fc78a5a65cda60ad82b22dcc1e3b5db3dae9f1",
+          "raw": 116,
+          "duplicate": 47,
+          "accepted": 69
+        },
+        {
+          "domain": "Planning and Implementing a Cloud Solution",
+          "url": "https://passpup.com/exams/gcp-ace/planning-and-implementing-a-cloud-solution/",
+          "sha256": "54d1e993ba7b639dd11a964004037b02edf9aeb2ebb9735c0cbe0f738b789f31",
+          "raw": 151,
+          "duplicate": 61,
+          "accepted": 89,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Ensuring Successful Operation of a Cloud Solution",
+          "url": "https://passpup.com/exams/gcp-ace/ensuring-successful-operation-of-a-cloud-solution/",
+          "sha256": "b455ecae3462f8e61c1299b49f00e4129b2854b5ab7c3a36e116fbe22216ce24",
+          "raw": 134,
+          "duplicate": 53,
+          "accepted": 81
+        },
+        {
+          "domain": "Configuring Access and Security",
+          "url": "https://passpup.com/exams/gcp-ace/configuring-access-and-security/",
+          "sha256": "c5b8ae4de989a95112bc31466e5d553f389066188512b8ce80ffa33cc885c0ed",
+          "raw": 99,
+          "duplicate": 41,
+          "accepted": 58
+        }
+      ]
+    },
+    {
+      "track": "cka",
+      "source": "https://passpup.com/exams/cka/",
+      "overviewSha256": "662f1ce2fd57d05939e1f146b5b5c0d51f6226c565a7c47a3888af2bef6dac1e",
+      "version": "Knowledge practice only; not executable tasks",
+      "advertised": 500,
+      "raw": 500,
+      "accepted": 298,
+      "studyOnly": true,
+      "pages": [
+        {
+          "domain": "Cluster Architecture, Installation, and Configuration",
+          "url": "https://passpup.com/exams/cka/cluster-architecture-installation-and-configuration/",
+          "sha256": "71a1ff54829dbc79b5ef2931a0f8542f296a7d743854327692ac3c41165dc85a",
+          "raw": 124,
+          "duplicate": 46,
+          "repeated_option_set": 3,
+          "accepted": 75
+        },
+        {
+          "domain": "Workloads and Scheduling",
+          "url": "https://passpup.com/exams/cka/workloads-and-scheduling/",
+          "sha256": "d4893b3e8487ccad4814b2b93edda42a89edcc0b881f3d426a19db5f36242a01",
+          "raw": 76,
+          "duplicate": 31,
+          "accepted": 44,
+          "repeated_option_set": 1
+        },
+        {
+          "domain": "Services and Networking",
+          "url": "https://passpup.com/exams/cka/services-and-networking/",
+          "sha256": "1748354973fc1c99b2a8829f788a6f0da62feda740416263e191d07bdcae543a",
+          "raw": 99,
+          "repeated_option_set": 4,
+          "duplicate": 35,
+          "accepted": 60
+        },
+        {
+          "domain": "Storage",
+          "url": "https://passpup.com/exams/cka/storage/",
+          "sha256": "b924853a5e883b065569318463dc356074e9c345dec7b36611a7b59869b7b899",
+          "raw": 50,
+          "duplicate": 18,
+          "repeated_option_set": 3,
+          "accepted": 29
+        },
+        {
+          "domain": "Troubleshooting",
+          "url": "https://passpup.com/exams/cka/troubleshooting/",
+          "sha256": "6caf2b01d563e9c8f31bec2bae061366be639c1b2ee8e93ac743820a2a05269a",
+          "raw": 151,
+          "duplicate": 61,
+          "accepted": 90
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "activation": "Candidate branch only until reconciliation and review; external-unreviewed drafts, not real exam items."
+}
