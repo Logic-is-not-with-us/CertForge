@@ -1,0 +1,52 @@
+{
+  "source": "https://passpup.com",
+  "terms": "https://passpup.com/terms/",
+  "license": "CC-BY-NC-4.0",
+  "tracks": {
+    "securityx": {
+      "slug": "comptia-casp-plus",
+      "domains": 4,
+      "count": 205,
+      "versionMarker": "CAS-005",
+      "version": "CAS-005, SecurityX",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "az305": {
+      "slug": "az-305",
+      "domains": 4,
+      "count": 500,
+      "versionMarker": "AZ-305",
+      "version": "Source outline not dated",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "network": {
+      "slug": "comptia-network-plus",
+      "domains": 5,
+      "count": 500,
+      "versionMarker": "N10-009",
+      "version": "N10-009",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "gcpeng": {
+      "slug": "gcp-ace",
+      "domains": 4,
+      "count": 500,
+      "versionMarker": "Associate Cloud Engineer",
+      "version": "Source outline not dated",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    },
+    "cka": {
+      "slug": "cka",
+      "domains": 5,
+      "count": 500,
+      "versionMarker": "Certified Kubernetes Administrator",
+      "version": "Knowledge practice only; not executable tasks",
+      "examEligible": false,
+      "reviewReason": "Independent objective mapping, item correctness, difficulty and format calibration pending."
+    }
+  }
+}
