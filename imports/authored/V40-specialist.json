@@ -1,0 +1,970 @@
+{
+  "batch": "V40",
+  "authorship": "CertForge original AI-assisted specialist practice, study-only",
+  "items": {
+    "pfmp": [
+      {
+        "id": "pfmp-original-v40-001",
+        "domain": "Strategic Alignment",
+        "question": "The investment committee has a 10 million capital ceiling. Three indivisible discretionary proposals cost 6, 4 and 5 million and have risk-adjusted NPVs of 4, 2 and 3 million respectively. They have equal strategic fit, no dependencies and comparable risk. Which combination maximizes total NPV within the ceiling?",
+        "options": [
+          "Approve the 4 and 5 million proposals, with total NPV of 5 million",
+          "Approve the 6 and 5 million proposals, with total NPV of 7 million",
+          "Approve only the 6 million proposal, preserving 4 million as unallocated capital",
+          "Approve the 6 and 4 million proposals, with total NPV of 6 million"
+        ],
+        "answer": "Approve the 6 and 4 million proposals, with total NPV of 6 million",
+        "explanation": "The 6+4 combination costs 10 and yields NPV 6. The 4+5 combination yields 5; 6+5 exceeds the capital ceiling. With the stated assumptions, 6 is the maximum feasible value.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Strategic Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-002",
+        "domain": "Strategic Alignment",
+        "question": "A portfolio has approved two mandatory regulatory initiatives consuming 7 million of a 12 million budget. A discretionary 6 million expansion has the highest value score; another 5 million investment meets the same strategic objective with lower value. No approved funding increase is available. What should the manager recommend?",
+        "options": [
+          "Compare feasible options under the mandatory and budget constraints, including the 5 million investment",
+          "Authorize the 6 million investment and request funding after commitment",
+          "Defer one mandatory initiative so that the highest-scoring proposal can proceed",
+          "Approve both discretionary proposals using their strategic scores as the funding justification"
+        ],
+        "answer": "Compare feasible options under the mandatory and budget constraints, including the 5 million investment",
+        "explanation": "The available discretionary budget is 5 million. Strategic ranking cannot override mandatory obligations or an authorization constraint. A feasible option should be evaluated, not automatically selected on score alone.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Strategic Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-003",
+        "domain": "Strategic Alignment",
+        "question": "A diversified enterprise scores investments using 40% revenue growth, 35% risk reduction and 25% customer retention. Its new board strategy prioritizes cash preservation and regulatory resilience. An existing scoring model places growth initiatives first. What should happen before reranking?",
+        "options": [
+          "Ask each project sponsor to supply its own preferred weighting",
+          "Obtain approval for revised strategic criteria and weights, then reevaluate comparable proposals",
+          "Change the ranking manually to place all compliance initiatives first",
+          "Apply the previous weights until the next annual planning cycle"
+        ],
+        "answer": "Obtain approval for revised strategic criteria and weights, then reevaluate comparable proposals",
+        "explanation": "Portfolio ranking must reflect authorized strategic priorities. Changing scores manually or allowing inconsistent sponsor-specific weights prevents comparable governance decisions.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Strategic Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-004",
+        "domain": "Strategic Alignment",
+        "question": "A proposed regional expansion depends on a shared distribution platform already included in the portfolio. The platform's costs are included in both business cases. What should the portfolio manager do before comparing expansion and independent investments?",
+        "options": [
+          "Remove platform costs from both cases because shared capability is a sunk cost",
+          "Compare only each proposal's gross revenue and ignore shared costs",
+          "Reconcile shared costs and dependencies at portfolio level and evaluate incremental value consistently",
+          "Accept both cases because each sponsor has included all relevant costs"
+        ],
+        "answer": "Reconcile shared costs and dependencies at portfolio level and evaluate incremental value consistently",
+        "explanation": "Shared costs must be attributed once in portfolio-level comparison. Incremental costs and dependency feasibility matter; neither double counting nor indiscriminate exclusion produces comparable cases.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Strategic Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-005",
+        "domain": "Strategic Alignment",
+        "question": "The strategic plan calls for reducing carbon intensity by 15%. An investment reduces absolute emissions by 8%, while planned output growth is 20%. Assuming the same baseline and that the output forecast holds, what does the portfolio manager report?",
+        "options": [
+          "Carbon intensity declines by 8%, missing the 15% target",
+          "Carbon intensity rises by 12%, because output grows faster than emissions decline",
+          "Carbon intensity declines by 28%, the sum of the two percentage changes",
+          "Carbon intensity is expected to decline by about 23.3%, exceeding the 15% target"
+        ],
+        "answer": "Carbon intensity is expected to decline by about 23.3%, exceeding the 15% target",
+        "explanation": "Intensity equals emissions divided by output. The new ratio is 0.92/1.20 = 0.7667 of baseline, a 23.3% reduction. A valid report distinguishes intensity from absolute emissions.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Strategic Alignment",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-006",
+        "domain": "Governance",
+        "question": "A portfolio oversight board delegates component changes up to 250,000, but requires review of any change that reduces a strategic outcome. A sponsor proposes a 90,000 scope reduction that would remove the only feature linked to an approved compliance benefit. What is the correct route?",
+        "options": [
+          "Escalate the outcome impact to the board under the strategic-benefit condition",
+          "Approve at delegated level because the amount is below 250,000",
+          "Approve the cost reduction and redefine the benefit at the next annual review",
+          "Send the change directly to procurement for contractual confirmation"
+        ],
+        "answer": "Escalate the outcome impact to the board under the strategic-benefit condition",
+        "explanation": "The governance rule includes a separate strategic-outcome condition. Being below the financial threshold does not authorize a reduction in a protected benefit.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-007",
+        "domain": "Governance",
+        "question": "An executive asks the portfolio manager to add an unscored investment to the approved roadmap as a personal priority. The request is urgent but no emergency exception has been declared. What is the appropriate response?",
+        "options": [
+          "Ask project managers to absorb the work under existing authorizations",
+          "Route the proposal through the approved intake and prioritization process, identifying any authorized expedited route",
+          "Add the investment provisionally and record its score after execution begins",
+          "Reject the proposal permanently because it did not enter at the annual planning window"
+        ],
+        "answer": "Route the proposal through the approved intake and prioritization process, identifying any authorized expedited route",
+        "explanation": "Governance enables transparent assessment even for urgent requests. An approved expedited path may exist, but informal authority cannot replace prioritization and authorization.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-008",
+        "domain": "Governance",
+        "question": "A component is removed from the portfolio after its business case deteriorates. Its infrastructure contract includes a termination fee, and another component depends on its data service. Which decision package is required?",
+        "options": [
+          "Cancel the supplier contract immediately because the component is no longer selected",
+          "Delegate the closure entirely to the component team without updating the roadmap",
+          "Document exit costs, dependent component impacts, residual obligations and the revised portfolio case for authorization",
+          "Record the savings as the entire unspent component budget"
+        ],
+        "answer": "Document exit costs, dependent component impacts, residual obligations and the revised portfolio case for authorization",
+        "explanation": "Deauthorization requires more than a removal from the list. Financial commitments, dependencies, transition responsibilities and changes to portfolio value must be considered.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-009",
+        "domain": "Governance",
+        "question": "A governance dashboard identifies a potential conflict of interest: a board member is also a minority investor in a supplier proposed by one component. What should occur before the selection decision?",
+        "options": [
+          "Allow participation because the board member has no controlling interest",
+          "Remove the supplier from consideration without assessing the conflict policy",
+          "Let the component sponsor approve the supplier to avoid a board vote",
+          "Follow the conflict disclosure and recusal policy, preserving an independently documented decision"
+        ],
+        "answer": "Follow the conflict disclosure and recusal policy, preserving an independently documented decision",
+        "explanation": "The applicable governance and ethics process governs disclosure, recusal and documentation. A minority stake may still create a conflict; neither automatic exclusion nor informal delegation is necessarily appropriate.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Governance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-010",
+        "domain": "Portfolio Performance",
+        "question": "A portfolio reports earned value of 8 million, actual cost of 10 million and planned value of 9 million. Assuming the three values are comparable and appropriately aggregated, what interpretation is supported?",
+        "options": [
+          "Cost performance index is 0.80 and schedule performance index is about 0.89; both are below 1",
+          "Cost performance index is 1.25 and schedule performance index is about 1.13",
+          "Cost performance index is 0.89 and schedule performance index is 0.80",
+          "The portfolio is on budget because earned value exceeds planned value"
+        ],
+        "answer": "Cost performance index is 0.80 and schedule performance index is about 0.89; both are below 1",
+        "explanation": "CPI is EV/AC = 8/10 = 0.80 and SPI is EV/PV = 8/9 ≈ 0.89. Both indicate unfavorable variance on the stated aggregate measures.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Performance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-011",
+        "domain": "Portfolio Performance",
+        "question": "A portfolio's realized benefits are 12 million versus a 15 million target. Two finished investments account for 4 million of the shortfall; a third investment has exceeded target by 1 million. How should the manager present performance?",
+        "options": [
+          "Remove the completed investments from the comparison because their delivery has ended",
+          "Report the net 3 million shortfall and the underlying negative and positive deviations separately",
+          "Report only the 4 million negative deviation because overperformance is irrelevant",
+          "Report the portfolio as meeting target because one component exceeded expectations"
+        ],
+        "answer": "Report the net 3 million shortfall and the underlying negative and positive deviations separately",
+        "explanation": "The total shortfall is 3 million, but offsetting performance can conceal deteriorating components. Report both aggregate and component-level deviations to support action.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Performance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-012",
+        "domain": "Portfolio Performance",
+        "question": "Two mutually exclusive investment mixes are feasible. Mix A has expected benefit 18 million and expected lifecycle cost 12 million; mix B has expected benefit 14 million and expected lifecycle cost 8 million. Their timing, strategic fit and risk are identical. The board has set a binding 10 million lifecycle cost limit. Which recommendation follows?",
+        "options": [
+          "Recommend mix A because its net benefit is also 6 million",
+          "Combine both mixes because their total gross benefit exceeds their total cost",
+          "Recommend mix B because its net expected value is 6 million and it fits the cost limit",
+          "Recommend mix A because its gross benefit is higher"
+        ],
+        "answer": "Recommend mix B because its net expected value is 6 million and it fits the cost limit",
+        "explanation": "Both mixes have expected net value of 6 million, but A breaches the stated cost limit. B is the feasible option under identical strategic and risk assumptions.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Performance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-013",
+        "domain": "Portfolio Performance",
+        "question": "The portfolio manager observes that a modernization initiative has achieved its output milestone but the business owner reports declining usage. The business case ties benefits to actual adoption. What measure best detects benefit deterioration?",
+        "options": [
+          "Number of features delivered divided by the original feature count",
+          "Percentage of approved budget spent on schedule",
+          "Number of stakeholder meetings completed during rollout",
+          "Active adoption and realized outcome against the agreed business baseline, alongside delivery status"
+        ],
+        "answer": "Active adoption and realized outcome against the agreed business baseline, alongside delivery status",
+        "explanation": "Outputs and spending are not direct adoption evidence. The indicator should follow the stated benefit mechanism and its baseline, while delivery performance remains a separate measure.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Performance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-014",
+        "domain": "Portfolio Performance",
+        "question": "A portfolio performance report includes forecast value for early concepts using point estimates but mature components use approved risk-adjusted estimates. What adjustment makes comparisons more reliable?",
+        "options": [
+          "Disclose estimate maturity and uncertainty, applying comparable evaluation assumptions before decisions",
+          "Treat all point estimates as approved values to maintain a single dashboard",
+          "Exclude every early concept until it has completed detailed planning",
+          "Apply the same arbitrary contingency percentage to every component without reviewing evidence"
+        ],
+        "answer": "Disclose estimate maturity and uncertainty, applying comparable evaluation assumptions before decisions",
+        "explanation": "Estimate maturity affects confidence and comparability. Transparent ranges, maturity labels and consistent evaluation assumptions support better decisions without excluding all early options.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Performance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-015",
+        "domain": "Portfolio Risk Management",
+        "question": "Three proposed investments depend on a single regulatory approval. Each has a 20% chance of delay due to that approval; delays would occur together if approval is late. What is the probability all three are delayed due to this shared event?",
+        "options": [
+          "48.8%, because at least one independent delay would occur",
+          "20%, because the common event triggers all three delays",
+          "0.8%, because the three probabilities are multiplied",
+          "60%, because the three probabilities are added"
+        ],
+        "answer": "20%, because the common event triggers all three delays",
+        "explanation": "The scenario defines perfect dependence on one shared event. Multiplying independent probabilities is inappropriate; the joint delay probability for this common cause is 20%.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Risk Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-016",
+        "domain": "Portfolio Risk Management",
+        "question": "The portfolio risk appetite permits at most 2 million of uninsured loss from a single supplier disruption. Three individually compliant components depend on the supplier, with simultaneous uninsured exposures of 0.9, 0.8 and 0.7 million. What should be escalated?",
+        "options": [
+          "An exposure of 0.9 million because only the largest component matters",
+          "A 0.4 million exposure because only the excess must be recorded",
+          "The aggregated 2.4 million concentration exposure, which exceeds appetite by 0.4 million",
+          "No exception because every component's exposure is below 2 million"
+        ],
+        "answer": "The aggregated 2.4 million concentration exposure, which exceeds appetite by 0.4 million",
+        "explanation": "A single common disruption can create concurrent losses. Aggregate exposure is 2.4 million, above the 2 million appetite; report the full exposure and excess.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Risk Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-017",
+        "domain": "Portfolio Risk Management",
+        "question": "An investment's residual risk is within tolerance, but its required treatment uses the same specialist team needed by a higher-priority mandatory investment. What should the portfolio manager do?",
+        "options": [
+          "Record both treatments as committed because each risk register has approval",
+          "Transfer the risk to the specialist team and remove it from the portfolio register",
+          "Increase the mandatory project's contingency without reviewing the treatment conflict",
+          "Assess competing treatment capacity and reassess residual risk under feasible allocation scenarios"
+        ],
+        "answer": "Assess competing treatment capacity and reassess residual risk under feasible allocation scenarios",
+        "explanation": "A treatment plan only reduces risk if executable. Shared resource constraints may invalidate assumed residual risk and require coordinated decisions at portfolio level.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Portfolio Risk Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-018",
+        "domain": "Communications Management",
+        "question": "The board wants a concise investment report, while operational managers need detailed dependency and capacity information. What communication design best serves both groups?",
+        "options": [
+          "Provide a decision-focused executive view and an operational drill-down linked to the same governed data",
+          "Provide every stakeholder the identical detailed workbook",
+          "Maintain separate unconnected datasets to suit each stakeholder's preferences",
+          "Send executives raw project reports so they can calculate their own portfolio view"
+        ],
+        "answer": "Provide a decision-focused executive view and an operational drill-down linked to the same governed data",
+        "explanation": "Stakeholder communication should be tailored to decision needs while retaining a consistent information source. Independent datasets risk inconsistent decisions.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Communications Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-019",
+        "domain": "Communications Management",
+        "question": "A portfolio is about to announce closure of a component whose supplier contract requires notice before public disclosure. Employees are also affected and have a legally prescribed consultation process. What should guide the communications plan?",
+        "options": [
+          "Allow each component manager to communicate independently when convenient",
+          "Sequence authorized disclosures around contractual and consultation obligations, with clear owners and timing",
+          "Announce closure publicly first because transparency overrides stakeholder sequencing",
+          "Notify only the supplier and defer employee consultation until completion"
+        ],
+        "answer": "Sequence authorized disclosures around contractual and consultation obligations, with clear owners and timing",
+        "explanation": "Communication must consider contractual, legal and stakeholder requirements. A coordinated sequence avoids unauthorized disclosure and ensures consultation obligations are met.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Communications Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "pfmp-original-v40-020",
+        "domain": "Communications Management",
+        "question": "A sponsor challenges the accuracy of a portfolio dashboard because the latest financial actuals are not yet posted. What is the most appropriate communication response before the decision meeting?",
+        "options": [
+          "Delay all communications until every financial system reconciles",
+          "Delete the affected metrics so the report appears complete",
+          "Label data currency, distinguish actuals from estimates, and disclose the decision uncertainty",
+          "Replace the missing actuals with forecast values without a label"
+        ],
+        "answer": "Label data currency, distinguish actuals from estimates, and disclose the decision uncertainty",
+        "explanation": "Transparent data provenance and currency allow decisions to be made with known limitations. Unlabeled substitution or omission would misrepresent the quality of evidence.",
+        "references": [
+          "https://www.pmi.org/certifications/portfolio-management-pfmp"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Communications Management",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      }
+    ],
+    "cgrc": [
+      {
+        "id": "cgrc-original-v40-001",
+        "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "question": "A system owner wants to accept a privacy risk affecting several departments. The organization's policy reserves acceptance of enterprise-level risks for the designated authorizing official. Who should make the decision?",
+        "options": [
+          "The system owner because the system budget is under that owner's control",
+          "The assessor because the assessor identified the exposure",
+          "The privacy analyst because the risk involves personal information",
+          "The designated official after reviewing documented exposure and treatment options"
+        ],
+        "answer": "The designated official after reviewing documented exposure and treatment options",
+        "explanation": "Risk ownership, analysis and acceptance are distinct. The designated authority makes the decision within policy; technical and privacy specialists provide supporting evidence.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-002",
+        "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "question": "An enterprise maps security obligations from two regulatory regimes. One requires retention for seven years and the other limits retention to three unless a specified exception applies. What should governance do before issuing a unified policy?",
+        "options": [
+          "Resolve applicability and exceptions with qualified legal and privacy stakeholders, and document the resulting requirements",
+          "Apply seven years to all records because it is the longer period",
+          "Apply three years to all records because it minimizes data retention",
+          "Let each application team choose the retention period independently"
+        ],
+        "answer": "Resolve applicability and exceptions with qualified legal and privacy stakeholders, and document the resulting requirements",
+        "explanation": "Apparent regulatory conflicts require analysis of scope, legal basis and exceptions. A uniform longest or shortest period can violate an applicable obligation.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-003",
+        "domain": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "question": "A risk register assigns an owner to each finding but lacks due dates, residual-risk criteria and escalation thresholds. What should the compliance program establish first?",
+        "options": [
+          "An audit schedule that substitutes assessor approval for risk acceptance",
+          "A governed treatment and escalation process with accountable owners, target dates and acceptance criteria",
+          "An additional dashboard counting open findings by department",
+          "A universal deadline of seven days for every finding"
+        ],
+        "answer": "A governed treatment and escalation process with accountable owners, target dates and acceptance criteria",
+        "explanation": "A register is not a treatment process. Defined prioritization, dates, residual-risk criteria and escalation enable accountability and authorized decisions.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Security and Privacy Governance, Risk Management, and Compliance Program",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-004",
+        "domain": "Scope of the System",
+        "question": "A system assessment covers a customer portal and its database. The portal's identity service is provided by an enterprise platform outside the system team's administrative control. How should scope documentation treat that service?",
+        "options": [
+          "Expand the portal boundary to include every enterprise platform regardless of dependency",
+          "Treat identity controls as fully implemented by the portal team",
+          "Identify the external dependency, trust relationship and inherited responsibilities within the assessment boundary description",
+          "Exclude the service entirely because another team administers it"
+        ],
+        "answer": "Identify the external dependency, trust relationship and inherited responsibilities within the assessment boundary description",
+        "explanation": "The system boundary must capture relevant interfaces and inherited control dependencies. Administrative separation does not remove the need to document responsibility and assurance.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Scope of the System",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-005",
+        "domain": "Scope of the System",
+        "question": "An organization categorizes a system supporting public information and restricted personnel records. Public data has low confidentiality impact, but unauthorized disclosure of personnel records has high impact. Which categorization approach is most appropriate?",
+        "options": [
+          "Assign low confidentiality impact because most records are public",
+          "Assign high impact to every security objective without analyzing integrity or availability",
+          "Categorize only according to the system's hosting environment",
+          "Assess information types and their impact separately, then derive the system categorization using the applicable framework rules"
+        ],
+        "answer": "Assess information types and their impact separately, then derive the system categorization using the applicable framework rules",
+        "explanation": "Categorization depends on information types and impact for each security objective. A majority of public records does not negate high-impact restricted information.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Scope of the System",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-006",
+        "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "question": "A selected baseline requires quarterly access reviews. A proposed alternative is continuous automated monitoring of entitlements with daily exception review. What should occur before treating the alternative as equivalent?",
+        "options": [
+          "Document how the alternative meets the control objective, assess residual risk and obtain the required tailoring approval",
+          "Replace the baseline requirement immediately because the alternative runs more frequently",
+          "Keep both controls forever because alternatives cannot satisfy a baseline",
+          "Ask the vendor to certify the alternative without internal evaluation"
+        ],
+        "answer": "Document how the alternative meets the control objective, assess residual risk and obtain the required tailoring approval",
+        "explanation": "Frequency alone does not establish equivalence. The tailoring decision requires evidence of objective coverage, risk analysis and authorization under the applicable process.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-007",
+        "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "question": "A low-impact system inherits a data-center physical access control from a central provider. The inherited control is documented but its assessment is two years out of date. What should the control selection record indicate?",
+        "options": [
+          "A new local physical access control replacing every central provider responsibility",
+          "The inheritance dependency and the current assurance gap, with a plan to obtain adequate evidence",
+          "The inherited control as fully effective because central ownership is documented",
+          "The control as not applicable because the system team cannot operate it"
+        ],
+        "answer": "The inheritance dependency and the current assurance gap, with a plan to obtain adequate evidence",
+        "explanation": "Inheritance identifies responsibility, not proven effectiveness. The consuming system needs assurance evidence commensurate with the dependency and applicable risk requirements.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-008",
+        "domain": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "question": "A new regulation requires deletion of customer data after a retention period, including copies held by service providers. Which control-selection approach is best?",
+        "options": [
+          "Select only a written deletion policy because the requirement is procedural",
+          "Use the existing backup control without examining deletion capabilities",
+          "Select controls addressing retention, deletion verification and provider obligations, tracing each to the requirement",
+          "Select only data encryption controls because encryption protects retained information"
+        ],
+        "answer": "Select controls addressing retention, deletion verification and provider obligations, tracing each to the requirement",
+        "explanation": "The obligation covers actual lifecycle handling and third-party copies. Trace selected controls to the requirement, including mechanisms, evidence and accountability.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Selection and Approval of Framework, Security, and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-009",
+        "domain": "Implementation of Security and Privacy Controls",
+        "question": "A control implementation statement says that access reviews occur quarterly, but it does not identify the reviewing role, system population or evidence retained. What should be added?",
+        "options": [
+          "Only the name of the control framework and its control identifier",
+          "A statement that all accounts are compliant without supporting records",
+          "The date of the next external audit, replacing implementation details",
+          "Responsible roles, scope, review procedure, exception handling and evidence location"
+        ],
+        "answer": "Responsible roles, scope, review procedure, exception handling and evidence location",
+        "explanation": "A useful implementation statement describes how the control operates, who owns it and what evidence demonstrates performance. Framework identifiers alone cannot establish implementation.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Implementation of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-010",
+        "domain": "Implementation of Security and Privacy Controls",
+        "question": "A change to an application introduces a new service provider that handles personal data. Existing controls address the internal environment but do not define the provider's responsibilities. What should implementation planning include?",
+        "options": [
+          "Document responsibility allocation, contractual obligations, evidence collection and relevant control updates",
+          "Treat the provider as compliant based solely on its public security statement",
+          "Copy the internal control procedure without considering shared responsibilities",
+          "Postpone all control changes until the next scheduled audit"
+        ],
+        "answer": "Document responsibility allocation, contractual obligations, evidence collection and relevant control updates",
+        "explanation": "A service provider changes the responsibility model and risk exposure. Implementation must establish applicable obligations, evidence and operational ownership before relying on the service.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Implementation of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-011",
+        "domain": "Implementation of Security and Privacy Controls",
+        "question": "A control requires timely revocation of access for departing employees. HR records termination time, the identity team records account disablement, and neither reconciles exceptions. Which implementation improvement is most effective?",
+        "options": [
+          "Rely on employees to request account closure on their final day",
+          "Define an authoritative trigger, reconcile termination and revocation events, and assign exception ownership",
+          "Increase the number of annual security awareness sessions",
+          "Keep separate HR and identity logs without correlation"
+        ],
+        "answer": "Define an authoritative trigger, reconcile termination and revocation events, and assign exception ownership",
+        "explanation": "The control objective depends on timely action and evidence across systems. Reconciliation of the authoritative trigger with completion and accountable exceptions makes operation demonstrable.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Implementation of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-012",
+        "domain": "Assessment/Audit of Security and Privacy Controls",
+        "question": "An assessor selects ten completed access reviews from a population of 800. All ten have the correct sign-off, but the sample excludes the largest business unit. What is the most important limitation?",
+        "options": [
+          "The sample is automatically invalid because it contains fewer than 100 records",
+          "Only the approval timestamps matter, not the population coverage",
+          "The sample may not support conclusions about the excluded unit; revise sampling based on population and risk",
+          "Ten successful reviews establish complete effectiveness for the population"
+        ],
+        "answer": "The sample may not support conclusions about the excluded unit; revise sampling based on population and risk",
+        "explanation": "Sampling must account for scope, risk and representativeness. A clean sample from a partial population does not establish effectiveness across an excluded major unit.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Assessment/Audit of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-013",
+        "domain": "Assessment/Audit of Security and Privacy Controls",
+        "question": "A control owner supplies a configuration screenshot showing that a backup policy is enabled. The assessment objective includes successful recovery of critical data. What further evidence is most relevant?",
+        "options": [
+          "A second screenshot of the same policy setting",
+          "The product brochure describing available backup functionality",
+          "The asset inventory showing the storage platform is licensed",
+          "A documented restore test showing recovery against applicable acceptance criteria"
+        ],
+        "answer": "A documented restore test showing recovery against applicable acceptance criteria",
+        "explanation": "Enabled configuration demonstrates design or implementation, not successful recovery. Restore-test evidence directly addresses the operating outcome.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Assessment/Audit of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-014",
+        "domain": "Assessment/Audit of Security and Privacy Controls",
+        "question": "A security team implements a new monitoring control and proposes that the implementer alone sign its independent assessment report. What should the assessment lead do?",
+        "options": [
+          "Determine required assessor independence and assign qualified review accordingly, using implementer evidence as input",
+          "Accept self-assessment as independent because the implementer knows the system",
+          "Exclude the implementer from providing any technical evidence",
+          "Require a different external company for every control regardless of policy"
+        ],
+        "answer": "Determine required assessor independence and assign qualified review accordingly, using implementer evidence as input",
+        "explanation": "Independence depends on applicable requirements and conflicts. Implementers can supply evidence, but cannot unilaterally convert their own work into independent assurance.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Assessment/Audit of Security and Privacy Controls",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-015",
+        "domain": "System Compliance",
+        "question": "An assessment identifies an unresolved high-impact control weakness. Management wishes to launch because a contractual date is approaching. Who determines whether the system can operate with the documented residual risk?",
+        "options": [
+          "The system administrator because the configuration is technically complete",
+          "The authorized risk decision maker under the organization's authorization process",
+          "The assessment team because it assigned the weakness severity",
+          "The supplier because it is contractually responsible for delivery"
+        ],
+        "answer": "The authorized risk decision maker under the organization's authorization process",
+        "explanation": "Assessment findings inform authorization but do not themselves authorize operation. The designated decision maker must evaluate documented exposure and conditions under policy.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "System Compliance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-016",
+        "domain": "System Compliance",
+        "question": "A conditional authorization requires completion of a corrective action by a specified date. Two weeks before that date, the owner reports a supplier delay that makes completion unlikely. What is the appropriate compliance action?",
+        "options": [
+          "Close the finding because the delay is outside the owner's control",
+          "Wait until the condition expires before informing the authorization authority",
+          "Escalate the likely breach to the authorization authority with revised risk, options and proposed conditions",
+          "Extend the authorization condition automatically in the remediation register"
+        ],
+        "answer": "Escalate the likely breach to the authorization authority with revised risk, options and proposed conditions",
+        "explanation": "Conditions are part of the authorization decision. Forecast noncompliance requires timely escalation and an authorized response, rather than an administrative date change.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "System Compliance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-017",
+        "domain": "System Compliance",
+        "question": "Two controls are documented as partially implemented, and the system owner submits a revised treatment plan after assessment. What should an authorization package distinguish?",
+        "options": [
+          "Only the expected future compliant state after planned treatments",
+          "Only the original design baseline without assessment findings",
+          "A single pass percentage combining implemented and planned controls",
+          "Current verified control status, unresolved weaknesses, proposed treatments and residual-risk assumptions"
+        ],
+        "answer": "Current verified control status, unresolved weaknesses, proposed treatments and residual-risk assumptions",
+        "explanation": "Authorization decisions need a truthful view of present effectiveness and residual exposure. Future plans should not be represented as already implemented controls.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "System Compliance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-018",
+        "domain": "Compliance Maintenance",
+        "question": "A system has valid authorization and undergoes a major migration that changes its hosting provider, identity integration and data flows. The scheduled annual assessment is still months away. What should the compliance team do?",
+        "options": [
+          "Evaluate the change's security and privacy impact, update artifacts and trigger reassessment or reauthorization as required",
+          "Wait for the annual assessment because authorization has not expired",
+          "Automatically revoke authorization without evaluating the changes",
+          "Update the inventory only because the business function is unchanged"
+        ],
+        "answer": "Evaluate the change's security and privacy impact, update artifacts and trigger reassessment or reauthorization as required",
+        "explanation": "Material changes can alter the assumptions supporting authorization. The applicable change and monitoring process determines targeted reassessment and authorization action.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Compliance Maintenance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-019",
+        "domain": "Compliance Maintenance",
+        "question": "Continuous monitoring reports a decline in failed access reviews after the reporting system stops including inactive accounts. The control objective covers both active and inactive accounts. How should the program respond?",
+        "options": [
+          "Increase the reporting frequency while retaining the incomplete population",
+          "Correct the population definition, assess affected historical reports and report the evidence gap",
+          "Treat the decline as proof of improved control effectiveness",
+          "Redefine the control objective to match the monitoring dashboard"
+        ],
+        "answer": "Correct the population definition, assess affected historical reports and report the evidence gap",
+        "explanation": "The metric changed because the population changed. Monitoring should preserve alignment with the control objective and identify unreliable prior evidence.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Compliance Maintenance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      },
+      {
+        "id": "cgrc-original-v40-020",
+        "domain": "Compliance Maintenance",
+        "question": "A system's control evidence repository contains successful tests but no record of failed tests that were later corrected. What should ongoing compliance maintenance require?",
+        "options": [
+          "Retain only the most recent test and remove all earlier findings",
+          "Replace test evidence with an annual management attestation",
+          "Retain appropriate test history, failures, remediation and retest evidence under the evidence-retention policy",
+          "Retain only successful tests because they represent the current state"
+        ],
+        "answer": "Retain appropriate test history, failures, remediation and retest evidence under the evidence-retention policy",
+        "explanation": "Control maintenance requires an auditable history of effectiveness, weaknesses and remediation. Selective retention of successful tests undermines evidence integrity.",
+        "references": [
+          "https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline"
+        ],
+        "sourceGeneration": "CertForge original AI-assisted case draft; no protected examination bank used.",
+        "sourceObjective": "Compliance Maintenance",
+        "authorship": "CertForge original AI-assisted",
+        "origin": "original draft",
+        "reviewStatus": "internal-unreviewed",
+        "studyOnly": true,
+        "versionStatus": "Study only: original blueprint-based scenario; independent technical review and difficulty calibration pending.",
+        "cognitiveDemand": "application or analysis (author estimate)"
+      }
+    ]
+  }
+}
