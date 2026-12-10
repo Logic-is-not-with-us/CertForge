@@ -1,0 +1,64 @@
+{
+  "batch": "V39B",
+  "baseline": 36423,
+  "staged": 40,
+  "files": [
+    "questions-original-v39b-pgmp-1.js",
+    "questions-original-v39b-cgeit-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "pgmp",
+      "baseline": 90,
+      "accepted": 20,
+      "domainCounts": {
+        "Strategic Program Alignment": 3,
+        "Program Life Cycle Management": 9,
+        "Benefits Alignment": 2,
+        "Stakeholder Engagement": 3,
+        "Governance": 3
+      },
+      "answerPositions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "officialWeights": {
+        "Strategic Program Alignment": 15,
+        "Program Life Cycle Management": 44,
+        "Benefits Alignment": 11,
+        "Stakeholder Engagement": 16,
+        "Governance": 14
+      },
+      "source": "https://www.pmi.org/certifications/program-management-pgmp"
+    },
+    {
+      "track": "cgeit",
+      "baseline": 180,
+      "accepted": 20,
+      "domainCounts": {
+        "Governance": 8,
+        "Resources": 3,
+        "Benefits": 5,
+        "Risk": 4
+      },
+      "answerPositions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "officialWeights": {
+        "Governance": 40,
+        "Resources": 15,
+        "Benefits": 26,
+        "Risk": 19
+      },
+      "source": "https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline"
+    }
+  ],
+  "sourceFile": "imports/authored/V39B-management.json",
+  "sourceSha256": "9858328f8333575613aeac7a20b8dc7f177826b1e995539b8edbd0191ea907ce",
+  "activation": "Study only: original AI-assisted decision scenarios; independent review and difficulty calibration pending."
+}

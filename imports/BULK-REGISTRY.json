@@ -848,6 +848,15 @@
         "questions-licensed-v39a-cka-2.js",
         "questions-licensed-v39a-cka-3.js"
       ]
+    },
+    {
+      "id": "V39B",
+      "manifest": "imports/V39B-MANIFEST.json",
+      "staged": 40,
+      "files": [
+        "questions-original-v39b-pgmp-1.js",
+        "questions-original-v39b-cgeit-1.js"
+      ]
     }
   ]
 }
