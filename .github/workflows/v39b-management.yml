@@ -25,13 +25,9 @@ jobs:
         run: |
           git config user.name "CertForge acquisition"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for i in $(seq 1 40); do
-            git fetch origin refs/heads/release/v39-targeted-depth:refs/remotes/origin/release/v39-targeted-depth
-            if git cat-file -e origin/release/v39-targeted-depth:imports/V39A-MANIFEST.json 2>/dev/null; then break; fi
-            sleep 30
-          done
-          git cat-file -e origin/release/v39-targeted-depth:imports/V39A-MANIFEST.json
-          git merge --no-edit origin/release/v39-targeted-depth
+          git fetch origin main
+          git merge --no-edit origin/main
+          node -e "const m=require('./imports/V39A-MANIFEST.json');if(m.baseline+m.staged!==36423)throw Error('V39A baseline mismatch')"
       - run: node --check scripts/import-v39b-management.cjs
       - run: node scripts/import-v39b-management.cjs
       - name: Reconcile complete library and fidelity
