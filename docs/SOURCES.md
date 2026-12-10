@@ -299,3 +299,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V39A PassPup noncommercial source
 
 1389 structurally screened original practice drafts (0 eligible for timed practice sampling; 1389 study only). CC BY-NC 4.0; owner confirmed free noncommercial project. PassPup attribution, source URL, source page hash and adaptations preserved. No live exam questions claimed. Independent technical and difficulty review remains pending. See imports/V39A-MANIFEST.json.
+
+## V39B original management scenarios
+
+40 new original AI-assisted study-only decision questions, 20 PgMP and 20 CGEIT. Each track covers all five or four published domains respectively, with proportional allocation and balanced answer positions. Synthetic scenario text and explanations, no confidential or recalled items. Public PMI and ISACA outlines referenced; no independent technical or psychometric review. See imports/V39B-MANIFEST.json.

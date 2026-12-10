@@ -1,0 +1,55 @@
+name: V39B targeted management scenario integration
+on:
+  push:
+    branches: [release/v39b-management-scenarios]
+    paths: ['.github/workflows/v39b-management.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v39b-management
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v39b-management-scenarios
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Incorporate validated V39A before generating runtime files
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git merge --no-edit origin/main
+          node -e "const m=require('./imports/V39A-MANIFEST.json');if(m.baseline+m.staged!==36423)throw Error('V39A baseline mismatch')"
+      - run: node --check scripts/import-v39b-management.cjs
+      - run: node scripts/import-v39b-management.cjs
+      - name: Reconcile complete library and fidelity
+        run: |
+          node tests/validate.cjs
+          node tests/v30-depth.cjs > docs/acquisition/V39B-depth.json
+          node tests/fidelity-v37.cjs > docs/acquisition/V39B-fidelity.json
+          node -e "const m=require('./imports/V39B-MANIFEST.json'),p=require('./imports/V39A-MANIFEST.json'),d=require('./docs/acquisition/V39B-depth.json');if(m.baseline!==p.baseline+p.staged||d.totalRuntime!==m.baseline+40||d.timedCandidates!==17407)throw Error('Unexpected count');console.log('V39B_TOTAL',d.totalRuntime)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v39b-management
+          path: |
+            imports/V39B-MANIFEST.json
+            docs/acquisition/V39B-*.json
+      - name: Publish validated combined release
+        run: |
+          git add imports/BULK-REGISTRY.json imports/V39B-MANIFEST.json index.html docs/SOURCES.md questions-original-v39b-*.js docs/acquisition/V39B-*.json
+          git commit -m "V39B: publish 40 targeted management practice scenarios"
+          git push origin HEAD:refs/heads/release/v39b-management-scenarios
