@@ -1,0 +1,55 @@
+name: V40 specialist expansion and fidelity hardening
+on:
+  push:
+    branches: [release/v40-fidelity-hardening]
+    paths: ['.github/workflows/v40-specialist.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: certforge-v40
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release/v40-fidelity-hardening
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --check engine.js && node --check app-v2.js && node --check tests/ui-ux.cjs
+      - run: node tests/v40-strict.cjs
+      - run: node scripts/import-v40-specialist.cjs
+      - name: Reconcile and audit all banks
+        run: |
+          node tests/validate.cjs
+          node tests/v30-depth.cjs > docs/acquisition/V40-depth.json
+          node tests/fidelity-v37.cjs > docs/acquisition/V40-fidelity.json
+          node -e "const d=require('./docs/acquisition/V40-depth.json'),f=require('./docs/acquisition/V40-fidelity.json');if(d.totalRuntime!==36503||d.timedCandidates!==17407||f.total!==d.totalRuntime||d.replicaReady!==0)throw Error('Unexpected counts');console.log('V40_TOTAL',d.totalRuntime)"
+          node scripts/build-lazy.cjs
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/browser.cjs
+      - run: node tests/lazy-library.cjs
+      - run: node tests/ui-ux.cjs
+        env:
+          CF_SCREENSHOTS: qa-screenshots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v40-validation
+          path: |
+            imports/V40-MANIFEST.json
+            docs/acquisition/V40-*.json
+            qa-screenshots/
+      - name: Publish only after all validation passes
+        run: |
+          git config user.name "CertForge acquisition"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imports/BULK-REGISTRY.json imports/V40-MANIFEST.json index.html docs/SOURCES.md questions-original-v40-*.js docs/acquisition/V40-*.json
+          git commit -m "V40: publish 40 specialist study scenarios and strict full-form selection"
+          git push origin HEAD:refs/heads/release/v40-fidelity-hardening
