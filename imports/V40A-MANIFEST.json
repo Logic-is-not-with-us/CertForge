@@ -1,0 +1,103 @@
+{
+  "batch": "V40A",
+  "baseline": 36463,
+  "staged": 60,
+  "files": [
+    "questions-original-v40a-pfmp-1.js",
+    "questions-original-v40a-csslp-1.js",
+    "questions-original-v40a-cgrc-1.js"
+  ],
+  "tracks": [
+    {
+      "track": "pfmp",
+      "baseline": 190,
+      "accepted": 20,
+      "domainCounts": {
+        "Strategic Alignment": 5,
+        "Governance": 4,
+        "Portfolio Performance": 5,
+        "Portfolio Risk Management": 3,
+        "Communications Management": 3
+      },
+      "answerPositions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "officialWeights": {
+        "Strategic Alignment": 25,
+        "Governance": 20,
+        "Portfolio Performance": 25,
+        "Portfolio Risk Management": 15,
+        "Communications Management": 15
+      },
+      "source": "https://www.pmi.org/certifications/portfolio-management-pfmp"
+    },
+    {
+      "track": "csslp",
+      "baseline": 110,
+      "accepted": 20,
+      "domainCounts": {
+        "Secure Software Concepts": 2,
+        "Secure Software Lifecycle Management": 2,
+        "Secure Software Requirements": 3,
+        "Secure Software Architecture and Design": 3,
+        "Secure Software Implementation": 3,
+        "Secure Software Testing": 3,
+        "Secure Software Deployment, Operations, Maintenance": 2,
+        "Secure Software Supply Chain": 2
+      },
+      "answerPositions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "officialWeights": {
+        "Secure Software Concepts": 12,
+        "Secure Software Lifecycle Management": 11,
+        "Secure Software Requirements": 13,
+        "Secure Software Architecture and Design": 15,
+        "Secure Software Implementation": 14,
+        "Secure Software Testing": 14,
+        "Secure Software Deployment, Operations, Maintenance": 11,
+        "Secure Software Supply Chain": 10
+      },
+      "source": "https://www.isc2.org/certifications/csslp"
+    },
+    {
+      "track": "cgrc",
+      "baseline": 140,
+      "accepted": 20,
+      "domainCounts": {
+        "Security and Privacy Governance, Risk Management, and Compliance Program": 3,
+        "Scope of the System": 2,
+        "Selection and Approval of Framework, Security, and Privacy Controls": 3,
+        "Implementation of Security and Privacy Controls": 3,
+        "Assessment/Audit of Security and Privacy Controls": 3,
+        "System Compliance": 3,
+        "Compliance Maintenance": 3
+      },
+      "answerPositions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "officialWeights": {
+        "Security and Privacy Governance, Risk Management, and Compliance Program": 16,
+        "Scope of the System": 10,
+        "Selection and Approval of Framework, Security, and Privacy Controls": 14,
+        "Implementation of Security and Privacy Controls": 17,
+        "Assessment/Audit of Security and Privacy Controls": 16,
+        "System Compliance": 14,
+        "Compliance Maintenance": 13
+      },
+      "source": "https://www.isc2.org/certifications/cgrc"
+    }
+  ],
+  "sourceFile": "imports/authored/V40A-specialists.json",
+  "sourceSha256": "95976dfc483cfcc12b54236d2fc8161c1da276c05afcc352d84610f1d5113cd5",
+  "activation": "Study only: original AI-assisted decision scenarios; independent review and difficulty calibration pending."
+}

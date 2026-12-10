@@ -303,3 +303,7 @@ KubeLab by Natron Tech AG, https://kubelab.ch, revision 8ecaa45aa07d35ca8c9598ab
 ## V39B original management scenarios
 
 40 new original AI-assisted study-only decision questions, 20 PgMP and 20 CGEIT. Each track covers all five or four published domains respectively, with proportional allocation and balanced answer positions. Synthetic scenario text and explanations, no confidential or recalled items. Public PMI and ISACA outlines referenced; no independent technical or psychometric review. See imports/V39B-MANIFEST.json.
+
+## V40A original specialist scenarios
+
+60 original AI-assisted study-only scenario questions, 20 each for PfMP, CSSLP and CGRC, covering every catalog domain. Balanced key positions; original scenarios, rationales and quantitative portfolio decisions, no confidential or recalled items. Public PMI, ISC2 and NIST references retained; independent review and difficulty calibration pending. See imports/V40A-MANIFEST.json.
